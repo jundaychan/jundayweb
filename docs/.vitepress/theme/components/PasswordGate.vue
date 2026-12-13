@@ -36,12 +36,28 @@ const inputRef = ref<HTMLInputElement | null>(null)
 
 const sectionCopy = computed(() => {
   const normalized = normalizeRoutePath(props.targetPath || '/content/')
+  if (normalized.startsWith('/brand')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · BRAND RESEARCH & ASSET OS',
+      title: '品牌研究与资产操作系统 · 私享访问',
+      subtitle:
+        '10 篇消费品品牌资产与用户心智手册、银弹产品延伸方法论及四大经典消费品案例深度拆解仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
+  if (normalized.startsWith('/selection')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
+      title: '选品与爆品产品学知识库 · 私享访问',
+      subtitle:
+        '6 篇职业商品人选品微观十三讲、颈枕产品定义方法论与直播组品策略仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
     return {
       eyebrow: 'PRIVATE ACCESS · STRATEGY & OPERATING OS',
       title: '战略研究与经营操作系统 · 私享访问',
       subtitle:
-        '19 篇战略与组织治理手册、29 大经营框架图谱及企业最小盈利模型互动页仅向受邀读者开放，请输入访问密码解锁进入。',
+        '23 篇战略与零售组织治理手册、29 大经营框架图谱及企业最小盈利模型互动页仅向受邀读者开放，请输入访问密码解锁进入。',
     }
   }
   if (normalized.startsWith('/product-selection')) {
@@ -56,7 +72,7 @@ const sectionCopy = computed(() => {
     eyebrow: 'PRIVATE ACCESS · CONTENT SCIENCE',
     title: '内容营销科学体系 · 私享访问',
     subtitle:
-      '内容营销科学方法论总控台与实战知识库仅向受邀读者开放，请输入访问密码解锁进入。',
+      '内容营销科学方法论总控台与 51 篇全图文实战知识库仅向受邀读者开放，请输入访问密码解锁进入。',
   }
 })
 
@@ -233,7 +249,7 @@ onMounted(() => {
           {{ submitting ? '验证中...' : '解锁进入' }}
         </button>
 
-        <p class="jd-gate-hint">解锁一次，30 天内畅通战略研究、选品与内容科学全部私享板块</p>
+        <p class="jd-gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、内容科学与品牌研究全部四大私享板块</p>
       </form>
 
       <div class="jd-gate-footer">

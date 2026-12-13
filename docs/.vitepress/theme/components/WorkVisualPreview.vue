@@ -81,9 +81,19 @@ const wfOutputs = [
   { k: 'OUT 02', v: '矩阵资产' },
 ]
 
-const brandCells = [
-  { k: 'MODEL', v: '一人公司' },
-  { k: 'ASSETS', v: '独立门户' },
+const brandSenses = [
+  { code: '视', label: '符号', pct: '94%', cls: 'is-red' },
+  { code: '听', label: '音律', pct: '78%', cls: 'is-gold' },
+  { code: '嗅', label: '香氛', pct: '86%', cls: 'is-red' },
+  { code: '触', label: '肌理', pct: '90%', cls: 'is-gold' },
+  { code: '味', label: '记忆', pct: '72%', cls: 'is-ivory' },
+]
+
+const brandCases = [
+  { tag: '美妆投放', name: 'HFP 复购拷问', metric: 'ROI→LTV' },
+  { tag: '情绪资产', name: '泡泡玛特盲盒', metric: 'IP 溢价' },
+  { tag: '重服务', name: '多抓鱼 C2B2C', metric: '高粘会员' },
+  { tag: '周期跃迁', name: '消费升降级带', metric: '银弹破圈' },
 ]
 </script>
 
@@ -347,34 +357,85 @@ const brandCells = [
       </div>
     </div>
 
-    <!-- 04. 《一人公司与独立品牌实验》：杂志网格封面视觉 -->
-    <div v-else class="brand-cover">
-      <div class="bc-top">
-        <span>JUNDAY.NET</span>
-        <span>ISSUE 2026 · SOLO LAB</span>
-      </div>
-      <div class="bc-mid">
-        <div class="bc-serif">Compound<br /><em>Brand Lab</em></div>
-        <div class="bc-stamp">
-          <span>SOLO</span>
-          <strong>ROI</strong>
+    <!-- 05. 《品牌研究 · 长期资产与心智溢价体系》：暗黑 4:3 品牌资产微缩仪表盘 -->
+    <div v-else class="br-board">
+      <div class="br-head">
+        <div>
+          <div class="br-kicker">BRAND ASSETS · PRICING POWER OS</div>
+          <div class="br-title">品牌溢价与五感心智资产仪表盘</div>
+        </div>
+        <div class="br-badge-box">
+          <div class="br-badge-top">10 篇 · 10 R2 图</div>
+          <span class="br-badge-sub">ASSET · PRIVATE</span>
         </div>
       </div>
-      <div class="bc-bottom">
-        <div v-for="cell in brandCells" :key="cell.k" class="bc-grid-cell">
-          <span>{{ cell.k }}</span>
-          <strong>{{ cell.v }}</strong>
+
+      <div class="br-body-grid">
+        <!-- 左：品牌溢价曲线 + 五感心智锚点 -->
+        <div class="br-panel">
+          <div class="br-panel-k">品牌溢价跃迁曲线 · 流量→资产</div>
+          <div class="br-curve-wrap">
+            <svg class="br-curve-svg" viewBox="0 0 180 54" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="brCurveFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#D9624F" stop-opacity="0.34" />
+                  <stop offset="100%" stop-color="#D9624F" stop-opacity="0.02" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M 4 46 C 36 44, 58 34, 92 24 C 122 15, 148 10, 174 6 L 174 52 L 4 52 Z"
+                fill="url(#brCurveFill)"
+              />
+              <path
+                d="M 4 46 C 36 44, 58 34, 92 24 C 122 15, 148 10, 174 6"
+                fill="none"
+                stroke="#D9624F"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <circle cx="48" cy="39" r="2.6" fill="#E5A93C" />
+              <circle cx="106" cy="20" r="2.8" fill="#D9624F" />
+              <circle cx="172" cy="6.5" r="3.2" fill="#F6D58F" />
+            </svg>
+            <div class="br-curve-tags">
+              <span>银弹切入</span>
+              <span>五感溢价</span>
+              <span class="is-gold">心智复利</span>
+            </div>
+          </div>
+
+          <div class="br-sense-row">
+            <div v-for="s in brandSenses" :key="s.code" class="br-sense-chip" :class="s.cls">
+              <strong>{{ s.code }}</strong>
+              <span>{{ s.label }}</span>
+            </div>
+          </div>
         </div>
-        <div class="bc-grid-cell is-curve">
-          <svg viewBox="0 0 80 30" preserveAspectRatio="none">
-            <path
-              d="M 2 26 Q 32 24, 52 14 T 78 3"
-              fill="none"
-              stroke="#b84a39"
-              stroke-width="2"
-            />
-          </svg>
+
+        <!-- 右：四大经典消费品拆解矩阵 -->
+        <div class="br-panel">
+          <div class="br-panel-k">经典消费案例矩阵 · 4 DEEP CASES</div>
+          <div class="br-case-grid">
+            <div v-for="c in brandCases" :key="c.name" class="br-case-cell">
+              <div class="br-case-top">
+                <span class="br-case-tag">{{ c.tag }}</span>
+                <span class="br-case-metric">{{ c.metric }}</span>
+              </div>
+              <div class="br-case-name">{{ c.name }}</div>
+            </div>
+          </div>
+          <div class="br-eq-chip">
+            <span>高毛利护城河</span>
+            <strong>GM +18% ~ 35%</strong>
+          </div>
         </div>
+      </div>
+
+      <div class="br-foot">
+        <span class="br-foot-pill"><i></i>银弹向上延伸</span>
+        <span class="br-foot-pill is-gold"><i></i>五感心智锚点</span>
+        <span class="br-foot-pill is-ivory"><i></i>预期兴奋曲线</span>
+        <span class="br-foot-lock">私享门控</span>
       </div>
     </div>
   </div>
@@ -414,7 +475,7 @@ const brandCells = [
 }
 
 .vis-brand {
-  background: linear-gradient(145deg, #f3ede2 0%, #e7dfd0 100%);
+  background: linear-gradient(145deg, #111216 0%, #201615 58%, #1d1a14 100%);
 }
 
 /* --- 01: AI 商业指南 --- */
@@ -1537,6 +1598,298 @@ const brandCells = [
 }
 
 .cs-foot-lock {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.5px;
+  padding: 1.5px 5px;
+  border-radius: 99px;
+  background: rgba(217, 98, 79, 0.16);
+  border: 1px solid rgba(217, 98, 79, 0.42);
+  color: #f5b3a6;
+  white-space: nowrap;
+}
+
+/* --- 05: 品牌研究 · 长期资产与心智溢价微缩仪表盘 --- */
+.br-board {
+  width: 100%;
+  height: 100%;
+  background: #121317;
+  border: 1px solid rgba(243, 239, 230, 0.12);
+  border-radius: 10px;
+  padding: 11px 12px;
+  color: #f3efe6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.is-compact .br-board {
+  padding: 9px 10px;
+  gap: 5px;
+}
+
+.br-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.br-kicker {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  letter-spacing: 0.12em;
+  color: #e5a93c;
+  font-weight: 700;
+}
+
+.br-title {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #faf7f0;
+  margin-top: 2px;
+}
+
+.is-compact .br-title {
+  font-size: 9.8px;
+}
+
+.br-badge-box {
+  text-align: right;
+  background: rgba(217, 98, 79, 0.15);
+  border: 1px solid rgba(217, 98, 79, 0.4);
+  border-radius: 7px;
+  padding: 3px 7px;
+  flex-shrink: 0;
+}
+
+.br-badge-top {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 8px;
+  font-weight: 700;
+  color: #ffd5cc;
+  line-height: 1.2;
+}
+
+.br-badge-sub {
+  display: block;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.5px;
+  color: #f6d58f;
+  margin-top: 1px;
+}
+
+.br-body-grid {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  gap: 7px;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.br-panel {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(243, 239, 230, 0.09);
+  border-radius: 7px;
+  padding: 6px 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.br-panel-k {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.8px;
+  letter-spacing: 0.05em;
+  color: rgba(243, 239, 230, 0.62);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.br-curve-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.br-curve-svg {
+  width: 100%;
+  height: 46px;
+  display: block;
+}
+
+.is-compact .br-curve-svg {
+  height: 36px;
+}
+
+.br-curve-tags {
+  display: flex;
+  justify-content: space-between;
+  font-size: 6.8px;
+  color: rgba(243, 239, 230, 0.68);
+}
+
+.br-curve-tags .is-gold {
+  color: #f6d58f;
+  font-weight: 600;
+}
+
+.br-sense-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 3px;
+}
+
+.br-sense-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3px 1px;
+  border-radius: 4px;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.br-sense-chip strong {
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.br-sense-chip span {
+  font-size: 6px;
+  opacity: 0.8;
+}
+
+.br-sense-chip.is-red {
+  background: rgba(217, 98, 79, 0.24);
+  border: 1px solid rgba(217, 98, 79, 0.52);
+  color: #ffd5cc;
+}
+
+.br-sense-chip.is-gold {
+  background: rgba(229, 169, 60, 0.2);
+  border: 1px solid rgba(229, 169, 60, 0.48);
+  color: #f8da96;
+}
+
+.br-sense-chip.is-ivory {
+  background: rgba(243, 239, 230, 0.08);
+  border: 1px solid rgba(243, 239, 230, 0.22);
+  color: #f3efe6;
+}
+
+.br-case-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.br-case-cell {
+  background: rgba(243, 239, 230, 0.045);
+  border: 1px solid rgba(243, 239, 230, 0.1);
+  border-radius: 5px;
+  padding: 4px 5px;
+}
+
+.br-case-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 2px;
+}
+
+.br-case-tag {
+  font-size: 6px;
+  color: #e5a93c;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.br-case-metric {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 5.8px;
+  color: #f3a28e;
+  white-space: nowrap;
+}
+
+.br-case-name {
+  font-size: 7.4px;
+  font-weight: 600;
+  color: #faf7f0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.br-eq-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(229, 169, 60, 0.14);
+  border: 1px solid rgba(229, 169, 60, 0.34);
+  border-radius: 5px;
+  padding: 3.5px 6px;
+}
+
+.br-eq-chip span {
+  font-size: 6.8px;
+  color: rgba(243, 239, 230, 0.74);
+}
+
+.br-eq-chip strong {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 8px;
+  color: #f6d58f;
+}
+
+.br-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.br-foot-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.8px;
+  color: rgba(243, 239, 230, 0.78);
+  white-space: nowrap;
+}
+
+.br-foot-pill i {
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background: #d9624f;
+  box-shadow: 0 0 6px rgba(217, 98, 79, 0.7);
+}
+
+.br-foot-pill.is-gold i {
+  background: #e5a93c;
+  box-shadow: 0 0 6px rgba(229, 169, 60, 0.7);
+}
+
+.br-foot-pill.is-ivory i {
+  background: #f3efe6;
+  box-shadow: 0 0 6px rgba(243, 239, 230, 0.55);
+}
+
+.br-foot-lock {
   font-family: ui-monospace, Menlo, monospace;
   font-size: 6.5px;
   padding: 1.5px 5px;

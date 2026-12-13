@@ -123,7 +123,7 @@ function handlePreloaderReveal() {
 
 const drawerSectionLinks = [
   { id: 'manifesto', label: '愿景与五大能力' },
-  { id: 'works', label: '四大核心专栏' },
+  { id: 'works', label: '五大核心支柱' },
   { id: 'essays', label: '精选深度思考' },
   { id: 'about', label: '关于与武器库' },
   { id: 'connect', label: '微信联系' },
@@ -795,9 +795,22 @@ onUnmounted(() => {
             首页
           </a>
           <a href="/guide/" class="pill-link">AI 研究</a>
-          <a href="/min-profit-model" class="pill-link">战略研究</a>
+          <a
+            href="/strategy/"
+            class="pill-link"
+            @click.prevent="navigateSecondary('/strategy/')"
+          >
+            战略研究
+          </a>
           <a href="/product-selection" class="pill-link">选品与爆品</a>
           <a href="/content-science" class="pill-link">内容科学</a>
+          <a
+            href="/brand/"
+            class="pill-link"
+            @click.prevent="navigateSecondary('/brand/')"
+          >
+            品牌研究
+          </a>
         </div>
 
         <div class="pill-actions">
@@ -956,7 +969,7 @@ onUnmounted(() => {
                 </p>
 
                 <p class="hero-lead">
-                  用 <strong>AI 实战研究</strong>、<strong>商业战略模型</strong>、<strong>消费品选品量化引擎</strong> 与 <strong>内容营销科学工程</strong>，把爆品创新从偶然灵感变成可复现的长期复利。
+                  用 <strong>AI 实战研究</strong>、<strong>商业战略模型</strong>、<strong>消费品选品量化引擎</strong>、<strong>内容营销科学</strong> 与 <strong>品牌资产体系</strong>，把爆品创新变成穿越周期的长期复利。
                 </p>
 
                 <div class="hero-actions">
@@ -965,7 +978,7 @@ onUnmounted(() => {
                     class="btn-primary"
                     @click.prevent="scrollToSection('works')"
                   >
-                    <span>四大核心专栏</span>
+                    <span>五大核心支柱</span>
                     <span aria-hidden="true">↓</span>
                   </a>
                   <a
@@ -987,8 +1000,8 @@ onUnmounted(() => {
                 </div>
               </div>
 
-              <!-- 紧凑悬浮四大核心专栏直达卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
-              <aside class="now-compact-card" aria-label="四大核心专栏">
+              <!-- 紧凑悬浮五大核心支柱直达卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
+              <aside class="now-compact-card" aria-label="五大核心支柱">
                 <div class="now-compact-head">
                   <span class="now-status">
                     <span class="status-dot" aria-hidden="true"></span>
@@ -998,7 +1011,23 @@ onUnmounted(() => {
                 </div>
                 <ol class="now-compact-list">
                   <li v-for="item in nowFocus.items" :key="item.code" class="now-compact-item">
-                    <a :href="item.href" class="now-compact-link">
+                    <button
+                      v-if="item.useRouter"
+                      type="button"
+                      class="now-compact-link is-router-btn"
+                      @click="navigateSecondary(item.href)"
+                    >
+                      <span class="mono-code">{{ item.code }}</span>
+                      <div class="now-compact-body">
+                        <div class="now-compact-title-row">
+                          <strong>{{ item.title }}</strong>
+                          <span v-if="item.badge" class="now-compact-badge">{{ item.badge }}</span>
+                        </div>
+                        <span class="now-compact-detail">{{ item.detail }}</span>
+                      </div>
+                      <span class="now-compact-arrow" aria-hidden="true">↗</span>
+                    </button>
+                    <a v-else :href="item.href" class="now-compact-link">
                       <span class="mono-code">{{ item.code }}</span>
                       <div class="now-compact-body">
                         <div class="now-compact-title-row">
@@ -1103,11 +1132,11 @@ onUnmounted(() => {
               <MagneticCircle
                 :size="150"
                 variant="dark"
-                aria-label="进入四大核心专栏实战系统"
+                aria-label="进入五大核心支柱实战系统"
                 @click="scrollToSection('works')"
               >
-                <span class="mc-en">FOUR PILLARS</span>
-                <span class="mc-cn">四大核心专栏 ↓</span>
+                <span class="mc-en">FIVE PILLARS</span>
+                <span class="mc-cn">五大核心支柱 ↓</span>
               </MagneticCircle>
             </div>
           </div>
@@ -1195,22 +1224,22 @@ onUnmounted(() => {
       </section>
 
       <!-- ========================================================
-           第三幕：深邃暗黑画廊级「四大核心专栏」实战系统与 3D 倾角浮卡 (#111214)
+           第三幕：深邃暗黑画廊级「五大核心支柱」实战系统与 3D 倾角浮卡 (#111214)
            ======================================================== -->
       <section id="works" class="dark-gallery-section">
         <div class="container">
           <div class="gallery-head">
             <div>
-              <p class="mono-label gallery-kicker">ACT 03 · FOUR CORE PILLARS &amp; SYSTEMS</p>
-              <h2 class="gallery-title" data-cursor="giant">四大核心专栏 · 实战系统</h2>
+              <p class="mono-label gallery-kicker">ACT 03 · FIVE CORE PILLARS &amp; SYSTEMS</p>
+              <h2 class="gallery-title" data-cursor="giant">五大核心支柱 · 实战系统</h2>
             </div>
             <p class="gallery-note">
-              全站资产清晰归类为 AI 研究、战略研究、选品与爆品、内容科学四大核心专栏。悬停任意系统行预览 3D 倾角画册浮卡，或按专栏快速筛选。
+              全站资产清晰归类为 AI 研究、战略研究、选品与爆品、内容科学、品牌研究五大核心支柱。悬停任意系统行预览 3D 倾角画册浮卡，或按支柱快速筛选。
             </p>
           </div>
 
-          <!-- 四大核心专栏交互筛选胶囊条 -->
-          <div class="gallery-filter-bar" role="tablist" aria-label="按四大核心专栏筛选">
+          <!-- 五大核心支柱交互筛选胶囊条 -->
+          <div class="gallery-filter-bar" role="tablist" aria-label="按五大核心支柱筛选">
             <button
               v-for="tab in pillarFilterTabs"
               :key="tab.id"
@@ -1244,12 +1273,55 @@ onUnmounted(() => {
               <span class="gallery-shimmer" aria-hidden="true"></span>
 
               <template v-if="work.href">
+                <button
+                  v-if="work.useRouter"
+                  type="button"
+                  class="gallery-link-wrap is-button"
+                  :class="{ 'has-secondary': Boolean(work.secondaryHref || work.tertiaryHref) }"
+                  @click="navigateSecondary(work.href)"
+                >
+                  <div class="gallery-index-col">
+                    <span class="gallery-idx-num">{{ work.index }}</span>
+                    <span class="gallery-pillar-badge">{{ work.pillarBadge }}</span>
+                    <span v-if="work.privateAccess" class="gallery-private-pill" aria-label="私享密码保护">
+                      <svg viewBox="0 0 16 16" width="10" height="10" fill="none" aria-hidden="true">
+                        <rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                      </svg>
+                      <span>私享密码保护</span>
+                    </span>
+                    <span v-else class="gallery-status-pill">{{ work.status }}</span>
+                  </div>
+
+                  <div class="gallery-title-col">
+                    <h3 class="gallery-work-title">{{ work.title }}</h3>
+                    <p class="gallery-work-summary">{{ work.summary }}</p>
+                  </div>
+
+                  <div class="gallery-meta-col">
+                    <span class="gallery-cat">{{ work.category }}</span>
+                    <div class="gallery-tags">
+                      <span v-for="tag in work.tags" :key="tag" class="gallery-tag">
+                        {{ tag }}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="gallery-action-col">
+                    <span class="gallery-year">{{ work.year }}</span>
+                    <span class="gallery-cta">
+                      {{ work.ctaText }}
+                      <span class="cta-arrow" aria-hidden="true">↗</span>
+                    </span>
+                  </div>
+                </button>
                 <a
+                  v-else
                   :href="work.href"
                   :target="work.openInNewTab ? '_blank' : undefined"
                   :rel="work.openInNewTab ? 'noopener noreferrer' : undefined"
                   class="gallery-link-wrap"
-                  :class="{ 'has-secondary': Boolean(work.secondaryHref) }"
+                  :class="{ 'has-secondary': Boolean(work.secondaryHref || work.tertiaryHref) }"
                 >
                   <div class="gallery-index-col">
                     <span class="gallery-idx-num">{{ work.index }}</span>
@@ -1286,27 +1358,50 @@ onUnmounted(() => {
                     </span>
                   </div>
                 </a>
-                <template v-if="work.secondaryHref">
-                  <button
-                    v-if="work.secondaryUseRouter"
-                    type="button"
-                    class="gallery-secondary-link"
-                    @click="navigateSecondary(work.secondaryHref)"
-                  >
-                    <span>{{ work.secondaryCtaText || '完整知识库' }}</span>
-                    <span aria-hidden="true">↗</span>
-                  </button>
-                  <a
-                    v-else
-                    :href="work.secondaryHref"
-                    :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
-                    :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
-                    class="gallery-secondary-link"
-                  >
-                    <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
-                    <span aria-hidden="true">↗</span>
-                  </a>
-                </template>
+                <div v-if="work.secondaryHref || work.tertiaryHref" class="gallery-secondary-group">
+                  <template v-if="work.secondaryHref">
+                    <button
+                      v-if="work.secondaryUseRouter"
+                      type="button"
+                      class="gallery-secondary-link"
+                      @click="navigateSecondary(work.secondaryHref)"
+                    >
+                      <span>{{ work.secondaryCtaText || '完整知识库' }}</span>
+                      <span aria-hidden="true">↗</span>
+                    </button>
+                    <a
+                      v-else
+                      :href="work.secondaryHref"
+                      :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
+                      :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      class="gallery-secondary-link"
+                    >
+                      <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </template>
+                  <template v-if="work.tertiaryHref">
+                    <button
+                      v-if="work.tertiaryUseRouter"
+                      type="button"
+                      class="gallery-secondary-link"
+                      @click="navigateSecondary(work.tertiaryHref)"
+                    >
+                      <span>{{ work.tertiaryCtaText }}</span>
+                      <span aria-hidden="true">↗</span>
+                    </button>
+                    <a
+                      v-else
+                      :href="work.tertiaryHref"
+                      :target="work.tertiaryOpenInNewTab ? '_blank' : undefined"
+                      :rel="work.tertiaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      class="gallery-secondary-link"
+                    >
+                      <span>{{ work.tertiaryCtaText }}</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </template>
+                </div>
               </template>
 
               <template v-else>
@@ -1373,8 +1468,16 @@ onUnmounted(() => {
                   <span v-for="tag in work.tags" :key="tag" class="gallery-tag">{{ tag }}</span>
                 </div>
                 <div class="mobile-work-foot">
+                  <button
+                    v-if="work.href && work.useRouter"
+                    type="button"
+                    class="mobile-gallery-cta is-btn"
+                    @click="navigateSecondary(work.href)"
+                  >
+                    {{ work.ctaText }} <span aria-hidden="true">↗</span>
+                  </button>
                   <a
-                    v-if="work.href"
+                    v-else-if="work.href"
                     :href="work.href"
                     :target="work.openInNewTab ? '_blank' : undefined"
                     :rel="work.openInNewTab ? 'noopener noreferrer' : undefined"
@@ -1407,6 +1510,25 @@ onUnmounted(() => {
                       class="mobile-gallery-secondary"
                     >
                       {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
+                    </a>
+                  </template>
+                  <template v-if="work.tertiaryHref">
+                    <button
+                      v-if="work.tertiaryUseRouter"
+                      type="button"
+                      class="mobile-gallery-secondary"
+                      @click="navigateSecondary(work.tertiaryHref)"
+                    >
+                      {{ work.tertiaryCtaText }} <span aria-hidden="true">↗</span>
+                    </button>
+                    <a
+                      v-else
+                      :href="work.tertiaryHref"
+                      :target="work.tertiaryOpenInNewTab ? '_blank' : undefined"
+                      :rel="work.tertiaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      class="mobile-gallery-secondary"
+                    >
+                      {{ work.tertiaryCtaText }} <span aria-hidden="true">↗</span>
                     </a>
                   </template>
                 </div>
@@ -1547,7 +1669,18 @@ onUnmounted(() => {
                   </svg>
                   <span>14 要素内容科学</span>
                 </a>
-                与 47 篇图文手册建立可拆解、可测新的科学表达产能，并把相关开源工程沉淀在
+                与 51 篇图文手册建立可拆解、可测新的科学表达产能；在 <strong>05 品牌研究</strong> 专栏，我沉淀了
+                <button
+                  type="button"
+                  class="inline-badge"
+                  @click="navigateSecondary('/brand/')"
+                >
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                    <path d="M8 2.2 10 6l4.2.6-3 3 .7 4.2L8 11.8 4.1 13.8l.7-4.2-3-3L6 6l2-3.8Z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round" />
+                  </svg>
+                  <span>品牌资产与心智溢价</span>
+                </button>
+                10 篇深度手册，并把相关开源工程沉淀在
                 <a
                   :href="brandMeta.githubUrl"
                   target="_blank"
@@ -1699,6 +1832,15 @@ onUnmounted(() => {
               <span>04 内容科学</span>
               <span aria-hidden="true">↗</span>
             </a>
+
+            <button
+              type="button"
+              class="footer-pill-btn"
+              @click="navigateSecondary('/brand/')"
+            >
+              <span>05 品牌研究</span>
+              <span aria-hidden="true">↗</span>
+            </button>
           </div>
 
           <div class="footer-meta-bar">
@@ -1870,14 +2012,14 @@ onUnmounted(() => {
                     class="side-asset-chip is-btn"
                     @click="navigateSecondary('/strategy/')"
                   >
-                    19 篇战略研究知识库 ↗
+                    23 篇战略研究知识库 ↗
                   </button>
                   <button
                     type="button"
                     class="side-asset-chip is-btn"
-                    @click="navigateSecondary('/strategy/frameworks-atlas')"
+                    @click="navigateSecondary('/strategy/retail-nine-metrics')"
                   >
-                    29 大经营框架图谱 ↗
+                    零售九阴真经 9 大指标 ↗
                   </button>
                   <button
                     type="button"
@@ -1893,6 +2035,13 @@ onUnmounted(() => {
                 <span class="mono-label side-pillar-kicker">03 · 选品与爆品</span>
                 <div class="side-asset-links">
                   <a href="/product-selection" class="side-asset-chip">选品量化体检系统 ↗</a>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/selection/')"
+                  >
+                    6 篇爆品产品学知识库 ↗
+                  </button>
                   <a
                     href="https://xuanpin.junday.net"
                     target="_blank"
@@ -1913,14 +2062,14 @@ onUnmounted(() => {
                     class="side-asset-chip is-btn"
                     @click="navigateSecondary('/content/')"
                   >
-                    47 篇图文知识库 ↗
+                    51 篇图文知识库 ↗
                   </button>
                   <button
                     type="button"
                     class="side-asset-chip is-btn"
-                    @click="navigateSecondary('/content/overview/quick-card')"
+                    @click="navigateSecondary('/content/growth/launch-media-kol')"
                   >
-                    一页速查卡 ↗
+                    新品媒体与 KOL 投放 ↗
                   </button>
                   <button
                     type="button"
@@ -1928,6 +2077,40 @@ onUnmounted(() => {
                     @click="navigateSecondary('/content/prompts/guide')"
                   >
                     AI 拆解提示词库 ↗
+                  </button>
+                </div>
+              </div>
+
+              <div class="side-pillar-group">
+                <span class="mono-label side-pillar-kicker">05 · 品牌研究</span>
+                <div class="side-asset-links">
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/brand/')"
+                  >
+                    品牌研究总览（10 篇）↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/brand/silver-bullet-and-upgrade')"
+                  >
+                    银弹产品向上延伸 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/brand/sensory-and-pricing-power')"
+                  >
+                    感官营销与高毛利 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/brand/case-popmart-and-blindbox')"
+                  >
+                    泡泡玛特经典拆解 ↗
                   </button>
                 </div>
               </div>
@@ -2200,13 +2383,13 @@ onUnmounted(() => {
 
 .glass-pill-nav {
   pointer-events: all;
-  width: 100%;
-  max-width: 920px;
+  width: min(980px, calc(100vw - 32px));
+  max-width: 980px;
   height: 54px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   padding: 0 10px 0 12px;
   border-radius: 999px;
   background: var(--pill-bg);
@@ -2266,7 +2449,7 @@ onUnmounted(() => {
 .pill-links {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   flex-wrap: nowrap;
 }
 
@@ -2278,7 +2461,7 @@ onUnmounted(() => {
   color: var(--ink-secondary);
   font-size: 13.5px;
   font-weight: 500;
-  padding: 0 13px;
+  padding: 0 12px;
   border-radius: 999px;
   white-space: nowrap;
   flex-shrink: 0;
@@ -2758,10 +2941,10 @@ onUnmounted(() => {
   transform: translateY(-2px);
 }
 
-/* 紧凑悬浮 NOW 当期焦点卡 */
+/* 紧凑悬浮五大核心支柱直达卡 */
 .now-compact-card {
   border-radius: 16px;
-  padding: 16px 18px;
+  padding: 13px 16px;
   background: var(--pill-bg);
   border: 1px solid var(--rule-strong);
   backdrop-filter: blur(16px);
@@ -2773,8 +2956,8 @@ onUnmounted(() => {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: 10px;
-  margin-bottom: 10px;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -2798,7 +2981,7 @@ onUnmounted(() => {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 3px;
 }
 
 .now-compact-item {
@@ -2810,12 +2993,21 @@ onUnmounted(() => {
   grid-template-columns: 24px 1fr 16px;
   gap: 8px;
   align-items: start;
-  padding: 7px 8px;
+  padding: 5px 8px;
   margin: 0 -8px;
   border-radius: 10px;
   text-decoration: none;
   color: inherit;
   transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.now-compact-link.is-router-btn {
+  width: calc(100% + 16px);
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
 }
 
 .now-compact-link:hover {
@@ -2844,7 +3036,7 @@ onUnmounted(() => {
 
 .now-compact-item strong {
   display: inline-block;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 700;
   color: var(--ink);
 }
@@ -2862,10 +3054,10 @@ onUnmounted(() => {
 
 .now-compact-detail {
   display: block;
-  font-size: 12px;
-  line-height: 1.5;
+  font-size: 11.5px;
+  line-height: 1.42;
   color: var(--ink-secondary);
-  margin-top: 2px;
+  margin-top: 1px;
 }
 
 .now-compact-arrow {
@@ -3654,11 +3846,19 @@ onUnmounted(() => {
   padding-bottom: clamp(40px, 4.8vh, 52px);
 }
 
-.gallery-secondary-link {
+.gallery-secondary-group {
   position: absolute;
   right: 12px;
   bottom: 14px;
   z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.gallery-secondary-link {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -4740,7 +4940,7 @@ onUnmounted(() => {
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 860px) {
   .pill-links {
     display: none;
   }
@@ -4756,7 +4956,9 @@ onUnmounted(() => {
   .theme-switch-btn {
     padding: 0 9px;
   }
+}
 
+@media (max-width: 767px) {
   .floating-burger-wrap {
     display: none;
   }

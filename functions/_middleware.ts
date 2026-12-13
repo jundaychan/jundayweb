@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Functions 全局边缘安全中间件
  * 1. 全站防爬虫：下发 X-Robots-Tag 响应头，并主动拦截已知搜索/AI 爬虫 UA（放行 /robots.txt）
- * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model* 及对应 VitePress chunk）、选品（/product-selection*）与内容营销（/content-science*、/content* 及对应 VitePress chunk）
+ * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、内容科学（/content-science*、/content*）与品牌研究（/brand*）四大私享支柱及对应 VitePress chunk
  *    实施 HttpOnly Cookie 边缘门控，未解锁直接返回 401 与 Junday Journal 小海豹解锁页，绝不泄露正文。
  */
 
@@ -131,7 +131,15 @@ function isProtectedAssetPath(normalizedPath: string): boolean {
     normalizedPath.startsWith('/assets/strategy_') ||
     normalizedPath.startsWith('/assets/strategy-') ||
     normalizedPath.startsWith('/assets/chunks/strategy_') ||
-    normalizedPath.startsWith('/assets/chunks/strategy-')
+    normalizedPath.startsWith('/assets/chunks/strategy-') ||
+    normalizedPath.startsWith('/assets/brand_') ||
+    normalizedPath.startsWith('/assets/brand-') ||
+    normalizedPath.startsWith('/assets/chunks/brand_') ||
+    normalizedPath.startsWith('/assets/chunks/brand-') ||
+    normalizedPath.startsWith('/assets/selection_') ||
+    normalizedPath.startsWith('/assets/selection-') ||
+    normalizedPath.startsWith('/assets/chunks/selection_') ||
+    normalizedPath.startsWith('/assets/chunks/selection-')
   )
 }
 
@@ -158,6 +166,13 @@ function isProtectedPagePath(normalizedPath: string): boolean {
     return true
   }
   if (
+    normalizedPath === '/selection' ||
+    normalizedPath === '/selection.html' ||
+    normalizedPath.startsWith('/selection/')
+  ) {
+    return true
+  }
+  if (
     normalizedPath === '/content-science' ||
     normalizedPath === '/content-science.html' ||
     normalizedPath.startsWith('/content-science/')
@@ -168,6 +183,13 @@ function isProtectedPagePath(normalizedPath: string): boolean {
     normalizedPath === '/content' ||
     normalizedPath === '/content.html' ||
     normalizedPath.startsWith('/content/')
+  ) {
+    return true
+  }
+  if (
+    normalizedPath === '/brand' ||
+    normalizedPath === '/brand.html' ||
+    normalizedPath.startsWith('/brand/')
   ) {
     return true
   }
@@ -248,12 +270,28 @@ function getSectionCopy(targetPath: string): {
   subtitle: string
 } {
   const normalized = normalizePath(targetPath.split('?')[0].split('#')[0])
+  if (normalized.startsWith('/brand')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · BRAND RESEARCH & ASSET OS',
+      title: '品牌研究与资产操作系统 · 私享访问',
+      subtitle:
+        '10 篇消费品品牌资产与用户心智手册、银弹产品延伸方法论及四大经典消费品案例深度拆解仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
+  if (normalized.startsWith('/selection')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
+      title: '选品与爆品产品学知识库 · 私享访问',
+      subtitle:
+        '6 篇职业商品人选品微观十三讲、颈枕产品定义方法论与直播组品策略仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
     return {
       eyebrow: 'PRIVATE ACCESS · STRATEGY & OPERATING OS',
       title: '战略研究与经营操作系统 · 私享访问',
       subtitle:
-        '19 篇战略与组织治理手册、29 大经营框架图谱及企业最小盈利模型互动页仅向受邀读者开放，请输入访问密码解锁进入。',
+        '23 篇战略与零售组织治理手册、29 大经营框架图谱及企业最小盈利模型互动页仅向受邀读者开放，请输入访问密码解锁进入。',
     }
   }
   if (normalized.startsWith('/product-selection')) {
@@ -268,7 +306,7 @@ function getSectionCopy(targetPath: string): {
     eyebrow: 'PRIVATE ACCESS · CONTENT SCIENCE',
     title: '内容营销科学体系 · 私享访问',
     subtitle:
-      '内容营销科学方法论总控台与实战知识库仅向受邀读者开放，请输入访问密码解锁进入。',
+      '内容营销科学方法论总控台与 51 篇全图文实战知识库仅向受邀读者开放，请输入访问密码解锁进入。',
   }
 }
 
@@ -873,7 +911,7 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
         <span id="gateSubmitLabel">解锁进入</span>
       </button>
 
-      <p class="gate-hint">解锁一次，30 天内畅通战略研究、选品与内容科学全部私享板块</p>
+      <p class="gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、内容科学与品牌研究全部四大私享板块</p>
     </form>
 
     <div class="gate-footer">

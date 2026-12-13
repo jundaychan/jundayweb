@@ -1,8 +1,8 @@
 /**
  * Junday 品牌官网（junday.net）内容配置文件
  *
- * 定位：以 AI 驱动的消费品创新公司（五种长期底层能力 × 四大核心专栏）
- * 四大核心专栏：01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学
+ * 定位：以 AI 驱动的消费品创新公司（五种长期底层能力 × 五大核心支柱）
+ * 五大核心支柱：01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学 · 05 品牌研究
  */
 
 export interface BrandMeta {
@@ -22,7 +22,13 @@ export interface BrandMeta {
   copyright: string
 }
 
-export type CorePillarId = 'all' | 'ai-research' | 'strategy' | 'selection' | 'content-science'
+export type CorePillarId =
+  | 'all'
+  | 'ai-research'
+  | 'strategy'
+  | 'selection'
+  | 'content-science'
+  | 'brand'
 
 export interface NowItem {
   code: string
@@ -31,6 +37,7 @@ export interface NowItem {
   detail: string
   href: string
   badge?: string
+  useRouter?: boolean
 }
 
 export interface LongTermCapabilityItem {
@@ -67,12 +74,18 @@ export interface WorkItem {
   href?: string
   external?: boolean
   openInNewTab?: boolean
+  /** 指向受密码保护的 VitePress 路由（如 /brand/）时启用，避免视口预取 401 */
+  useRouter?: boolean
   ctaText: string
   secondaryHref?: string
   secondaryCtaText?: string
   secondaryOpenInNewTab?: boolean
-  /** 指向受密码保护的 VitePress 路由（如 /content/）时启用，避免视口预取 401 */
+  /** 指向受密码保护的 VitePress 路由（如 /content/、/selection/）时启用，避免视口预取 401 */
   secondaryUseRouter?: boolean
+  tertiaryHref?: string
+  tertiaryCtaText?: string
+  tertiaryOpenInNewTab?: boolean
+  tertiaryUseRouter?: boolean
   privateAccess?: boolean
   detailParagraphs?: string[]
 }
@@ -140,11 +153,11 @@ export interface PhysicsPillItem {
 export const brandMeta: BrandMeta = {
   brandName: 'Junday',
   domain: 'junday.net',
-  eyebrow: 'AI-DRIVEN CONSUMER INNOVATION · AI 研究 × 战略研究 × 选品与爆品 × 内容科学',
-  issueLabel: 'ISSUE 2026.12 · V4 EDITION',
+  eyebrow: 'AI-DRIVEN CONSUMER INNOVATION · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究',
+  issueLabel: 'ISSUE 2026.12 · V5 EDITION',
   heroTitle: '打造以 AI 驱动的消费品创新公司。',
   heroLead:
-    '用 AI 实战研究、商业战略模型、消费品选品量化引擎与内容营销科学工程，把爆品创新从偶然灵感变成可复现的长期复利。',
+    '用 AI 实战研究、商业战略模型、消费品选品量化引擎、内容营销科学工程与品牌资产体系，把爆品创新从偶然灵感变成穿越周期的长期复利。',
   githubUrl: 'https://github.com/jundaychan',
   githubHandle: 'github.com/jundaychan',
   email: 'hi@junday.net',
@@ -161,15 +174,16 @@ export const nowFocus: {
   summary: string
   items: NowItem[]
 } = {
-  label: 'CORE PILLARS / 四大核心专栏',
+  label: 'CORE PILLARS / 五大核心支柱',
   edition: '2026 · DEC',
-  summary: '全站资产统一收拢为四大专栏：AI 技术研究、商业战略模型、量化选品与科学表达，形成消费品创新闭环。',
+  summary:
+    '全站资产统一收拢为五大核心支柱：AI 研究、战略研究、选品与爆品、内容科学与品牌研究，形成消费品创新完整闭环。',
   items: [
     {
       code: '01',
       pillarId: 'ai-research',
       title: 'AI 研究',
-      detail: '《AI 商业指南》4 阶段路线、旗舰模型对比、Skills + MCP 与多 Agent 企业体系。',
+      detail: '61 篇最新《AI 商业指南》、旗舰模型对比、Skills + MCP 与多 Agent 企业体系。',
       href: '/guide/',
       badge: '公开免密',
     },
@@ -177,15 +191,16 @@ export const nowFocus: {
       code: '02',
       pillarId: 'strategy',
       title: '战略研究',
-      detail: '19 篇战略与组织治理手册、29 大经营框架图谱与企业最小盈利模型互动页。',
-      href: '/min-profit-model',
+      detail: '23 篇战略与零售经营手册、29 大框架图谱与最小盈利模型互动页。',
+      href: '/strategy/',
       badge: '私享密码保护',
+      useRouter: true,
     },
     {
       code: '03',
       pillarId: 'selection',
       title: '选品与爆品',
-      detail: '23 要素 V2.0 双轨选品体检、冷启动 30 万资金水位与 xuanpin 生产工作台。',
+      detail: '23 要素 V2.0 双轨体检、6 篇爆品产品学知识库与 xuanpin 工作台。',
       href: '/product-selection',
       badge: '私享引擎',
     },
@@ -193,9 +208,18 @@ export const nowFocus: {
       code: '04',
       pillarId: 'content-science',
       title: '内容科学',
-      detail: '14 要素交互总控台、47 篇图文手册与 AI 拆解提示词实战库。',
+      detail: '14 要素总控台、51 篇全图文手册与投放/促销/抖音直播转化模型。',
       href: '/content-science',
       badge: '私享体系',
+    },
+    {
+      code: '05',
+      pillarId: 'brand',
+      title: '品牌研究',
+      detail: '10 篇品牌资产与心智溢价手册、银弹产品延伸与四大经典案例拆解。',
+      href: '/brand/',
+      badge: '私享新品',
+      useRouter: true,
     },
   ],
 }
@@ -234,8 +258,8 @@ export const longTermCapabilities: LongTermCapabilityItem[] = [
     title: '比竞争对手更科学地表达价值、赢得消费信任',
     description:
       '把爆款玄学拆解为 14 个可命名、可评级、可相乘的科学要素，用外壳吸睛与内核兑现持续沉淀品牌复利。',
-    pillarTag: '内容科学',
-    targetPillar: 'content-science',
+    pillarTag: '内容科学 × 品牌研究',
+    targetPillar: 'brand',
   },
   {
     number: '05',
@@ -250,11 +274,12 @@ export const longTermCapabilities: LongTermCapabilityItem[] = [
 ]
 
 export const pillarFilterTabs: PillarFilterTab[] = [
-  { id: 'all', label: '全部体系', count: 4 },
+  { id: 'all', label: '全部体系', count: 5 },
   { id: 'ai-research', code: '01', label: 'AI 研究', count: 1 },
   { id: 'strategy', code: '02', label: '战略研究', count: 1 },
   { id: 'selection', code: '03', label: '选品与爆品', count: 1 },
   { id: 'content-science', code: '04', label: '内容科学', count: 1 },
+  { id: 'brand', code: '05', label: '品牌研究', count: 1 },
 ]
 
 export const preloaderGreetings: string[] = [
@@ -262,6 +287,7 @@ export const preloaderGreetings: string[] = [
   '战略研究',
   '选品与爆品',
   '内容科学',
+  '品牌研究',
   'Junday',
 ]
 
@@ -270,10 +296,11 @@ export const scrambleRoles: string[] = [
   '商业战略研究',
   '选品与爆品引擎',
   '内容营销科学',
+  '品牌资产与溢价',
 ]
 
 export const marqueeText =
-  'Junday — AI-Driven Consumer Innovation · AI 研究 · 战略研究 · 选品与爆品 · 内容科学 —'
+  'Junday — AI-Driven Consumer Innovation · AI 研究 · 战略研究 · 选品与爆品 · 内容科学 · 品牌研究 —'
 
 export const statMetrics: StatMetricItem[] = [
   {
@@ -285,24 +312,24 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 02',
-    value: 4,
+    value: 5,
     suffix: '',
-    label: '大核心研究专栏',
-    note: '01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学',
+    label: '大核心研究支柱',
+    note: '01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学 · 05 品牌研究',
   },
   {
     code: 'METRIC 03',
-    value: 200,
-    suffix: '+',
-    label: '《AI 商业指南》核心概念',
-    note: '4 阶段学习路线 · Skills · MCP · 多 Agent 体系',
+    value: 79,
+    suffix: '',
+    label: '张一图讲清概念图解',
+    note: '五大支柱全覆盖 · 暖米手绘商业信息图 · R2 全球加速',
   },
   {
     code: 'METRIC 04',
-    value: 47,
-    suffix: '',
-    label: '篇内容科学全图文手册',
-    note: '14 维内容要素 · 105+ 原创图解 · 23 维选品引擎',
+    value: 151,
+    suffix: '+',
+    label: '篇全图文实战手册与工具',
+    note: '61 AI 研究 · 23 战略 · 6 选品 · 51 内容 · 10 品牌 + 3 互动引擎',
   },
 ]
 
@@ -365,19 +392,19 @@ export const selectedWorks: WorkItem[] = [
     pillarId: 'strategy',
     pillarBadge: '02 · 战略研究',
     title: '《战略研究与企业最小盈利模型》',
-    category: '19 篇经营手册 · 29 大框架 · 最小盈利模型互动页',
+    category: '23 篇经营手册 · 29 大框架 · 零售九阴真经',
     status: '私享密码保护',
     year: '2026.12',
     visualId: 'mpm',
     summary:
-      '19 篇战略与组织治理手册 + 29 大经营框架图谱 + 企业最小盈利模型互动页：系统拆解点线面战略、经营毛利 S/A/B/C 帕累托计算器、分钱激励体系、股权合伙人与老板避坑 30 条红线。',
-    tags: ['19 篇战略手册', '29 大经营框架', '最小盈利模型互动页'],
+      '23 篇战略与零售组织治理手册 + 29 大经营框架图谱 + 企业最小盈利模型互动页：系统拆解点线面战略、S/A/B/C 帕累托算账、分钱激励、股权合伙人、零售 9 大指标、存量二次增长与会员制经济学。',
+    tags: ['23 篇战略手册', '零售九阴真经', '最小盈利模型互动页'],
     href: '/min-profit-model',
     external: false,
     openInNewTab: false,
     ctaText: '打开最小盈利模型',
     secondaryHref: '/strategy/',
-    secondaryCtaText: '19 篇战略研究知识库',
+    secondaryCtaText: '23 篇战略研究知识库',
     secondaryOpenInNewTab: false,
     secondaryUseRouter: true,
     privateAccess: true,
@@ -386,41 +413,68 @@ export const selectedWorks: WorkItem[] = [
     index: '03',
     pillarId: 'selection',
     pillarBadge: '03 · 选品与爆品',
-    title: '《消费品选品量化体检系统》',
-    category: '23 维基本面图谱 · V2.0 双轨方程',
-    status: '私享交互',
-    year: '2026',
+    title: '《消费品选品量化体检与爆品产品学》',
+    category: '23 维体检引擎 · 6 篇爆品知识库 · V2.0 双轨方程',
+    status: '私享交互 + 手册',
+    year: '2026.12',
     visualId: 'xuanpin',
     summary:
-      '把消费品爆品方法论拆解为 23 个量化要素与 V2.0 双轨数学方程：输入价格、成本、复购与市场拥挤度，0ms 算出单单真净利、冷启动 30 万资金水位与生命线熔断结论，用算法替代拍脑袋选品。',
-    tags: ['23 要素图谱', 'V2.0 双轨方程', '30 万冷启动测算'],
+      '把消费品爆品方法论拆解为 23 维量化体检引擎（单单真净利、冷启动 30 万资金水位与生命线熔断）+ 6 篇爆品产品学知识库（微观选品十三讲、颈枕产品定义方法论、直播组品与消费周期定价带）。',
+    tags: ['23 要素交互体检', '6 篇爆品产品学', 'xuanpin 工作台'],
     href: '/product-selection',
     external: false,
     openInNewTab: false,
-    ctaText: '打开选品体检',
-    secondaryHref: 'https://xuanpin.junday.net',
-    secondaryCtaText: '完整生产工作台',
-    secondaryOpenInNewTab: true,
+    ctaText: '23 要素交互体检',
+    secondaryHref: '/selection/',
+    secondaryCtaText: '爆品产品学知识库',
+    secondaryOpenInNewTab: false,
+    secondaryUseRouter: true,
+    tertiaryHref: 'https://xuanpin.junday.net',
+    tertiaryCtaText: 'xuanpin 工作台',
+    tertiaryOpenInNewTab: true,
     privateAccess: true,
   },
   {
     index: '04',
     pillarId: 'content-science',
     pillarBadge: '04 · 内容科学',
-    title: '《内容营销科学 · 14 要素拆解体系》',
-    category: '14 维内容要素 · 47 篇全图文知识库',
+    title: '《内容营销科学 · 14 要素拆解与投放放大体系》',
+    category: '14 维内容要素 · 51 篇全图文知识库 · 投放与直播转化',
     status: '交互总控 + 手册',
-    year: '2026',
+    year: '2026.12',
     visualId: 'content-science',
     summary:
-      '14 维内容要素 · 3 大底层模型 · 47 篇图文手册 · 105+ 原创图解。把不可复现的爆款玄学拆解为可命名、可评级、可相乘的科学工程：交互式要素乘法实验室、60 秒时间轴、AI 拆解提示词库与 3 大类目实战。',
-    tags: ['14 要素拆解', '47 篇图文知识库', 'AI 拆解提示词'],
+      '14 维内容要素 · 3 大底层模型 · 51 篇图文手册 · 105+ 原创图解：涵盖交互式要素乘法实验室、60 秒时间轴、AI 拆解提示词库，以及新品媒体与 KOL 投放、媒体留存、四种促销与抖音直播转化模型。',
+    tags: ['14 要素拆解', '51 篇图文知识库', '投放促销与直播转化'],
     href: '/content-science',
     external: false,
     openInNewTab: false,
     ctaText: '进入交互总控台',
     secondaryHref: '/content/',
-    secondaryCtaText: '47 篇图文知识库',
+    secondaryCtaText: '51 篇图文知识库',
+    secondaryOpenInNewTab: false,
+    secondaryUseRouter: true,
+    privateAccess: true,
+  },
+  {
+    index: '05',
+    pillarId: 'brand',
+    pillarBadge: '05 · 品牌研究',
+    title: '《品牌研究 · 长期资产与心智溢价体系》',
+    category: '10 篇图文手册 · 10 张 R2 概念图 · 4 大消费品深度拆解',
+    status: '私享密码保护',
+    year: '2026.12',
+    visualId: 'brand',
+    summary:
+      '从流量爆品跃迁至长期品牌资产的系统手册：深度拆解新品牌定位与高效起名、银弹产品向上延伸、五感营销高毛利定价权、消费预期与兴奋度曲线、私域忠诚度模型，以及 HFP、泡泡玛特、多抓鱼与消费周期四大经典案例。',
+    tags: ['10 篇图文手册', '10 张 R2 概念图', '银弹与感官溢价'],
+    href: '/brand/',
+    external: false,
+    openInNewTab: false,
+    useRouter: true,
+    ctaText: '进入品牌研究专栏',
+    secondaryHref: '/brand/case-popmart-and-blindbox',
+    secondaryCtaText: '泡泡玛特案例拆解',
     secondaryOpenInNewTab: false,
     secondaryUseRouter: true,
     privateAccess: true,
@@ -576,6 +630,7 @@ export const v3PreloaderWords: string[] = [
   'STRATEGY',
   'PRODUCT SELECTION',
   'CONTENT SCIENCE',
+  'BRAND ASSETS',
   'JUNDAY',
 ]
 
@@ -595,13 +650,13 @@ export const physicsPills: PhysicsPillItem[] = [
   { id: 'pillar-strategy', label: '02 战略研究', style: 'ochre' },
   { id: 'pillar-selection', label: '03 选品与爆品', style: 'charcoal-accent' },
   { id: 'pillar-content-science', label: '04 内容科学', style: 'terracotta' },
+  { id: 'pillar-brand', label: '05 品牌研究', style: 'pine' },
   { id: 'five-capabilities', label: '五种长期能力', style: 'glow' },
   { id: 'factors-23', label: '23 要素选品', style: 'paper' },
   { id: 'elements-14', label: '14 要素拆解', style: 'mono-dark' },
-  { id: 'mpm', label: '最小盈利模型', style: 'pine' },
-  { id: 'discover-demand', label: '更早发现需求', style: 'serif-paper' },
+  { id: 'silver-bullet', label: '银弹品牌溢价', style: 'ochre' },
+  { id: 'mpm', label: '最小盈利模型', style: 'serif-paper' },
   { id: 'skills-mcp', label: 'Skills + MCP', style: 'obsidian' },
   { id: 'multi-agent', label: '多 Agent 编排', style: 'kraft' },
-  { id: 'unit-profit', label: '单单真净利', style: 'paper' },
   { id: 'junday-net', label: 'junday.net', style: 'brand-hero' },
 ]

@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Junday',
-  description: '以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学',
+  description: '以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究',
 
   head: [
     ['meta', { name: 'robots', content: 'noindex, nofollow, noarchive, nosnippet, noimageindex' }],
@@ -12,18 +12,18 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'author', content: 'Junday' }],
-    ['meta', { name: 'keywords', content: 'Junday, AI驱动消费品创新, AI研究, AI商业指南, 战略研究, 最小盈利模型, 选品与爆品, 消费品选品量化体检, 内容科学, 14要素内容营销' }],
+    ['meta', { name: 'keywords', content: 'Junday, AI驱动消费品创新, AI研究, AI商业指南, 战略研究, 最小盈利模型, 选品与爆品, 消费品选品量化体检, 内容科学, 14要素内容营销, 品牌研究, 品牌资产与心智溢价' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Junday' }],
-    ['meta', { property: 'og:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学' }],
-    ['meta', { property: 'og:description', content: '打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，涵盖 AI 研究、战略研究、选品与爆品、内容科学四大核心专栏。' }],
+    ['meta', { property: 'og:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究' }],
+    ['meta', { property: 'og:description', content: '打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，涵盖 AI 研究、战略研究、选品与爆品、内容科学、品牌研究五大核心专栏。' }],
     ['meta', { property: 'og:url', content: 'https://junday.net/' }],
     ['meta', { property: 'og:image', content: 'https://junday.net/og-image.png' }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学' }],
-    ['meta', { name: 'twitter:description', content: '以 AI 驱动的消费品创新：AI 研究 × 战略研究 × 选品与爆品 × 内容科学四大核心专栏。' }],
+    ['meta', { name: 'twitter:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究' }],
+    ['meta', { name: 'twitter:description', content: '以 AI 驱动的消费品创新：AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究五大核心专栏。' }],
     ['meta', { name: 'twitter:image', content: 'https://junday.net/og-image.png' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
@@ -44,7 +44,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'Junday',
 
-    // 导航栏：全站锁死一致的「首页 + 四大核心专栏」悬浮玻璃药丸统一架构
+    // 导航栏：全站锁死一致的「首页 + 五大核心专栏」悬浮玻璃药丸统一架构
     nav: [
       { text: '首页', link: '/' },
       {
@@ -101,14 +101,21 @@ export default defineConfig({
           { text: '激励与分钱体系', link: '/strategy/incentive-system', target: '_self' },
           { text: '股权设计与合伙人', link: '/strategy/equity-and-partners', target: '_self' },
           { text: '29 大经营框架图谱', link: '/strategy/frameworks-atlas', target: '_self' },
+          { text: '零售九阴真经 9 大指标', link: '/strategy/retail-nine-metrics', target: '_self' },
+          { text: '存量二次增长', link: '/strategy/stock-market-growth', target: '_self' },
+          { text: '会员制经济学', link: '/strategy/membership-economics', target: '_self' },
           { text: '老板经营避坑 30 条', link: '/strategy/anti-pitfalls-checklist', target: '_self' },
         ],
       },
       {
         text: '选品与爆品',
+        activeMatch: '^/selection',
         items: [
-          { text: '消费品选品量化体检', link: '/product-selection', target: '_self' },
-          { text: '完整选品生产工作台 ↗', link: 'https://xuanpin.junday.net' },
+          { text: '爆品产品学知识库', link: '/selection/', target: '_self' },
+          { text: '微观选品十三讲', link: '/selection/thirteen-lessons', target: '_self' },
+          { text: '颈枕产品定义方法论', link: '/selection/product-methodology', target: '_self' },
+          { text: '23 要素量化体检', link: '/product-selection', target: '_self' },
+          { text: 'xuanpin 工作台 ↗', link: 'https://xuanpin.junday.net' },
         ],
       },
       {
@@ -116,11 +123,27 @@ export default defineConfig({
         activeMatch: '^/content',
         items: [
           { text: '交互总控台', link: '/content-science', target: '_self' },
-          { text: '完整 47 篇图文知识库', link: '/content/', target: '_self' },
+          { text: '完整 51 篇图文知识库', link: '/content/', target: '_self' },
           { text: '一页速查卡', link: '/content/overview/quick-card', target: '_self' },
           { text: '14 要素字典', link: '/content/overview/dictionary', target: '_self' },
+          { text: '新品媒体与 KOL 投放', link: '/content/growth/launch-media-kol', target: '_self' },
+          { text: '四种基本促销', link: '/content/growth/four-promotion-models', target: '_self' },
+          { text: '抖音直播转化模型', link: '/content/growth/douyin-live-conversion', target: '_self' },
           { text: 'AI 拆解提示词库', link: '/content/prompts/guide', target: '_self' },
           { text: '真实类目实战', link: '/content/cases/', target: '_self' },
+        ],
+      },
+      {
+        text: '品牌研究',
+        activeMatch: '^/brand',
+        items: [
+          { text: '品牌研究总览', link: '/brand/', target: '_self' },
+          { text: '定位与高效起名', link: '/brand/positioning-and-entry', target: '_self' },
+          { text: '银弹产品向上延伸', link: '/brand/silver-bullet-and-upgrade', target: '_self' },
+          { text: '感官营销与高毛利', link: '/brand/sensory-and-pricing-power', target: '_self' },
+          { text: '预期与兴奋度曲线', link: '/brand/user-mindset-and-expectation', target: '_self' },
+          { text: '私域与客户忠诚度', link: '/brand/private-domain-and-loyalty', target: '_self' },
+          { text: '经典品牌拆解案例', link: '/brand/case-beauty-war', target: '_self' },
         ],
       },
     ],
@@ -515,7 +538,7 @@ export default defineConfig({
         },
       ],
 
-      // === 战略研究与组织治理体系（19 篇全量侧边栏） ===
+      // === 战略研究与组织治理体系（23 篇全量侧边栏） ===
       '/strategy/': [
         {
           text: '总览与盈利底座',
@@ -560,9 +583,42 @@ export default defineConfig({
             { text: '老板避坑 30 条红线', link: '/strategy/anti-pitfalls-checklist' },
           ],
         },
+        {
+          text: '零售商品管理与会员留存（4 篇）',
+          collapsed: false,
+          items: [
+            { text: '零售九阴真经 9 大指标', link: '/strategy/retail-nine-metrics' },
+            { text: '零售商品管理 9 大常见坑', link: '/strategy/retail-nine-pitfalls' },
+            { text: '存量市场二次增长', link: '/strategy/stock-market-growth' },
+            { text: '会员制电商底层经济学', link: '/strategy/membership-economics' },
+          ],
+        },
       ],
 
-      // === 内容营销科学体系（47 篇全量侧边栏） ===
+      // === 选品与爆品 · 爆品产品学知识库（6 篇全量侧边栏） ===
+      '/selection/': [
+        {
+          text: '互动测算引擎直达',
+          collapsed: false,
+          items: [
+            { text: '↗ 23 要素选品量化体检互动页', link: '/product-selection', target: '_self' },
+          ],
+        },
+        {
+          text: '爆品产品学知识库（6 篇）',
+          collapsed: false,
+          items: [
+            { text: '选品与爆品双轮总览', link: '/selection/' },
+            { text: '选品微观全景十三讲', link: '/selection/thirteen-lessons' },
+            { text: '颈枕产品定义方法论', link: '/selection/product-methodology' },
+            { text: '新消费品牌选品硬标准', link: '/selection/new-consumer-criteria' },
+            { text: '直播电商零售组品与转化', link: '/selection/live-commerce-selection' },
+            { text: '消费升降级周期定价带策略', link: '/selection/consumption-cycles' },
+          ],
+        },
+      ],
+
+      // === 内容营销科学体系（51 篇全量侧边栏） ===
       '/content/': [
         {
           text: '导览与总览',
@@ -659,6 +715,42 @@ export default defineConfig({
             { text: '礼赠与拆解实战', link: '/content/cases/gift-teardown' },
           ],
         },
+        {
+          text: '投放、促销与直播成交放大（4 篇）',
+          collapsed: false,
+          items: [
+            { text: '新品媒体与 KOL 投放方法论', link: '/content/growth/launch-media-kol' },
+            { text: '媒体效力留存原理', link: '/content/growth/media-retention-principle' },
+            { text: '四种基本促销底层原理', link: '/content/growth/four-promotion-models' },
+            { text: '抖音直播销售转化模型', link: '/content/growth/douyin-live-conversion' },
+          ],
+        },
+      ],
+
+      // === 品牌研究 · 长期资产与心智溢价体系（10 篇全量侧边栏） ===
+      '/brand/': [
+        {
+          text: '品牌资产与用户心智（6 篇）',
+          collapsed: false,
+          items: [
+            { text: '品牌研究总览', link: '/brand/' },
+            { text: '品牌定位与高效起名法则', link: '/brand/positioning-and-entry' },
+            { text: '银弹产品与品牌向上延伸', link: '/brand/silver-bullet-and-upgrade' },
+            { text: '感官营销与高毛利溢价', link: '/brand/sensory-and-pricing-power' },
+            { text: '消费预期与兴奋度曲线', link: '/brand/user-mindset-and-expectation' },
+            { text: '私域真相与客户忠诚度', link: '/brand/private-domain-and-loyalty' },
+          ],
+        },
+        {
+          text: '消费品经典深度拆解（4 篇）',
+          collapsed: false,
+          items: [
+            { text: 'HFP × 新锐国货美妆投放与复购', link: '/brand/case-beauty-war' },
+            { text: '泡泡玛特、潮玩盲盒与情绪价值', link: '/brand/case-popmart-and-blindbox' },
+            { text: '多抓鱼 C2B2C 与高粘性会员品牌', link: '/brand/case-duozhuayu-and-membership' },
+            { text: '消费升级与降级周期的品牌跃迁', link: '/brand/case-consumption-waves' },
+          ],
+        },
       ],
     },
 
@@ -666,8 +758,13 @@ export default defineConfig({
       provider: 'local',
       options: {
         _render(src, env, md) {
-          // 排除受密码保护的 /content/ 与 /strategy/ 私享文档，防止经公开搜索索引泄露正文
-          if (env.relativePath.startsWith('content/') || env.relativePath.startsWith('strategy/')) {
+          // 排除受密码保护的四大私享目录（/content/、/strategy/、/brand/、/selection/），防止经公开搜索索引泄露正文
+          if (
+            env.relativePath.startsWith('content/') ||
+            env.relativePath.startsWith('strategy/') ||
+            env.relativePath.startsWith('brand/') ||
+            env.relativePath.startsWith('selection/')
+          ) {
             return ''
           }
           const html = md.render(src, env)
