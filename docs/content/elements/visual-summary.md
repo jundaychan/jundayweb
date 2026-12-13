@@ -30,7 +30,6 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
         <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--jd-accent, #B84A39)" />
       </marker>
     </defs>
-
     <!-- 顶层：全片底色（同框） -->
     <rect x="24" y="16" width="772" height="68" rx="12" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.4" />
     <rect x="40" y="30" width="62" height="24" rx="12" fill="var(--jd-amber, #B87A1E)" />
@@ -38,12 +37,10 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
     <text x="116" y="47" font-size="16" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">同框 · 全片底色（借势定锚）</text>
     <text x="372" y="46" font-size="12.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">眼睛先问：「这是给谁用的？大概值多少钱？」</text>
     <text x="116" y="70" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">从第 1 帧贯穿全片 · 借人、场、物、声的属性 · 45° 仰角高半个身位 · 纵向同一帧叠 3–5 层信息</text>
-
     <!-- 连接箭头向下分流 -->
     <line x1="160" y1="84" x2="160" y2="112" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
     <line x1="410" y1="84" x2="410" y2="112" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
     <line x1="660" y1="84" x2="660" y2="112" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
-
     <!-- 中层三主将：超级效果 / 实验 / 符号动作 -->
     <!-- 11 超级效果 -->
     <rect x="24" y="118" width="240" height="106" rx="12" fill="rgba(184, 74, 57, 0.12)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.6" />
@@ -53,10 +50,8 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
     <text x="38" y="170" font-size="12" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">问：「用了之后有多好？」</text>
     <text x="38" y="191" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">演到 101 分的「卧槽」镜头</text>
     <text x="38" y="210" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">可做外壳拿停留，也可做内核拿转化</text>
-
     <!-- 箭头 11 -> 12 -->
     <line x1="264" y1="171" x2="284" y2="171" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
-
     <!-- 12 实验 -->
     <rect x="290" y="118" width="240" height="106" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.5" />
     <rect x="304" y="130" width="58" height="22" rx="11" fill="var(--jd-green, #2D6A4F)" />
@@ -65,10 +60,8 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
     <text x="304" y="170" font-size="12" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">问：「证明给我看，是真的吗？」</text>
     <text x="304" y="191" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">画面版的形容词名词化</text>
     <text x="304" y="210" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">从文案类比到随手捏/照/对照四档</text>
-
     <!-- 箭头 12 -> 13 -->
     <line x1="530" y1="171" x2="550" y2="171" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
-
     <!-- 13 符号动作 -->
     <rect x="556" y="118" width="240" height="106" rx="12" fill="rgba(217, 160, 62, 0.12)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" />
     <rect x="570" y="130" width="58" height="22" rx="11" fill="var(--jd-amber, #B87A1E)" />
@@ -77,12 +70,10 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
     <text x="570" y="170" font-size="12" font-weight="600" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">问：「有没有让我停下记住的动作？」</text>
     <text x="570" y="191" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">合理反常 + 放大核心卖点</text>
     <text x="570" y="210" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">停留与转化双 4 分，长期沉淀为招牌</text>
-
     <!-- 汇聚至底层情绪乘数 -->
     <line x1="160" y1="224" x2="360" y2="250" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" marker-end="url(#vs-arrow)" />
     <line x1="410" y1="224" x2="410" y2="248" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" marker-end="url(#vs-arrow)" />
     <line x1="660" y1="224" x2="460" y2="250" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" marker-end="url(#vs-arrow)" />
-
     <!-- 底层：全片乘数（情绪） -->
     <rect x="24" y="254" width="772" height="62" rx="12" fill="rgba(184, 74, 57, 0.14)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" />
     <rect x="40" y="266" width="62" height="24" rx="12" fill="var(--jd-accent, #B84A39)" />
@@ -129,48 +120,37 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
     <rect x="20" y="18" width="365" height="208" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" stroke-width="1.2" />
     <text x="40" y="46" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">脚本通道：线性说服链（理性慢思考）</text>
     <text x="40" y="66" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">沿时间轴依次推进，每多说一层都要消耗秒数</text>
-
     <!-- 5个横向小块 -->
     <rect x="38" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="67" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">痛点</text>
     <text x="67" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">唤起</text>
-
     <rect x="106" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="135" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">PK</text>
     <text x="135" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">否定</text>
-
     <rect x="174" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="203" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">USP</text>
     <text x="203" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">差异</text>
-
     <rect x="242" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="271" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">场景</text>
     <text x="271" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">代入</text>
-
     <rect x="310" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="339" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">权威</text>
     <text x="339" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">背书</text>
-
     <line x1="38" y1="150" x2="368" y2="150" stroke="var(--jd-border-strong)" stroke-dasharray="4 3" />
     <text x="40" y="174" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 拆解方式：看口播文案、按段落/句式切分</text>
     <text x="40" y="196" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 核心短板：形容词容易被用户打折扣</text>
     <text x="40" y="214" font-size="11.5" font-weight="600" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">CHANNEL: SEQUENTIAL / TIME-BOUND</text>
-
     <!-- 右半区：视觉五要素 -->
     <rect x="415" y="18" width="365" height="208" rx="12" fill="rgba(184, 74, 57, 0.08)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" />
     <text x="435" y="46" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">视觉通道：并行信任链（潜意识快判断）</text>
     <text x="435" y="66" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">同一帧内多层叠加，0 秒内同时交付身份、证据与情绪</text>
-
     <!-- 叠层示意 -->
     <rect x="435" y="82" width="325" height="24" rx="6" fill="rgba(217, 160, 62, 0.22)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
     <text x="448" y="98" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">Layer 1 · 同框底色：人 + 场 + 物 + 声音定锚</text>
-
     <rect x="435" y="110" width="325" height="24" rx="6" fill="rgba(184, 74, 57, 0.18)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
     <text x="448" y="126" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">Layer 2 · 画面主攻：超级效果 / 实验 / 符号动作</text>
-
     <rect x="435" y="138" width="325" height="24" rx="6" fill="rgba(45, 106, 79, 0.16)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
     <text x="448" y="154" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">Layer 3 · 感染放大：眼神、微表情与语气曲线</text>
-
     <text x="435" y="182" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 拆解方式：关声音看帧、留截帧、拆步骤 SOP</text>
     <text x="435" y="202" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 核心优势：先于思考占领心智，眼见为实</text>
     <text x="435" y="218" font-size="11.5" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">CHANNEL: PARALLEL / ZERO-SECOND STACK</text>

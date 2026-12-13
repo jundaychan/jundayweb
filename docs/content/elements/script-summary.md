@@ -18,9 +18,7 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="410" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--vp-c-text-1)">五环说服链：逐一回答用户下单前的五个心理问题</text>
-
     <!-- 1. 痛点 -->
     <rect x="10" y="44" width="146" height="172" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1.3"/>
     <text x="83" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">第一关 · 05</text>
@@ -30,9 +28,7 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
     <text x="83" y="148" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">挖出没意识到的点</text>
     <text x="83" y="166" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">讲清背后原理</text>
     <text x="83" y="198" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-3)">前 1–20 秒</text>
-
     <line x1="156" y1="130" x2="172" y2="130" stroke="#B84A39" stroke-width="1.8" marker-end="url(#ss-arr)"/>
-
     <!-- 2. 场景 -->
     <rect x="174" y="44" width="146" height="172" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <text x="247" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-yellow-1)">第二关 · 06</text>
@@ -42,9 +38,7 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
     <text x="247" y="148" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">时节 / 使用 / 带入</text>
     <text x="247" y="166" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">钩子·代入·促单</text>
     <text x="247" y="198" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-3)">开头 / 中段 / 收尾</text>
-
     <line x1="320" y1="130" x2="336" y2="130" stroke="#B84A39" stroke-width="1.8" marker-end="url(#ss-arr)"/>
-
     <!-- 3. 品类 PK -->
     <rect x="338" y="44" width="146" height="172" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <text x="411" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">第三关 · 07（破）</text>
@@ -54,9 +48,7 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
     <text x="411" y="148" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">比解法不比品牌</text>
     <text x="411" y="166" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">先破结构再立新</text>
     <text x="411" y="198" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-3)">8–20 秒接口段</text>
-
     <line x1="484" y1="130" x2="500" y2="130" stroke="#B84A39" stroke-width="1.8" marker-end="url(#ss-arr)"/>
-
     <!-- 4. USP -->
     <rect x="502" y="44" width="146" height="172" rx="10" fill="rgba(45, 106, 79, 0.12)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <text x="575" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-green-1)">第四关 · 08（立）</text>
@@ -66,9 +58,7 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
     <text x="575" y="148" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">1+3+N 凳子结构</text>
     <text x="575" y="166" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">一点讲透脱口而出</text>
     <text x="575" y="198" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-3)">15–40 秒内核主体</text>
-
     <line x1="648" y1="130" x2="664" y2="130" stroke="#B84A39" stroke-width="1.8" marker-end="url(#ss-arr)"/>
-
     <!-- 5. 权威 -->
     <rect x="666" y="44" width="144" height="172" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <text x="738" y="68" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-yellow-1)">第五关 · 09</text>
@@ -78,7 +68,6 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
     <text x="738" y="148" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">人 / 场 / 事叠层</text>
     <text x="738" y="166" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">付费与免费并用</text>
     <text x="738" y="198" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-3)">开头入场 / 内核担保</text>
-
     <!-- 底部提示条 -->
     <rect x="10" y="228" width="800" height="26" rx="6" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="410" y="245" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-2)">说服链逻辑并非僵硬死板，而是按用户认知自然推进：先认问题 → 贴近此刻 → 破除旧解 → 确立新解 → 信用担保</text>
@@ -110,21 +99,16 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
     <!-- 时间轴顶栏 -->
     <rect x="20" y="14" width="170" height="28" rx="6" fill="rgba(184, 74, 57, 0.16)"/>
     <text x="105" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#B84A39">外壳 · 0–10 秒（拉停留）</text>
-
     <rect x="198" y="14" width="146" height="28" rx="6" fill="rgba(217, 160, 62, 0.18)"/>
     <text x="271" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="var(--vp-c-yellow-1)">接口 · 8–20 秒</text>
-
     <rect x="352" y="14" width="318" height="28" rx="6" fill="rgba(45, 106, 79, 0.16)"/>
     <text x="511" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">内核主体 · 15–42 秒（讲透并证明）</text>
-
     <rect x="678" y="14" width="122" height="28" rx="6" fill="rgba(184, 74, 57, 0.12)"/>
     <text x="739" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#B84A39">收尾 · 42–48 秒</text>
-
     <!-- 轨道 1: 痛点 -->
     <text x="20" y="70" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">05 痛点</text>
     <rect x="92" y="54" width="236" height="24" rx="5" fill="rgba(184, 74, 57, 0.20)" stroke="#B84A39"/>
     <text x="210" y="70" text-anchor="middle" font-size="11" font-weight="600" fill="var(--vp-c-text-1)">显性钩子(0–7s) → 隐性原理(7–18s)</text>
-
     <!-- 轨道 2: 场景 -->
     <text x="20" y="104" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">06 场景</text>
     <rect x="92" y="88" width="98" height="24" rx="5" fill="rgba(217, 160, 62, 0.22)" stroke="var(--vp-c-yellow-1)"/>
@@ -133,17 +117,14 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
     <text x="432" y="104" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-1)">中段使用代入</text>
     <rect x="678" y="88" width="122" height="24" rx="5" fill="rgba(217, 160, 62, 0.28)" stroke="var(--vp-c-yellow-1)"/>
     <text x="739" y="104" text-anchor="middle" font-size="10.5" font-weight="600" fill="var(--vp-c-text-1)">截止日促单</text>
-
     <!-- 轨道 3: 品类 PK -->
     <text x="20" y="138" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">07 PK</text>
     <rect x="198" y="122" width="176" height="24" rx="5" fill="rgba(184, 74, 57, 0.16)" stroke="#B84A39"/>
     <text x="286" y="138" text-anchor="middle" font-size="11" font-weight="600" fill="var(--vp-c-text-1)">破老方案结构缺陷(先破)</text>
-
     <!-- 轨道 4: USP -->
     <text x="20" y="172" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">08 USP</text>
     <rect x="352" y="156" width="318" height="24" rx="5" fill="rgba(45, 106, 79, 0.20)" stroke="var(--vp-c-green-1)"/>
     <text x="511" y="172" text-anchor="middle" font-size="11" font-weight="600" fill="var(--vp-c-text-1)">1 个核心 USP + 3 个支撑证据（后立）</text>
-
     <!-- 轨道 5: 权威 -->
     <text x="20" y="206" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">09 权威</text>
     <rect x="92" y="190" width="98" height="24" rx="5" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)"/>

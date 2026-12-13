@@ -24,7 +24,6 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- Step 1 -->
     <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="24" y="28" width="58" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
@@ -34,9 +33,7 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">按脚本/视觉/剪辑/声音</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">记显眼表达，标几条在用</text>
     <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：特征稀缺度表</text>
-
     <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
-
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -46,9 +43,7 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">全换成数字或能拍的名词；</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">金句拆成句式 + 词汇</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：无形容词脚本</text>
-
     <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
-
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="66" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -58,9 +53,7 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">至少一项同行 20 条里</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">不到 3 条在用；定固定符号</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：剪辑参数执行单</text>
-
     <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
-
     <!-- Step 4 -->
     <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
@@ -115,31 +108,26 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-
     <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">把特征当成垃圾桶</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">把实验、痛点、权威背书都往里塞</text>
     <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">先用塔内 13 个要素过一遍，装不下的才收</text>
-
     <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">只写感受，不写参数</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">描述成「氛围感」「节奏好」「很抓人」</text>
     <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">改成参数：几秒一切、字幕颜色位置、BGM 第几秒进</text>
-
     <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">数字和名词写过头</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">编造未测数据，或写「年轻 10 岁」撞红线</text>
     <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">只写真的、测过的、能兑现且合规的数字</text>
-
     <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">每条一个样子，毫无品牌识别</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">连发 10 条，字幕、片尾、配乐全在乱换</text>
@@ -168,35 +156,29 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="134" y="188" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">符号动作 · 情绪</text>
     <rect x="36" y="204" width="196" height="24" rx="6" fill="var(--vp-c-bg-elv)"/>
     <text x="134" y="220" text-anchor="middle" font-size="11" font-weight="600" fill="#B84A39">有固定名字 · 有位置 · 有专项</text>
-
     <!-- 右侧塔外 -->
     <rect x="272" y="16" width="532" height="226" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3" stroke-dasharray="5 3"/>
     <text x="292" y="42" font-size="14" font-weight="700" fill="var(--vp-c-yellow-1)">塔外 · 可能上千种手法，按 4 类载体统一归入「特征」</text>
-
     <!-- 载体 1: 脚本 -->
     <rect x="290" y="58" width="242" height="72" rx="8" fill="rgba(217, 160, 62, 0.14)" stroke="rgba(217, 160, 62, 0.45)"/>
     <text x="304" y="79" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">脚本载体</text>
     <text x="304" y="99" font-size="11.5" fill="var(--vp-c-text-2)">金句（句式+词汇）、形容词名</text>
     <text x="304" y="117" font-size="11.5" fill="var(--vp-c-text-2)">词化/数字化、反问、一二三</text>
-
     <!-- 载体 2: 视觉 -->
     <rect x="546" y="58" width="242" height="72" rx="8" fill="rgba(45, 106, 79, 0.12)" stroke="rgba(45, 106, 79, 0.40)"/>
     <text x="560" y="79" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">视觉载体</text>
     <text x="560" y="99" font-size="11.5" fill="var(--vp-c-text-2)">大字报、AI 毛绒化、特殊构图、</text>
     <text x="560" y="117" font-size="11.5" fill="var(--vp-c-text-2)">黄底黑字固定在画面上 1/3</text>
-
     <!-- 载体 3: 剪辑 -->
     <rect x="290" y="142" width="242" height="72" rx="8" fill="rgba(184, 74, 57, 0.10)" stroke="rgba(184, 74, 57, 0.35)"/>
     <text x="304" y="163" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">剪辑载体</text>
     <text x="304" y="183" font-size="11.5" fill="var(--vp-c-text-2)">短句配快切、分屏、秒表叠加、</text>
     <text x="304" y="201" font-size="11.5" fill="var(--vp-c-text-2)">红叉绿勾、节奏卡点</text>
-
     <!-- 载体 4: VO 与 BGM -->
     <rect x="546" y="142" width="242" height="72" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)"/>
     <text x="560" y="163" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">VO 与 BGM 载体</text>
     <text x="560" y="183" font-size="11.5" fill="var(--vp-c-text-2)">素人同期声、保留真实口音、</text>
     <text x="560" y="201" font-size="11.5" fill="var(--vp-c-text-2)">BGM 从副歌前 3 秒切入</text>
-
     <text x="538" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B84A39">铁律：能归进塔内 13 个的先归过去，归不进去的才算特征！</text>
   </svg>
 </div>
@@ -228,27 +210,22 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <rect x="258" y="48" width="116" height="24" rx="5" fill="rgba(45, 106, 79, 0.18)"/>
     <text x="316" y="64" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-green-1)">黄底大字报</text>
     <text x="30" y="88" font-size="11" fill="var(--vp-c-text-3)">提高单条信息密度，让剪辑拿到明确画像</text>
-
     <rect x="14" y="110" width="376" height="86" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="30" y="133" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">跨素材做系列：乘法逻辑（组合裂变）</text>
     <text x="30" y="158" font-size="12" fill="var(--vp-c-text-2)">2 个金句骨架 × 3 种视觉包装（大字报 / 分屏 / 图卡）</text>
     <text x="30" y="180" font-size="12" font-weight="700" fill="#B84A39">＝ 6 条结构化裂变素材，高效率测新拿量</text>
-
     <!-- 右侧：早中晚期越晚用越吃亏 -->
     <rect x="408" y="14" width="398" height="182" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.2"/>
     <text x="426" y="38" font-size="13.5" font-weight="700" fill="#B84A39">同一个特征，越晚用越吃亏</text>
     <text x="426" y="56" font-size="11" fill="var(--vp-c-text-3)">条形长度 ＝ 其他要素必须配到多高的分才能跑动</text>
-
     <text x="426" y="88" font-size="12.5" font-weight="700" fill="var(--vp-c-green-1)">早期</text>
     <rect x="470" y="73" width="314" height="22" rx="5" fill="var(--vp-c-bg-soft)"/>
     <rect x="470" y="73" width="98" height="22" rx="5" fill="rgba(45, 106, 79, 0.50)"/>
     <text x="578" y="88" font-size="11" fill="var(--vp-c-text-2)">画面差一点也能跑（红利期）</text>
-
     <text x="426" y="126" font-size="12.5" font-weight="700" fill="var(--vp-c-yellow-1)">中期</text>
     <rect x="470" y="111" width="314" height="22" rx="5" fill="var(--vp-c-bg-soft)"/>
     <rect x="470" y="111" width="194" height="22" rx="5" fill="rgba(217, 160, 62, 0.58)"/>
     <text x="674" y="126" font-size="11" fill="var(--vp-c-text-2)">需配扎实卖点</text>
-
     <text x="426" y="164" font-size="12.5" font-weight="700" fill="#B84A39">晚期</text>
     <rect x="470" y="149" width="314" height="22" rx="5" fill="var(--vp-c-bg-soft)"/>
     <rect x="470" y="149" width="298" height="22" rx="5" fill="#B84A39" opacity="0.82"/>

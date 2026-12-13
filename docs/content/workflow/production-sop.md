@@ -30,122 +30,96 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
     <rect x="16" y="34" width="102" height="44" rx="6" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="67" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">1. 定专项</text>
     <text x="67" y="68" text-anchor="middle" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">细到不可再分</text>
-
     <rect x="134" y="34" width="102" height="44" rx="6" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="185" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">2. 锁对标</text>
     <text x="185" y="68" text-anchor="middle" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">要素化跨品类</text>
-
     <rect x="252" y="34" width="102" height="44" rx="6" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="303" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">3. 专拆</text>
     <text x="303" y="68" text-anchor="middle" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">100+ 计频率</text>
-
     <rect x="370" y="34" width="102" height="44" rx="6" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="421" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">4. 决策</text>
     <text x="421" y="68" text-anchor="middle" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">排 S 级清单</text>
-
     <rect x="488" y="34" width="102" height="44" rx="6" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="539" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">5. 制作</text>
     <text x="539" y="68" text-anchor="middle" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">控制变量</text>
-
     <rect x="606" y="34" width="102" height="44" rx="6" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.4" />
     <text x="657" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">6. 测新</text>
     <text x="657" y="68" text-anchor="middle" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">4–5 条前置</text>
-
     <!-- 半分割线 -->
     <line x1="718" y1="28" x2="718" y2="84" stroke="var(--jd-accent)" stroke-width="1.5" stroke-dasharray="3,3" />
-
     <rect x="728" y="34" width="136" height="44" rx="6" fill="var(--jd-accent)" />
     <text x="796" y="53" text-anchor="middle" font-size="10.5" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">7. 打磨 &amp; 裂变放大</text>
     <text x="796" y="68" text-anchor="middle" font-size="9.5" fill="#F9F7F2" font-family="var(--jd-font-sans)">复盘会 + 组织绩效</text>
-
     <line x1="118" y1="56" x2="130" y2="56" stroke="var(--jd-ink-secondary)" stroke-width="1.3" marker-end="url(#arr-sop-1)" />
     <line x1="236" y1="56" x2="248" y2="56" stroke="var(--jd-ink-secondary)" stroke-width="1.3" marker-end="url(#arr-sop-1)" />
     <line x1="354" y1="56" x2="366" y2="56" stroke="var(--jd-ink-secondary)" stroke-width="1.3" marker-end="url(#arr-sop-1)" />
     <line x1="472" y1="56" x2="484" y2="56" stroke="var(--jd-ink-secondary)" stroke-width="1.3" marker-end="url(#arr-sop-1)" />
     <line x1="590" y1="56" x2="602" y2="56" stroke="var(--jd-ink-secondary)" stroke-width="1.3" marker-end="url(#arr-sop-1)" />
     <line x1="708" y1="56" x2="724" y2="56" stroke="var(--jd-accent)" stroke-width="1.4" marker-end="url(#arr-sop-fly)" />
-
     <!-- 分隔线 -->
     <line x1="16" y1="100" x2="864" y2="100" stroke="var(--jd-border)" stroke-width="1" />
-
     <!-- B · 十阶段完整 SOP 飞轮 -->
     <text x="16" y="122" font-size="13.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">B · 十阶段完整 SOP 飞轮（阶段 0–9 可直接落盘执行）</text>
-
     <!-- 阶段0 前置横条 -->
     <rect x="16" y="136" width="848" height="34" rx="7" fill="var(--jd-ink)" />
     <text x="440" y="157" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-bg)" font-family="var(--jd-font-sans)">阶段 0 · 前置准备（不可跳过）：① 懂产品（解决什么） → ② 懂需求（用户原话） → ③ 共识语言（拆近 30 天自家爆款）</text>
     <line x1="94" y1="170" x2="94" y2="190" stroke="var(--jd-ink-secondary)" stroke-width="1.5" marker-end="url(#arr-sop-1)" />
-
     <!-- 第一排：阶段 1 ~ 5 -->
     <rect x="16" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.4" />
     <text x="26" y="214" font-size="11" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">1 · 决策 Decide</text>
     <text x="26" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">EV = 价值÷成本×胜率</text>
     <text x="26" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">选题细到不可再分</text>
-
     <rect x="189" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.4" />
     <text x="199" y="214" font-size="11" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">2 · 对标 Benchmark</text>
     <text x="199" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">找该要素最强品牌</text>
     <text x="199" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">5 家+ × Top 20 = 100+</text>
-
     <rect x="362" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.4" />
     <text x="372" y="214" font-size="11" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">3 · 专拆 Deconstruct</text>
     <text x="372" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">只看目标要素，留原句</text>
     <text x="372" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">10 条中出现 6+ 即立项</text>
-
     <rect x="535" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.4" />
     <text x="545" y="214" font-size="11" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">4 · 统计再决策 Rank</text>
     <text x="545" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">频率 × 位置 × 消耗</text>
     <text x="545" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">人判权重出 S 级清单</text>
-
     <rect x="708" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.4" />
     <text x="718" y="214" font-size="11" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">5 · 提炼改写 Refine</text>
     <text x="718" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">分子要素拆至原子级</text>
     <text x="718" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">换入已验证本地词汇</text>
-
     <!-- 第一排箭头 -->
     <line x1="172" y1="228" x2="185" y2="228" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-sop-1)" />
     <line x1="345" y1="228" x2="358" y2="228" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-sop-1)" />
     <line x1="518" y1="228" x2="531" y2="228" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-sop-1)" />
     <line x1="691" y1="228" x2="704" y2="228" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-sop-1)" />
-
     <!-- 5 到 6 向下拐弯 -->
     <line x1="786" y1="262" x2="786" y2="292" stroke="var(--jd-ink-secondary)" stroke-width="1.5" marker-end="url(#arr-sop-1)" />
-
     <!-- 第二排（从右往左 6 → 9，与底部飞轮自然形成闭环） -->
     <rect x="708" y="296" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.4" />
     <text x="718" y="316" font-size="11" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">6 · 制作 Produce</text>
     <text x="718" y="334" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">唯一原则：控制变量</text>
     <text x="718" y="350" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">验证要素搭新要素</text>
-
     <rect x="535" y="296" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.4" />
     <text x="545" y="316" font-size="11" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">7 · 测新 Test</text>
     <text x="545" y="334" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">4–5 条 + 对照组</text>
     <text x="545" y="350" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">ABCD · 新要素放 A</text>
-
     <rect x="362" y="296" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.4" />
     <text x="372" y="316" font-size="11" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">8 · 复盘归因 Review</text>
     <text x="372" y="334" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">还原过程，看看内容</text>
     <text x="372" y="350" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">数量/权重/分数/组合</text>
-
     <rect x="189" y="296" width="156" height="68" rx="8" fill="var(--jd-accent)" />
     <text x="199" y="316" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">9 · 打磨裂变 Scale</text>
     <text x="199" y="334" font-size="9.5" fill="#F9F7F2" font-family="var(--jd-font-sans)">乘法 / 归纳演绎 / 叠壳</text>
     <text x="199" y="350" font-size="9.5" fill="#F9F7F2" font-family="var(--jd-font-sans)">优先级 &gt; 继续测新</text>
-
     <!-- 第二排向左箭头 -->
     <line x1="708" y1="330" x2="695" y2="330" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-sop-1)" />
     <line x1="535" y1="330" x2="522" y2="330" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-sop-1)" />
     <line x1="362" y1="330" x2="349" y2="330" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-sop-1)" />
-
     <!-- 飞轮回流框与回流箭头 -->
     <rect x="16" y="296" width="156" height="68" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.5" stroke-dasharray="4,3" />
     <text x="94" y="318" text-anchor="middle" font-size="11" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">飞轮回流：资产入库</text>
     <text x="94" y="336" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">验证要素沉淀为「接口」</text>
     <text x="94" y="351" text-anchor="middle" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">反哺下一轮高效测新</text>
-
     <line x1="189" y1="330" x2="176" y2="330" stroke="var(--jd-accent)" stroke-width="1.8" marker-end="url(#arr-sop-fly)" />
     <line x1="94" y1="296" x2="94" y2="266" stroke="var(--jd-accent)" stroke-width="1.8" marker-end="url(#arr-sop-fly)" />
-
     <!-- 底部说明 -->
     <text x="440" y="396" text-anchor="middle" font-size="11" font-weight="600" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">每个要素，都是其他要素的放大系数；每个专项，都是其他专项的基础设施。</text>
   </svg>

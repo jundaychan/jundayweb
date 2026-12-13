@@ -36,7 +36,6 @@
     <rect x="0" y="38" width="880" height="16" fill="#171614" />
     <text x="24" y="33" fill="#F9F7F2" font-size="16" font-weight="700">跨类目要素复用矩阵：把礼品（348 条）× 美妆（290 条）成熟打法迁回实战类目</text>
     <text x="856" y="33" fill="#D9624F" font-size="12" font-weight="700" text-anchor="end">CROSS-CATEGORY TRANSFER</text>
-
     <!-- 表头 -->
     <rect x="20" y="70" width="170" height="36" rx="8" fill="#EAE5DA" />
     <rect x="198" y="70" width="214" height="36" rx="8" fill="#F2E2DE" />
@@ -46,7 +45,6 @@
     <text x="305" y="93" fill="#B84A39" font-size="13" font-weight="700" text-anchor="middle">礼品 / 美妆高赞原版</text>
     <text x="527" y="93" fill="#2D6A4F" font-size="13" font-weight="700" text-anchor="middle">迁移 → 定制歌曲</text>
     <text x="751" y="93" fill="#9A6414" font-size="13" font-weight="700" text-anchor="middle">迁移 → 定制冰箱贴</text>
-
     <!-- Row 1 -->
     <rect x="20" y="114" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="32" y="134" fill="#B84A39" font-size="11" font-weight="700">01 · 特征 / E04</text>
@@ -60,7 +58,6 @@
     <rect x="642" y="114" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="654" y="135" fill="#171614" font-size="12" font-weight="600">把婚纱照藏在礼盒最底层</text>
     <text x="654" y="151" fill="#5E5A53" font-size="11">翻到最后一层才认出是自己</text>
-
     <!-- Row 2 -->
     <rect x="20" y="168" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="32" y="188" fill="#B84A39" font-size="11" font-weight="700">02 · 类型 / E03</text>
@@ -74,7 +71,6 @@
     <rect x="642" y="168" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="654" y="189" fill="#171614" font-size="12" font-weight="600">混进「百元内新婚礼物清单」</text>
     <text x="654" y="205" fill="#5E5A53" font-size="11">不单独叫卖，做清单里最特别那件</text>
-
     <!-- Row 3 -->
     <rect x="20" y="222" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="32" y="242" fill="#2D6A4F" font-size="11" font-weight="700">03 · 实验 / E12 ★空位</text>
@@ -88,7 +84,6 @@
     <rect x="642" y="222" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="654" y="243" fill="#171614" font-size="12" font-weight="600">平面亚克力 vs 浮雕侧面拿尺量</text>
     <text x="654" y="259" fill="#5E5A53" font-size="11">同一张婚纱照，不打光完整对比</text>
-
     <!-- Row 4 -->
     <rect x="20" y="276" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="32" y="296" fill="#B84A39" font-size="11" font-weight="700">04 · 权威 / E09</text>
@@ -102,7 +97,6 @@
     <rect x="642" y="276" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="654" y="297" fill="#171614" font-size="12" font-weight="600">画师讲「哪种照片做出来最像」</text>
     <text x="654" y="313" fill="#5E5A53" font-size="11">坦诚「痣做不出但发夹能做」反加分</text>
-
     <!-- Row 5 -->
     <rect x="20" y="330" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
     <text x="32" y="350" fill="#B84A39" font-size="11" font-weight="700">05 · 情绪 / E14</text>

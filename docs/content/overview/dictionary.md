@@ -14,50 +14,39 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 278" role="img" aria-label="三维要素编码体系地图：E系列主表、F系列效果链与R系列原子单元" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ELEMENT TAXONOMY · E01–E14 + F1–F6 + R1–R5 三级编码体系</text>
-
     <!-- 第一层：E系列 -->
     <rect x="16" y="38" width="788" height="94" rx="12" fill="rgba(184,74,57,0.09)" stroke="#B84A39" stroke-opacity="0.5" />
     <text x="32" y="61" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">E SERIES · 14 大核心要素（类 / 专项入口）</text>
-
     <rect x="32" y="72" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.35" />
     <text x="44" y="92" fill="#B84A39" font-size="11.5" font-weight="700">全局 4 · E01–E04</text>
     <text x="44" y="110" fill="var(--vp-c-text-1)" font-size="12">需求 · 人群 · 类型 · 特征</text>
-
     <rect x="264" y="72" width="260" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.5" />
     <text x="276" y="92" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">脚本 5 · E05–E09（说服链顺序）</text>
     <text x="276" y="110" fill="var(--vp-c-text-1)" font-size="12">痛点 · 场景 · 品类PK · USP · 权威</text>
-
     <rect x="538" y="72" width="250" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
     <text x="550" y="92" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">视觉 5 · E10–E14（视觉确认链）</text>
     <text x="550" y="110" fill="var(--vp-c-text-1)" font-size="12">同框 · 超效 · 实验 · 动作 · 情绪</text>
-
     <!-- 第二层：F系列与R系列并排 -->
     <rect x="16" y="146" width="446" height="116" rx="12" fill="rgba(217,160,62,0.12)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
     <text x="32" y="170" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">F SERIES · 效果链六环（F1–F6，补齐脚本层效果缺口）</text>
     <rect x="32" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
     <text x="64" y="206" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">F1</text>
     <text x="64" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果需求</text>
-
     <rect x="102" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
     <text x="134" y="206" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">F2 ★</text>
     <text x="134" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果承诺</text>
-
     <rect x="172" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
     <text x="204" y="206" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">F3 ★</text>
     <text x="204" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果词</text>
-
     <rect x="242" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
     <text x="274" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">F4</text>
     <text x="274" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果镜头</text>
-
     <rect x="312" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
     <text x="344" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">F5</text>
     <text x="344" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果证据</text>
-
     <rect x="382" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
     <text x="414" y="206" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">F6 ★</text>
     <text x="414" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果暗示</text>
-
     <!-- 右侧：R系列 -->
     <rect x="476" y="146" width="328" height="116" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
     <text x="492" y="170" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">R SERIES · 原子级统计单元（R1–R5）</text>
@@ -108,42 +97,32 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
       <text x="68" y="42" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F1 · 对应 E01</text>
       <text x="68" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果需求</text>
       <text x="68" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">用户想要什么结果</text>
-
       <path d="M130 62 L142 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="142,58 148,62 142,66" fill="var(--vp-c-text-3)" />
-
       <rect x="148" y="20" width="116" height="84" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
       <text x="206" y="42" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F2 · 新增</text>
       <text x="206" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果承诺</text>
       <text x="206" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">形容词数字化句式</text>
-
       <path d="M268 62 L280 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="280,58 286,62 280,66" fill="var(--vp-c-text-3)" />
-
       <rect x="286" y="20" width="116" height="84" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
       <text x="344" y="42" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F3 · 新增</text>
       <text x="344" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果词</text>
       <text x="344" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">形容词名词化词库</text>
-
       <path d="M406 62 L418 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="418,58 424,62 418,66" fill="var(--vp-c-text-3)" />
-
       <rect x="424" y="20" width="116" height="84" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
       <text x="482" y="42" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F4 · 对应 E11</text>
       <text x="482" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果镜头</text>
       <text x="482" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">99→101 超级效果</text>
-
       <path d="M544 62 L556 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="556,58 562,62 556,66" fill="var(--vp-c-text-3)" />
-
       <rect x="562" y="20" width="116" height="84" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
       <text x="620" y="42" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F5 · 对应 E12</text>
       <text x="620" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果证据</text>
       <text x="620" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">可视对比与实验</text>
-
       <path d="M682 62 L694 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="694,58 700,62 694,66" fill="var(--vp-c-text-3)" />
-
       <rect x="700" y="20" width="110" height="84" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
       <text x="755" y="42" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F6 · 新增</text>
       <text x="755" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果暗示</text>

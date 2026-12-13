@@ -33,7 +33,6 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
     </defs>
     <text x="16" y="24" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">内容科学 AI 提示词六节点智能集群工作流</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">每一步有明确输入/输出格式与对应提示词编号；赤陶色标签代表「人在环」必须人工拍板的关口</text>
-
     <!-- 上排 1 -> 2 -> 3 -->
     <!-- Node 1 -->
     <rect x="16" y="64" width="260" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.5" />
@@ -42,7 +41,6 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
     <text x="28" y="106" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">输入：项目阶段 + 现有要素库缺口</text>
     <text x="28" y="124" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">输出：不可再分专项选题 + EV 评分</text>
     <text x="28" y="144" font-size="9.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-mono)">提示词：B4（先拆自己找缺口）</text>
-
     <!-- Node 2 -->
     <rect x="310" y="64" width="260" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.5" />
     <rect x="310" y="64" width="260" height="24" rx="8" fill="var(--jd-amber)" />
@@ -50,7 +48,6 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
     <text x="322" y="106" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">输入：专项选题 + 同需求/同人群路径</text>
     <text x="322" y="124" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">输出：5+ 最强品牌 × Top 20 样本包</text>
     <text x="322" y="144" font-size="9.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-mono)">喂料规范：A 级转写 + 关键帧分镜</text>
-
     <!-- Node 3 -->
     <rect x="604" y="64" width="260" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
     <rect x="604" y="64" width="260" height="24" rx="8" fill="var(--jd-green)" />
@@ -58,13 +55,11 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
     <text x="616" y="106" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">输入：100+ 条结构化素材数组</text>
     <text x="616" y="124" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">输出：统一命名词表 + 逐条 JSON</text>
     <text x="616" y="144" font-size="9.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-mono)">提示词：P1–P14（单条） / B1（批量）</text>
-
     <!-- 上排箭头 -->
     <line x1="276" y1="110" x2="306" y2="110" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-pg-1)" />
     <line x1="570" y1="110" x2="600" y2="110" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-pg-1)" />
     <!-- 右侧拐弯向下 -->
     <line x1="734" y1="156" x2="734" y2="184" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-pg-1)" />
-
     <!-- 下排 6 <- 5 <- 4 -->
     <!-- Node 4 (右侧) -->
     <rect x="604" y="188" width="260" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
@@ -73,7 +68,6 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
     <text x="616" y="230" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">输入：拆解 JSON + 消耗/点赞排名</text>
     <text x="616" y="248" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">输出：频率表 + 建议评级 + 组合矩阵</text>
     <text x="616" y="268" font-size="9.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-mono)">提示词：B2（评级） + B3（组合）</text>
-
     <!-- Node 5 (中间) -->
     <rect x="310" y="188" width="260" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.5" />
     <rect x="310" y="188" width="260" height="24" rx="8" fill="var(--jd-amber)" />
@@ -81,7 +75,6 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
     <text x="322" y="230" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">输入：S 级新要素 + 已验证接口库</text>
     <text x="322" y="248" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">输出：5 条测新脚本 + 1 条对照组</text>
     <text x="322" y="268" font-size="9.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-mono)">提示词：P15（ABCD 要素组合生成）</text>
-
     <!-- Node 6 (左侧) -->
     <rect x="16" y="188" width="260" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.5" />
     <rect x="16" y="188" width="260" height="24" rx="8" fill="var(--jd-accent)" />
@@ -89,12 +82,10 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
     <text x="28" y="230" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">输入：测新数据（消耗/转化/3s完播）</text>
     <text x="28" y="248" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">输出：四类要素归因 + 新要素入库</text>
     <text x="28" y="268" font-size="9.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-mono)">提示词：B5（复盘诊断）→ 回流节点 1</text>
-
     <!-- 下排向左箭头与回流箭头 -->
     <line x1="604" y1="234" x2="574" y2="234" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-pg-1)" />
     <line x1="310" y1="234" x2="280" y2="234" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-pg-1)" />
     <line x1="146" y1="188" x2="146" y2="160" stroke="var(--jd-accent)" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-pg-2)" />
-
     <text x="440" y="302" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">验收口径：AI 召回率 &gt; 人，精确率 ≈ 人的 70–80%，单位成本远低于人；但最终出街的单条成片质量底线绝不降低</text>
   </svg>
 </div>

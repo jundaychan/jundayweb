@@ -26,21 +26,17 @@ description: 符号动作是同时具备停留与转化属性的招牌动作。�
     <!-- 顶部列标题 -->
     <text x="275" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">停留低（常规 · 大家都在这么拍）</text>
     <text x="595" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">停留高（反常 · 一眼想知道在干嘛）</text>
-
     <!-- 左侧行标题 -->
     <text x="64" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">转化高</text>
     <text x="64" y="114" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">（放大核心卖点）</text>
-
     <text x="64" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">转化低</text>
     <text x="64" y="226" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">（与卖点无关）</text>
-
     <!-- 左上：平淡说明书 -->
     <rect x="128" y="38" width="296" height="106" rx="12" fill="rgba(217, 160, 62, 0.12)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.2" />
     <text x="148" y="66" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">平淡说明书</text>
     <text x="148" y="90" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">确实在演卖点，但和同行拍得一模一样，</text>
     <text x="148" y="108" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">观众还没看清就滑走了</text>
     <text x="148" y="130" font-size="11.5" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">例：拧开盖子、挤一点、慢慢抹开</text>
-
     <!-- 右上：符号动作（唯一目标区） -->
     <rect x="440" y="38" width="320" height="106" rx="12" fill="rgba(45, 106, 79, 0.16)" stroke="var(--jd-green, #2D6A4F)" stroke-width="2.2" />
     <rect x="644" y="48" width="102" height="22" rx="11" fill="var(--jd-green, #2D6A4F)" />
@@ -49,13 +45,11 @@ description: 符号动作是同时具备停留与转化属性的招牌动作。�
     <text x="460" y="90" font-size="12.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">反常到让人瞬间停下，又正好放大核心卖点</text>
     <text x="460" y="110" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">停留 ≥ 4 分 且 转化 ≥ 4 分 · 换人可复现</text>
     <text x="460" y="130" font-size="11.5" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">例：沿睫毛根部「随手刷几下」出太阳花</text>
-
     <!-- 左下：普通动作 -->
     <rect x="128" y="156" width="296" height="104" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" stroke-width="1.1" />
     <text x="148" y="184" font-size="15" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-serif)">普通动作</text>
     <text x="148" y="208" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">拿起、放下、点一下屏幕，只是人在镜头里动</text>
     <text x="148" y="232" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：手指点试卷 / 手指点开 App（如实判无）</text>
-
     <!-- 右下：无效炫技 -->
     <rect x="440" y="156" width="320" height="104" rx="12" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.3" />
     <text x="460" y="184" font-size="15" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">无效炫技</text>
@@ -78,21 +72,18 @@ description: 符号动作是同时具备停留与转化属性的招牌动作。�
     <text x="127" y="72" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">99% 的同行都这么拍：</text>
     <text x="127" y="90" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">小心翼翼挤出来、抹开、展示</text>
     <text x="127" y="118" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">结果：合理，但没人停</text>
-
     <!-- 中段：合理反常（甜区） -->
     <rect x="248" y="12" width="284" height="126" rx="12" fill="rgba(45, 106, 79, 0.15)" stroke="var(--jd-green, #2D6A4F)" stroke-width="2.2" />
     <text x="390" y="38" text-anchor="middle" font-size="15.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">★ 合理反常（黄金落点）</text>
     <text x="390" y="64" text-anchor="middle" font-size="12" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">用户本来就会做的动作，换一种别人没拍过的做法：</text>
     <text x="390" y="86" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">更随手 · 更用力 · 更多 · 更快 · 换道具 · 换握法</text>
     <text x="390" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">结果：停得住，留下的也全是对的买家</text>
-
     <!-- 右段：不合理 -->
     <rect x="546" y="20" width="214" height="114" rx="10" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.3" />
     <text x="653" y="46" text-anchor="middle" font-size="14.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">不合理（猎奇翻车）</text>
     <text x="653" y="72" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">为了怪而怪，脱离生活场景，</text>
     <text x="653" y="90" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">现实里没人会这么用</text>
     <text x="653" y="118" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">结果：播放很高，下单很少</text>
-
     <!-- 底部双向张力轴 -->
     <line x1="28" y1="154" x2="752" y2="154" stroke="var(--jd-border-strong)" stroke-width="1.4" />
     <text x="28" y="174" font-size="12" font-weight="600" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">◀ 越合理，越能精准圈中买家</text>
@@ -112,31 +103,26 @@ description: 符号动作是同时具备停留与转化属性的招牌动作。�
     <text x="86" y="59" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">停下</text>
     <text x="86" y="80" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">模式中断</text>
     <text x="86" y="98" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">打破「本来应该」</text>
-
     <rect x="171" y="18" width="144" height="104" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="243" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">02 · 停留</text>
     <text x="243" y="59" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">记住</text>
     <text x="243" y="80" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">隔离效应</text>
     <text x="243" y="98" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">一条片只主推 1 个</text>
-
     <rect x="328" y="18" width="144" height="104" rx="10" fill="rgba(45, 106, 79, 0.14)" stroke="var(--jd-green, #2D6A4F)" />
     <text x="400" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">03 · 转化</text>
     <text x="400" y="59" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">想象自己做</text>
     <text x="400" y="80" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">具身认知</text>
     <text x="400" y="98" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">第一人称手部特写</text>
-
     <rect x="485" y="18" width="144" height="104" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="557" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">04 · 资产</text>
     <text x="557" y="59" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">记成你的</text>
     <text x="557" y="80" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">品牌仪式</text>
     <text x="557" y="98" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">同动作/同位置反复用</text>
-
     <rect x="642" y="18" width="144" height="104" rx="10" fill="rgba(184, 74, 57, 0.15)" stroke="var(--jd-accent, #B84A39)" />
     <text x="714" y="38" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">05 · 裂变</text>
     <text x="714" y="59" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">学着做</text>
     <text x="714" y="80" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">社交模仿传播</text>
     <text x="714" y="98" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">低门槛愿拍出来发</text>
-
     <text x="400" y="144" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">新鲜感会疲劳，招牌又要重复——解法是分层管理：核心动作长期固定，每隔一段时间换开头露出的机位与节奏。</text>
   </svg>
   <p style="margin:6px 0 0;text-align:center;font-size:12.5px;color:var(--jd-ink-muted);">图 3：从单条钩子到奥利奥式「品牌仪式」——持续复用同一个招牌动作，最终沉淀为独特品牌资产。</p>

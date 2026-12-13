@@ -24,7 +24,6 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- Step 1 -->
     <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="24" y="28" width="58" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
@@ -34,9 +33,7 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">条写清「用户得到什么」，</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">标注同行 Top20 打没打</text>
     <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：10+ 行卖点表</text>
-
     <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-step-arr)"/>
-
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -46,9 +43,7 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">行没说、交付兜得住；</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">只选 1 个当核心 USP</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：1 核心 + 2 备选</text>
-
     <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-step-arr)"/>
-
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="58" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -58,9 +53,7 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">名字；按原理、做法、凭</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">什么搭 1+3+N 配画面</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：1+3+N 结构表</text>
-
     <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-step-arr)"/>
-
     <!-- Step 4 -->
     <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
@@ -113,31 +106,26 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-
     <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">五个卖点平铺堆砌</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">观众看完一个记不住，只剩品类印象</text>
     <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">只留 1 个核心，其余改造成支撑或放进 N</text>
-
     <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">三个支撑变成了另外三个卖点</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">拿掉核心后，三条腿各说各的毫不相干</text>
     <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">每个支撑前补「这证明了核心＿＿」，不通就换</text>
-
     <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">拿必备型底线当 USP</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">猛吹「好听」「正品」，用户觉得理所应当</text>
     <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">必备型降到支撑或 N，核心换用户会比的那一点</text>
-
     <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">好名字藏在 15 秒以后</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">自解释的新概念埋在中段，开头反而在铺垫</text>
@@ -162,35 +150,29 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- 凳面：1 核心 USP -->
     <rect x="100" y="14" width="620" height="62" rx="12" fill="rgba(184, 74, 57, 0.16)" stroke="#B84A39" stroke-width="1.8"/>
     <text x="410" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#B84A39">1 · 凳面：核心 USP（全片只能有一个）</text>
     <text x="410" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="var(--vp-c-text-1)">这件羊毛衫贴身穿「完全不扎人」</text>
-
     <!-- 三条支撑向上顶 -->
     <line x1="150" y1="120" x2="215" y2="80" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-up-arr)"/>
     <line x1="410" y1="120" x2="410" y2="80" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-up-arr)"/>
     <line x1="670" y1="120" x2="605" y2="80" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e08-up-arr)"/>
-
     <!-- 支撑 1 -->
     <rect x="28" y="124" width="242" height="82" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <text x="149" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-yellow-1)">支撑 ① · 讲原理</text>
     <text x="149" y="171" text-anchor="middle" font-size="12" fill="var(--vp-c-text-1)">普通羊毛表面有翘起的毛鳞片</text>
     <text x="149" y="191" text-anchor="middle" font-size="11" fill="var(--vp-c-text-3)">画面：显微镜拍普通羊毛鳞片</text>
-
     <!-- 支撑 2 -->
     <rect x="289" y="124" width="242" height="82" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <text x="410" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-yellow-1)">支撑 ② · 讲工艺</text>
     <text x="410" y="171" text-anchor="middle" font-size="12" fill="var(--vp-c-text-1)">独特去鳞工艺把毛鳞片磨平</text>
     <text x="410" y="191" text-anchor="middle" font-size="11" fill="var(--vp-c-text-3)">画面：同倍数对比光滑表面</text>
-
     <!-- 支撑 3 -->
     <rect x="550" y="124" width="242" height="82" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <text x="671" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-yellow-1)">支撑 ③ · 讲原料</text>
     <text x="671" y="171" text-anchor="middle" font-size="12" fill="var(--vp-c-text-1)">专门定制的亲肤细支纱线</text>
     <text x="671" y="191" text-anchor="middle" font-size="11" fill="var(--vp-c-text-3)">画面：手指轻捻纱线特写</text>
-
     <!-- N 底座 -->
     <rect x="28" y="222" width="764" height="42" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-dasharray="5 3"/>
     <text x="410" y="248" text-anchor="middle" font-size="12.5" fill="var(--vp-c-text-2)">N · 其他（定制服务、背书、福利，最多 3 项，也可以是 0 —— 绝不抢凳面位置）</text>
@@ -209,34 +191,28 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
     <text x="88" y="64" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">全开盖啤酒</text>
     <text x="88" y="83" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">磁吸盖 · 无带鞋</text>
     <text x="88" y="102" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">去鳞工艺</text>
-
     <rect x="172" y="14" width="152" height="106" rx="8" fill="rgba(45, 106, 79, 0.09)" stroke="rgba(45, 106, 79, 0.45)"/>
     <text x="248" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-green-1)">2. 成分</text>
     <text x="248" y="64" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">玻色因</text>
     <text x="248" y="83" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">A 醇</text>
     <text x="248" y="102" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">麦角硫因</text>
-
     <rect x="332" y="14" width="156" height="106" rx="8" fill="rgba(217, 160, 62, 0.12)" stroke="var(--vp-c-yellow-1)"/>
     <text x="410" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-yellow-1)">3. 人群 · 场景</text>
     <text x="410" y="68" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">专为大码设计</text>
     <text x="410" y="90" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">冲锋衣在家就能洗</text>
-
     <rect x="496" y="14" width="152" height="106" rx="8" fill="rgba(184, 74, 57, 0.10)" stroke="rgba(184, 74, 57, 0.5)"/>
     <text x="572" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="#B84A39">4. 理念 · 自造词</text>
     <text x="572" y="64" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">早 C 晚 A</text>
     <text x="572" y="83" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">母题思维</text>
     <text x="572" y="102" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">触电思维</text>
-
     <rect x="656" y="14" width="152" height="106" rx="8" fill="rgba(184, 74, 57, 0.18)" stroke="#B84A39"/>
     <text x="732" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="#B84A39">5. 需求封装</text>
     <text x="732" y="68" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">低分上名校</text>
     <text x="732" y="90" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">29 分也能起步</text>
-
     <!-- 底部光谱指示条 -->
     <line x1="16" y1="142" x2="804" y2="142" stroke="#B84A39" stroke-width="2"/>
     <text x="16" y="162" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">◀ 物理卖点（靠东西本身硬不同）</text>
     <text x="804" y="162" text-anchor="end" font-size="12" font-weight="700" fill="#B84A39">虚拟价值主张（靠说法与封装不同） ▶</text>
-
     <rect x="12" y="174" width="796" height="24" rx="6" fill="var(--vp-c-bg-elv)"/>
     <text x="410" y="190" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">解释成本另算：「不扎人」「触电思维」属自解释（可直接上外壳）；「麦角硫因」需先在内核里种草解释</text>
   </svg>
@@ -256,7 +232,6 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
     <rect x="310" y="52" width="60" height="26" rx="5" fill="rgba(184, 74, 57, 0.16)"/><text x="340" y="69" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">百搭</text>
     <text x="30" y="106" font-size="12" fill="var(--vp-c-text-2)">用户看完脑子里只剩一句话：</text>
     <text x="30" y="126" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">「嗯，一件毛衣。」（划走）</text>
-
     <!-- 右：1+3+N -->
     <rect x="422" y="14" width="384" height="128" rx="10" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1.4"/>
     <text x="438" y="38" font-size="13.5" font-weight="700" fill="var(--vp-c-green-1)">✓ 1 + 3 + N（三刀砍在同一处，压强打穿）</text>

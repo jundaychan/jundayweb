@@ -16,25 +16,20 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
     <text x="40" y="68" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · DECOMPOSE</text>
     <text x="40" y="96" fill="var(--vp-c-text-1)" font-size="21" font-weight="700" font-family="var(--jd-font-serif),serif">内容要素化</text>
     <text x="40" y="120" fill="var(--vp-c-text-2)" font-size="12.5">感性的爆款 → 14 类可统计最小单元</text>
-
     <!-- 箭头 1 -->
     <path d="M273 90 L285 90" stroke="var(--vp-c-text-3)" stroke-width="1.5" stroke-linecap="round" />
     <polygon points="285,86 291,90 285,94" fill="var(--vp-c-text-3)" />
-
     <rect x="294" y="42" width="232" height="96" rx="12" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2" stroke-opacity="0.65" />
     <text x="314" y="68" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">02 · SPECIALIZE</text>
     <text x="314" y="96" fill="var(--vp-c-text-1)" font-size="21" font-weight="700" font-family="var(--jd-font-serif),serif">获取专项化</text>
     <text x="314" y="120" fill="var(--vp-c-text-2)" font-size="12.5">分类 · 聚焦 · 突破，百条专拆定规律</text>
-
     <!-- 箭头 2 -->
     <path d="M533 90 L545 90" stroke="var(--vp-c-text-3)" stroke-width="1.5" stroke-linecap="round" />
     <polygon points="545,86 551,90 545,94" fill="var(--vp-c-text-3)" />
-
     <rect x="554" y="42" width="246" height="96" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-width="1.2" stroke-opacity="0.55" />
     <text x="574" y="68" fill="var(--vp-c-green-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">03 · MULTIPLY</text>
     <text x="574" y="96" fill="var(--vp-c-text-1)" font-size="21" font-weight="700" font-family="var(--jd-font-serif),serif">创作乘法化</text>
     <text x="574" y="120" fill="var(--vp-c-text-2)" font-size="12.5">S 级配件相乘 + 控制变量测新放大</text>
-
     <!-- 底层公式横条 -->
     <rect x="20" y="156" width="780" height="62" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" stroke-width="1" />
     <text x="410" y="182" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700" font-family="var(--jd-font-mono),monospace">内容 GMV  =  要素₁  ×  要素₂  ×  要素₃  ×  …  ×  要素ₖ</text>
@@ -58,7 +53,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
 整座知识库按「**从认知底座 → 模型框架 → 要素精讲 → 工程流程 → AI 提效 → 跨类目实战**」的顺序组织，点击任意卡片即可直达核心章节。
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:20px 0;">
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">PART 01 · OVERVIEW</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">体系总览与基准字典</div>
@@ -70,7 +64,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/overview/boundaries">20 对边界裁决</a>
     </div>
   </div>
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">PART 02 · MINDSET</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">为什么与两大思维</div>
@@ -81,7 +74,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/foundations/specialized-thinking">专项思维</a>
     </div>
   </div>
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--vp-c-yellow-1);letter-spacing:0.08em;">PART 03 · MODELS</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">三大核心模型</div>
@@ -92,7 +84,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/foundations/multiplication-model">要素乘法模型</a>
     </div>
   </div>
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--vp-c-green-1);letter-spacing:0.08em;">PART 04 · 14 ELEMENTS</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">14 要素逐点拆解手册</div>
@@ -105,7 +96,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/elements/rating-and-weights">评级与权重</a>
     </div>
   </div>
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--vp-c-green-1);letter-spacing:0.08em;">PART 05 · WORKFLOW</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">生产流程与测新归因</div>
@@ -118,7 +108,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/workflow/master-workflow">高手实操</a>
     </div>
   </div>
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--vp-c-yellow-1);letter-spacing:0.08em;">PART 06 · AI PROMPTS</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">AI 拆解提示词工作台</div>
@@ -129,7 +118,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/prompts/batch-prompts">批量专项提示词</a>
     </div>
   </div>
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">PART 07 · PLAYBOOK</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">方法论兵器库与避坑</div>
@@ -141,7 +129,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/playbook/roadmap-templates">路线图与模板</a>
     </div>
   </div>
-
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--vp-c-green-1);letter-spacing:0.08em;">PART 08 · CASES</div>
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">跨类目实战案例库</div>
@@ -154,7 +141,6 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
       <a href="/content/cases/gift-teardown">礼物投放拆解</a>
     </div>
   </div>
-
 </div>
 
 ---
@@ -170,13 +156,11 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
     <rect x="14" y="14" width="6" height="58" rx="3" fill="#B84A39" />
     <text x="34" y="38" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROUTE 01 · 2 小时建立体系骨架</text>
     <text x="34" y="59" fill="var(--vp-c-text-1)" font-size="13">体系全貌  →  为什么要做内容科学  →  要素字典  →  跨层二维矩阵 ★  →  三大模型  →  一页速查卡</text>
-
     <!-- 路线 2 -->
     <rect x="14" y="82" width="792" height="58" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <rect x="14" y="82" width="6" height="58" rx="3" fill="var(--vp-c-yellow-1)" />
     <text x="34" y="106" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROUTE 02 · 1 小时马上拆片与起量</text>
     <text x="34" y="127" fill="var(--vp-c-text-1)" font-size="13">一页速查卡  →  串起 14 要素拆一条片  →  14 要素提示词  →  新品专项顺序  →  路线图与模板表</text>
-
     <!-- 路线 3 -->
     <rect x="14" y="150" width="792" height="58" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <rect x="14" y="150" width="6" height="58" rx="3" fill="var(--vp-c-green-1)" />

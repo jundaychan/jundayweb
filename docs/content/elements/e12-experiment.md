@@ -28,32 +28,27 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
         <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--jd-accent, #B84A39)" />
       </marker>
     </defs>
-
     <!-- 列标题 -->
     <text x="148" y="24" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">嘴上说的（抽象形容词 · 不可信）</text>
     <text x="556" y="24" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">演出来的（可视事实 · 眼见为实）</text>
-
     <!-- 第 1 组 -->
     <rect x="24" y="38" width="248" height="44" rx="9" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="148" y="65" text-anchor="middle" font-size="13.5" font-weight="600" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">「很干净，不含荧光剂」</text>
     <line x1="280" y1="60" x2="342" y2="60" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" marker-end="url(#exp-arr)" />
     <rect x="352" y="38" width="404" height="44" rx="9" fill="rgba(45, 106, 79, 0.12)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.3" />
     <text x="370" y="65" font-size="13" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700" fill="var(--jd-green, #2D6A4F)">紫光灯一照：</tspan>别家刺眼发亮，我家完全不亮</text>
-
     <!-- 第 2 组 -->
     <rect x="24" y="92" width="248" height="44" rx="9" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="148" y="119" text-anchor="middle" font-size="13.5" font-weight="600" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">「非常蓬松、特别柔软」</text>
     <line x1="280" y1="114" x2="342" y2="114" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" marker-end="url(#exp-arr)" />
     <rect x="352" y="92" width="404" height="44" rx="9" fill="rgba(45, 106, 79, 0.12)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.3" />
     <text x="370" y="119" font-size="13" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700" fill="var(--jd-green, #2D6A4F)">手掌压下去：</tspan>松手看枕头慢慢回弹 / 当面捏一下吐司</text>
-
     <!-- 第 3 组 -->
     <rect x="24" y="146" width="248" height="44" rx="9" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="148" y="173" text-anchor="middle" font-size="13.5" font-weight="600" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">「去污力特别强」</text>
     <line x1="280" y1="168" x2="342" y2="168" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" marker-end="url(#exp-arr)" />
     <rect x="352" y="146" width="404" height="44" rx="9" fill="rgba(45, 106, 79, 0.12)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.3" />
     <text x="370" y="173" font-size="13" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700" fill="var(--jd-green, #2D6A4F)">同一块污渍：</tspan>胶带居中一分两半，左喷右不喷</text>
-
     <!-- 第 4 组 -->
     <rect x="24" y="200" width="248" height="44" rx="9" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="148" y="227" text-anchor="middle" font-size="13.5" font-weight="600" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">「AI 讲题速度超快」</text>
@@ -77,7 +72,6 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
     <text x="105" y="94" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">借熟知物体当尺子</text>
     <text x="105" y="114" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">「热量比 1 个苹果低」</text>
     <text x="105" y="132" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">「相当于 3 个鸡蛋」</text>
-
     <!-- 档 2（黄金区高亮） -->
     <rect x="206" y="18" width="180" height="128" rx="10" fill="rgba(45, 106, 79, 0.15)" stroke="var(--jd-green, #2D6A4F)" stroke-width="2" />
     <rect x="242" y="6" width="108" height="22" rx="11" fill="var(--jd-green, #2D6A4F)" />
@@ -86,7 +80,6 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
     <text x="296" y="78" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">一镜到底 · 5 秒内做完</text>
     <text x="296" y="98" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">捏、压、倒、摇、上秤</text>
     <text x="296" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">谁在家都能复现 → 最可信</text>
-
     <!-- 档 3 -->
     <rect x="400" y="18" width="180" height="128" rx="10" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.5" />
     <text x="490" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">TIER 03 · 证据硬核</text>
@@ -94,7 +87,6 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
     <text x="490" y="90" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">两边只差一个变量</text>
     <text x="490" y="110" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">喷 vs 不喷 · 我家 vs 别家</text>
     <text x="490" y="130" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">自己做 vs 用产品</text>
-
     <!-- 档 4 -->
     <rect x="594" y="24" width="168" height="122" rx="10" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.3" />
     <text x="678" y="48" text-anchor="middle" font-size="11" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">TIER 04 · 最重</text>
@@ -102,7 +94,6 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
     <text x="678" y="94" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">需专业器材与较长时间</text>
     <text x="678" y="114" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">烟雾弹测净烟机</text>
     <text x="678" y="132" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">多档位仪器测风速温度</text>
-
     <!-- 底部双向光谱轴 -->
     <line x1="28" y1="170" x2="752" y2="170" stroke="var(--jd-border-strong)" stroke-width="1.5" />
     <text x="28" y="191" font-size="12" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">◀ 便宜、快、一镜到底、可批量裂变</text>
@@ -122,33 +113,24 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
     <text x="38" y="40" font-size="13.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">清单 A：已实验化（以 DEMO-001 为例）</text>
     <text x="38" y="66" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">• 「讲题快」 → 分屏双秒表 18:00 对 00:48</text>
     <text x="38" y="90" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">• 「做出来了」 → 试卷红叉变绿勾</text>
-
     <!-- 右：纯描述 -->
     <rect x="398" y="16" width="362" height="100" rx="10" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.3" />
     <text x="416" y="40" font-size="13.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">清单 B：纯描述（说了没演 → 下轮拍摄清单）</text>
     <text x="416" y="64" font-size="12" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">• 「一整片题都亮了」 → 仅靠屏幕动画，不算实验</text>
     <text x="416" y="84" font-size="12" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">• 「开学摸底考见效」 → 纯口头承诺，完全没演</text>
     <text x="416" y="104" font-size="12" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">• 「自动生成三道变式」 → 只停留在嘴上</text>
-
     <!-- 下：描述可视法四步 -->
     <rect x="20" y="132" width="740" height="82" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.3" />
     <text x="38" y="156" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">补全武器：描述可视法 · 四步将纯描述变成爆款实验镜头</text>
-
     <rect x="38" y="168" width="166" height="34" rx="7" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="121" y="189" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">① 圈出纯描述卖点</text>
-
     <text x="213" y="189" text-anchor="middle" font-size="13" fill="var(--jd-amber, #B87A1E)">→</text>
-
     <rect x="222" y="168" width="166" height="34" rx="7" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="305" y="189" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">② 形容词转视觉名词</text>
-
     <text x="397" y="189" text-anchor="middle" font-size="13" fill="var(--jd-amber, #B87A1E)">→</text>
-
     <rect x="406" y="168" width="166" height="34" rx="7" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="489" y="189" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">③ 设计单变量实验</text>
-
     <text x="581" y="189" text-anchor="middle" font-size="13" fill="var(--jd-amber, #B87A1E)">→</text>
-
     <rect x="590" y="168" width="154" height="34" rx="7" fill="rgba(184, 74, 57, 0.16)" stroke="var(--jd-accent, #B84A39)" />
     <text x="667" y="189" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">④ 加槽点/噱头拉停留</text>
   </svg>

@@ -24,7 +24,6 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- Step 1 -->
     <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="24" y="28" width="58" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
@@ -34,9 +33,7 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">联想与同行 Top20，写成</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">「他以为 X，其实 Y」</text>
     <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：15+ 行痛点表</text>
-
     <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-step-arr)"/>
-
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -46,9 +43,7 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">原话；原理版三句；后面</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">都紧跟一句低门槛效能句</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：双版痛点脚本</text>
-
     <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-step-arr)"/>
-
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="66" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -58,9 +53,7 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">重、方案能否接住原理、</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">能否拍出画面，过合规线</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：前 2 名为主打</text>
-
     <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-step-arr)"/>
-
     <!-- Step 4 -->
     <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
@@ -113,31 +106,26 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-
     <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">把品类 PK 当成了痛点</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">主语是老方案：「补习班没用」「花三天就谢」</text>
     <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">换成用户自己身上的问题（两样都占就两边记）</text>
-
     <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">只吓不救，引发反感</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">痛点后 5 秒没给解法，评论区骂贩卖焦虑</text>
     <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">5 秒内紧跟效能句：办法简单、不贵、不麻烦</text>
-
     <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">痛点扎错了人或扎外貌</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">扎到收礼人头上，或扎在年龄与外貌缺陷上</text>
     <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">扎在掏钱人自己的为难、判断与冤枉钱上</text>
-
     <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">痛点太虚，拍不出画面</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">写成「学习效率低」「皮肤不好」「没新意」</text>
@@ -162,29 +150,24 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
     <text x="410" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="var(--vp-c-yellow-1)">显性痛点</text>
     <text x="410" y="84" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">用户自己会说 · 人人都在说</text>
     <text x="410" y="102" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">「数学 29、英语 38」「睫毛膏一刷就结块」</text>
-
     <!-- 水面分割线 -->
     <line x1="20" y1="126" x2="290" y2="126" stroke="#B84A39" stroke-width="1.8" stroke-dasharray="6 4"/>
     <rect x="298" y="114" width="224" height="24" rx="12" fill="rgba(184, 74, 57, 0.14)" stroke="#B84A39"/>
     <text x="410" y="130" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B84A39">水面：用户的认知边界</text>
     <line x1="530" y1="126" x2="800" y2="126" stroke="#B84A39" stroke-width="1.8" stroke-dasharray="6 4"/>
-
     <!-- 冰山下半部（水面之下） -->
     <polygon points="210,144 610,144 745,286 75,286" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1.5"/>
     <text x="410" y="170" text-anchor="middle" font-size="15" font-weight="700" fill="#B84A39">隐性痛点 · 内容电商洗大盘的主战场</text>
     <text x="410" y="190" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-2)">平时根本没意识到，但你一点破他就立刻认同：「原来如此！」</text>
-
     <!-- 三个水下隐性卡片 -->
     <rect x="112" y="206" width="190" height="66" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(184, 74, 57, 0.4)"/>
     <text x="207" y="227" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-text-1)">教育 · 归因反转</text>
     <text x="207" y="245" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">不是不努力，是根本</text>
     <text x="207" y="261" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">不知道这道题在考什么</text>
-
     <rect x="315" y="206" width="190" height="66" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(184, 74, 57, 0.4)"/>
     <text x="410" y="227" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-text-1)">服饰 · 视觉错觉</text>
     <text x="410" y="245" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">深色丝袜吃掉腿部阴影，</text>
     <text x="410" y="261" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">反而比光腿看起来更粗</text>
-
     <rect x="518" y="206" width="190" height="66" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(184, 74, 57, 0.4)"/>
     <text x="613" y="227" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-text-1)">车品 · 危机可视化</text>
     <text x="613" y="245" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">车掉水里车门打不开，</text>
@@ -206,59 +189,43 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- 上半区：普通讲法 -->
     <rect x="14" y="12" width="792" height="104" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="30" y="34" font-size="12.5" font-weight="700" fill="var(--vp-c-text-2)">普通讲法：痛点 → 使用 → 效果（说服力弱）</text>
-
     <rect x="30" y="44" width="218" height="44" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)"/>
     <text x="139" y="63" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-text-2)">痛点</text>
     <text x="139" y="80" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">「孩子成绩太差」</text>
-
     <line x1="248" y1="66" x2="294" y2="66" stroke="var(--vp-c-text-3)" stroke-width="1.5" marker-end="url(#e05-flow-muted)"/>
-
     <rect x="302" y="44" width="218" height="44" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)"/>
     <text x="411" y="63" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-text-2)">使用</text>
     <text x="411" y="80" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">「用我们的 App 学」</text>
-
     <line x1="520" y1="66" x2="566" y2="66" stroke="var(--vp-c-text-3)" stroke-width="1.5" marker-end="url(#e05-flow-muted)"/>
-
     <rect x="574" y="44" width="216" height="44" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)"/>
     <text x="682" y="63" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-text-2)">效果</text>
     <text x="682" y="80" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-1)">「成绩就上去了」</text>
-
     <text x="30" y="106" font-size="11" fill="var(--vp-c-text-3)">用户心理反应：「人人都这么吹，凭什么信你？」</text>
-
     <!-- 下半区：痛点原理法 -->
     <rect x="14" y="132" width="792" height="134" rx="10" fill="rgba(217, 160, 62, 0.10)" stroke="#B84A39" stroke-width="1.4"/>
     <text x="30" y="156" font-size="13" font-weight="700" fill="#B84A39">痛点原理法：痛点 → 讲清原理 → 用户认同 → 方案专门解决原理 ★</text>
-
     <rect x="30" y="170" width="168" height="62" rx="8" fill="rgba(184, 74, 57, 0.14)" stroke="#B84A39"/>
     <text x="114" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B84A39">1. 显性痛点</text>
     <text x="114" y="210" text-anchor="middle" font-size="11" fill="var(--vp-c-text-1)">补了两年还是</text>
     <text x="114" y="224" text-anchor="middle" font-size="11" fill="var(--vp-c-text-1)">全班倒数第三</text>
-
     <line x1="198" y1="201" x2="220" y2="201" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-flow-brand)"/>
-
     <rect x="226" y="170" width="184" height="62" rx="8" fill="rgba(217, 160, 62, 0.18)" stroke="var(--vp-c-yellow-1)"/>
     <text x="318" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-yellow-1)">2. 讲清原理</text>
     <text x="318" y="210" text-anchor="middle" font-size="11" fill="var(--vp-c-text-1)">不是不努力，是根本</text>
     <text x="318" y="224" text-anchor="middle" font-size="11" fill="var(--vp-c-text-1)">不知道这道题在考什么</text>
-
     <line x1="410" y1="201" x2="432" y2="201" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-flow-brand)"/>
-
     <rect x="438" y="170" width="154" height="62" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39"/>
     <text x="515" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-text-1)">3. 用户认同</text>
     <text x="515" y="210" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">家长心里一震：</text>
     <text x="515" y="224" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">原来问题不在努力</text>
-
     <line x1="592" y1="201" x2="614" y2="201" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e05-flow-brand)"/>
-
     <rect x="620" y="170" width="170" height="62" rx="8" fill="rgba(45, 106, 79, 0.14)" stroke="var(--vp-c-green-1)"/>
     <text x="705" y="191" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-green-1)">4. 方案解决原理</text>
     <text x="705" y="210" text-anchor="middle" font-size="11" fill="var(--vp-c-text-1)">触电思维：先找题根</text>
     <text x="705" y="224" text-anchor="middle" font-size="11" fill="var(--vp-c-text-1)">一通百通一片题都亮</text>
-
     <text x="30" y="254" font-size="11.5" font-weight="600" fill="#B84A39">万能骨架：「你是不是以为＿＿？其实＿＿」 + 效能句「其实只要＿＿，就＿＿」</text>
   </svg>
 </div>

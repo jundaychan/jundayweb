@@ -30,7 +30,6 @@ description: 系统解构内容营销科学的定位、2 思维 + 3 模型 + 14 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 358" role="img" aria-label="内容营销科学体系全貌架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">SYSTEM ARCHITECTURE · 2 思维 + 3 模型 + 14 要素 + 36 工具</text>
-
     <!-- 层 1：2 思维 -->
     <rect x="16" y="38" width="788" height="62" rx="11" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.5" />
     <text x="34" y="64" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">LAYER 01 · 两个底层思维</text>
@@ -41,41 +40,32 @@ description: 系统解构内容营销科学的定位、2 思维 + 3 模型 + 14 
     <rect x="524" y="49" width="264" height="40" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.35" />
     <text x="656" y="67" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">专项思维</text>
     <text x="656" y="82" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">分类 · 聚焦 · 突破（别人练圈，你练弯道）</text>
-
     <!-- 层 2：3 模型 -->
     <rect x="16" y="114" width="788" height="72" rx="11" fill="rgba(217,160,62,0.13)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
     <text x="34" y="140" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">LAYER 02 · 三个核心大模型</text>
     <text x="34" y="162" fill="var(--vp-c-text-2)" font-size="12">纵切结构 · 横切时间 · 量化放大</text>
-
     <rect x="260" y="126" width="166" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.4" />
     <text x="343" y="147" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">① 要素金字塔 2.0</text>
     <text x="343" y="164" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">全局 → 片段 → 最小内核</text>
-
     <rect x="438" y="126" width="168" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.4" />
     <text x="522" y="147" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">② 外壳—内核模型</text>
     <text x="522" y="164" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">换壳不换核 · 停留/转化分离</text>
-
     <rect x="618" y="126" width="170" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.4" />
     <text x="703" y="147" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">③ 要素乘法模型</text>
     <text x="703" y="164" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">打分连乘 × 组合裂变</text>
-
     <!-- 层 3：14 要素 -->
     <rect x="16" y="200" width="788" height="82" rx="11" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
     <text x="34" y="228" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">LAYER 03 · 14 个核心要素</text>
     <text x="34" y="250" fill="var(--vp-c-text-2)" font-size="12">覆盖 90% 品类 · 含 6 环效果链</text>
-
     <rect x="260" y="212" width="162" height="58" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.35" />
     <text x="272" y="232" fill="var(--vp-c-green-1)" font-size="12" font-weight="700">全局 4（整片设定）</text>
     <text x="272" y="253" fill="var(--vp-c-text-1)" font-size="12">需求 · 人群 · 类型 · 特征</text>
-
     <rect x="434" y="212" width="172" height="58" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.35" />
     <text x="446" y="232" fill="var(--vp-c-green-1)" font-size="12" font-weight="700">脚本 5（讲清道理）</text>
     <text x="446" y="253" fill="var(--vp-c-text-1)" font-size="12">痛点 · 场景 · PK · USP · 权威</text>
-
     <rect x="618" y="212" width="170" height="58" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.35" />
     <text x="630" y="232" fill="var(--vp-c-green-1)" font-size="12" font-weight="700">视觉 5（给足证据）</text>
     <text x="630" y="253" fill="var(--vp-c-text-1)" font-size="12">同框 · 超效 · 实验 · 动作 · 情绪</text>
-
     <!-- 层 4：36 工具 & 真言 -->
     <rect x="16" y="296" width="788" height="48" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="34" y="325" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">LAYER 04 · 36 项工程工具 &amp; 36 字真言</text>
@@ -133,7 +123,6 @@ description: 系统解构内容营销科学的定位、2 思维 + 3 模型 + 14 
 <div style="margin:22px 0;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 228" role="img" aria-label="抄不好与创不好双路径破局图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">TWO CORE BOTTLENECKS · 抄不好与创不好的工程破局</text>
-
     <!-- 左卡片：抄不好 -->
     <rect x="16" y="38" width="382" height="176" rx="12" fill="rgba(184,74,57,0.08)" stroke="#B84A39" stroke-opacity="0.45" />
     <text x="34" y="64" fill="#B84A39" font-size="14" font-weight="700">难题一：抄不好（抄到 70–80% ≈ 零分）</text>
@@ -144,7 +133,6 @@ description: 系统解构内容营销科学的定位、2 思维 + 3 模型 + 14 
     <text x="34" y="144" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">工程解法 → 建立分类要素库</text>
     <text x="34" y="166" fill="var(--vp-c-text-2)" font-size="12">【效果词库】【痛点词库】【品类 PK 库】【镜头库】</text>
     <text x="34" y="186" fill="var(--vp-c-text-2)" font-size="12">让新人直接拼装不丢核心因子，老人跨品跨句式复用。</text>
-
     <!-- 右卡片：创不好 -->
     <rect x="416" y="38" width="388" height="176" rx="12" fill="rgba(217,160,62,0.11)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
     <text x="434" y="64" fill="var(--vp-c-yellow-1)" font-size="14" font-weight="700">难题二：创不好（决定消耗的天花板）</text>

@@ -15,7 +15,6 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
   <svg viewBox="0 0 880 280" style="width: 100%; max-width: 880px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="36个内容方法与工具五大场景全景地图">
     <text x="16" y="24" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">36 个内容科学工具 · 五大作战场景分布图</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">从顶层决策 → 样本拆解 → 镜头文案创作 → 测新归因 → 团队复利，每个环节都有现成抓手</text>
-
     <!-- Col 1: 总控 1-5 -->
     <rect x="16" y="58" width="160" height="206" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.5" />
     <rect x="16" y="58" width="160" height="26" rx="8" fill="var(--jd-accent)" />
@@ -26,7 +25,6 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
     <text x="26" y="172" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">04 外壳—内核模型</text>
     <text x="26" y="194" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">05 要素金字塔 2.0</text>
     <text x="26" y="248" font-size="9.5" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">解决：做什么、先做什么</text>
-
     <!-- Col 2: 拆解 6-13 -->
     <rect x="188" y="58" width="160" height="206" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.5" />
     <rect x="188" y="58" width="160" height="26" rx="8" fill="var(--jd-amber)" />
@@ -40,7 +38,6 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
     <text x="198" y="212" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">12 要素关联选人法</text>
     <text x="198" y="230" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">13 明星挖掘 5 专项</text>
     <text x="198" y="252" font-size="9.5" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">解决：去哪找、怎么拆</text>
-
     <!-- Col 3: 创作 14-24 -->
     <rect x="360" y="58" width="168" height="206" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
     <rect x="360" y="58" width="168" height="26" rx="8" fill="var(--jd-green)" />
@@ -54,7 +51,6 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
     <text x="370" y="210" font-size="9.8" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">22 词汇 N × 框架 M</text>
     <text x="370" y="228" font-size="9.8" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">23–24 要素加法 / 45°仰角</text>
     <text x="370" y="252" font-size="9.5" fill="var(--jd-green)" font-family="var(--jd-font-sans)">解决：怎么写成 S 级片</text>
-
     <!-- Col 4: 测新归因 25-30 -->
     <rect x="540" y="58" width="156" height="206" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.5" />
     <rect x="540" y="58" width="156" height="26" rx="8" fill="var(--jd-accent)" />
@@ -66,7 +62,6 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
     <text x="550" y="194" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">29 内容问题四分法</text>
     <text x="550" y="216" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">30 还原过程 8 字法</text>
     <text x="550" y="252" font-size="9.5" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">解决：怎么测、怎么复盘</text>
-
     <!-- Col 5: 组织沉淀 31-36 -->
     <rect x="708" y="58" width="156" height="206" rx="8" fill="var(--jd-surface)" stroke="var(--jd-ink)" stroke-width="1.5" />
     <rect x="708" y="58" width="156" height="26" rx="8" fill="var(--jd-ink)" />

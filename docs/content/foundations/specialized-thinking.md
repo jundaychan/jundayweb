@@ -25,45 +25,36 @@ description: 分类、聚焦、突破：用三棱镜分光看懂为什么要窄�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 264" role="img" aria-label="白光经三棱镜分光成多要素专项示意图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">PRISM DECOMPOSITION · 像三棱镜分光一样，把混杂爆款拆成单一可测波段</text>
-
     <!-- 左侧入射光（混杂爆款） -->
     <rect x="16" y="106" width="166" height="66" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="99" y="132" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">混杂的爆款视频</text>
     <text x="99" y="153" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">像一束白光，看不清谁在起效</text>
-
     <!-- 入射光束 -->
     <line x1="182" y1="139" x2="292" y2="139" stroke="var(--vp-c-text-2)" stroke-width="5" stroke-opacity="0.35" stroke-linecap="round" />
     <line x1="182" y1="139" x2="292" y2="139" stroke="var(--vp-c-text-1)" stroke-width="1.6" stroke-dasharray="6,4" />
-
     <!-- 三棱镜 -->
     <polygon points="348,54 274,218 422,218" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.8" stroke-linejoin="round" />
     <text x="348" y="154" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="15" font-weight="700" font-family="var(--jd-font-serif),serif">专项思维</text>
     <text x="348" y="176" text-anchor="middle" fill="#B84A39" font-size="11" font-weight="700">分类 · 聚焦 · 突破</text>
-
     <!-- 分光束 -->
     <path d="M376 112 L516 58" stroke="#B84A39" stroke-width="2.2" stroke-opacity="0.75" />
     <path d="M386 130 L516 102" stroke="var(--vp-c-yellow-1)" stroke-width="2.2" stroke-opacity="0.8" />
     <path d="M394 148 L516 146" stroke="var(--vp-c-green-1)" stroke-width="2.2" stroke-opacity="0.75" />
     <path d="M402 166 L516 190" stroke="#B84A39" stroke-width="1.8" stroke-opacity="0.55" />
     <path d="M410 184 L516 232" stroke="var(--vp-c-text-2)" stroke-width="1.8" stroke-opacity="0.65" />
-
     <!-- 右侧独立波段（单专项） -->
     <rect x="520" y="42" width="284" height="32" rx="8" fill="rgba(184,74,57,0.12)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="536" y="62" fill="#B84A39" font-size="12.5" font-weight="700">波段 01 · 外壳脚本金句专项</text>
     <text x="788" y="62" text-anchor="end" fill="var(--vp-c-text-2)" font-size="11">← 高 EV 优先攻</text>
-
     <rect x="520" y="84" width="284" height="32" rx="8" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
     <text x="536" y="104" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700">波段 02 · 隐性痛点挖掘专项</text>
     <text x="788" y="104" text-anchor="end" fill="var(--vp-c-text-2)" font-size="11">单点统计频率</text>
-
     <rect x="520" y="126" width="284" height="32" rx="8" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="536" y="146" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">波段 03 · 超级效果 99→101 专项</text>
     <text x="788" y="146" text-anchor="end" fill="var(--vp-c-text-2)" font-size="11">逐帧打磨入库</text>
-
     <rect x="520" y="168" width="284" height="32" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="536" y="188" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="600">波段 04 · 视觉符号动作专项</text>
     <text x="788" y="188" text-anchor="end" fill="var(--vp-c-text-2)" font-size="11">单变量测新</text>
-
     <rect x="520" y="210" width="284" height="32" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="536" y="230" fill="var(--vp-c-text-2)" font-size="12.5" font-weight="600">波段 05 · 其余细分专项（按需逐个击破）</text>
   </svg>
@@ -78,64 +69,51 @@ description: 分类、聚焦、突破：用三棱镜分光看懂为什么要窄�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 296" role="img" aria-label="一个专项的七步标准流程与 EV 选型公式图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">SPECIALIZATION 7-STEP PIPELINE · 单要素专项标准流水线</text>
-
     <!-- 上排 4 步 -->
     <rect x="16" y="40" width="182" height="90" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="30" y="62" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 01</text>
     <text x="30" y="84" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">先决策缺什么</text>
     <text x="30" y="104" fill="var(--vp-c-text-2)" font-size="11.5">先复盘自己的爆款</text>
     <text x="30" y="120" fill="var(--vp-c-text-2)" font-size="11.5">知道爆在哪才知缺哪</text>
-
     <path d="M202 85 L216 85" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="216,81 222,85 216,89" fill="var(--vp-c-text-3)" />
-
     <rect x="224" y="40" width="182" height="90" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="238" y="62" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 02 · EV 公式</text>
     <text x="238" y="84" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">按 EV 挑低垂果实</text>
     <text x="238" y="104" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">EV ≈ 价值 ÷ 成本 × 胜率</text>
     <text x="238" y="120" fill="var(--vp-c-text-2)" font-size="11.5">先拿小胜利，建正循环</text>
-
     <path d="M410 85 L424 85" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="424,81 430,85 424,89" fill="var(--vp-c-text-3)" />
-
     <rect x="432" y="40" width="182" height="90" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="446" y="62" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 03</text>
     <text x="446" y="84" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">命名细到不可再分</text>
     <text x="446" y="104" fill="var(--vp-c-text-2)" font-size="11.5">不写「痛点专项」，要写</text>
     <text x="446" y="120" fill="var(--vp-c-text-2)" font-size="11.5">痛点挖掘 / 表达 / 画面</text>
-
     <path d="M618 85 L632 85" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="632,81 638,85 632,89" fill="var(--vp-c-text-3)" />
-
     <rect x="640" y="40" width="164" height="90" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="654" y="62" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 04</text>
     <text x="654" y="84" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">要素化跨行对标</text>
     <text x="654" y="104" fill="var(--vp-c-text-2)" font-size="11.5">找该要素最强的 5 家+</text>
     <text x="654" y="120" fill="var(--vp-c-text-2)" font-size="11.5">不必局限在同品类</text>
-
     <!-- 折行箭头 -->
     <path d="M722 130 L722 154 L120 154 L120 172" fill="none" stroke="var(--vp-c-text-3)" stroke-width="1.4" stroke-dasharray="4,3" />
     <polygon points="116,170 120,178 124,170" fill="var(--vp-c-text-3)" />
-
     <!-- 下排 3 步 -->
     <rect x="16" y="180" width="246" height="96" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="32" y="202" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 05 · 只看这一个</text>
     <text x="32" y="224" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">专拆不精拆（100 条+）</text>
     <text x="32" y="245" fill="var(--vp-c-text-2)" font-size="11.5">5 家+ × 消耗前 20 条，忍住不看其他</text>
     <text x="32" y="263" fill="var(--vp-c-text-2)" font-size="11.5">只记三列：要素 · 原句/原镜 · 位置</text>
-
     <path d="M266 228 L284 228" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="284,224 290,228 284,232" fill="var(--vp-c-text-3)" />
-
     <rect x="292" y="180" width="246" height="96" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="308" y="202" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 06 · 最关键一步</text>
     <text x="308" y="224" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">统计频率 · 位置 · 消耗</text>
     <text x="308" y="245" fill="var(--vp-c-text-2)" font-size="11.5">没有数据统计就无法客观决策</text>
     <text x="308" y="263" fill="var(--vp-c-text-2)" font-size="11.5">按权重公式初评出 S / A 级候选</text>
-
     <path d="M542 228 L560 228" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="560,224 566,228 560,232" fill="var(--vp-c-text-3)" />
-
     <rect x="568" y="180" width="236" height="96" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="584" y="202" fill="var(--vp-c-green-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 07 · 闭环放大</text>
     <text x="584" y="224" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">提炼改写 → 测新 → 入库</text>
@@ -184,7 +162,6 @@ description: 分类、聚焦、突破：用三棱镜分光看懂为什么要窄�
 <div style="margin:22px 0;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 198" role="img" aria-label="AI 时代拆解层并行模块化与突破层仍需专项对比图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">AI ERA EVOLUTION · 拆解层「全量并行模块化」vs 突破层「单点专项聚焦」</text>
-
     <!-- 左：拆解层 -->
     <rect x="16" y="40" width="384" height="142" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="34" y="64" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">LAYER A · 拆解层（识别 + 统计）→ AI 全量并行</text>
@@ -192,7 +169,6 @@ description: 分类、聚焦、突破：用三棱镜分光看懂为什么要窄�
     <text x="34" y="114" fill="var(--vp-c-text-2)" font-size="12">• 人工时代精拆是浪费，AI 时代精拆几乎免费</text>
     <text x="34" y="135" fill="var(--vp-c-text-2)" font-size="12">• 工程铁律：1 个提示词只管 1 类要素（单提示词拆 14 类精度暴跌）</text>
     <text x="34" y="156" fill="var(--vp-c-green-1)" font-size="12" font-weight="700">• 专项形态升级为：独立可校准的 AI 模块</text>
-
     <!-- 右：突破层 -->
     <rect x="416" y="40" width="388" height="142" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="434" y="64" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">LAYER B · 突破层（测新 + 打磨 + 放大）→ 仍要专项</text>

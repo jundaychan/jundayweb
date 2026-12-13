@@ -14,7 +14,6 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 248" role="img" aria-label="要素三必要条件验证图：重要、可重复、相对独立" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">THREE CONDITIONS OF AN ELEMENT · 要素成立的三条铁律</text>
-
     <!-- 条件 1 -->
     <rect x="16" y="40" width="250" height="154" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="34" y="64" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · IMPORTANT</text>
@@ -23,7 +22,6 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
     <text x="34" y="136" fill="var(--vp-c-text-2)" font-size="12">位置越靠前（前 3s），权重越高</text>
     <rect x="34" y="152" width="214" height="28" rx="6" fill="var(--vp-c-bg-elv)" />
     <text x="141" y="170" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">缺了它 → 拆一堆无用细节白忙</text>
-
     <!-- 条件 2 -->
     <rect x="285" y="40" width="250" height="154" rx="12" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="303" y="64" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">02 · REPEATABLE</text>
@@ -32,7 +30,6 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
     <text x="303" y="136" fill="var(--vp-c-text-2)" font-size="12">重复出现且重复拿结果（百条拉表）</text>
     <rect x="303" y="152" width="214" height="28" rx="6" fill="var(--vp-c-bg-elv)" />
     <text x="410" y="170" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">缺了它 → 把偶然运气当规律翻车</text>
-
     <!-- 条件 3 -->
     <rect x="554" y="40" width="250" height="154" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="572" y="64" fill="var(--vp-c-green-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">03 · INDEPENDENT</text>
@@ -41,7 +38,6 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
     <text x="572" y="136" fill="var(--vp-c-text-2)" font-size="12">内容依然成立，能够做控制变量测新</text>
     <rect x="572" y="152" width="214" height="28" rx="6" fill="var(--vp-c-bg-elv)" />
     <text x="679" y="170" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">缺了它 → 粘连测不清、无法拼接</text>
-
     <!-- 底部映射 -->
     <rect x="16" y="206" width="788" height="30" rx="8" fill="var(--vp-c-bg-soft)" />
     <text x="410" y="225" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="600">三者合体 = 挑对东西（重要） + 确认规律（可重复） + 拿来再生产（相对独立）</text>
@@ -67,34 +63,28 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
 <div style="margin:22px 0;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 210" role="img" aria-label="原子与分子、坐标与零件标准入库流程图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">GRANULARITY &amp; INDEXING · 拆解入库三步工作流</text>
-
     <!-- 步骤 1：先定坐标 -->
     <rect x="16" y="42" width="236" height="114" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="32" y="66" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 1 · 定坐标（前置）</text>
     <text x="32" y="92" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">需求 × 人群 × 类型</text>
     <text x="32" y="116" fill="var(--vp-c-text-2)" font-size="12">明确打给谁、解决什么问题、</text>
     <text x="32" y="135" fill="var(--vp-c-text-2)" font-size="12">以及整片的生产拍法</text>
-
     <path d="M256 99 L276 99" stroke="var(--vp-c-text-3)" stroke-width="1.6" />
     <polygon points="276,95 282,99 276,103" fill="var(--vp-c-text-3)" />
-
     <!-- 步骤 2：分子拆原子 -->
     <rect x="284" y="42" width="250" height="114" rx="12" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="300" y="66" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 2 · 分子拆到原子零件</text>
     <text x="300" y="92" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">分子要素 → 原子单元</text>
     <text x="300" y="116" fill="var(--vp-c-text-2)" font-size="12">把 USP / 特征 / 超效继续拆解为</text>
     <text x="300" y="135" fill="var(--vp-c-text-2)" font-size="12">R1 句式 · R2 词汇 · R3 单镜 · R4 动作</text>
-
     <path d="M538 99 L558 99" stroke="var(--vp-c-text-3)" stroke-width="1.6" />
     <polygon points="558,95 564,99 558,103" fill="var(--vp-c-text-3)" />
-
     <!-- 步骤 3：零件挂坐标入库 -->
     <rect x="566" y="42" width="238" height="114" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="582" y="66" fill="var(--vp-c-green-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 3 · 零件挂坐标入库</text>
     <text x="582" y="92" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">标注「适用坐标」</text>
     <text x="582" y="116" fill="var(--vp-c-text-2)" font-size="12">每条入库要素必须标注在哪个</text>
     <text x="582" y="135" fill="var(--vp-c-text-2)" font-size="12">「需求 × 人群」下生效，复用先对标</text>
-
     <!-- 底部提示 -->
     <rect x="16" y="170" width="788" height="28" rx="7" fill="var(--vp-c-bg-soft)" />
     <text x="410" y="188" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12">注意区分「类」与「实例」：14 要素是类（如 E05 痛点），要素库里存的是具象实例（如「结块苍蝇腿」）；拆解必须两层兼记。</text>
@@ -112,7 +102,6 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 250" role="img" aria-label="统计找候选与实验定真假双轨对比图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">STATISTICS VS EXPERIMENT · 统计找相关候选，实验定真实因果</text>
-
     <!-- 左侧：统计轨道 -->
     <rect x="16" y="40" width="380" height="194" rx="12" fill="rgba(217,160,62,0.12)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
     <text x="34" y="64" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">TRACK A · 统计问题（交给 AI 批量跑）</text>
@@ -124,11 +113,9 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
     <rect x="34" y="180" width="344" height="40" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="46" y="198" fill="#B84A39" font-size="11.5" font-weight="700">避坑 2 · 必须统一命名词表</text>
     <text x="46" y="213" fill="var(--vp-c-text-2)" font-size="11.5">同义不同名会把频率拆散，统一按要素字典打标</text>
-
     <!-- 中间箭头 -->
     <path d="M400 137 L420 137" stroke="var(--vp-c-text-3)" stroke-width="1.8" />
     <polygon points="420,132 428,137 420,142" fill="var(--vp-c-text-3)" />
-
     <!-- 右侧：实验轨道 -->
     <rect x="430" y="40" width="374" height="194" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="448" y="64" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">TRACK B · 实验问题（交给真实投放测新）</text>

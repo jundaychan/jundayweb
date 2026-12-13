@@ -40,7 +40,7 @@ export interface PillarItem {
   keywords: string[]
 }
 
-export type WorkVisualId = 'guide' | 'xuanpin' | 'mpm' | 'workflow' | 'brand'
+export type WorkVisualId = 'guide' | 'content-science' | 'xuanpin' | 'mpm' | 'workflow' | 'brand'
 
 export interface WorkItem {
   index: string
@@ -58,6 +58,8 @@ export interface WorkItem {
   ctaText: string
   secondaryHref?: string
   secondaryCtaText?: string
+  secondaryOpenInNewTab?: boolean
+  privateAccess?: boolean
   detailParagraphs?: string[]
 }
 
@@ -230,10 +232,10 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 03',
-    value: 3,
+    value: 4,
     suffix: '',
-    label: '个已上线公开专题',
-    note: 'AI 商业指南 + 选品量化体检 + 盈利模型',
+    label: '个已上线商业专题',
+    note: 'AI 指南 · 内容科学 · 选品体检 · 盈利模型',
   },
   {
     code: 'METRIC 04',
@@ -293,6 +295,25 @@ export const selectedWorks: WorkItem[] = [
   },
   {
     index: '02',
+    title: '《内容营销科学 · 14 要素拆解体系》',
+    category: '14 维内容要素 · 3 大底层模型',
+    status: '交互总控 + 手册',
+    year: '2026',
+    visualId: 'content-science',
+    summary:
+      '14 维内容要素 · 3 大底层模型 · 47 篇图文手册 · 105+ 原创图解。把不可复现的爆款玄学拆解为可命名、可评级、可相乘的科学工程：交互式要素乘法实验室、60 秒时间轴、EV 决策计算器与跨类目全链路作战手册。',
+    tags: ['14 维内容要素', '47 篇图文手册', '105+ 原创图解'],
+    href: '/content-science',
+    external: false,
+    openInNewTab: false,
+    ctaText: '进入交互总控台',
+    secondaryHref: '/content/',
+    secondaryCtaText: '完整图文知识库',
+    secondaryOpenInNewTab: false,
+    privateAccess: true,
+  },
+  {
+    index: '03',
     title: '《消费品选品量化体检系统》',
     category: '23 维基本面图谱 · V2.0 数学引擎',
     status: '在线交互',
@@ -307,9 +328,11 @@ export const selectedWorks: WorkItem[] = [
     ctaText: '打开专题页',
     secondaryHref: 'https://xuanpin.junday.net',
     secondaryCtaText: '完整工作台',
+    secondaryOpenInNewTab: true,
+    privateAccess: true,
   },
   {
-    index: '03',
+    index: '04',
     title: '《企业最小盈利模型分析》交互学习页',
     category: '商业方法论工具',
     status: '在线交互',
@@ -322,23 +345,6 @@ export const selectedWorks: WorkItem[] = [
     external: false,
     openInNewTab: false,
     ctaText: '打开专题页',
-  },
-  {
-    index: '04',
-    title: 'AI × 内容营销工程化实践',
-    category: '方法论与工作流',
-    status: '体系沉淀',
-    year: '2025—26',
-    visualId: 'workflow',
-    summary:
-      '探索用 AI 重塑选题研究、多模态内容生产、矩阵分发与转化复盘的完整闭环，将个人审美标准封装为可复用的工作流系统。',
-    tags: ['选题研究', '多模态生产', '分发复盘'],
-    ctaText: '阅读方法论',
-    detailParagraphs: [
-      '传统内容团队的瓶颈，在于把大量高认知成本的人力消耗在资料收集、格式改编与多平台搬运上，反而挤压了真正决定内容上限的“视角判断”与“一线实证”。',
-      '在这套工程化实践中，我将内容生产拆分为四条可编排的环节：信息雷达与信源交叉验证、核心观点结构化推演、符合品牌语气的初稿协作与多形态衍生、以及上线后的转化归因与资产回流。',
-      'AI 承担 80% 的检索、拆解与跨媒介重排，而人牢牢守住最关键的 20%——提出真问题、贡献一线实战细节，以及为最终呈现的审美与事实负责。相关实战框架持续记录在《AI 商业指南》的工作流与 Agent 章节中。',
-    ],
   },
   {
     index: '05',
@@ -522,7 +528,7 @@ export const shockManifestoSegments: { text: string; emphasize?: boolean }[] = [
 ]
 
 export const physicsPills: PhysicsPillItem[] = [
-  { id: 'content-marketing', label: '内容营销', style: 'terracotta' },
+  { id: 'content-science', label: '14 要素内容科学', style: 'terracotta' },
   { id: 'ai-agent', label: 'AI Agent', style: 'obsidian' },
   { id: 'product-selection', label: '23要素选品', style: 'charcoal-accent' },
   { id: 'mpm', label: '最小盈利模型', style: 'paper' },

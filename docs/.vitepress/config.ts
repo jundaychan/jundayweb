@@ -196,6 +196,7 @@ export default defineConfig({
           {
             text: '商业方法论专题',
             items: [
+              { text: '内容营销科学', link: '/content-science', target: '_self' },
               { text: '选品量化体检', link: '/product-selection', target: '_self' },
               { text: '最小盈利模型', link: '/min-profit-model', target: '_self' },
             ],
@@ -203,8 +204,20 @@ export default defineConfig({
         ],
       },
       {
+        text: '内容科学',
+        items: [
+          { text: '交互总控台', link: '/content-science', target: '_self' },
+          { text: '完整知识库（47 篇）', link: '/content/' },
+          { text: '一页速查卡', link: '/content/overview/quick-card' },
+          { text: '14 要素字典', link: '/content/overview/dictionary' },
+          { text: 'AI 提示词库', link: '/content/prompts/guide' },
+          { text: '类目实战手册', link: '/content/cases/' },
+        ],
+      },
+      {
         text: '商业专题',
         items: [
+          { text: '内容营销科学', link: '/content-science', target: '_self' },
           { text: '选品量化体检', link: '/product-selection', target: '_self' },
           { text: '最小盈利模型', link: '/min-profit-model', target: '_self' },
           { text: 'AI 日报', link: '/digest/' },
@@ -605,11 +618,117 @@ export default defineConfig({
           ],
         },
       ],
+
+      // === 内容营销科学体系（47 篇全量侧边栏） ===
+      '/content/': [
+        {
+          text: '导览与总览',
+          collapsed: false,
+          items: [
+            { text: '知识库首页', link: '/content/' },
+            { text: '一页速查卡', link: '/content/overview/quick-card' },
+            { text: '体系全貌', link: '/content/overview/system-map' },
+            { text: '14 要素字典', link: '/content/overview/dictionary' },
+            { text: '适用边界与防滥用', link: '/content/overview/boundaries' },
+          ],
+        },
+        {
+          text: '核心思维与三大模型',
+          collapsed: false,
+          items: [
+            { text: '为什么是科学', link: '/content/foundations/why-science' },
+            { text: '什么是要素', link: '/content/foundations/what-is-element' },
+            { text: '专业化专项思维', link: '/content/foundations/specialized-thinking' },
+            { text: '金字塔模型 2.0', link: '/content/foundations/pyramid-model' },
+            { text: '外壳 × 内核模型', link: '/content/foundations/shell-core-model' },
+            { text: '乘法木桶模型', link: '/content/foundations/multiplication-model' },
+          ],
+        },
+        {
+          text: '全局四要素（01–04）',
+          collapsed: false,
+          items: [
+            { text: '全局四要素总览', link: '/content/elements/global-summary' },
+            { text: '01 需求', link: '/content/elements/e01-demand' },
+            { text: '02 人群', link: '/content/elements/e02-audience' },
+            { text: '03 类型', link: '/content/elements/e03-type' },
+            { text: '04 特征', link: '/content/elements/e04-feature' },
+          ],
+        },
+        {
+          text: '脚本五要素（05–09）',
+          collapsed: false,
+          items: [
+            { text: '脚本五要素说服链', link: '/content/elements/script-summary' },
+            { text: '05 痛点', link: '/content/elements/e05-pain-point' },
+            { text: '06 场景', link: '/content/elements/e06-scenario' },
+            { text: '07 品类 PK', link: '/content/elements/e07-category-pk' },
+            { text: '08 USP', link: '/content/elements/e08-usp' },
+            { text: '09 权威', link: '/content/elements/e09-authority' },
+          ],
+        },
+        {
+          text: '视觉五要素（10–14）',
+          collapsed: false,
+          items: [
+            { text: '视觉五要素总览', link: '/content/elements/visual-summary' },
+            { text: '10 同框', link: '/content/elements/e10-coframe' },
+            { text: '11 超级效果', link: '/content/elements/e11-super-effect' },
+            { text: '12 实验', link: '/content/elements/e12-experiment' },
+            { text: '13 符号动作', link: '/content/elements/e13-signature-action' },
+            { text: '14 情绪', link: '/content/elements/e14-emotion' },
+          ],
+        },
+        {
+          text: '跨层矩阵与评级逻辑',
+          collapsed: false,
+          items: [
+            { text: '要素的跨层性与二维矩阵', link: '/content/elements/cross-layer-matrix' },
+            { text: '评级权重与时间轴地图', link: '/content/elements/rating-and-weights' },
+          ],
+        },
+        {
+          text: '制作工作流与提示词库',
+          collapsed: false,
+          items: [
+            { text: '从拆解到制作串起来', link: '/content/workflow/case-walkthrough' },
+            { text: '新品上手顺序', link: '/content/workflow/new-product-order' },
+            { text: '制作 SOP', link: '/content/workflow/production-sop' },
+            { text: '测新与归因', link: '/content/workflow/testing-and-attribution' },
+            { text: '总控工作流', link: '/content/workflow/master-workflow' },
+            { text: '提示词使用指南', link: '/content/prompts/guide' },
+            { text: '14 要素单点提示词', link: '/content/prompts/14-elements-prompts' },
+            { text: '批量拆解与生成提示词', link: '/content/prompts/batch-prompts' },
+          ],
+        },
+        {
+          text: '工具词典与类目实战',
+          collapsed: false,
+          items: [
+            { text: '工具与方法论清单', link: '/content/playbook/tools-methods' },
+            { text: '行业黑话词典', link: '/content/playbook/glossary' },
+            { text: '进阶避坑指南', link: '/content/playbook/advanced-pitfalls' },
+            { text: '90 天学习与表格模板', link: '/content/playbook/roadmap-templates' },
+            { text: '类目实战总览', link: '/content/cases/' },
+            { text: '定制歌曲实战', link: '/content/cases/custom-song' },
+            { text: '定制冰箱贴实战', link: '/content/cases/custom-magnet' },
+            { text: '医美医院 IP 实战', link: '/content/cases/medical-aesthetics' },
+            { text: '礼赠与拆解实战', link: '/content/cases/gift-teardown' },
+          ],
+        },
+      ],
     },
 
     search: {
       provider: 'local',
       options: {
+        _render(src, env, md) {
+          // 排除受密码保护的 /content/ 私享文档，防止经公开搜索索引泄露正文
+          if (env.relativePath.startsWith('content/')) return ''
+          const html = md.render(src, env)
+          if (env.frontmatter?.search === false) return ''
+          return html
+        },
         translations: {
           button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
           modal: {

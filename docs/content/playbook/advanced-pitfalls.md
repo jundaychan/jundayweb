@@ -15,7 +15,6 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
   <svg viewBox="0 0 880 280" style="width: 100%; max-width: 880px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="高阶反直觉杠杆与常见致命误区六维对照图">
     <text x="16" y="24" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">高阶操盘杠杆（绿）vs 常见翻车误区（赤红）六维对照</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">每一条高阶技巧，背面都对应一条团队最容易本能踩中的坑</text>
-
     <!-- 表头 -->
     <rect x="16" y="56" width="130" height="28" rx="5" fill="var(--jd-ink)" />
     <text x="81" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="var(--jd-bg)" font-family="var(--jd-font-sans)">作战维度</text>
@@ -23,7 +22,6 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
     <text x="330" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">高阶反直觉做法（高杠杆）</text>
     <rect x="514" y="56" width="350" height="28" rx="5" fill="var(--jd-danger)" />
     <text x="689" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">高频本能踩坑（必避红线）</text>
-
     <!-- 6 行 -->
     <!-- Row 1 -->
     <rect x="16" y="90" width="130" height="26" rx="4" fill="var(--jd-surface)" stroke="var(--jd-border)" />
@@ -32,7 +30,6 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
     <text x="166" y="107" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">跨领域迁移：搬美妆超效、服装动作、教育痛点原理</text>
     <rect x="514" y="90" width="350" height="26" rx="4" fill="var(--vp-c-red-soft)" />
     <text x="526" y="107" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">只盯本行几个竞品「三角互抄」，锁死在低水平闭环</text>
-
     <!-- Row 2 -->
     <rect x="16" y="121" width="130" height="26" rx="4" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="81" y="138" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">2 · 表达信任</text>
@@ -40,7 +37,6 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
     <text x="166" y="138" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">名词化 + 随手小实验 + 笃定情绪，信任三路径必占其一</text>
     <rect x="514" y="121" width="350" height="26" rx="4" fill="var(--vp-c-red-soft)" />
     <text x="526" y="138" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">满篇抽象形容词 + 平铺 5 个卖点，零证据空喊好用</text>
-
     <!-- Row 3 -->
     <rect x="16" y="152" width="130" height="26" rx="4" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="81" y="169" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">3 · 视觉同框</text>
@@ -48,7 +44,6 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
     <text x="166" y="169" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">45°仰角高半个身位 + 同帧纵向高密度 + 副歌前3秒起</text>
     <rect x="514" y="152" width="350" height="26" rx="4" fill="var(--vp-c-red-soft)" />
     <text x="526" y="169" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">盲目追求豪车精装精致感，让真实用户觉得「跟我无关」</text>
-
     <!-- Row 4 -->
     <rect x="16" y="183" width="130" height="26" rx="4" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="81" y="200" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">4 · 阶段节奏</text>
@@ -56,7 +51,6 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
     <text x="166" y="200" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">0→1 硬广出单验策略；1→10 换外壳；10→100 建词库</text>
     <rect x="514" y="183" width="350" height="26" rx="4" fill="var(--vp-c-red-soft)" />
     <text x="526" y="200" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">新品首周就套外壳拍剧情、建词库，跑通后沉迷乱测新</text>
-
     <!-- Row 5 -->
     <rect x="16" y="214" width="130" height="26" rx="4" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="81" y="231" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">5 · 测新归因</text>
@@ -64,7 +58,6 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
     <text x="166" y="231" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">新要素放 A 段 + S 级 B 接口 + 四分法归因 + 还原过程</text>
     <rect x="514" y="214" width="350" height="26" rx="4" fill="var(--vp-c-red-soft)" />
     <text x="526" y="231" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">只搬单句抄 78%、只测 1–2 条、归因到「品不行/价贵」</text>
-
     <!-- Row 6 -->
     <rect x="16" y="245" width="130" height="26" rx="4" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="81" y="262" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">6 · 团队协作</text>

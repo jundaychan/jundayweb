@@ -24,7 +24,6 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- Step 1 -->
     <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="24" y="28" width="68" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
@@ -34,9 +33,7 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">/小/外壳类型，数出如</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">「评论截图开场 9/50」</text>
     <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：类型分布表</text>
-
     <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e03-step-arr)"/>
-
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -46,9 +43,7 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">的主类型 + 1 个去外圈</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">吃新人群的宽框架类型</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：双轨选型单</text>
-
     <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e03-step-arr)"/>
-
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="58" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -58,9 +53,7 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">生产清单让新人照做；</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">顺手列 5 个同系列选题</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：SOP + 5 选题</text>
-
     <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e03-step-arr)"/>
-
     <!-- Step 4 -->
     <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
@@ -115,31 +108,26 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-
     <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">按话题或风格起名</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">写成「教育类」「温馨向」「搞笑」</text>
     <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e03-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">回到四问：什么人、什么场、拍或剪、要演员吗</text>
-
     <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">广告感太重，第一秒被划走</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">3 秒完播极低，但看完的人转化不错</text>
     <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e03-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">内核不动，换 Vlog、清单、问答、跟拍的壳</text>
-
     <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">选的类型拍不出证据</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">需要实验证明的品选了纯坐播口播</text>
     <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e03-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">换成对比实拍、头模讲解、录屏等能出证据的类型</text>
-
     <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">生产成本养不起</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">拍一条微剧情要一周，测试频率跟不上</text>
@@ -164,65 +152,52 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- 左侧层级说明标签 -->
     <rect x="12" y="18" width="96" height="58" rx="8" fill="rgba(184, 74, 57, 0.14)" stroke="#B84A39"/>
     <text x="60" y="42" text-anchor="middle" font-size="13" font-weight="700" fill="#B84A39">大类型</text>
     <text x="60" y="61" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-2)">定团队与成本</text>
-
     <rect x="12" y="102" width="96" height="68" rx="8" fill="rgba(217, 160, 62, 0.16)" stroke="var(--vp-c-yellow-1)"/>
     <text x="60" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-yellow-1)">小类型</text>
     <text x="60" y="148" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-2)">定拍剪 SOP</text>
-
     <rect x="12" y="196" width="96" height="72" rx="8" fill="rgba(45, 106, 79, 0.14)" stroke="var(--vp-c-green-1)"/>
     <text x="60" y="224" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-green-1)">外壳类型</text>
     <text x="60" y="244" text-anchor="middle" font-size="10.5" fill="var(--vp-c-text-2)">定复用系列头</text>
-
     <!-- 列 1: 混剪 -->
     <rect x="126" y="18" width="216" height="58" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <text x="234" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="var(--vp-c-text-1)">混剪</text>
     <text x="234" y="62" text-anchor="middle" font-size="11" fill="var(--vp-c-text-3)">剪辑师为主 · 素材库驱动</text>
     <line x1="234" y1="76" x2="234" y2="98" stroke="#B84A39" stroke-width="1.5" marker-end="url(#e03-tree-arr)"/>
-
     <rect x="126" y="102" width="216" height="68" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="234" y="129" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">效果混剪 · 卖点混剪</text>
     <text x="234" y="151" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">机制混剪 · 明星混剪</text>
     <line x1="234" y1="170" x2="234" y2="192" stroke="#B84A39" stroke-width="1.5" marker-end="url(#e03-tree-arr)"/>
-
     <rect x="126" y="196" width="216" height="72" rx="10" fill="rgba(45, 106, 79, 0.08)" stroke="var(--vp-c-green-1)" stroke-width="1.2"/>
     <text x="234" y="225" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">评论截图开场</text>
     <text x="234" y="247" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">超级效果脸开场 · AI 开场</text>
-
     <!-- 列 2: 真人口播 -->
     <rect x="358" y="18" width="216" height="58" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <text x="466" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="var(--vp-c-text-1)">真人口播</text>
     <text x="466" y="62" text-anchor="middle" font-size="11" fill="var(--vp-c-text-3)">出镜人 + 简单场景 · 强信任</text>
     <line x1="466" y1="76" x2="466" y2="98" stroke="#B84A39" stroke-width="1.5" marker-end="url(#e03-tree-arr)"/>
-
     <rect x="358" y="102" width="216" height="68" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="466" y="129" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">好物分享 · 场景演绎</text>
     <text x="466" y="151" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">人设场设 · 素人自述</text>
     <line x1="466" y1="170" x2="466" y2="192" stroke="#B84A39" stroke-width="1.5" marker-end="url(#e03-tree-arr)"/>
-
     <rect x="358" y="196" width="216" height="72" rx="10" fill="rgba(45, 106, 79, 0.08)" stroke="var(--vp-c-green-1)" stroke-width="1.2"/>
     <text x="466" y="225" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">黑板大字报成绩开场</text>
     <text x="466" y="247" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">劝买型 · 后悔型 · 劝退型</text>
-
     <!-- 列 3: 剧情 -->
     <rect x="590" y="18" width="216" height="58" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <text x="698" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="var(--vp-c-text-1)">剧情</text>
     <text x="698" y="62" text-anchor="middle" font-size="11" fill="var(--vp-c-text-3)">演员 + 剧本 + 场地 · 强拓圈</text>
     <line x1="698" y1="76" x2="698" y2="98" stroke="#B84A39" stroke-width="1.5" marker-end="url(#e03-tree-arr)"/>
-
     <rect x="590" y="102" width="216" height="68" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="698" y="129" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">微剧情 · 轻剧情</text>
     <text x="698" y="151" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">原生剧情 · 套壳剧情</text>
     <line x1="698" y1="170" x2="698" y2="192" stroke="#B84A39" stroke-width="1.5" marker-end="url(#e03-tree-arr)"/>
-
     <rect x="590" y="196" width="216" height="72" rx="10" fill="rgba(45, 106, 79, 0.08)" stroke="var(--vp-c-green-1)" stroke-width="1.2"/>
     <text x="698" y="225" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">男友上贡开场</text>
     <text x="698" y="247" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">家庭突发开场</text>
-
     <!-- 底部提示 -->
     <text x="410" y="300" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-3)">其他常见大类型：机制、明星、教学、Vlog、营销号、直播切片、横测、沉浸试用、变装变妆、KOC 种草</text>
   </svg>
@@ -235,26 +210,20 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
     <!-- 左侧同心层 -->
     <rect x="16" y="14" width="440" height="204" rx="16" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-dasharray="5 3"/>
     <text x="236" y="36" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-3)">最外圈：同一个人群的不同内容触达面（Vlog / 剧情 / 教学）</text>
-
     <rect x="44" y="48" width="384" height="154" rx="14" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)"/>
     <text x="236" y="70" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-green-1)">次外圈：没被平台打高转化标签的潜在买家</text>
-
     <rect x="74" y="82" width="324" height="106" rx="12" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)"/>
     <text x="236" y="104" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-yellow-1)">中圈：天生排斥硬广的人群</text>
-
     <rect x="108" y="116" width="256" height="58" rx="10" fill="rgba(184, 74, 57, 0.18)" stroke="#B84A39" stroke-width="1.4"/>
     <text x="236" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#B84A39">系统认定的高转化人群</text>
     <text x="236" y="160" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">所有硬广挤在这里抢，又贵又少</text>
-
     <!-- 右侧策略解读 -->
     <rect x="476" y="14" width="328" height="60" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39"/>
     <text x="492" y="37" font-size="12.5" font-weight="700" fill="#B84A39">只做硬广也能活的 3 个前提（满其一）</text>
     <text x="492" y="58" font-size="11.5" fill="var(--vp-c-text-2)">① 超级大牌产品　② 极狠价格机制　③ 极强内核</text>
-
     <rect x="476" y="86" width="328" height="60" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)"/>
     <text x="492" y="109" font-size="12.5" font-weight="700" fill="var(--vp-c-yellow-1)">三科都不够强 → 必须做宽框架</text>
     <text x="492" y="130" font-size="11.5" fill="var(--vp-c-text-2)">用 Vlog、剧情、营销号、教学往外圈吃便宜流量</text>
-
     <rect x="476" y="158" width="328" height="60" rx="10" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)"/>
     <text x="492" y="181" font-size="12.5" font-weight="700" fill="var(--vp-c-green-1)">拆类型的本质</text>
     <text x="492" y="202" font-size="11.5" fill="var(--vp-c-text-2)">就是拆「这条片在跟谁抢人、走了哪一扇门」</text>

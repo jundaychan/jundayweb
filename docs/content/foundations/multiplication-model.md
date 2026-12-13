@@ -20,39 +20,33 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 294" role="img" aria-label="四组团队要素乘法倍数对比横条图：A=0.59、B=1.61、C=0.73、D=2.25" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">SCORE MULTIPLICATION · 4 组团队相对倍数连乘对比（满格 = 2.25）</text>
-
     <!-- 基准线 1.0 (x = 270 + (1.0/2.25)*450 = 470) -->
     <line x1="470" y1="38" x2="470" y2="254" stroke="var(--vp-c-text-3)" stroke-width="1" stroke-dasharray="4,4" />
     <text x="470" y="268" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-family="var(--jd-font-mono),monospace">行业平均线 1.00</text>
-
     <!-- A 团队: 0.59 -> width = (0.59/2.25)*450 = 118 -->
     <text x="16" y="54" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">A 团队 · 5 个都是 0.9（单看都还行）</text>
     <text x="16" y="74" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">0.9 × 0.9 × 0.9 × 0.9 × 0.9 =</text>
     <rect x="270" y="56" width="450" height="24" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="270" y="56" width="118" height="24" rx="6" fill="#B84A39" fill-opacity="0.72" />
     <text x="734" y="73" fill="#B84A39" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">0.59</text>
-
     <!-- B 团队: 1.61 -> width = (1.61/2.25)*450 = 322 -->
     <text x="16" y="108" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">B 团队 · 5 个都是 1.1（每项微超同行）</text>
     <text x="16" y="128" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">1.1 × 1.1 × 1.1 × 1.1 × 1.1 =</text>
     <rect x="270" y="110" width="450" height="24" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="270" y="110" width="322" height="24" rx="6" fill="var(--vp-c-green-1)" fill-opacity="0.72" />
     <text x="734" y="127" fill="var(--vp-c-green-1)" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">1.61</text>
-
     <!-- C 团队: 0.73 -> width = (0.73/2.25)*450 = 146 -->
     <text x="16" y="162" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">C 团队 · 4 个 1.1 + 1 个 0.5（致命短板）</text>
     <text x="16" y="182" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">1.1 × 1.1 × 1.1 × 1.1 × 0.5 =</text>
     <rect x="270" y="164" width="450" height="24" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="270" y="164" width="146" height="24" rx="6" fill="var(--vp-c-yellow-1)" fill-opacity="0.78" />
     <text x="734" y="181" fill="var(--vp-c-yellow-1)" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">0.73</text>
-
     <!-- D 团队: 2.25 -> width = 450 -->
     <text x="16" y="216" fill="#B84A39" font-size="13" font-weight="700">D 团队 · 2 个磨到 1.5（S 级）+ 3 个守住 1.0</text>
     <text x="16" y="236" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">1.5 × 1.5 × 1.0 × 1.0 × 1.0 =</text>
     <rect x="270" y="218" width="450" height="24" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="270" y="218" width="450" height="24" rx="6" fill="#B84A39" />
     <text x="734" y="235" fill="#B84A39" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">2.25</text>
-
     <text x="16" y="286" fill="var(--vp-c-text-3)" font-size="11.5">注：数值为性质示意。D 团队的打法正是「专项思维」的数学依据——先把 1–2 个高权重要素单点磨成 S 级，其余守住平均线。</text>
   </svg>
 </div>
@@ -71,7 +65,6 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 342" role="img" aria-label="组合乘法双矩阵：美妆时节乘句式 12 条与家清 2 乘 6 乘 3 等于 36 种组合" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">COMBINATION MATRIX · 案例 A：时节 × 句式 = 12 条 ｜ 案例 B：2 × 6 × 3 = 36 种</text>
-
     <!-- 上半：4 × 3 矩阵 -->
     <text x="16" y="48" fill="#B84A39" font-size="12.5" font-weight="700">案例 A（美妆）：把 1 条爆款拆成「4 个时节 × 3 个验证句式 = 12 条系列」</text>
     <!-- 表头 -->
@@ -83,7 +76,6 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <text x="465" y="76" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11">句式 2：早上起来不想 XX</text>
     <rect x="580" y="58" width="224" height="28" rx="6" fill="var(--vp-c-bg-soft)" />
     <text x="692" y="76" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11">句式 3：今年不流行 XX 了</text>
-
     <!-- 第 1 行 秋天 -->
     <rect x="16" y="90" width="94" height="26" rx="5" fill="var(--vp-c-bg-soft)" />
     <text x="63" y="107" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">秋天</text>
@@ -93,7 +85,6 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <text x="465" y="107" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">新组合 #2</text>
     <rect x="580" y="90" width="224" height="26" rx="5" fill="rgba(217,160,62,0.13)" />
     <text x="692" y="107" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">新组合 #3</text>
-
     <!-- 第 2 行 冬天 / 夏天 / 过年 -->
     <rect x="16" y="120" width="94" height="26" rx="5" fill="var(--vp-c-bg-soft)" />
     <text x="63" y="137" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">冬 / 夏 / 过年</text>
@@ -103,36 +94,27 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <text x="465" y="137" text-anchor="middle" fill="#B84A39" font-size="11">延伸 3 个时节新组合（#7–#9）</text>
     <rect x="580" y="120" width="224" height="26" rx="5" fill="rgba(184,74,57,0.09)" />
     <text x="692" y="137" text-anchor="middle" fill="#B84A39" font-size="11">延伸 3 个时节新组合（#10–#12）</text>
-
     <!-- 分隔线 -->
     <line x1="16" y1="164" x2="804" y2="164" stroke="var(--vp-c-divider)" />
-
     <!-- 下半：家清 2 × 6 × 3 = 36 -->
     <text x="16" y="190" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">案例 B（家庭清洁剂）：三要素相乘，2 × 6 × 3 = 36 种可拍组合（先挑 S × S 优先测）</text>
-
     <rect x="16" y="204" width="188" height="114" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="30" y="228" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700">超级效果 × 2</text>
     <text x="30" y="254" fill="var(--vp-c-text-1)" font-size="12">• 擦灶面，透亮反光</text>
     <text x="30" y="278" fill="var(--vp-c-text-1)" font-size="12">• 擦玻璃，透亮反光</text>
-
     <text x="220" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="20" font-weight="700">×</text>
-
     <rect x="236" y="204" width="198" height="114" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="250" y="228" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">需求 / 场景 × 6</text>
     <text x="250" y="254" fill="var(--vp-c-text-1)" font-size="12">电饭煲 · 空气炸锅</text>
     <text x="250" y="276" fill="var(--vp-c-text-1)" font-size="12">微波炉 · 冰箱</text>
     <text x="250" y="298" fill="var(--vp-c-text-1)" font-size="12">灶台 · 沙发</text>
-
     <text x="450" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="20" font-weight="700">×</text>
-
     <rect x="466" y="204" width="206" height="114" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="480" y="228" fill="#B84A39" font-size="12.5" font-weight="700">行业验证金句 × 3</text>
     <text x="480" y="254" fill="var(--vp-c-text-1)" font-size="11.5">• 「世界上只有两种人…」</text>
     <text x="480" y="276" fill="var(--vp-c-text-1)" font-size="11.5">• 「今年不流行…」</text>
     <text x="480" y="298" fill="var(--vp-c-text-1)" font-size="11.5">• 「你以为 XX 只能…错了」</text>
-
     <text x="688" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="20" font-weight="700">=</text>
-
     <rect x="704" y="204" width="100" height="114" rx="10" fill="var(--vp-c-bg-soft)" stroke="#B84A39" stroke-dasharray="4,3" />
     <text x="754" y="256" text-anchor="middle" fill="#B84A39" font-size="28" font-weight="700" font-family="var(--jd-font-mono),monospace">36</text>
     <text x="754" y="282" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12">种高潜组合</text>
@@ -154,7 +136,6 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 <div style="margin:22px 0;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 190" role="img" aria-label="手工老师傅手搓整车对比流水线先做配件再组装图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">CRAFT VS ASSEMBLY LINE · 为什么「整条复刻」注定跑不过「配件组装」</text>
-
     <!-- 左：手搓整车 -->
     <rect x="16" y="40" width="382" height="134" rx="12" fill="rgba(184,74,57,0.09)" stroke="#B84A39" stroke-opacity="0.5" />
     <text x="34" y="66" fill="#B84A39" font-size="14" font-weight="700">✕ 手工老师傅手搓整车（整条 1:1 复刻）</text>
@@ -162,7 +143,6 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <text x="34" y="114" fill="var(--vp-c-text-1)" font-size="12">每个要素都只能做到原版的 70%–80%（0.8 档）</text>
     <text x="34" y="136" fill="#B84A39" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">0.8 × 0.8 × 0.8 × 0.8 × 0.8 = 0.33（远不如原版）</text>
     <text x="34" y="158" fill="var(--vp-c-text-2)" font-size="11.5">信息流赛马里，抄到七八成基本等于零分。</text>
-
     <!-- 右：先做配件再组装 -->
     <rect x="416" y="40" width="388" height="134" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="434" y="66" fill="var(--vp-c-green-1)" font-size="14" font-weight="700">✓ 现代工业流水线（先做 S 级配件，再组装）</text>

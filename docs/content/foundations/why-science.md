@@ -14,54 +14,44 @@ description: 从 5 条第一性原理出发，推导为什么爆款不该靠人�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 340" role="img" aria-label="五条第一性原理推导内容科学架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">FIRST PRINCIPLES · 从 5 条基本事实推导内容科学</text>
-
     <!-- 左侧 5 条事实 -->
     <rect x="16" y="38" width="336" height="50" rx="9" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="30" y="59" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">FACT 01</text>
     <text x="90" y="59" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">流量由用户反应决定</text>
     <text x="30" y="78" fill="var(--vp-c-text-2)" font-size="11.5">结果归根到底是一群人在某一秒停下、看完、下单的反应</text>
-
     <rect x="16" y="96" width="336" height="50" rx="9" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="30" y="117" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">FACT 02</text>
     <text x="90" y="117" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">反应由具体刺激触发，同人群有共性</text>
     <text x="30" y="136" fill="var(--vp-c-text-2)" font-size="11.5">让人停下的是一个词、一个画面，不是抽象的「整条视频」</text>
-
     <rect x="16" y="154" width="336" height="50" rx="9" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="30" y="175" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">FACT 03</text>
     <text x="90" y="175" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">单条结果存在巨大随机性</text>
     <text x="30" y="194" fill="var(--vp-c-text-2)" font-size="11.5">流量池、时机、竞价干扰大：爆了≠做对，没爆≠做错</text>
-
     <rect x="16" y="212" width="336" height="50" rx="9" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="30" y="233" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">FACT 04</text>
     <text x="90" y="233" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">生产必须持续、可规模化</text>
     <text x="30" y="252" fill="var(--vp-c-text-2)" font-size="11.5">团队每天都要产出，投入必须换来可预期的稳定回报</text>
-
     <rect x="16" y="270" width="336" height="50" rx="9" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="30" y="291" fill="var(--vp-c-text-2)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">FACT 05</text>
     <text x="90" y="291" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">经验长在人身上，人走即清零</text>
     <text x="30" y="310" fill="var(--vp-c-text-2)" font-size="11.5">人会累、会离职，停留在直觉里的判断教不会也留不下</text>
-
     <!-- 推导连线 -->
     <path d="M352 63 C392 63 392 92 426 92" fill="none" stroke="#B84A39" stroke-width="1.4" stroke-opacity="0.7" />
     <path d="M352 121 C392 121 392 92 426 92" fill="none" stroke="#B84A39" stroke-width="1.4" stroke-opacity="0.7" />
     <path d="M352 179 L426 179" fill="none" stroke="var(--vp-c-yellow-1)" stroke-width="1.4" stroke-opacity="0.8" />
     <path d="M352 237 L426 237" fill="none" stroke="var(--vp-c-green-1)" stroke-width="1.4" stroke-opacity="0.8" />
     <path d="M352 295 L426 295" fill="none" stroke="var(--vp-c-text-2)" stroke-width="1.4" stroke-opacity="0.8" />
-
     <!-- 右侧 4 条必然推论 -->
     <rect x="430" y="54" width="374" height="74" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="448" y="78" fill="#B84A39" font-size="13" font-weight="700">推论 1 → 必须拆出「要素」</text>
     <text x="448" y="99" fill="var(--vp-c-text-1)" font-size="12">局部刺激在同人群反复起效 → 可拆成最小单元并在别处复用</text>
     <text x="448" y="117" fill="var(--vp-c-text-2)" font-size="11.5">落到体系：14 大要素 + 原子单元</text>
-
     <rect x="430" y="142" width="374" height="62" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="448" y="166" fill="var(--vp-c-yellow-1)" font-size="13" font-weight="700">推论 2 → 必须靠「统计频率 + 控制变量测新」</text>
     <text x="448" y="188" fill="var(--vp-c-text-2)" font-size="12">单条不可信，只能看重复拿结果，提高概率而非幻想确定性</text>
-
     <rect x="430" y="212" width="374" height="50" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="448" y="233" fill="var(--vp-c-green-1)" font-size="13" font-weight="700">推论 3 → 必须用「专项 + 乘法组合 + 流程」</text>
     <text x="448" y="252" fill="var(--vp-c-text-2)" font-size="12">N 句金句 × M 个画面，把高方差灵感变成可算的流水线产能</text>
-
     <rect x="430" y="270" width="374" height="50" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="448" y="291" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">推论 4 → 必须外化成「词库 · 标准 · 提示词 · Skill」</text>
     <text x="448" y="310" fill="var(--vp-c-text-2)" font-size="12">判断力从人脑剥离成可存储、可交接、可被 AI 调用的数字资产</text>
@@ -102,31 +92,26 @@ AI 把「写脚本、生图、剪视频」的边际成本压到了接近于零�
 <div style="margin:22px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 264" role="img" aria-label="不同学科的可复现度梯度条形图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">REPRODUCIBILITY SPECTRUM · 各学科可复现准确度梯度</text>
-
     <!-- 数学 -->
     <text x="16" y="58" fill="var(--vp-c-text-1)" font-size="13" font-weight="600">数学</text>
     <rect x="128" y="42" width="590" height="22" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="128" y="42" width="590" height="22" rx="6" fill="var(--vp-c-green-1)" fill-opacity="0.32" />
     <text x="732" y="58" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">≈ 100%</text>
-
     <!-- 物理 -->
     <text x="16" y="92" fill="var(--vp-c-text-1)" font-size="13" font-weight="600">物理</text>
     <rect x="128" y="76" width="590" height="22" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="128" y="76" width="584" height="22" rx="6" fill="var(--vp-c-green-1)" fill-opacity="0.28" />
     <text x="732" y="92" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">≈ 99%</text>
-
     <!-- 化学 -->
     <text x="16" y="126" fill="var(--vp-c-text-1)" font-size="13" font-weight="600">化学</text>
     <rect x="128" y="110" width="590" height="22" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="128" y="110" width="560" height="22" rx="6" fill="var(--vp-c-green-1)" fill-opacity="0.24" />
     <text x="732" y="126" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">≈ 95%</text>
-
     <!-- 生物 -->
     <text x="16" y="160" fill="var(--vp-c-text-1)" font-size="13" font-weight="600">生物</text>
     <rect x="128" y="144" width="590" height="22" rx="6" fill="var(--vp-c-bg-soft)" />
     <rect x="128" y="144" width="501" height="22" rx="6" fill="rgba(217,160,62,0.42)" />
     <text x="732" y="160" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">≈ 85%</text>
-
     <!-- 社会学科与内容科学 -->
     <text x="16" y="196" fill="#B84A39" font-size="13" font-weight="700">社会学科 · 内容</text>
     <rect x="128" y="178" width="590" height="26" rx="6" fill="var(--vp-c-bg-soft)" />
@@ -134,7 +119,6 @@ AI 把「写脚本、生图、剪视频」的边际成本压到了接近于零�
     <rect x="423" y="178" width="177" height="26" rx="6" fill="#B84A39" fill-opacity="0.72" />
     <text x="511" y="195" text-anchor="middle" fill="#F9F7F2" font-size="11.5" font-weight="700">内容科学主攻区间</text>
     <text x="732" y="196" fill="#B84A39" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">50–80%</text>
-
     <!-- 底注 -->
     <rect x="16" y="218" width="788" height="34" rx="8" fill="var(--vp-c-bg-soft)" />
     <text x="410" y="239" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12">内容科学不承诺「照做 100% 必爆」，而是把出爆款的概率从碰运气（10%）稳定拉升到可预测区间（50%–80%）</text>
@@ -157,47 +141,38 @@ AI 把「写脚本、生图、剪视频」的边际成本压到了接近于零�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 228" role="img" aria-label="内容科学四环闭环与人机分工示意图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">FOUR-RING FLYWHEEL · 看懂 → 拆出 → 留下 → 再用（数据回流）</text>
-
     <!-- 四环卡片 -->
     <rect x="16" y="42" width="178" height="104" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="32" y="66" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">RING 01 · UNDERSTAND</text>
     <text x="32" y="92" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-serif),serif">01 看懂</text>
     <text x="32" y="115" fill="var(--vp-c-text-2)" font-size="12">用统一要素语言对齐</text>
     <text x="32" y="133" fill="var(--vp-c-text-2)" font-size="12">看懂爆款为何而爆</text>
-
     <path d="M198 94 L214 94" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="214,90 220,94 214,98" fill="var(--vp-c-text-3)" />
-
     <rect x="222" y="42" width="178" height="104" rx="12" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="238" y="66" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">RING 02 · EXTRACT</text>
     <text x="238" y="92" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-serif),serif">02 拆出</text>
     <text x="238" y="115" fill="var(--vp-c-text-2)" font-size="12">用固定 SOP 批量专拆</text>
     <text x="238" y="133" fill="var(--vp-c-text-2)" font-size="12">不依赖拆片人是谁</text>
-
     <path d="M404 94 L420 94" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="420,90 426,94 420,98" fill="var(--vp-c-text-3)" />
-
     <rect x="428" y="42" width="178" height="104" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="444" y="66" fill="var(--vp-c-green-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">RING 03 · STORE</text>
     <text x="444" y="92" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-serif),serif">03 留下</text>
     <text x="444" y="115" fill="var(--vp-c-text-2)" font-size="12">沉淀为词库 / 镜头库</text>
     <text x="444" y="133" fill="var(--vp-c-text-2)" font-size="12">新人拼装、老人复用</text>
-
     <path d="M610 94 L626 94" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
     <polygon points="626,90 632,94 626,98" fill="var(--vp-c-text-3)" />
-
     <rect x="634" y="42" width="170" height="104" rx="12" fill="var(--vp-c-bg-soft)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="650" y="66" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">RING 04 · REUSE</text>
     <text x="650" y="92" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-serif),serif">04 再用</text>
     <text x="650" y="115" fill="var(--vp-c-text-2)" font-size="12">乘法组合 + 控制变量测新</text>
     <text x="650" y="133" fill="var(--vp-c-text-2)" font-size="12">真实投放结果回流更新</text>
-
     <!-- 回流弧线 -->
     <path d="M719 146 L719 178 L105 178 L105 152" fill="none" stroke="#B84A39" stroke-width="1.5" stroke-dasharray="5,4" />
     <polygon points="101,154 105,146 109,154" fill="#B84A39" />
     <rect x="284" y="164" width="252" height="26" rx="13" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.45" />
     <text x="410" y="181" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">投放数据回流迭代 → 资产才是活的</text>
-
     <text x="410" y="214" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5">理性化是 AI 接手的前提 · 工程化流程就是 AI Skill 的雏形 · 内容中台必须建立在要素资产之上</text>
   </svg>
 </div>

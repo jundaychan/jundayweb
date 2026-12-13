@@ -15,7 +15,6 @@ description: 从 Day 0 共识语言到 Day 90 飞轮成型的三阶段落地甘�
   <svg viewBox="0 0 880 350" style="width: 100%; max-width: 880px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="90天落地路线图三阶段甘特与里程碑图">
     <text x="16" y="24" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">内容科学 90 天团队落地甘特图与里程碑验收线</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">前置共识语言 → 摸清自己 → 双外壳测新 → 叠壳补强与裂变放大（默认已跑通 0→1 内核；新品请把需求/人群与硬广测前置）</text>
-
     <!-- 时间刻度头 -->
     <rect x="190" y="56" width="674" height="24" rx="5" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="206" y="72" font-size="10" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-mono)">Day 0</text>
@@ -25,62 +24,51 @@ description: 从 Day 0 共识语言到 Day 90 飞轮成型的三阶段落地甘�
     <text x="645" y="72" font-size="10" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-mono)">Day 60</text>
     <text x="748" y="72" font-size="10" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-mono)">Day 75</text>
     <text x="822" y="72" font-size="10" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-mono)">Day 90</text>
-
     <!-- 纵向参考虚线 -->
     <line x1="330" y1="80" x2="330" y2="270" stroke="var(--jd-border)" stroke-dasharray="3,3" />
     <line x1="440" y1="80" x2="440" y2="270" stroke="var(--jd-border)" stroke-dasharray="3,3" />
     <line x1="550" y1="80" x2="550" y2="270" stroke="var(--jd-border)" stroke-dasharray="3,3" />
     <line x1="660" y1="80" x2="660" y2="270" stroke="var(--jd-border)" stroke-dasharray="3,3" />
     <line x1="770" y1="80" x2="770" y2="270" stroke="var(--jd-border)" stroke-dasharray="3,3" />
-
     <!-- 行标签 + 甘特条 -->
     <!-- Track 0 -->
     <text x="16" y="106" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">前置 · 共识语言会</text>
     <rect x="196" y="90" width="54" height="22" rx="4" fill="var(--jd-ink)" />
     <text x="223" y="105" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--jd-bg)" font-family="var(--jd-font-sans)">2–3h</text>
     <text x="258" y="105" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">拆近 30 天爆款 → 产出《共识语言表》</text>
-
     <!-- Track 1: 阶段一 Day 1-30 -->
     <text x="16" y="142" font-size="10.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">阶段一 · 摸清自己</text>
     <rect x="220" y="126" width="220" height="24" rx="5" fill="var(--jd-accent)" />
     <text x="330" y="142" text-anchor="middle" font-size="10" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">B4 自家 90 天归因 + 需求/人群基建</text>
-
     <!-- Track 2: 阶段二 Day 15-45 -->
     <text x="16" y="178" font-size="10.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">阶段二 · 双外壳测新</text>
     <rect x="330" y="162" width="220" height="24" rx="5" fill="var(--jd-amber)" />
     <text x="440" y="178" text-anchor="middle" font-size="10" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">外壳视觉 + 外壳金句（必做）+ 首轮测新</text>
-
     <!-- Track 3: 阶段三A Day 45-75 -->
     <text x="16" y="214" font-size="10.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">阶段三 · 叠壳与补强</text>
     <rect x="550" y="198" width="220" height="24" rx="5" fill="var(--jd-green)" />
     <text x="660" y="214" text-anchor="middle" font-size="10" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">叠壳（S+S）+ 按缺口补强内核 1–2 项</text>
-
     <!-- Track 4: 阶段三B Day 60-90 -->
     <text x="16" y="250" font-size="10.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">阶段三 · 年历与裂变</text>
     <rect x="660" y="234" width="204" height="24" rx="5" fill="var(--jd-accent)" />
     <text x="762" y="250" text-anchor="middle" font-size="10" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">12 月场景年历库 + 乘法裂变放大</text>
-
     <!-- 底部里程碑卡片 -->
     <rect x="16" y="280" width="160" height="58" rx="7" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="26" y="298" font-size="10" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">Day 0 里程碑</text>
     <text x="26" y="314" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">《共识语言表》统一命名</text>
     <text x="26" y="328" font-size="9" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">全员同片同词</text>
-
     <rect x="188" y="280" width="160" height="58" rx="7" fill="var(--jd-surface)" stroke="var(--jd-accent)" />
     <text x="198" y="298" font-size="10" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-mono)">Day 30 里程碑</text>
     <text x="198" y="314" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">有效要素清单 + 镜头库 v1</text>
     <text x="198" y="328" font-size="9" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">说清上条爆款哪 3 个要素</text>
-
     <rect x="360" y="280" width="160" height="58" rx="7" fill="var(--jd-surface)" stroke="var(--jd-amber)" />
     <text x="370" y="298" font-size="10" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-mono)">Day 45 里程碑</text>
     <text x="370" y="314" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">句式库 v1 + 首轮测新结果</text>
     <text x="370" y="328" font-size="9" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">跑出 ≥1 个有效新外壳</text>
-
     <rect x="532" y="280" width="160" height="58" rx="7" fill="var(--jd-surface)" stroke="var(--jd-green)" />
     <text x="542" y="298" font-size="10" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-mono)">Day 60 里程碑</text>
     <text x="542" y="314" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">≥2 个 S 级要素入库</text>
     <text x="542" y="328" font-size="9" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">完成 ≥1 项核心内核补强</text>
-
     <rect x="704" y="280" width="160" height="58" rx="7" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.5" />
     <text x="714" y="298" font-size="10" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-mono)">Day 90 终极验收</text>
     <text x="714" y="314" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">年历库 + S×N 裂变放大</text>

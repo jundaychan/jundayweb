@@ -26,7 +26,6 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- Step 1 -->
     <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="24" y="28" width="60" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
@@ -36,9 +35,7 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">一天/一年/一生时刻，问</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">「想做成什么，卡在哪」</text>
     <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：10+ 行需求表</text>
-
     <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-step-arr)"/>
-
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -48,9 +45,7 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">20 字内，熟人口吻，带</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">数字、时刻或具体画面</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：10 句开头候选</text>
-
     <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-step-arr)"/>
-
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="66" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -60,9 +55,7 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">急不急、能否拍出证明；</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">相乘，同行扎堆的打折</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：前 2 名为主打</text>
-
     <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-step-arr)"/>
-
     <!-- Step 4 -->
     <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="642" y="28" width="66" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
@@ -122,10 +115,8 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-
     <!-- Row 1 -->
     <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">开头说的是产品，不是需求</text>
@@ -133,7 +124,6 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">删掉品类名，换成「他在哪一刻、卡在哪」</text>
-
     <!-- Row 2 -->
     <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">需求太虚，拍不出画面</text>
@@ -141,7 +131,6 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">往下追问「具体是哪一刻」，直到镜头能拍出来</text>
-
     <!-- Row 3 -->
     <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">一条讲好几个需求</text>
@@ -149,7 +138,6 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">拆成多条素材，每条只打透一个主需求</text>
-
     <!-- Row 4 -->
     <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">拍脑袋写「自己以为的需求」</text>
@@ -182,53 +170,44 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <rect x="136" y="12" width="326" height="50" rx="8" fill="rgba(184, 74, 57, 0.14)" stroke="#B84A39" stroke-width="1.2"/>
     <text x="299" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#B84A39">问题型（防御心态）</text>
     <text x="299" y="52" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-2)">本来就有麻烦，想立刻摆脱</text>
-
     <rect x="476" y="12" width="326" height="50" rx="8" fill="rgba(217, 160, 62, 0.16)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="639" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="var(--vp-c-yellow-1)">欲望型（进取心态）</text>
     <text x="639" y="52" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-2)">想变得更好、想拥有升级状态</text>
-
     <!-- 行标题 1 -->
     <rect x="16" y="74" width="108" height="96" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>
     <text x="70" y="116" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--vp-c-text-1)">脚本</text>
     <text x="70" y="136" text-anchor="middle" font-size="12" fill="var(--vp-c-text-2)">说出来</text>
-
     <!-- 象限 1: 问题 × 脚本 -->
     <rect x="136" y="74" width="326" height="96" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(184, 74, 57, 0.35)" stroke-width="1"/>
     <text x="152" y="102" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">「我家孩子数学 29、英语 38，你敢信吗？」</text>
     <text x="152" y="126" font-size="11.5" fill="var(--vp-c-text-2)">物理化学个位数，补了两年还倒数</text>
     <rect x="152" y="138" width="186" height="22" rx="6" fill="rgba(184, 74, 57, 0.12)"/>
     <text x="162" y="153" font-size="11" font-weight="600" fill="#B84A39">需求：想让孩子成绩提上来</text>
-
     <!-- 象限 2: 欲望 × 脚本 -->
     <rect x="476" y="74" width="326" height="96" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(217, 160, 62, 0.45)" stroke-width="1"/>
     <text x="492" y="102" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">「别人素颜是憔悴，你的素颜是清纯。」</text>
     <text x="492" y="126" font-size="11.5" fill="var(--vp-c-text-2)">用理想画面勾起「我也想这样」的向往</text>
     <rect x="492" y="138" width="156" height="22" rx="6" fill="rgba(217, 160, 62, 0.16)"/>
     <text x="502" y="153" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">需求：不化妆也想好看</text>
-
     <!-- 行标题 2 -->
     <rect x="16" y="182" width="108" height="96" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>
     <text x="70" y="224" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--vp-c-text-1)">画面</text>
     <text x="70" y="244" text-anchor="middle" font-size="12" fill="var(--vp-c-text-2)">直接给</text>
-
     <!-- 象限 3: 问题 × 画面 -->
     <rect x="136" y="182" width="326" height="96" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(184, 74, 57, 0.35)" stroke-width="1"/>
     <text x="152" y="210" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">黑板大字「数学 29」，桌上一张红叉试卷</text>
     <text x="152" y="234" font-size="11.5" fill="var(--vp-c-text-2)">不需要口播解释，一秒击中焦虑</text>
     <rect x="152" y="246" width="196" height="22" rx="6" fill="rgba(184, 74, 57, 0.12)"/>
     <text x="162" y="261" font-size="11" font-weight="600" fill="#B84A39">需求：一个字不说，家长也秒懂</text>
-
     <!-- 象限 4: 欲望 × 画面 -->
     <rect x="476" y="182" width="326" height="96" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(217, 160, 62, 0.45)" stroke-width="1"/>
     <text x="492" y="210" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">抹布一擦，油腻灶台透亮到能照出人影</text>
     <text x="492" y="234" font-size="11.5" fill="var(--vp-c-text-2)">直接给出被满足后的极致清爽结果</text>
     <rect x="492" y="246" width="196" height="22" rx="6" fill="rgba(217, 160, 62, 0.16)"/>
     <text x="502" y="261" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">需求：厨房干净得像新的一样</text>
-
     <!-- 底部战略提示条 -->
     <rect x="136" y="290" width="326" height="30" rx="6" fill="rgba(184, 74, 57, 0.08)"/>
     <text x="299" y="309" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B84A39">更适合：做转化、打精准人群；新品先用它验证内核</text>
-
     <rect x="476" y="290" width="326" height="30" rx="6" fill="rgba(217, 160, 62, 0.12)"/>
     <text x="639" y="309" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-yellow-1)">更适合：做拉新、打宽人群；增长期用它拓量</text>
   </svg>
@@ -246,17 +225,14 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- 顶部目标需求 -->
     <rect x="180" y="14" width="460" height="62" rx="12" fill="rgba(184, 74, 57, 0.14)" stroke="#B84A39" stroke-width="1.6"/>
     <text x="410" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#B84A39">上层坐标 · 需求（管整条片）</text>
     <text x="410" y="61" text-anchor="middle" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">想让孩子成绩提上来</text>
-
     <!-- 三支汇合箭头 -->
     <path d="M 142 134 C 142 104, 290 104, 340 80" fill="none" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-tri-arr)"/>
     <line x1="410" y1="134" x2="410" y2="82" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-tri-arr)"/>
     <path d="M 678 134 C 678 104, 530 104, 480 80" fill="none" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e01-tri-arr)"/>
-
     <!-- 左：痛点 · 推力 -->
     <rect x="18" y="138" width="248" height="106" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.2"/>
     <rect x="30" y="150" width="96" height="22" rx="6" fill="rgba(184, 74, 57, 0.12)"/>
@@ -264,7 +240,6 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <text x="136" y="165" font-size="11.5" fill="var(--vp-c-text-3)">现在有多难受</text>
     <text x="30" y="196" font-size="12" fill="var(--vp-c-text-1)">「孩子不是不努力，是根本</text>
     <text x="30" y="216" font-size="12" fill="var(--vp-c-text-1)">不知道这道题在考什么」</text>
-
     <!-- 中：品类 PK · 推力 -->
     <rect x="286" y="138" width="248" height="106" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <rect x="298" y="150" width="110" height="22" rx="6" fill="rgba(217, 160, 62, 0.16)"/>
@@ -272,7 +247,6 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
     <text x="418" y="165" font-size="11.5" fill="var(--vp-c-text-3)">老办法有多不行</text>
     <text x="298" y="196" font-size="12" fill="var(--vp-c-text-1)">「补习班一个月八千，补了</text>
     <text x="298" y="216" font-size="12" fill="var(--vp-c-text-1)">整整两年还是倒数第三」</text>
-
     <!-- 右：超级效果 · 拉力 -->
     <rect x="554" y="138" width="248" height="106" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.2"/>
     <rect x="566" y="150" width="116" height="22" rx="6" fill="rgba(45, 106, 79, 0.12)"/>
@@ -291,25 +265,21 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 <div style="margin: 20px 0; padding: 20px; border-radius: 14px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider);">
   <svg viewBox="0 0 820 218" width="100%" role="img" aria-label="一瓶家用消毒液拆出的四个独立需求条形图" style="display: block; max-width: 820px; margin: 0 auto;">
     <text x="16" y="24" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">一瓶家用消毒液可拆出的 4 个主需求（条形长短为需求盘子示意）</text>
-
     <!-- Bar 1 -->
     <text x="16" y="64" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">马桶私密卫生</text>
     <rect x="136" y="46" width="440" height="26" rx="6" fill="#B84A39" opacity="0.82"/>
     <text x="148" y="63" font-size="11.5" font-weight="600" fill="#F9F7F2">「女生用公司马桶前，一定要看完这条」</text>
     <text x="590" y="63" font-size="12" fill="var(--vp-c-text-2)">女生 × 马桶圈</text>
-
     <!-- Bar 2 -->
     <text x="16" y="106" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">脚气反复</text>
     <rect x="136" y="88" width="320" height="26" rx="6" fill="rgba(184, 74, 57, 0.56)"/>
     <text x="148" y="105" font-size="11.5" font-weight="600" fill="var(--vp-c-text-1)">「脚气治好了又犯，问题不在脚」</text>
     <text x="470" y="105" font-size="12" fill="var(--vp-c-text-2)">男人 × 淋浴间地面</text>
-
     <!-- Bar 3 -->
     <text x="16" y="148" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">孩子手口卫生</text>
     <rect x="136" y="130" width="265" height="26" rx="6" fill="rgba(217, 160, 62, 0.52)"/>
     <text x="148" y="147" font-size="11.5" font-weight="600" fill="var(--vp-c-text-1)">「洗完手又摸龙头，等于白洗」</text>
     <text x="415" y="147" font-size="12" fill="var(--vp-c-text-2)">宝妈 × 洗手台龙头</text>
-
     <!-- Bar 4 -->
     <text x="16" y="190" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">换季除霉</text>
     <rect x="136" y="172" width="185" height="26" rx="6" fill="rgba(45, 106, 79, 0.42)"/>

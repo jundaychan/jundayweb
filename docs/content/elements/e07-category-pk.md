@@ -24,7 +24,6 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- Step 1 -->
     <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="24" y="28" width="66" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
@@ -34,9 +33,7 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">用的老办法：跨品类、老</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">习惯、本品类坏设计等</text>
     <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：5–8 个老方案</text>
-
     <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-step-arr)"/>
-
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -46,9 +43,7 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">相关、好换；选 1 个全</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">部过线的主 PK 对象</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：1 主 + 2 备选</text>
-
     <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-step-arr)"/>
-
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="66" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -58,9 +53,7 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">认老办法好在哪；配一个</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">数字或直观视觉对比</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：AABB + 对比镜</text>
-
     <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-step-arr)"/>
-
     <!-- Step 4 -->
     <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
@@ -116,31 +109,26 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-
     <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">打成品牌 PK</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">点名或暗指某家牌子/机构，视野窄且违规</text>
     <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">退回到品类或行业通病（比解法，不比牌子）</text>
-
     <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">只吐槽不讲结构设计</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">只喊「不好」「太贵」，听着像抬杠</text>
     <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">补一句结构原因：按课时收费 / 是一张纸</text>
-
     <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">只破不立</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">把老办法骂完就结束了，或直接甩价格</text>
     <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">PK 后 3 秒内紧接「那我是怎么做的」（USP）</text>
-
     <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">换的门槛没处理</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">评论区问「麻烦吗」「做不好怎么办」</text>
@@ -163,38 +151,30 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- 四步推导 -->
     <rect x="12" y="14" width="182" height="106" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="26" y="37" font-size="11.5" font-weight="700" fill="var(--vp-c-text-3)">第一步 · 需求</text>
     <text x="26" y="60" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">孩子成绩差，</text>
     <text x="26" y="79" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">想尽快提上来</text>
     <text x="26" y="106" font-size="11" fill="var(--vp-c-text-3)">锁定主需求起点</text>
-
     <line x1="194" y1="67" x2="214" y2="67" stroke="#B84A39" stroke-width="1.6" marker-end="url(#e07-aabb-arr)"/>
-
     <rect x="218" y="14" width="182" height="106" rx="10" fill="rgba(217, 160, 62, 0.12)" stroke="var(--vp-c-yellow-1)"/>
     <text x="232" y="37" font-size="11.5" font-weight="700" fill="var(--vp-c-yellow-1)">第二步 · 老方案</text>
     <text x="232" y="60" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">补习班、刷题、</text>
     <text x="232" y="79" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">家长自己辅导</text>
     <text x="232" y="106" font-size="11" fill="var(--vp-c-text-3)">过去靠什么解决</text>
-
     <line x1="400" y1="67" x2="420" y2="67" stroke="#B84A39" stroke-width="1.6" marker-end="url(#e07-aabb-arr)"/>
-
     <rect x="424" y="14" width="182" height="106" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39"/>
     <text x="438" y="37" font-size="11.5" font-weight="700" fill="#B84A39">第三步 · 老问题</text>
     <text x="438" y="60" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">贵、慢，补知识点</text>
     <text x="438" y="79" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">没碰到真正卡点</text>
     <text x="438" y="106" font-size="11" fill="var(--vp-c-text-3)">找老方案的结构缺陷</text>
-
     <line x1="606" y1="67" x2="626" y2="67" stroke="#B84A39" stroke-width="1.6" marker-end="url(#e07-aabb-arr)"/>
-
     <rect x="630" y="14" width="178" height="106" rx="10" fill="rgba(45, 106, 79, 0.12)" stroke="var(--vp-c-green-1)"/>
     <text x="644" y="37" font-size="11.5" font-weight="700" fill="var(--vp-c-green-1)">第四步 · 我的不同</text>
     <text x="644" y="60" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">先找卡点、讲题根、</text>
     <text x="644" y="79" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">自动出变式题</text>
     <text x="644" y="106" font-size="11" fill="var(--vp-c-text-3)">直接长出 USP 种子</text>
-
     <!-- 落成 AABB -->
     <rect x="12" y="138" width="796" height="114" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3" stroke-dasharray="5 3"/>
     <text x="30" y="162" font-size="13" font-weight="700" fill="#B84A39">落成一句 AABB（关键在「因为什么设计」）</text>
@@ -223,25 +203,20 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- 痛点 -->
     <rect x="14" y="16" width="246" height="122" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1.3"/>
     <text x="30" y="40" font-size="14" font-weight="700" fill="#B84A39">痛点 ·「你病了」</text>
     <text x="30" y="60" font-size="11.5" fill="var(--vp-c-text-3)">主语：问题出在用户自己身上</text>
     <text x="30" y="88" font-size="12" fill="var(--vp-c-text-1)">「孩子不是不努力，是根本</text>
     <text x="30" y="108" font-size="12" fill="var(--vp-c-text-1)">不知道这道题在考什么」</text>
-
     <line x1="260" y1="77" x2="282" y2="77" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-tri-arr)"/>
-
     <!-- 品类 PK -->
     <rect x="286" y="16" width="248" height="122" rx="10" fill="rgba(217, 160, 62, 0.15)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <text x="302" y="40" font-size="14" font-weight="700" fill="var(--vp-c-yellow-1)">品类 PK（破）·「旧药不对症」</text>
     <text x="302" y="60" font-size="11.5" fill="var(--vp-c-text-3)">主语：问题出在老办法身上</text>
     <text x="302" y="88" font-size="12" fill="var(--vp-c-text-1)">「补习班一个月八千，补了</text>
     <text x="302" y="108" font-size="12" fill="var(--vp-c-text-1)">整整两年还是倒数第三」</text>
-
     <line x1="534" y1="77" x2="556" y2="77" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e07-tri-arr)"/>
-
     <!-- USP -->
     <rect x="560" y="16" width="246" height="122" rx="10" fill="rgba(45, 106, 79, 0.14)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <text x="576" y="40" font-size="14" font-weight="700" fill="var(--vp-c-green-1)">USP（立）·「新药为何对症」</text>

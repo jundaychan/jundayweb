@@ -644,6 +644,43 @@
   }
 }
 
+/* 内联 SVG 信息图与富媒体卡片网格：桌面端居中锐利，移动端 0 横向溢出 */
+.vp-doc svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.vp-doc > div {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .vp-doc {
+    overflow-wrap: break-word;
+  }
+
+  .vp-doc > div {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .vp-doc > div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+    overflow-x: visible;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .vp-doc table th,
+  .vp-doc table td {
+    padding: 9px 11px;
+    font-size: 13px;
+  }
+}
+
 /* 代码块 & 行内代码 */
 .vp-doc div[class*="language-"] {
   border: 1px solid var(--vp-c-border);

@@ -24,7 +24,6 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <!-- Step 1 -->
     <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="24" y="28" width="66" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
@@ -34,9 +33,7 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">怀疑＿＿，我要担保的是</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">核心卖点＿＿」</text>
     <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：担保目标句</text>
-
     <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e09-step-arr)"/>
-
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="58" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -46,9 +43,7 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">先找免费的再看付费的，</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">每项标清「去哪查得到」</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：10+ 候选清单</text>
-
     <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e09-step-arr)"/>
-
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="66" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -58,9 +53,7 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">双 4 分以上留下叠 3 层，</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">分清入场券与担保书</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：权威叠层表</text>
-
     <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e09-step-arr)"/>
-
     <!-- Step 4 -->
     <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
@@ -112,31 +105,26 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
       </marker>
     </defs>
-
     <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-
     <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">只从台词里找权威</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">漏掉制服、教室、工作台等纯画面背书</text>
     <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e09-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">逐帧看服装、背景、道具，人和场各补一个</text>
-
     <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">名气大、关联度极低</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">花大钱请流量明星，但和卖点搭不上边</text>
     <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e09-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">从卖点倒推人选，关联度不到 4 分直接换掉</text>
-
     <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">只抄句子不抄权威层</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">对标叠了六层背书，自己只有单人干念</text>
     <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e09-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">先盘手里有几层，凑不到三层就换对标</text>
-
     <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">权威抢了 USP 的位置</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">观众只记住某人推荐，说不出产品哪里好</text>
@@ -159,44 +147,34 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
     <!-- 列头 -->
     <rect x="110" y="12" width="224" height="36" rx="8" fill="rgba(184, 74, 57, 0.14)" stroke="#B84A39"/>
     <text x="222" y="35" text-anchor="middle" font-size="14" font-weight="700" fill="#B84A39">人（画面为主）</text>
-
     <rect x="346" y="12" width="224" height="36" rx="8" fill="rgba(45, 106, 79, 0.14)" stroke="var(--vp-c-green-1)"/>
     <text x="458" y="35" text-anchor="middle" font-size="14" font-weight="700" fill="var(--vp-c-green-1)">场（画面为主）</text>
-
     <rect x="582" y="12" width="224" height="36" rx="8" fill="rgba(217, 160, 62, 0.18)" stroke="var(--vp-c-yellow-1)"/>
     <text x="694" y="35" text-anchor="middle" font-size="14" font-weight="700" fill="var(--vp-c-yellow-1)">事（文案/字幕为主）</text>
-
     <!-- 行 1：付费 -->
     <rect x="14" y="58" width="84" height="82" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="56" y="104" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--vp-c-text-2)">付费</text>
-
     <rect x="110" y="58" width="224" height="82" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="126" y="88" font-size="12.5" fill="var(--vp-c-text-1)">明星、IP、头部达人</text>
     <text x="126" y="112" font-size="12.5" fill="var(--vp-c-text-2)">外请专家、专业运动员</text>
-
     <rect x="346" y="58" width="224" height="82" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="362" y="88" font-size="12.5" fill="var(--vp-c-text-1)">综艺植入、新品发布会</text>
     <text x="362" y="112" font-size="12.5" fill="var(--vp-c-text-2)">大型展会、租来的大场面</text>
-
     <rect x="582" y="58" width="224" height="82" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="598" y="88" font-size="12.5" fill="var(--vp-c-text-1)">第三方检测报告、专利</text>
     <text x="598" y="112" font-size="12.5" fill="var(--vp-c-text-2)">权威机构认证、获奖证书</text>
-
     <!-- 行 2：免费（重点高亮） -->
     <rect x="14" y="150" width="84" height="94" rx="8" fill="#B84A39"/>
     <text x="56" y="194" text-anchor="middle" font-size="14" font-weight="700" fill="#F9F7F2">免费</text>
     <text x="56" y="214" text-anchor="middle" font-size="10.5" fill="#F9F7F2">优先挖 ★</text>
-
     <rect x="110" y="150" width="224" height="94" rx="8" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.2"/>
     <text x="126" y="176" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">职业：化妆老师、空姐</text>
     <text x="126" y="198" font-size="12" fill="var(--vp-c-text-2)">地域：挪威人、海淀家长</text>
     <text x="126" y="220" font-size="12" fill="var(--vp-c-text-2)">老板、研发、素人亲历者</text>
-
     <rect x="346" y="150" width="224" height="94" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1.2"/>
     <text x="362" y="176" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">自家工厂、实验室</text>
     <text x="362" y="198" font-size="12" fill="var(--vp-c-text-2)">工作台、诊室、办公室</text>
     <text x="362" y="220" font-size="12" fill="var(--vp-c-text-2)">团队合影、待发货墙</text>
-
     <rect x="582" y="150" width="224" height="94" rx="8" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="598" y="176" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">销量、用户数、真实回购</text>
     <text x="598" y="198" font-size="12" fill="var(--vp-c-text-2)">大牌同厂、公开研究数据</text>
@@ -211,46 +189,36 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
   <svg viewBox="0 0 820 278" width="100%" role="img" aria-label="六层权威堆叠图与外壳入场券对比内核担保书" style="display: block; max-width: 820px; margin: 0 auto;">
     <!-- 左侧：6 层权威堆叠 -->
     <text x="16" y="24" font-size="13.5" font-weight="700" fill="var(--vp-c-text-1)">权威不是一个，是一摞（化妆课爆款 6 层叠法）</text>
-
     <rect x="16" y="38" width="388" height="32" rx="6" fill="rgba(184, 74, 57, 0.08)" stroke="rgba(184, 74, 57, 0.4)"/>
     <text x="30" y="59" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">① 美女老师出镜</text>
     <text x="390" y="59" text-anchor="end" font-size="11" fill="var(--vp-c-text-3)">画面 · 人</text>
-
     <rect x="16" y="75" width="388" height="32" rx="6" fill="rgba(184, 74, 57, 0.11)" stroke="rgba(184, 74, 57, 0.45)"/>
     <text x="30" y="96" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">② 韩国进修背景</text>
     <text x="390" y="96" text-anchor="end" font-size="11" fill="var(--vp-c-text-3)">文案 · 事</text>
-
     <rect x="16" y="112" width="388" height="32" rx="6" fill="rgba(184, 74, 57, 0.14)" stroke="rgba(184, 74, 57, 0.5)"/>
     <text x="30" y="133" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">③ 化妆课老师身份</text>
     <text x="390" y="133" text-anchor="end" font-size="11" fill="var(--vp-c-text-3)">文案 · 人(职业)</text>
-
     <rect x="16" y="149" width="388" height="32" rx="6" fill="rgba(217, 160, 62, 0.16)" stroke="var(--vp-c-yellow-1)"/>
     <text x="30" y="170" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">④ 民航大学教室背景</text>
     <text x="390" y="170" text-anchor="end" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">纯画面 · 场</text>
-
     <rect x="16" y="186" width="388" height="32" rx="6" fill="rgba(217, 160, 62, 0.22)" stroke="var(--vp-c-yellow-1)"/>
     <text x="30" y="207" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">⑤ 画面里的空姐制服</text>
     <text x="390" y="207" text-anchor="end" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">纯画面 · 人(职业)</text>
-
     <rect x="16" y="223" width="388" height="32" rx="6" fill="rgba(45, 106, 79, 0.14)" stroke="var(--vp-c-green-1)"/>
     <text x="30" y="244" font-size="12" font-weight="700" fill="var(--vp-c-text-1)">⑥ 老师的画外音专业点评</text>
     <text x="390" y="244" text-anchor="end" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">声音 · 人</text>
-
     <!-- 右侧：入场券 vs 担保书 -->
     <text x="432" y="24" font-size="13.5" font-weight="700" fill="var(--vp-c-text-1)">不同位置干不同的活</text>
-
     <rect x="432" y="38" width="374" height="98" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
     <rect x="446" y="50" width="150" height="22" rx="6" fill="rgba(184, 74, 57, 0.14)"/>
     <text x="521" y="65" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B84A39">外壳 0–5 秒 · 入场券</text>
     <text x="446" y="92" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">回答：「凭什么听你说？」</text>
     <text x="446" y="114" font-size="11.5" fill="var(--vp-c-text-2)">例：「我是化妆课老师」「做了 16 年主持人」</text>
-
     <rect x="432" y="154" width="374" height="101" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="446" y="166" width="174" height="22" rx="6" fill="rgba(45, 106, 79, 0.14)"/>
     <text x="533" y="181" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-green-1)">内核 20–40 秒 · 担保书</text>
     <text x="446" y="208" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">回答：「凭什么信这个卖点？」</text>
     <text x="446" y="230" font-size="11.5" fill="var(--vp-c-text-2)">例：「清北阿里研发，12 万家庭在用」</text>
-
     <text x="410" y="272" text-anchor="middle" font-size="11.5" fill="var(--vp-c-text-3)">只抄走那句文案、换上自家普通主播，六层背书只剩一层，结果自然出不来。</text>
   </svg>
 </div>

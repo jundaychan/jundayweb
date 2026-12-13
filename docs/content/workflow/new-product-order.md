@@ -30,7 +30,6 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
     </defs>
     <text x="16" y="24" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">新品从 0 到 100 的 6 步推进顺序与双回路</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">按「依赖关系」排先后，按「错的概率 ÷ 试错成本」排轻重；阶段 3 是全链路的生死校验门</text>
-
     <!-- 6 个主节点 -->
     <!-- 0 事实卡 -->
     <rect x="16" y="66" width="122" height="122" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" stroke-width="1.2" />
@@ -40,7 +39,6 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
     <text x="26" y="128" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">能说什么 / 不能说</text>
     <text x="26" y="143" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">价格、规格、交付</text>
     <text x="26" y="176" font-size="9.5" font-weight="600" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">耗时：半天</text>
-
     <!-- 1 定坐标 -->
     <rect x="158" y="66" width="126" height="122" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.4" />
     <rect x="158" y="66" width="126" height="26" rx="8" fill="var(--jd-amber)" />
@@ -49,7 +47,6 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
     <text x="168" y="128" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">定大类型 + 小类型</text>
     <text x="168" y="143" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">1 主需求 + 2 备选</text>
     <text x="168" y="176" font-size="9.5" font-weight="600" fill="var(--jd-amber)" font-family="var(--jd-font-mono)">只查只问 · 2–3天</text>
-
     <!-- 2 搭内核 -->
     <rect x="304" y="66" width="126" height="122" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.4" />
     <rect x="304" y="66" width="126" height="26" rx="8" fill="var(--jd-amber)" />
@@ -58,7 +55,6 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
     <text x="314" y="128" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">配 1 个可见证据</text>
     <text x="314" y="143" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">最小内核 30s / 6图</text>
     <text x="314" y="176" font-size="9.5" font-weight="600" fill="var(--jd-amber)" font-family="var(--jd-font-mono)">不花大拍钱 · 2–3天</text>
-
     <!-- 3 硬广测 -->
     <rect x="450" y="66" width="132" height="122" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="2" />
     <rect x="450" y="66" width="132" height="26" rx="8" fill="var(--jd-accent)" />
@@ -67,7 +63,6 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
     <text x="460" y="128" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">3 需求 × 2–3 条</text>
     <text x="460" y="143" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">过关：有人买/问价</text>
     <text x="460" y="176" font-size="9.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-mono)">第一笔真钱 · 1–2周</text>
-
     <!-- 4 单点放大 -->
     <rect x="602" y="66" width="124" height="122" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.4" />
     <rect x="602" y="66" width="124" height="26" rx="8" fill="var(--jd-green)" />
@@ -76,7 +71,6 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
     <text x="612" y="128" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">3–5 个外壳 + 符号</text>
     <text x="612" y="143" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">磨超效 + 场景年历</text>
     <text x="612" y="176" font-size="9.5" font-weight="600" fill="var(--jd-green)" font-family="var(--jd-font-mono)">预算加码 · 2–4周</text>
-
     <!-- 5 多点开花 -->
     <rect x="744" y="66" width="120" height="122" rx="8" fill="var(--jd-surface)" stroke="var(--jd-ink)" stroke-width="1.4" />
     <rect x="744" y="66" width="120" height="26" rx="8" fill="var(--jd-ink)" />
@@ -85,23 +79,19 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
     <text x="754" y="128" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">权威升级·同框·叠壳</text>
     <text x="754" y="143" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">细分人群 + 建词库</text>
     <text x="754" y="176" font-size="9.5" font-weight="600" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">最贵放最后 · 持续</text>
-
     <!-- 主流程箭头 -->
     <line x1="138" y1="127" x2="154" y2="127" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-np-main)" />
     <line x1="284" y1="127" x2="300" y2="127" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-np-main)" />
     <line x1="430" y1="127" x2="446" y2="127" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-np-main)" />
     <line x1="582" y1="127" x2="598" y2="127" stroke="var(--jd-green)" stroke-width="2" marker-end="url(#arr-np-pass)" />
     <line x1="726" y1="127" x2="740" y2="127" stroke="var(--jd-ink-secondary)" stroke-width="1.6" marker-end="url(#arr-np-main)" />
-
     <!-- 阶段3 退回回路（红虚线） -->
     <path d="M 495 188 L 495 236 L 221 236 L 221 192" fill="none" stroke="var(--jd-danger)" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arr-np-back)" />
     <path d="M 367 236 L 367 192" fill="none" stroke="var(--jd-danger)" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arr-np-back)" />
-
     <!-- 底部两条判定说明框 -->
     <rect x="16" y="252" width="465" height="54" rx="8" fill="var(--vp-c-red-soft)" stroke="var(--jd-danger)" stroke-width="1" stroke-dasharray="4,3" />
     <text x="28" y="272" font-size="11" font-weight="700" fill="var(--jd-danger)" font-family="var(--jd-font-sans)">阶段 3 不过关（严禁往右走）：</text>
     <text x="28" y="292" font-size="10.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">退回阶段 1 换需求，或退回阶段 2 换到达需求的路径（换 PK 对象 / 换 USP 说法）</text>
-
     <rect x="496" y="252" width="368" height="54" rx="8" fill="var(--vp-c-green-soft)" stroke="var(--jd-green)" stroke-width="1" stroke-dasharray="4,3" />
     <text x="508" y="272" font-size="11" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">阶段 3 过关（锁定「已验证内核」）：</text>
     <text x="508" y="292" font-size="10.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">跑通的那几条成为底座，后续一切外壳与打磨全部挂在它身上</text>

@@ -14,38 +14,30 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 384" role="img" aria-label="要素金字塔 2.0 三层架构与塔外特征图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ELEMENT PYRAMID 2.0 · 上层定设定 → 中层过关口 → 底层最小内核</text>
-
     <!-- 顶层：整片设定 -->
     <polygon points="410,36 226,126 594,126" fill="rgba(184,74,57,0.12)" stroke="#B84A39" stroke-width="1.5" stroke-linejoin="round" />
     <text x="410" y="72" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">TOP · 全局 4（整条片的设定）</text>
     <text x="410" y="96" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">需求 × 人群 × 类型 × 特征</text>
     <text x="410" y="116" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">打给谁 · 为什么买 · 怎么拍 · 整体长什么样</text>
-
     <!-- 箭头 1 -->
     <text x="410" y="144" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5">▼ 决定了下面能用什么、该用什么（上层错，全盘归零）</text>
-
     <!-- 中层：片段说服 -->
     <polygon points="200,154 620,154 708,248 112,248" fill="rgba(217,160,62,0.13)" stroke="var(--vp-c-yellow-1)" stroke-width="1.5" stroke-linejoin="round" />
     <text x="410" y="176" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">MIDDLE · 片段里的说服（每段回答用户心里一道关）</text>
-
     <!-- 脚本 5+ 左框 -->
     <rect x="158" y="186" width="242" height="52" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.45" />
     <text x="279" y="206" text-anchor="middle" fill="#B84A39" font-size="12.5" font-weight="700">脚本 5+ · 讲道理</text>
     <text x="279" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12">痛点 · 场景 · 品类PK · USP · 权威</text>
-
     <!-- 视觉 5+ 右框 -->
     <rect x="420" y="186" width="242" height="52" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
     <text x="541" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">视觉 5+ · 给证据、给感觉</text>
     <text x="541" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12">同框 · 超级效果 · 实验 · 符号动作 · 情绪</text>
-
     <!-- 箭头 2 -->
     <text x="410" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5">▼ 收拢到最能促成下单的那一个高复用片段</text>
-
     <!-- 底层：最小内核 -->
     <rect x="70" y="276" width="680" height="50" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-width="1.5" />
     <text x="410" y="298" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="13.5" font-weight="700">BOTTOM · 最小内核（简单、短促、可整段反复搬运、对转化影响最大）</text>
     <text x="410" y="317" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">最值得沉淀入库的成品核心资产 · 配套公式：内容 GMV = 要素₁ × 要素₂ × … × 要素ₙ</text>
-
     <!-- 塔外框 -->
     <rect x="70" y="338" width="680" height="34" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-text-3)" stroke-dasharray="5,4" />
     <text x="410" y="359" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12"><tspan font-weight="700" fill="var(--vp-c-text-1)">塔外特征：</tspan>塔内装不下的显性风格（短句、快切、大字报字幕、特殊 BGM…）统一归进「特征」；塔内约 14–15 类，塔外可达上千个</text>
@@ -74,14 +66,12 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 376" role="img" aria-label="48 秒教育信息流素材装入要素金字塔完整映射图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">CASE MAPPING · 48 秒 AI 教育样片（DEMO-001）装入金字塔</text>
-
     <!-- 上层 -->
     <rect x="16" y="38" width="788" height="92" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="32" y="60" fill="#B84A39" font-size="12" font-weight="700">上层 · 全局四要素（整片设定）</text>
     <text x="32" y="82" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E01 需求：</tspan>孩子成绩太差，想尽快提上来　　<tspan font-weight="700">E02 人群：</tspan>补课无效的初中生家长（出镜：普通中年妈妈）</text>
     <text x="32" y="102" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E03 类型：</tspan>素人家长自述 + App 录屏混剪；外壳类型为「黑板大字报 + 极端成绩数字」</text>
     <text x="32" y="121" fill="var(--vp-c-text-2)" font-size="12"><tspan font-weight="700" fill="var(--vp-c-text-1)">E04 特征：</tspan>黑板大字报 + 分屏秒表；全片 6 处把抽象形容词换成具体数字或名词（5 处数字化、1 处名词化）</text>
-
     <!-- 中层左：脚本 -->
     <rect x="16" y="142" width="386" height="146" rx="12" fill="rgba(217,160,62,0.13)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="32" y="166" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700">中层 · 脚本五要素（讲道理）</text>
@@ -90,7 +80,6 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
     <text x="32" y="232" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E07 品类 PK：</tspan>补习班八千一月、两年还倒数第三</text>
     <text x="32" y="253" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E08 USP：</tspan>触电思维 + 3 步功能支撑（1+3+N）</text>
     <text x="32" y="274" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E09 权威：</tspan>清北与一线大厂研发 · 12 万家庭在用</text>
-
     <!-- 中层右：视觉 -->
     <rect x="416" y="142" width="388" height="146" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="432" y="166" fill="var(--vp-c-green-1)" font-size="12" font-weight="700">中层 · 视觉五要素（给证据、给感觉）</text>
@@ -99,7 +88,6 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
     <text x="432" y="232" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E12 实验：</tspan>左右分屏秒表：自己做 18 分钟 vs App 48 秒</text>
     <text x="432" y="253" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E13 符号动作：</tspan><tspan fill="#B84A39">缺失（短板：可补「红笔画圈连线」）</tspan></text>
     <text x="432" y="274" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E14 情绪：</tspan>前期无奈 → 中段笃定 → 收尾含泪笑</text>
-
     <!-- 底层：最小内核 -->
     <rect x="16" y="300" width="788" height="62" rx="12" fill="var(--vp-c-bg-soft)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="32" y="324" fill="#B84A39" font-size="12.5" font-weight="700">底层 · 最小内核（20–28 秒分屏对比片段）</text>

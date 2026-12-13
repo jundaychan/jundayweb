@@ -26,20 +26,16 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
     <!-- 顶部列标题 -->
     <text x="284" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">观众没跟着动（未共振）</text>
     <text x="598" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">观众跟着动了（同频共振）</text>
-
     <!-- 左侧行标题 -->
     <text x="68" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">画面里的人</text>
     <text x="68" y="108" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">有真实波动</text>
-
     <text x="68" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">画面里的人</text>
     <text x="68" y="220" text-anchor="middle" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">情绪很平</text>
-
     <!-- 左上：表演 -->
     <rect x="136" y="38" width="296" height="104" rx="12" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.3" />
     <text x="156" y="66" font-size="15" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-serif)">用力表演（脱节）</text>
     <text x="156" y="92" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">哭得很用力、喊得很大声，但频率对不上，</text>
     <text x="156" y="112" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">评论区刷屏「演得有点过 / 像剧本」</text>
-
     <!-- 右上：情绪要素 -->
     <rect x="448" y="38" width="312" height="104" rx="12" fill="rgba(45, 106, 79, 0.16)" stroke="var(--jd-green, #2D6A4F)" stroke-width="2.2" />
     <rect x="646" y="48" width="100" height="22" rx="11" fill="var(--jd-green, #2D6A4F)" />
@@ -47,13 +43,11 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
     <text x="468" y="66" font-size="16" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">★ 情绪要素</text>
     <text x="468" y="92" font-size="12.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">音叉同频共振：真波动传染给对的人</text>
     <text x="468" y="114" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">例：妈妈眼里含泪却在笑，家长瞬间鼻子一酸</text>
-
     <!-- 左下：中性陈述 -->
     <rect x="136" y="154" width="296" height="102" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="156" y="182" font-size="15" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-serif)">中性陈述</text>
     <text x="156" y="208" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">平铺直叙念参数、念卖点，像产品说明书</text>
     <text x="156" y="232" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">乘数为 0 → 前面要素再好也干巴巴</text>
-
     <!-- 右下：别的要素在起作用 -->
     <rect x="448" y="154" width="312" height="102" rx="12" fill="rgba(184, 74, 57, 0.09)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.2" stroke-dasharray="4 3" />
     <text x="468" y="182" font-size="15" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">别的要素在起作用</text>
@@ -75,7 +69,6 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
         <stop offset="100%" stop-color="#B84A39" stop-opacity="0.02" />
       </linearGradient>
     </defs>
-
     <!-- 网格与纵轴 -->
     <line x1="68" y1="42" x2="764" y2="42" stroke="var(--jd-border)" stroke-dasharray="3 3" />
     <line x1="68" y1="74" x2="764" y2="74" stroke="var(--jd-border)" stroke-dasharray="3 3" />
@@ -83,14 +76,12 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
     <line x1="68" y1="138" x2="764" y2="138" stroke="var(--jd-border)" stroke-dasharray="3 3" />
     <line x1="68" y1="170" x2="764" y2="170" stroke="var(--jd-border-strong)" stroke-width="1.4" />
     <line x1="68" y1="30" x2="68" y2="170" stroke="var(--jd-border-strong)" stroke-width="1.4" />
-
     <!-- 纵轴刻度 -->
     <text x="56" y="46" text-anchor="end" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">5 强</text>
     <text x="56" y="78" text-anchor="end" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">4</text>
     <text x="56" y="110" text-anchor="end" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">3</text>
     <text x="56" y="142" text-anchor="end" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">2</text>
     <text x="56" y="174" text-anchor="end" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">1 弱</text>
-
     <!-- 节点坐标:
       P1 (0-3s, 3): x=126, y=106
       P2 (3-7s, 4下沉蓄力): x=268, y=74
@@ -100,53 +91,41 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
     -->
     <!-- 面积填充 -->
     <path d="M 126 170 L 126 106 C 176 106, 218 74, 268 74 C 318 74, 366 42, 416 42 C 466 42, 514 106, 564 106 C 614 106, 658 42, 708 42 L 708 170 Z" fill="url(#emo-grad)" />
-
     <!-- 平滑曲线 -->
     <path d="M 126 106 C 176 106, 218 74, 268 74 C 318 74, 366 42, 416 42 C 466 42, 514 106, 564 106 C 614 106, 658 42, 708 42" fill="none" stroke="var(--jd-accent, #B84A39)" stroke-width="2.8" />
-
     <!-- 关键节点 -->
     <circle cx="126" cy="106" r="5.5" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="2.5" />
     <text x="126" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">强度 3</text>
-
     <circle cx="268" cy="74" r="5.5" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="2.5" />
     <text x="268" y="60" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">强度 4</text>
-
     <!-- 转折高亮点 -->
     <circle cx="416" cy="42" r="7" fill="var(--jd-green, #2D6A4F)" stroke="var(--jd-surface)" stroke-width="2" />
     <rect x="352" y="12" width="128" height="22" rx="11" fill="var(--jd-green, #2D6A4F)" />
     <text x="416" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-mono)">★ 关键转折 · 5</text>
-
     <circle cx="564" cy="106" r="5.5" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="2.5" />
     <text x="564" y="92" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">强度 3</text>
-
     <!-- 收尾峰值点 -->
     <circle cx="708" cy="42" r="7" fill="var(--jd-accent, #B84A39)" stroke="var(--jd-surface)" stroke-width="2" />
     <rect x="646" y="12" width="124" height="22" rx="11" fill="var(--jd-accent, #B84A39)" />
     <text x="708" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-mono)">★ 收尾峰值 · 5</text>
-
     <!-- 底部 5 段详情标签 -->
     <g font-family="var(--jd-font-sans)" text-anchor="middle">
       <text x="126" y="192" font-size="12.5" font-weight="700" fill="var(--jd-ink)">自嘲 / 难以启齿</text>
       <text x="126" y="210" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">0–3 秒</text>
       <text x="126" y="228" font-size="11" fill="var(--jd-ink-secondary)">叠在：需求外壳</text>
-
       <text x="268" y="192" font-size="12.5" font-weight="700" fill="var(--jd-ink)">无奈 / 心疼钱</text>
       <text x="268" y="210" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">3–7 秒</text>
       <text x="268" y="228" font-size="11" fill="var(--jd-ink-secondary)">叠在：痛点 + PK</text>
-
       <text x="416" y="192" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)">恍然大悟 → 笃定</text>
       <text x="416" y="210" font-size="11" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">7–12 秒</text>
       <text x="416" y="228" font-size="11" fill="var(--jd-ink-secondary)">叠在：痛点原理法</text>
-
       <text x="564" y="192" font-size="12.5" font-weight="700" fill="var(--jd-ink)">较劲 / 挑衅</text>
       <text x="564" y="210" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">20–28 秒</text>
       <text x="564" y="228" font-size="11" fill="var(--jd-ink-secondary)">叠在：双秒表实验</text>
-
       <text x="708" y="192" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)">心疼 / 温柔坚定</text>
       <text x="708" y="210" font-size="11" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">42–48 秒</text>
       <text x="708" y="228" font-size="11" fill="var(--jd-ink-secondary)">叠在：场景 + 促单</text>
     </g>
-
     <!-- 总结栏 -->
     <rect x="68" y="246" width="696" height="30" rx="7" fill="var(--jd-surface-soft)" />
     <text x="416" y="265" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">最精妙处：7–12 秒「后来我才知道」配眼神下垂转抬起、语速放慢，瞬间把无奈翻成笃定，打开了后面卖产品的通道。</text>
@@ -160,41 +139,32 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
   <svg viewBox="0 0 780 262" width="100%" style="max-width:780px;height:auto;display:block;margin:0 auto;" role="img" aria-label="情绪在一条视频里打三份工与信任三路径铁律图">
     <!-- 上半区：打三份工 -->
     <text x="390" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">情绪在一条素材里打的三份工</text>
-
     <rect x="20" y="34" width="236" height="106" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.3" />
     <text x="36" y="58" font-size="14" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-serif)">① 做外壳（拿停留）</text>
     <text x="36" y="80" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">开头 1–5 秒用强情绪开口，</text>
     <text x="36" y="97" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">把人钩住再切入内核</text>
     <text x="36" y="124" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">「如果每个人都选择沉默…」</text>
-
     <rect x="272" y="34" width="236" height="106" rx="10" fill="rgba(45, 106, 79, 0.14)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.5" />
     <text x="288" y="58" font-size="14" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">② 做放大系数（全片乘数）</text>
     <text x="288" y="80" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">叠在痛点、实验、超效、权威上，</text>
     <text x="288" y="97" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">让每个回答更有冲击力</text>
     <text x="288" y="124" font-size="11" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">痛点×无奈 · 实验×较劲 · 超效×笑</text>
-
     <rect x="524" y="34" width="236" height="106" rx="10" fill="rgba(184, 74, 57, 0.13)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" />
     <text x="540" y="58" font-size="14" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">③ 做信任的第三条路</text>
     <text x="540" y="80" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">名词化和实验都受限时，</text>
     <text x="540" y="97" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">用笃定的语气托住可信度</text>
     <text x="540" y="124" font-size="11" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">「这个你现在不需要 / 错不了」</text>
-
     <!-- 下半区：信任三路径自检铁律 -->
     <rect x="20" y="156" width="740" height="94" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" stroke-width="1.3" />
     <text x="390" y="178" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">信任三路径出街铁律：以下三样至少必须占一样（三样全无 = 不可信 = 不转化）</text>
-
     <rect x="38" y="190" width="210" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="143" y="210" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">路径 1 · 名词化 / 数字化</text>
     <text x="143" y="226" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">脚本层（苍蝇腿 / 48 秒）</text>
-
     <text x="267" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">OR</text>
-
     <rect x="286" y="190" width="210" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green, #2D6A4F)" />
     <text x="391" y="210" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">路径 2 · 视觉实验</text>
     <text x="391" y="226" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">视觉层（紫光灯 / 双秒表）</text>
-
     <text x="515" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">OR</text>
-
     <rect x="534" y="190" width="208" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" />
     <text x="638" y="210" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">路径 3 · 笃定的情绪</text>
     <text x="638" y="226" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">人物层（兜底信任）</text>
@@ -210,34 +180,28 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
   <svg viewBox="0 0 780 264" width="100%" style="max-width:780px;height:auto;display:block;margin:0 auto;" role="img" aria-label="情绪唤醒度与效价四象限选情地图">
     <text x="275" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">偏坏的感受（负效价）</text>
     <text x="595" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">偏好的感受（正效价）</text>
-
     <text x="64" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">高唤醒</text>
     <text x="64" y="102" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">（激动 · 拿停留/转发）</text>
-
     <text x="64" y="192" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">低唤醒</text>
     <text x="64" y="210" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">（平静 · 蓄力/促下单）</text>
-
     <!-- 左上 -->
     <rect x="128" y="34" width="296" height="98" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="var(--jd-accent, #B84A39)" />
     <text x="146" y="58" font-size="14" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">怀疑 · 不服 · 挑衅 · 愤怒 · 焦虑</text>
     <text x="146" y="80" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">最拿开头停留！怀疑和挑衅最安全，</text>
     <text x="146" y="98" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">愤怒与恐吓式焦虑有审核与口碑风险</text>
     <text x="146" y="120" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：辣条「就这？」/ 睫毛膏抱胸撇嘴</text>
-
     <!-- 右上 -->
     <rect x="440" y="34" width="320" height="98" rx="10" fill="rgba(45, 106, 79, 0.15)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.5" />
     <text x="458" y="58" font-size="14" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">惊喜 · 好笑 · 破防 · 感动起鸡皮疙瘩</text>
     <text x="458" y="80" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">最容易引发转发与自发传播，</text>
     <text x="458" y="98" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">最适合放在全片最高点（峰）</text>
     <text x="458" y="120" font-size="11" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">例：冰箱贴「这不是我吗」/ 定制歌破防</text>
-
     <!-- 左下 -->
     <rect x="128" y="144" width="296" height="98" rx="10" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="146" y="168" font-size="14" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-serif)">无奈 · 伤感 · 失落</text>
     <text x="146" y="190" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">单独用容易滑走，但放在转折前</text>
     <text x="146" y="208" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">是极佳的「下沉蓄力」段</text>
     <text x="146" y="230" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：DEMO-001 妈妈抖收据时的无奈</text>
-
     <!-- 右下 -->
     <rect x="440" y="144" width="320" height="98" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.4" />
     <text x="458" y="168" font-size="14" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-serif)">笃定 · 安心 · 温柔 · 满足</text>

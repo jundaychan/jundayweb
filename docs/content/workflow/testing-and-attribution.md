@@ -33,7 +33,6 @@ description: 内容科学最工程化的一环：测新三原则、ABCD 时间�
     <!-- 上半：横向排列 ABCD -->
     <text x="16" y="24" font-size="13.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">一、横向排列（沿时间轴分段替换 · ABCD 标准测新结构）</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">A 段专责测新，B 段是承上启下的「接口」必须用 S 级旧片段锁死，否则实际测的是 A+B 双变量</text>
-
     <!-- A 段 -->
     <rect x="16" y="58" width="168" height="106" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="2" />
     <rect x="16" y="58" width="168" height="26" rx="8" fill="var(--jd-accent)" />
@@ -42,7 +41,6 @@ description: 内容科学最工程化的一环：测新三原则、ABCD 时间�
     <text x="28" y="122" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">新外壳视觉 / 新金句</text>
     <text x="28" y="138" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">职责：前 3 秒把人拉住</text>
     <text x="28" y="154" font-size="9.5" font-weight="600" fill="var(--jd-accent)" font-family="var(--jd-font-mono)">状态：每条替换 1 个候选</text>
-
     <!-- B 段 接口 -->
     <rect x="200" y="58" width="206" height="106" rx="8" fill="var(--vp-c-yellow-soft)" stroke="var(--jd-amber)" stroke-width="2" />
     <rect x="200" y="58" width="206" height="26" rx="8" fill="var(--jd-amber)" />
@@ -51,7 +49,6 @@ description: 内容科学最工程化的一环：测新三原则、ABCD 时间�
     <text x="212" y="122" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">把「被吸引」自然接到「听卖点」</text>
     <text x="212" y="138" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">最易掉人区间，严禁同时换新</text>
     <text x="212" y="154" font-size="9.5" font-weight="600" fill="var(--jd-amber)" font-family="var(--jd-font-mono)">状态：固定不动</text>
-
     <!-- C 段 内核 -->
     <rect x="422" y="58" width="240" height="106" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
     <rect x="422" y="58" width="240" height="26" rx="8" fill="var(--jd-green)" />
@@ -60,7 +57,6 @@ description: 内容科学最工程化的一环：测新三原则、ABCD 时间�
     <text x="434" y="122" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">保留结构换画面，或选已验证内核</text>
     <text x="434" y="138" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">承担 USP / 实验 / 权威转化重任</text>
     <text x="434" y="154" font-size="9.5" font-weight="600" fill="var(--jd-green)" font-family="var(--jd-font-mono)">状态：固定对照</text>
-
     <!-- D 段 收尾 -->
     <rect x="678" y="58" width="186" height="106" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" stroke-width="1.4" />
     <rect x="678" y="58" width="186" height="26" rx="8" fill="var(--jd-ink-secondary)" />
@@ -69,19 +65,15 @@ description: 内容科学最工程化的一环：测新三原则、ABCD 时间�
     <text x="690" y="122" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">场景截止日 / 机制福利</text>
     <text x="690" y="138" font-size="10" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">可从已跑通收尾库选取</text>
     <text x="690" y="154" font-size="9.5" font-weight="600" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">状态：固定对照</text>
-
     <!-- 连接加号 -->
     <text x="192" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="var(--jd-ink-muted)">+</text>
     <text x="414" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="var(--jd-ink-muted)">+</text>
     <text x="670" y="116" text-anchor="middle" font-size="16" font-weight="700" fill="var(--jd-ink-muted)">+</text>
-
     <!-- 分割线 -->
     <line x1="16" y1="184" x2="864" y2="184" stroke="var(--jd-border)" stroke-width="1" />
-
     <!-- 下半：纵向排列 X + Y + Z -->
     <text x="16" y="208" font-size="13.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">二、纵向排列（同一时空多层叠加 · X + Y + Z 记法）</text>
     <text x="16" y="226" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">镜头与文案同时存在（并行关系），严格控制的是「新要素的数量 = 1」，而不是把画面减成空白</text>
-
     <!-- 左侧 X/Y 叠层盒 -->
     <rect x="16" y="242" width="420" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" stroke-width="1.2" />
     <text x="28" y="261" font-size="10.5" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">同一帧 / 同一段（纵向并行叠加）</text>
@@ -91,10 +83,8 @@ description: 内容科学最工程化的一环：测新三原则、ABCD 时间�
     <!-- Y 层 -->
     <rect x="28" y="300" width="396" height="24" rx="5" fill="var(--vp-c-green-soft)" stroke="var(--jd-green)" stroke-width="1" />
     <text x="40" y="316" font-size="10.5" font-weight="600" fill="var(--jd-green)" font-family="var(--jd-font-sans)">Y = 已验证要素（固定搭档）｜例：旧画面 / 旧文案 / 旧句式 / 旧词汇</text>
-
     <!-- 连接箭头到 Z -->
     <line x1="436" y1="288" x2="472" y2="288" stroke="var(--jd-accent)" stroke-width="1.8" marker-end="url(#arr-ta-1)" />
-
     <!-- 右侧 Z 盒 -->
     <rect x="478" y="242" width="386" height="92" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.4" />
     <text x="492" y="264" font-size="11.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">Z = 已验证后半段（B 接口 + C 内核 + D 收尾）</text>
@@ -141,63 +131,52 @@ description: 内容科学最工程化的一环：测新三原则、ABCD 时间�
     </defs>
     <text x="16" y="24" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">素材跑不动？—— 数据定位 + 四分法要素归因决策树</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">纪律：只归因编导与内容团队能改的东西；先看投放表现缩圈，再用四分法精准下刀</text>
-
     <!-- 顶层入口节点 -->
     <rect x="305" y="56" width="270" height="36" rx="8" fill="var(--jd-ink)" />
     <text x="440" y="79" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-bg)" font-family="var(--jd-font-sans)">测试素材未达预期：先看数据分布</text>
-
     <!-- 3 分支线 -->
     <path d="M 440 92 L 440 110 L 155 110 L 155 124" fill="none" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-dt-1)" />
     <path d="M 440 92 L 440 124" fill="none" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-dt-1)" />
     <path d="M 440 92 L 440 110 L 725 110 L 725 124" fill="none" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-dt-1)" />
-
     <!-- 分支 1：没消耗 -->
     <rect x="20" y="128" width="270" height="66" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.4" />
     <text x="34" y="148" font-size="11.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">现象 A：没消耗 / 3s 完播极低</text>
     <text x="34" y="167" font-size="10.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">定位：A 段外壳拉不住人，或人群定错</text>
     <text x="34" y="183" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">排查外壳时效性是否已过（近90天已跑老）</text>
-
     <!-- 分支 2：有消耗无转化 -->
     <rect x="305" y="128" width="270" height="66" rx="8" fill="var(--vp-c-yellow-soft)" stroke="var(--jd-amber)" stroke-width="1.4" />
     <text x="319" y="148" font-size="11.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">现象 B：有消耗，但无转化 / 少问价</text>
     <text x="319" y="167" font-size="10.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">定位：★ 后半段 C/D 内核或承接出问题</text>
     <text x="319" y="183" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">检查 USP、实验、权威与直播间/落地页</text>
-
     <!-- 分支 3：起量后快衰 -->
     <rect x="590" y="128" width="270" height="66" rx="8" fill="var(--vp-c-green-soft)" stroke="var(--jd-green)" stroke-width="1.4" />
     <text x="604" y="148" font-size="11.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">现象 C：起量后速衰 / ROI 走低</text>
     <text x="604" y="167" font-size="10.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">定位：要素红利衰退 / 同质化 / 竞价压力</text>
     <text x="604" y="183" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">核对同行出价、客单价，升级搭配要素分数</text>
-
     <!-- 汇聚进入四分法 -->
     <line x1="155" y1="194" x2="155" y2="216" stroke="var(--jd-ink-secondary)" stroke-width="1.3" />
     <line x1="440" y1="194" x2="440" y2="216" stroke="var(--jd-ink-secondary)" stroke-width="1.3" />
     <line x1="725" y1="194" x2="725" y2="216" stroke="var(--jd-ink-secondary)" stroke-width="1.3" />
     <line x1="155" y1="216" x2="725" y2="216" stroke="var(--jd-ink-secondary)" stroke-width="1.3" />
     <line x1="440" y1="216" x2="440" y2="232" stroke="var(--jd-ink-secondary)" stroke-width="1.4" marker-end="url(#arr-dt-1)" />
-
     <rect x="270" y="236" width="340" height="28" rx="6" fill="var(--jd-accent)" />
     <text x="440" y="254" text-anchor="middle" font-size="11.5" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-sans)">四分法逐项诊断（定位到具体零件与秒数）</text>
-
     <!-- 4 个诊断卡片 -->
     <rect x="20" y="280" width="198" height="96" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="32" y="300" font-size="11.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">1 · 数量问题</text>
     <text x="32" y="318" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：前 10 秒有几个有效要素？</text>
     <text x="32" y="336" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">信息密度过稀，单薄撑不住</text>
     <text x="32" y="360" font-size="10" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">处方：做要素加法/同帧叠加</text>
-
     <rect x="234" y="280" width="198" height="96" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="246" y="300" font-size="11.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">2 · 权重问题</text>
     <text x="246" y="318" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：用的要素在对标排第几？</text>
     <text x="246" y="336" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">抓了低频、中后段的次要要素</text>
     <text x="246" y="360" font-size="10" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">处方：重做 EV 与频率决策</text>
-
     <rect x="448" y="280" width="198" height="96" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="460" y="300" font-size="11.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">3 · 分数问题</text>
     <text x="460" y="318" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：这一项执行够不够顶？</text>
     <text x="460" y="336" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">方向对，但和 S 级样本比太糙</text>
     <text x="460" y="360" font-size="10" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">处方：逐帧打磨（99→101）</text>
-
     <rect x="662" y="280" width="198" height="96" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="674" y="300" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">4 · 组合问题</text>
     <text x="674" y="318" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：搭档的要素分别是几级？</text>

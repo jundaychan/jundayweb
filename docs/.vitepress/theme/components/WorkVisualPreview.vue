@@ -43,6 +43,34 @@ const xuanpinGates = [
   { code: 'V6', label: '复购红线', pass: true },
 ]
 
+const csPyramidLayers = [
+  { label: '顶层 · 全局 4 要素', code: '01–04', width: '58%', cls: 'is-top' },
+  { label: '中层 · 脚本 5 要素', code: '05–09', width: '78%', cls: 'is-mid' },
+  { label: '底层 · 视觉 5 要素', code: '10–14', width: '100%', cls: 'is-bot' },
+]
+
+const csHeatStars = [
+  { id: '01', grade: 's' },
+  { id: '02', grade: 's' },
+  { id: '03', grade: 'a' },
+  { id: '04', grade: 's' },
+  { id: '05', grade: 's' },
+  { id: '06', grade: 'a' },
+  { id: '07', grade: 'a' },
+  { id: '08', grade: 's' },
+  { id: '09', grade: 'a' },
+  { id: '10', grade: 's' },
+  { id: '11', grade: 's' },
+  { id: '12', grade: 'a' },
+  { id: '13', grade: 'b' },
+  { id: '14', grade: 's' },
+]
+
+const csDualTracks = [
+  { name: '外壳 · 前 3s 吸睛', val: '88%', width: '88%', cls: 'is-shell' },
+  { name: '内核 · 15–40s 转化', val: '94%', width: '94%', cls: 'is-core' },
+]
+
 const wfInputs = [
   { k: 'INPUT 01', v: '信源雷达' },
   { k: 'INPUT 02', v: '一线实证' },
@@ -98,6 +126,76 @@ const brandCells = [
             </div>
           </div>
         </div>
+      </div>
+    </div>
+
+    <!-- 01-B. 《内容营销科学 · 14 要素拆解体系》：暗黑 4:3 金字塔 × 14 星阵 × 外壳内核双轨仪表盘 -->
+    <div v-else-if="visualId === 'content-science'" class="cs-board">
+      <div class="cs-head">
+        <div>
+          <div class="cs-kicker">14 ELEMENTS · 3 CORE MODELS</div>
+          <div class="cs-title">内容营销科学拆解仪表盘</div>
+        </div>
+        <div class="cs-badge-box">
+          <div class="cs-badge-top">47 篇 · 105+ SVG</div>
+          <span class="cs-badge-sub">S×S×S · PRIVATE</span>
+        </div>
+      </div>
+
+      <div class="cs-body-grid">
+        <!-- 左：金字塔三层结构 + 14 要素热力星阵 -->
+        <div class="cs-panel">
+          <div class="cs-panel-k">金字塔三层 × 14 要素热力星阵</div>
+          <div class="cs-pyramid">
+            <div
+              v-for="layer in csPyramidLayers"
+              :key="layer.code"
+              class="cs-pyr-bar"
+              :class="layer.cls"
+              :style="{ width: layer.width }"
+            >
+              <span>{{ layer.label }}</span>
+              <i>{{ layer.code }}</i>
+            </div>
+          </div>
+          <div class="cs-star-grid">
+            <span
+              v-for="star in csHeatStars"
+              :key="star.id"
+              class="cs-star-cell"
+              :class="`is-${star.grade}`"
+            >
+              {{ star.id }}
+            </span>
+          </div>
+        </div>
+
+        <!-- 右：外壳 × 内核双轨指标 + 乘法木桶方程 -->
+        <div class="cs-panel">
+          <div class="cs-panel-k">外壳 × 内核双轨指标</div>
+          <div class="cs-tracks">
+            <div v-for="tr in csDualTracks" :key="tr.name" class="cs-track-item">
+              <div class="cs-track-row">
+                <span>{{ tr.name }}</span>
+                <strong>{{ tr.val }}</strong>
+              </div>
+              <div class="cs-track-rail">
+                <i :class="tr.cls" :style="{ width: tr.width }"></i>
+              </div>
+            </div>
+          </div>
+          <div class="cs-eq-chip">
+            <span>乘法产能</span>
+            <strong>∏ Eᵢ = 8.4×</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-foot">
+        <span class="cs-foot-pill"><i></i>全局 01–04</span>
+        <span class="cs-foot-pill is-gold"><i></i>脚本 05–09</span>
+        <span class="cs-foot-pill is-red"><i></i>视觉 10–14</span>
+        <span class="cs-foot-lock">私享门控</span>
       </div>
     </div>
 
@@ -297,6 +395,10 @@ const brandCells = [
 
 .vis-guide {
   background: linear-gradient(145deg, #ebe6dc 0%, #ded7ca 100%);
+}
+
+.vis-content-science {
+  background: linear-gradient(145deg, #111317 0%, #1f1715 100%);
 }
 
 .vis-xuanpin {
@@ -1132,5 +1234,316 @@ const brandCells = [
   width: 100%;
   height: 24px;
   display: block;
+}
+
+/* --- 01-B: 内容营销科学 · 14 要素拆解体系（暗黑 4:3 微缩仪表盘） --- */
+.cs-board {
+  width: 100%;
+  height: 100%;
+  background: #121418;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 10px;
+  padding: 11px 12px;
+  color: #f5f2eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.is-compact .cs-board {
+  padding: 9px 10px;
+  gap: 5px;
+}
+
+.is-compact .cs-title {
+  font-size: 10px;
+}
+
+.is-compact .cs-panel {
+  padding: 5px 7px;
+}
+
+.is-compact .cs-star-cell {
+  font-size: 6.5px;
+  height: 13px;
+}
+
+.is-compact .cs-foot {
+  padding-top: 4px;
+}
+
+.cs-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.cs-kicker {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.5px;
+  letter-spacing: 0.12em;
+  color: #d9624f;
+  font-weight: 700;
+}
+
+.cs-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #faf7f0;
+  margin-top: 2px;
+}
+
+.cs-badge-box {
+  text-align: right;
+  background: rgba(217, 98, 79, 0.14);
+  border: 1px solid rgba(217, 98, 79, 0.36);
+  border-radius: 7px;
+  padding: 3px 7px;
+  flex-shrink: 0;
+}
+
+.cs-badge-top {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: #f5b3a6;
+  line-height: 1.2;
+}
+
+.cs-badge-sub {
+  display: block;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  color: #d9a03e;
+  letter-spacing: 0.06em;
+  margin-top: 1px;
+}
+
+.cs-body-grid {
+  display: grid;
+  grid-template-columns: 1.18fr 0.88fr;
+  gap: 8px;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.cs-panel {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 7px;
+  padding: 7px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 5px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.cs-panel-k {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  letter-spacing: 0.05em;
+  color: rgba(245, 242, 235, 0.62);
+}
+
+.cs-pyramid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.cs-pyr-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 7px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.cs-pyr-bar i {
+  font-style: normal;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.5px;
+  opacity: 0.85;
+}
+
+.cs-pyr-bar.is-top {
+  background: rgba(217, 98, 79, 0.24);
+  border: 1px solid rgba(217, 98, 79, 0.52);
+  color: #ffd5cc;
+}
+
+.cs-pyr-bar.is-mid {
+  background: rgba(217, 160, 62, 0.2);
+  border: 1px solid rgba(217, 160, 62, 0.45);
+  color: #f6d58f;
+}
+
+.cs-pyr-bar.is-bot {
+  background: rgba(245, 242, 235, 0.08);
+  border: 1px solid rgba(245, 242, 235, 0.2);
+  color: rgba(245, 242, 235, 0.86);
+}
+
+.cs-star-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+
+.cs-star-cell {
+  height: 15px;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.cs-star-cell.is-s {
+  background: rgba(217, 98, 79, 0.34);
+  border: 1px solid rgba(217, 98, 79, 0.68);
+  color: #ffded6;
+}
+
+.cs-star-cell.is-a {
+  background: rgba(217, 160, 62, 0.24);
+  border: 1px solid rgba(217, 160, 62, 0.55);
+  color: #f8da96;
+}
+
+.cs-star-cell.is-b {
+  background: rgba(245, 242, 235, 0.08);
+  border: 1px solid rgba(245, 242, 235, 0.2);
+  color: rgba(245, 242, 235, 0.7);
+}
+
+.cs-tracks {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cs-track-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 7.5px;
+  margin-bottom: 3px;
+}
+
+.cs-track-row span {
+  color: rgba(245, 242, 235, 0.74);
+  white-space: nowrap;
+}
+
+.cs-track-row strong {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 8px;
+  color: #faf7f0;
+}
+
+.cs-track-rail {
+  height: 6px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+}
+
+.cs-track-rail i {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+}
+
+.cs-track-rail i.is-shell {
+  background: linear-gradient(90deg, #d9624f, #ea8472);
+}
+
+.cs-track-rail i.is-core {
+  background: linear-gradient(90deg, #d9a03e, #f2c36b);
+}
+
+.cs-eq-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(217, 160, 62, 0.14);
+  border: 1px solid rgba(217, 160, 62, 0.34);
+  border-radius: 5px;
+  padding: 4px 6px;
+}
+
+.cs-eq-chip span {
+  font-size: 7px;
+  color: rgba(245, 242, 235, 0.74);
+}
+
+.cs-eq-chip strong {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 8.5px;
+  color: #f6d58f;
+}
+
+.cs-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.cs-foot-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  color: rgba(245, 242, 235, 0.78);
+  white-space: nowrap;
+}
+
+.cs-foot-pill i {
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background: #d9624f;
+  box-shadow: 0 0 6px rgba(217, 98, 79, 0.7);
+}
+
+.cs-foot-pill.is-gold i {
+  background: #d9a03e;
+  box-shadow: 0 0 6px rgba(217, 160, 62, 0.7);
+}
+
+.cs-foot-pill.is-red i {
+  background: #f5f2eb;
+  box-shadow: 0 0 6px rgba(245, 242, 235, 0.55);
+}
+
+.cs-foot-lock {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.5px;
+  padding: 1.5px 5px;
+  border-radius: 99px;
+  background: rgba(217, 98, 79, 0.16);
+  border: 1px solid rgba(217, 98, 79, 0.42);
+  color: #f5b3a6;
+  white-space: nowrap;
 }
 </style>

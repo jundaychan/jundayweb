@@ -30,28 +30,23 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
         <path d="M 2 8 L 5 1 L 8 8 z" fill="var(--jd-accent, #B84A39)" />
       </marker>
     </defs>
-
     <!-- 底轴 -->
     <line x1="36" y1="212" x2="744" y2="212" stroke="var(--jd-border-strong)" stroke-width="1.4" />
-
     <!-- 柱 1: 没效果 -->
     <rect x="64" y="156" width="128" height="56" rx="8" fill="rgba(138, 132, 122, 0.22)" stroke="var(--jd-border-strong)" />
     <text x="128" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">没效果</text>
     <text x="128" y="200" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">反应：直接划走</text>
-
     <!-- 柱 2: 有效果 -->
     <rect x="226" y="122" width="128" height="90" rx="8" fill="rgba(217, 160, 62, 0.16)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.2" />
     <text x="290" y="156" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">有效果</text>
     <text x="290" y="176" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">反应：「嗯，看到了」</text>
     <text x="290" y="196" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">约 60–75 分</text>
-
     <!-- 柱 3: 99 分 -->
     <rect x="388" y="96" width="128" height="116" rx="8" fill="rgba(217, 160, 62, 0.26)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" />
     <text x="452" y="136" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">99 分（普通效果）</text>
     <text x="452" y="158" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">反应：「还行吧」</text>
     <text x="452" y="178" text-anchor="middle" font-size="11.5" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">卡在感知线下方</text>
     <text x="452" y="198" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">转化效率极低</text>
-
     <!-- 柱 4: 101 分 -->
     <rect x="550" y="28" width="160" height="184" rx="10" fill="rgba(184, 74, 57, 0.16)" stroke="var(--jd-accent, #B84A39)" stroke-width="2.2" />
     <rect x="580" y="14" width="100" height="24" rx="12" fill="var(--jd-accent, #B84A39)" />
@@ -61,17 +56,14 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
     <text x="630" y="114" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">超出预期的那一截</text>
     <text x="630" y="134" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">直接驱动停留 + 下单</text>
     <text x="630" y="176" text-anchor="middle" font-size="11" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">99 → 101 质变区</text>
-
     <!-- 红色感知线 -->
     <line x1="36" y1="88" x2="744" y2="88" stroke="var(--jd-accent, #B84A39)" stroke-width="2" stroke-dasharray="6 4" />
     <rect x="44" y="60" width="144" height="24" rx="6" fill="rgba(184, 74, 57, 0.14)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
     <text x="116" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">用户的感知线（100）</text>
-
     <!-- 感知线上移警示 -->
     <line x1="204" y1="82" x2="204" y2="54" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" marker-end="url(#se-up)" />
     <text x="214" y="66" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">感知线随同行内卷持续上移</text>
     <text x="214" y="81" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">今天的 101 分，明年可能退化为 99 分</text>
-
     <!-- 底部说明 -->
     <text x="390" y="246" text-anchor="middle" font-size="12.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">判断口诀：先问「只放 1 个 2 秒镜头让人想买，是哪个？」——不开声音给旁人看，没人出声就是还没过线。</text>
   </svg>
@@ -89,59 +81,46 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
         <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--jd-amber, #B87A1E)" />
       </marker>
     </defs>
-
     <!-- 6 个步骤卡片 -->
     <rect x="16" y="20" width="118" height="104" rx="10" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="75" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">STEP 01</text>
     <text x="75" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">选人</text>
     <text x="75" y="86" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">演员本身眼睛</text>
     <text x="75" y="103" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">轮廓就足够大</text>
-
     <line x1="134" y1="72" x2="146" y2="72" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" marker-end="url(#se-step)" />
-
     <rect x="148" y="20" width="118" height="104" rx="10" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="207" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">STEP 02</text>
     <text x="207" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">先暗</text>
     <text x="207" y="86" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">眼神下垂眯着</text>
     <text x="207" y="103" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">先造「之前」</text>
-
     <line x1="266" y1="72" x2="278" y2="72" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" marker-end="url(#se-step)" />
-
     <rect x="280" y="20" width="118" height="104" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="339" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">STEP 03</text>
     <text x="339" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">节奏</text>
     <text x="339" y="86" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">突然睁大</text>
     <text x="339" y="103" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">猛地向上抬眼</text>
-
     <line x1="398" y1="72" x2="410" y2="72" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" marker-end="url(#se-step)" />
-
     <rect x="412" y="20" width="118" height="104" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="471" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">STEP 04</text>
     <text x="471" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">机位</text>
     <text x="471" y="86" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">抬起角度正好</text>
     <text x="471" y="103" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">对准补光灯位</text>
-
     <line x1="530" y1="72" x2="542" y2="72" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" marker-end="url(#se-step)" />
-
     <rect x="544" y="20" width="118" height="104" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="var(--jd-accent, #B84A39)" />
     <text x="603" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">STEP 05</text>
     <text x="603" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">光影</text>
     <text x="603" y="86" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">光打进瞳孔</text>
     <text x="603" y="103" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">睫毛出高光</text>
-
     <line x1="662" y1="72" x2="674" y2="72" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" marker-end="url(#se-step)" />
-
     <rect x="676" y="20" width="108" height="104" rx="10" fill="rgba(184, 74, 57, 0.16)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.6" />
     <text x="730" y="42" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">STEP 06</text>
     <text x="730" y="64" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">情绪</text>
     <text x="730" y="86" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">嘴角同步带出</text>
     <text x="730" y="103" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">自信微笑收尾</text>
-
     <!-- 底部对照条 -->
     <rect x="16" y="144" width="374" height="58" rx="10" fill="rgba(45, 106, 79, 0.12)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.4" />
     <text x="34" y="169" font-size="13" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">六件全部做对 → S 级超级效果（101 分）</text>
     <text x="34" y="190" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">叠加权威 + 情绪，一眼「卧槽」，且能写进 SOP 复用</text>
-
     <rect x="406" y="144" width="378" height="58" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.2" />
     <text x="424" y="169" font-size="13" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">只看到「刷一下、眼睛大」→ 普通效果（99 分）</text>
     <text x="424" y="190" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">缺前置落差与光影情绪，观众只觉得「嗯，还行」</text>
@@ -160,65 +139,51 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
         <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--jd-ink-muted)" />
       </marker>
     </defs>
-
     <!-- 顶部分层括弧标识 -->
     <rect x="16" y="12" width="460" height="24" rx="6" fill="rgba(217, 160, 62, 0.16)" />
     <text x="246" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">脚本层 · 承诺侧（说清楚、说有感）</text>
-
     <rect x="488" y="12" width="296" height="24" rx="6" fill="rgba(184, 74, 57, 0.14)" />
     <text x="636" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">视觉层 · 兑现侧（演出来、证给你看）</text>
-
     <!-- 1 -->
     <rect x="16" y="46" width="142" height="106" rx="10" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="87" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">① 效果需求</text>
     <text x="87" y="88" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">用户想要什么</text>
     <text x="87" y="112" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">「想变白」</text>
     <text x="87" y="136" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">对应：需求要素</text>
-
     <line x1="158" y1="99" x2="171" y2="99" stroke="var(--jd-ink-muted)" stroke-width="1.4" marker-end="url(#ec-arr)" />
-
     <!-- 2 -->
     <rect x="174" y="46" width="142" height="106" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="245" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">② 效果承诺</text>
     <text x="245" y="88" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">你说能做到什么</text>
     <text x="245" y="112" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">「三天就能变白」</text>
     <text x="245" y="136" text-anchor="middle" font-size="10.5" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">工具：数字化承诺</text>
-
     <line x1="316" y1="99" x2="329" y2="99" stroke="var(--jd-ink-muted)" stroke-width="1.4" marker-end="url(#ec-arr)" />
-
     <!-- 3 -->
     <rect x="332" y="46" width="144" height="106" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="404" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">③ 效果词</text>
     <text x="404" y="88" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">怎么说得有感</text>
     <text x="404" y="112" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">「白到反光」</text>
     <text x="404" y="136" text-anchor="middle" font-size="10.5" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">工具：形容词名词化</text>
-
     <line x1="476" y1="99" x2="486" y2="99" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" marker-end="url(#ec-arr)" />
-
     <!-- 4 超级效果 -->
     <rect x="488" y="46" width="144" height="106" rx="10" fill="rgba(184, 74, 57, 0.16)" stroke="var(--jd-accent, #B84A39)" stroke-width="2" />
     <text x="560" y="68" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">④ 效果镜头</text>
     <text x="560" y="88" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">怎么演给他看</text>
     <text x="560" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">★ 超级效果在这里</text>
     <text x="560" y="136" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-mono)">前后对比 / 101分镜头</text>
-
     <line x1="632" y1="99" x2="642" y2="99" stroke="var(--jd-ink-muted)" stroke-width="1.4" marker-end="url(#ec-arr)" />
-
     <!-- 5 实验 -->
     <rect x="644" y="46" width="140" height="106" rx="10" fill="rgba(45, 106, 79, 0.13)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.4" />
     <text x="714" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">⑤ 效果证据</text>
     <text x="714" y="88" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">怎么让他相信</text>
     <text x="714" y="112" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">色卡 / 紫光灯</text>
     <text x="714" y="136" text-anchor="middle" font-size="10.5" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">对应：实验要素</text>
-
     <!-- ⑥ 效果暗示备用条 -->
     <rect x="16" y="166" width="768" height="32" rx="8" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" stroke-dasharray="5 3" />
     <text x="400" y="186" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)"><tspan font-weight="700" fill="var(--jd-ink)">⑥ 效果暗示（备用路径）：</tspan>当 ④⑤ 受品类或合规限制无法直拍时，用氛围、感官联想、他人反应让用户「感觉到」效果</text>
-
     <!-- 底部位置双轨 -->
     <rect x="16" y="206" width="376" height="30" rx="7" fill="rgba(217, 160, 62, 0.14)" />
     <text x="204" y="225" text-anchor="middle" font-size="12" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">放前 1–3 秒：</tspan>做外壳，先给结果拿停留</text>
-
     <rect x="408" y="206" width="376" height="30" rx="7" fill="rgba(184, 74, 57, 0.12)" />
     <text x="596" y="225" text-anchor="middle" font-size="12" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">放 20–35 秒：</tspan>做内核高潮，演透结果拿转化</text>
   </svg>
@@ -241,31 +206,24 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
 <div style="margin:22px 0;padding:18px 16px 14px;border-radius:14px;border:1px solid var(--jd-border);background:var(--jd-surface);">
   <svg viewBox="0 0 760 205" width="100%" style="max-width:760px;height:auto;display:block;margin:0 auto;" role="img" aria-label="峰终定律下超级效果镜头在单条视频中三次出现的强度分布图">
     <line x1="28" y1="146" x2="732" y2="146" stroke="var(--jd-border-strong)" stroke-width="1.3" />
-
     <!-- 7根柱子 -->
     <rect x="44" y="78" width="82" height="68" rx="6" fill="rgba(217, 160, 62, 0.25)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" />
     <text x="85" y="165" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">0–3 秒外壳</text>
     <text x="85" y="182" text-anchor="middle" font-size="10.5" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">① 先闪一下</text>
-
     <rect x="142" y="108" width="76" height="38" rx="6" fill="rgba(138, 132, 122, 0.2)" />
     <text x="180" y="165" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">痛点</text>
-
     <rect x="234" y="96" width="76" height="50" rx="6" fill="rgba(138, 132, 122, 0.2)" />
     <text x="272" y="165" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">品类 PK</text>
-
     <rect x="326" y="86" width="76" height="60" rx="6" fill="rgba(138, 132, 122, 0.22)" />
     <text x="364" y="165" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">USP</text>
-
     <!-- 主峰 -->
     <rect x="418" y="24" width="96" height="122" rx="8" fill="rgba(184, 74, 57, 0.22)" stroke="var(--jd-accent, #B84A39)" stroke-width="2" />
     <text x="466" y="16" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">全片主峰 (PEAK)</text>
     <text x="466" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">101 分</text>
     <text x="466" y="165" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">20–35 秒内核</text>
     <text x="466" y="182" text-anchor="middle" font-size="10.5" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">② 完整放透</text>
-
     <rect x="530" y="92" width="76" height="54" rx="6" fill="rgba(138, 132, 122, 0.2)" />
     <text x="568" y="165" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">实验 / 权威</text>
-
     <!-- 结尾回放 -->
     <rect x="622" y="52" width="96" height="94" rx="8" fill="rgba(45, 106, 79, 0.18)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.8" />
     <text x="670" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">记忆终帧 (END)</text>

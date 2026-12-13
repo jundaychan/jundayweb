@@ -36,24 +36,20 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
 <div style="margin:22px 0;padding:18px 16px 14px;border-radius:14px;border:1px solid var(--jd-border);background:var(--jd-surface);">
   <svg viewBox="0 0 780 220" width="100%" style="max-width:780px;height:auto;display:block;margin:0 auto;" role="img" aria-label="14要素跨层性审计统计条形图">
     <text x="24" y="26" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">14 要素跨层性审计结果总览（共 14 项）</text>
-
     <!-- 条 1：跨层但未标注 8个 -->
     <text x="24" y="64" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">跨层但易被误读为单层</text>
     <rect x="206" y="47" width="440" height="26" rx="6" fill="rgba(184, 74, 57, 0.2)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" />
     <text x="218" y="65" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">8 个：权威(最重) · 超级效果 · PK · 痛点 · USP · 场景 · 实验 · 情绪</text>
     <text x="660" y="65" font-size="13" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">57.1%</text>
-
     <!-- 条 2：明确跨层 3个 -->
     <text x="24" y="106" font-size="12.5" font-weight="600" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">体系已明确标注跨层</text>
     <rect x="206" y="89" width="165" height="26" rx="6" fill="rgba(217, 160, 62, 0.22)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.3" />
     <text x="218" y="107" font-size="12" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">3 个：需求 · 人群 · 特征</text>
     <text x="384" y="107" font-size="12.5" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">21.4%</text>
-
     <!-- 条 3：真·纯载体 2个 -->
     <text x="24" y="148" font-size="12.5" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">真正的纯单一载体</text>
     <rect x="206" y="131" width="110" height="26" rx="6" fill="rgba(45, 106, 79, 0.18)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.4" />
     <text x="328" y="149" font-size="12" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">2 个：同框 · 符号动作（仅此两项为纯视觉） · 14.3%</text>
-
     <!-- 条 4：不适用载体 1个 -->
     <text x="24" y="190" font-size="12.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">整片生产属性</text>
     <rect x="206" y="173" width="55" height="26" rx="6" fill="rgba(138, 132, 122, 0.2)" stroke="var(--jd-border-strong)" />
@@ -104,16 +100,12 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <!-- 表头 -->
     <rect x="16" y="14" width="152" height="36" rx="8" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="92" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">轴 2：内容对象</text>
-
     <rect x="178" y="14" width="212" height="36" rx="8" fill="rgba(217, 160, 62, 0.18)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="284" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">脚本 / 文案通道</text>
-
     <rect x="400" y="14" width="222" height="36" rx="8" fill="rgba(184, 74, 57, 0.16)" stroke="var(--jd-accent, #B84A39)" />
     <text x="511" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">视觉 / 画面通道</text>
-
     <rect x="632" y="14" width="172" height="36" rx="8" fill="rgba(45, 106, 79, 0.14)" stroke="var(--jd-green, #2D6A4F)" />
     <text x="718" y="37" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">声音 / 剪辑 / 整片</text>
-
     <!-- Row 1: 谁在买 -->
     <rect x="16" y="58" width="152" height="42" rx="7" fill="var(--jd-surface-soft)" />
     <text x="92" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">1. 谁在买</text>
@@ -123,7 +115,6 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <text x="511" y="84" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">人群画面定锚（同框人/场）</text>
     <rect x="632" y="58" width="172" height="42" rx="7" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="718" y="84" text-anchor="middle" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">口音 / 同期声同框</text>
-
     <!-- Row 2: 为什么买 -->
     <rect x="16" y="106" width="152" height="42" rx="7" fill="var(--jd-surface-soft)" />
     <text x="92" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">2. 为什么买</text>
@@ -133,7 +124,6 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <text x="511" y="132" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">视觉痛点 · 带入型场景画面</text>
     <rect x="632" y="106" width="172" height="42" rx="7" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="718" y="132" text-anchor="middle" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">氛围 BGM 烘托</text>
-
     <!-- Row 3: 凭什么是我 -->
     <rect x="16" y="154" width="152" height="42" rx="7" fill="var(--jd-surface-soft)" />
     <text x="92" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">3. 凭什么是我</text>
@@ -143,7 +133,6 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <text x="511" y="180" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">视觉 PK 对比 · 工艺微观画面</text>
     <rect x="632" y="154" width="172" height="42" rx="7" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="718" y="180" text-anchor="middle" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">双屏 / 节奏对比剪辑</text>
-
     <!-- Row 4: 有多好（重点赤陶高亮） -->
     <rect x="16" y="202" width="152" height="46" rx="7" fill="rgba(184, 74, 57, 0.18)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" />
     <text x="92" y="229" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">★ 4. 有多好</text>
@@ -155,7 +144,6 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <text x="511" y="239" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">效果链 ④⑤⑥ 视觉兑现</text>
     <rect x="632" y="202" width="172" height="46" rx="7" fill="rgba(184, 74, 57, 0.08)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.2" />
     <text x="718" y="229" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">感官音效 / 高光卡点</text>
-
     <!-- Row 5: 凭什么信 -->
     <rect x="16" y="254" width="152" height="42" rx="7" fill="var(--jd-surface-soft)" />
     <text x="92" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">5. 凭什么信</text>
@@ -165,7 +153,6 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <text x="511" y="280" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">视觉权威(人/场) · 视觉实验</text>
     <rect x="632" y="254" width="172" height="42" rx="7" fill="var(--jd-surface)" stroke="var(--jd-border)" />
     <text x="718" y="280" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">笃定情绪语气（兜底）</text>
-
     <!-- Row 6: 怎么呈现 -->
     <rect x="16" y="302" width="152" height="42" rx="7" fill="var(--jd-surface-soft)" />
     <text x="92" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">6. 怎么呈现</text>
@@ -190,34 +177,28 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <!-- 顶部原句分子框 -->
     <rect x="190" y="14" width="400" height="40" rx="10" fill="rgba(184, 74, 57, 0.14)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" />
     <text x="390" y="39" text-anchor="middle" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">分子原句：「三天就能变白」</text>
-
     <!-- 四条分叉线 -->
     <line x1="250" y1="54" x2="108" y2="86" stroke="var(--jd-border-strong)" stroke-width="1.3" />
     <line x1="340" y1="54" x2="294" y2="86" stroke="var(--jd-border-strong)" stroke-width="1.3" />
     <line x1="440" y1="54" x2="482" y2="86" stroke="var(--jd-border-strong)" stroke-width="1.3" />
     <line x1="530" y1="54" x2="670" y2="86" stroke="var(--jd-border-strong)" stroke-width="1.3" />
-
     <!-- 4 个原子 -->
     <rect x="20" y="88" width="174" height="72" rx="9" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="107" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">「变白」</text>
     <text x="107" y="130" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">① 效果需求</text>
     <text x="107" y="148" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">归属：需求要素</text>
-
     <rect x="208" y="88" width="174" height="72" rx="9" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="295" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">「能变白」</text>
     <text x="295" y="130" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">② 效果承诺</text>
     <text x="295" y="148" text-anchor="middle" font-size="10.5" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-mono)">归属：脚本承诺侧</text>
-
     <rect x="396" y="88" width="174" height="72" rx="9" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" />
     <text x="483" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">「三天」</text>
     <text x="483" y="130" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">③ 数字化效果词</text>
     <text x="483" y="148" text-anchor="middle" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">把「快」量化落特征层</text>
-
     <rect x="584" y="88" width="176" height="72" rx="9" fill="rgba(45, 106, 79, 0.12)" stroke="var(--jd-green, #2D6A4F)" />
     <text x="672" y="110" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">【时长】就能【效果】</text>
     <text x="672" y="130" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">可跨品类句式骨架</text>
     <text x="672" y="148" text-anchor="middle" font-size="10.5" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">归属：特征·金句库</text>
-
     <!-- 底部视觉兑现升级条 -->
     <rect x="20" y="176" width="740" height="46" rx="9" fill="rgba(184, 74, 57, 0.10)" stroke="var(--jd-accent, #B84A39)" stroke-dasharray="5 3" />
     <text x="390" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">若只说到这里 = 纯口头承诺（不可信）；必须接入视觉层兑现：</text>

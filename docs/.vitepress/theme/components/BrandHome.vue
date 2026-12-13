@@ -1168,6 +1168,13 @@ onUnmounted(() => {
                   <div class="gallery-index-col">
                     <span class="gallery-idx-num">{{ work.index }}</span>
                     <span class="gallery-status-pill">{{ work.status }}</span>
+                    <span v-if="work.privateAccess" class="gallery-private-pill" aria-label="私享密码保护">
+                      <svg viewBox="0 0 16 16" width="10" height="10" fill="none" aria-hidden="true">
+                        <rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                      </svg>
+                      <span>私享密码保护</span>
+                    </span>
                   </div>
 
                   <div class="gallery-title-col">
@@ -1195,8 +1202,8 @@ onUnmounted(() => {
                 <a
                   v-if="work.secondaryHref"
                   :href="work.secondaryHref"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
+                  :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
                   class="gallery-secondary-link"
                 >
                   <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
@@ -1213,6 +1220,13 @@ onUnmounted(() => {
                   <div class="gallery-index-col">
                     <span class="gallery-idx-num">{{ work.index }}</span>
                     <span class="gallery-status-pill">{{ work.status }}</span>
+                    <span v-if="work.privateAccess" class="gallery-private-pill" aria-label="私享密码保护">
+                      <svg viewBox="0 0 16 16" width="10" height="10" fill="none" aria-hidden="true">
+                        <rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                      </svg>
+                      <span>私享密码保护</span>
+                    </span>
                   </div>
 
                   <div class="gallery-title-col">
@@ -1250,7 +1264,16 @@ onUnmounted(() => {
               <div class="mobile-work-body">
                 <div class="mobile-work-meta">
                   <span class="mono-label gallery-kicker">{{ work.index }} · {{ work.category }}</span>
-                  <span class="mono-label gallery-muted">{{ work.year }}</span>
+                  <div class="mobile-work-meta-right">
+                    <span v-if="work.privateAccess" class="gallery-private-pill">
+                      <svg viewBox="0 0 16 16" width="9" height="9" fill="none" aria-hidden="true">
+                        <rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5" />
+                        <path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                      </svg>
+                      <span>私享保护</span>
+                    </span>
+                    <span class="mono-label gallery-muted">{{ work.year }}</span>
+                  </div>
                 </div>
                 <h3 class="mobile-gallery-title">{{ work.title }}</h3>
                 <p class="mobile-gallery-summary">{{ work.summary }}</p>
@@ -1278,8 +1301,8 @@ onUnmounted(() => {
                   <a
                     v-if="work.secondaryHref"
                     :href="work.secondaryHref"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
+                    :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
                     class="mobile-gallery-secondary"
                   >
                     {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
@@ -1580,6 +1603,14 @@ onUnmounted(() => {
             </a>
 
             <a
+              href="/content-science"
+              class="footer-pill-btn"
+            >
+              <span>内容营销科学</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a
               href="/product-selection"
               class="footer-pill-btn"
             >
@@ -1749,6 +1780,12 @@ onUnmounted(() => {
               <span class="mono-label">FEATURED DESTINATIONS</span>
               <div class="side-asset-links">
                 <a href="/guide/" class="side-asset-chip">《AI 商业指南》文档站 ↗</a>
+                <a
+                  href="/content-science"
+                  class="side-asset-chip"
+                >
+                  内容营销科学体系 ↗
+                </a>
                 <a
                   href="/product-selection"
                   class="side-asset-chip"
@@ -3129,6 +3166,29 @@ onUnmounted(() => {
   border-radius: 999px;
   background: rgba(244, 241, 234, 0.08);
   color: rgba(244, 241, 234, 0.7);
+}
+
+.gallery-private-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 2.5px 7px;
+  border-radius: 999px;
+  background: rgba(217, 98, 79, 0.14);
+  border: 1px solid rgba(217, 98, 79, 0.36);
+  color: #f3a695;
+  white-space: nowrap;
+}
+
+.mobile-work-meta-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .gallery-work-title {

@@ -46,7 +46,6 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
     </defs>
     <text x="16" y="24" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">新项目 0 → 1 → 10 → 100 四阶段演进路线</text>
     <text x="16" y="42" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">阶段错配是最大浪费：0→1 严禁套外壳，10→100 才系统建三大词库</text>
-
     <!-- 0->1 -->
     <rect x="16" y="58" width="198" height="142" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.6" />
     <rect x="16" y="58" width="198" height="28" rx="8" fill="var(--jd-accent)" />
@@ -56,7 +55,6 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
     <text x="28" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 最小内核验证能卖出去</text>
     <text x="28" y="156" font-size="9.5" fill="var(--jd-green)" font-family="var(--jd-font-sans)">过关：硬广卖出 1–5 单</text>
     <text x="28" y="184" font-size="9.5" font-weight="700" fill="var(--jd-danger)" font-family="var(--jd-font-sans)">禁忌：套外壳 / 建词库</text>
-
     <!-- 1->10 -->
     <rect x="234" y="58" width="198" height="142" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.6" />
     <rect x="234" y="58" width="198" height="28" rx="8" fill="var(--jd-amber)" />
@@ -66,7 +64,6 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
     <text x="246" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 内核精细打磨 + 剪辑裂变</text>
     <text x="246" y="156" font-size="9.5" fill="var(--jd-green)" font-family="var(--jd-font-sans)">前提：外壳与内核有关联</text>
     <text x="246" y="184" font-size="9.5" font-weight="700" fill="var(--jd-danger)" font-family="var(--jd-font-sans)">禁忌：另拍同水平平庸硬广</text>
-
     <!-- 10->100 -->
     <rect x="452" y="58" width="198" height="142" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.6" />
     <rect x="452" y="58" width="198" height="28" rx="8" fill="var(--jd-green)" />
@@ -76,7 +73,6 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
     <text x="464" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 权威升级（达人/明星/AI）</text>
     <text x="464" y="156" font-size="9.5" fill="var(--jd-green)" font-family="var(--jd-font-sans)">• 效果/痛点/PK 三大词库</text>
     <text x="464" y="184" font-size="9.5" font-weight="600" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">形态：矩阵化、系列化产能</text>
-
     <!-- 衰退期 -->
     <rect x="670" y="58" width="194" height="142" rx="8" fill="var(--jd-surface)" stroke="var(--jd-ink)" stroke-width="1.4" />
     <rect x="670" y="58" width="194" height="28" rx="8" fill="var(--jd-ink)" />
@@ -86,40 +82,31 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
     <text x="682" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 定期刷新全库要素权重</text>
     <text x="682" y="156" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 启动 USP 二代机制开发</text>
     <text x="682" y="184" font-size="9.5" font-weight="600" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">核心规律：越晚追，配分越高</text>
-
     <!-- 箭头 -->
     <line x1="214" y1="129" x2="230" y2="129" stroke="var(--jd-accent)" stroke-width="1.6" marker-end="url(#arr-mw-1)" />
     <line x1="432" y1="129" x2="448" y2="129" stroke="var(--jd-accent)" stroke-width="1.6" marker-end="url(#arr-mw-1)" />
     <line x1="650" y1="129" x2="666" y2="129" stroke="var(--jd-accent)" stroke-width="1.6" marker-end="url(#arr-mw-1)" />
-
     <!-- 下半：AI 智能集群协作条 -->
     <rect x="16" y="220" width="848" height="106" rx="10" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="30" y="242" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">AI 落地正确姿势：不是单个「全能拆片 Agent」，而是「人机分工的智能集群」</text>
-
     <rect x="30" y="256" width="112" height="54" rx="6" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" />
     <text x="86" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">决策 Agent</text>
     <text x="86" y="294" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">人在环（最难）</text>
-
     <rect x="150" y="256" width="112" height="54" rx="6" fill="var(--vp-c-yellow-soft)" stroke="var(--jd-amber)" />
     <text x="206" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">对标 Agent</text>
     <text x="206" y="294" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">半自动寻标</text>
-
     <rect x="270" y="256" width="112" height="54" rx="6" fill="var(--vp-c-green-soft)" stroke="var(--jd-green)" />
     <text x="326" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">拆解 Agent</text>
     <text x="326" y="294" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">高度自动化</text>
-
     <rect x="390" y="256" width="112" height="54" rx="6" fill="var(--vp-c-green-soft)" stroke="var(--jd-green)" />
     <text x="446" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">统计 Agent</text>
     <text x="446" y="294" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">完全自动化</text>
-
     <rect x="510" y="256" width="112" height="54" rx="6" fill="var(--vp-c-yellow-soft)" stroke="var(--jd-amber)" />
     <text x="566" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">制作 Agent</text>
     <text x="566" y="294" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">要素组合草稿</text>
-
     <rect x="630" y="256" width="106" height="54" rx="6" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" />
     <text x="683" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">测新 Agent</text>
     <text x="683" y="294" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">人定变量设计</text>
-
     <rect x="744" y="256" width="108" height="54" rx="6" fill="var(--vp-c-yellow-soft)" stroke="var(--jd-amber)" />
     <text x="798" y="276" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">复盘 Agent</text>
     <text x="798" y="294" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">辅助四类归因</text>

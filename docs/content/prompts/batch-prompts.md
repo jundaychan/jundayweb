@@ -20,7 +20,6 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
     </defs>
     <text x="16" y="22" font-size="13.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">B4 摸家底 → B1 批量专拆 → B2 公式定级 → B3 找乘法组合 → P15 测新 → B5 四分法复盘</text>
     <text x="16" y="40" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">核心约束：S/A/B/C 初评严禁模型主观拍脑袋，严格按 W = 0.35f + 0.30P + 0.20b + 0.15c 计算并结合人工两步评级</text>
-
     <!-- 5 张卡 -->
     <rect x="16" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.6" />
     <rect x="16" y="60" width="156" height="26" rx="8" fill="var(--jd-accent)" />
@@ -29,7 +28,6 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
     <text x="26" y="124" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">筛自家有效要素差异</text>
     <text x="26" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">产出团队共识语言表</text>
     <text x="26" y="166" font-size="9.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">确定下一步专项选题</text>
-
     <rect x="189" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.5" />
     <rect x="189" y="60" width="156" height="26" rx="8" fill="var(--jd-amber)" />
     <text x="267" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-mono)">B1 · 批量专拆</text>
@@ -37,7 +35,6 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
     <text x="199" y="124" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">先建归一化命名词表</text>
     <text x="199" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">金句强制拆句式+词汇</text>
     <text x="199" y="166" font-size="9.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">输出可统计 JSON 数组</text>
-
     <rect x="362" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
     <rect x="362" y="60" width="156" height="26" rx="8" fill="var(--jd-green)" />
     <text x="440" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-mono)">B2 · 公式评级</text>
@@ -45,7 +42,6 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
     <text x="372" y="124" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">列出全部 f/p/b/c 中间值</text>
     <text x="372" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">自动触发 30 天衰退预警</text>
     <text x="372" y="166" font-size="9.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">产出 S / A / B / C 清单</text>
-
     <rect x="535" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
     <rect x="535" y="60" width="156" height="26" rx="8" fill="var(--jd-green)" />
     <text x="613" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-mono)">B3 · 组合矩阵</text>
@@ -53,7 +49,6 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
     <text x="545" y="124" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">重点标「外延 × 内延」</text>
     <text x="545" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">识别 S×S 与未试高潜对</text>
     <text x="545" y="166" font-size="9.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">喂给 P15 产出测新稿</text>
-
     <rect x="708" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-ink)" stroke-width="1.5" />
     <rect x="708" y="60" width="156" height="26" rx="8" fill="var(--jd-ink)" />
     <text x="786" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="var(--jd-bg)" font-family="var(--jd-font-mono)">B5 · 测新复盘</text>
@@ -61,7 +56,6 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
     <text x="718" y="124" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">先剥离非内容大盘变量</text>
     <text x="718" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">按数量/权重/分数/组合诊</text>
     <text x="718" y="166" font-size="9.5" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">输出下轮可执行动作</text>
-
     <line x1="172" y1="120" x2="185" y2="120" stroke="var(--jd-accent)" stroke-width="1.5" marker-end="url(#arr-bp-1)" />
     <line x1="345" y1="120" x2="358" y2="120" stroke="var(--jd-accent)" stroke-width="1.5" marker-end="url(#arr-bp-1)" />
     <line x1="518" y1="120" x2="531" y2="120" stroke="var(--jd-accent)" stroke-width="1.5" marker-end="url(#arr-bp-1)" />

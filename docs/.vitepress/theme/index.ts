@@ -5,9 +5,22 @@ import {
   checkGateStatus,
   gateState,
   isProtectedContentRoute,
+  normalizeRoutePath,
   sanitizeInternalPath,
 } from './gateAuth'
 import './style.css'
+
+function isStandaloneStaticPage(rawPath: string): boolean {
+  const p = normalizeRoutePath(rawPath)
+  return (
+    p === '/content-science' ||
+    p === '/content-science.html' ||
+    p === '/product-selection' ||
+    p === '/product-selection.html' ||
+    p === '/min-profit-model' ||
+    p === '/min-profit-model.html'
+  )
+}
 
 const theme: Theme = {
   extends: DefaultTheme,
@@ -20,6 +33,11 @@ const theme: Theme = {
       if (prevHook) {
         const prevResult = await prevHook(to)
         if (prevResult === false) return false
+      }
+
+      if (isStandaloneStaticPage(to)) {
+        window.location.assign(to)
+        return false
       }
 
       if (!isProtectedContentRoute(to)) {

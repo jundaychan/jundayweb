@@ -18,7 +18,6 @@ description: 一句台词或一个镜头往往同时承担多个任务。本页�
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 232" role="img" aria-label="一镜多面立体拆解裁决示意图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ONE SHOT · MULTI-FACET ARBITRATION · 同一个镜头，各记各的那一面</text>
-
     <!-- 左侧源素材 -->
     <rect x="16" y="48" width="248" height="156" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
     <text x="34" y="74" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">RAW SHOT · 真实样片 3–7s</text>
@@ -26,26 +25,21 @@ description: 一句台词或一个镜头往往同时承担多个任务。本页�
     <text x="34" y="128" fill="var(--vp-c-text-2)" font-size="12">口播：「补习班一个月八千，</text>
     <text x="34" y="148" fill="var(--vp-c-text-2)" font-size="12">补了整整两年，还是倒数第三。」</text>
     <text x="34" y="176" fill="var(--vp-c-text-3)" font-size="11.5">画面：素色衣妈妈 · 一沓收据 · 无奈表情</text>
-
     <!-- 连接线 -->
     <path d="M264 90 C306 90 306 64 344 64" fill="none" stroke="var(--vp-c-text-3)" stroke-width="1.3" />
     <path d="M264 114 C306 114 306 112 344 112" fill="none" stroke="var(--vp-c-text-3)" stroke-width="1.3" />
     <path d="M264 138 C306 138 306 160 344 160" fill="none" stroke="var(--vp-c-text-3)" stroke-width="1.3" />
     <path d="M264 162 C306 162 306 204 344 204" fill="none" stroke="var(--vp-c-text-3)" stroke-width="1.3" />
-
     <!-- 右侧四面归类 -->
     <rect x="348" y="44" width="456" height="38" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="364" y="68" fill="#B84A39" font-size="12.5" font-weight="700">记入 E07 品类 PK</text>
     <text x="498" y="68" fill="var(--vp-c-text-1)" font-size="12.5">老方案（补习班）花钱多却没效果 + 抖收据视觉化</text>
-
     <rect x="348" y="92" width="456" height="38" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="364" y="116" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700">记入 E05 痛点</text>
     <text x="498" y="116" fill="var(--vp-c-text-1)" font-size="12.5">家长花冤枉钱、孩子依旧倒数的挫败卡点（附记一笔）</text>
-
     <rect x="348" y="140" width="456" height="38" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="364" y="164" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">记入 E10 同框</text>
     <text x="498" y="164" fill="var(--vp-c-text-1)" font-size="12.5">素衣妈妈 + 真实一沓收据，借给内容的真实亲历感</text>
-
     <rect x="348" y="186" width="456" height="36" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="364" y="209" fill="var(--vp-c-text-2)" font-size="12.5" font-weight="700">记入 E14 情绪</text>
     <text x="498" y="209" fill="var(--vp-c-text-1)" font-size="12.5">抖收据时眉眼间的无奈与心疼，引发同频家长共鸣</text>

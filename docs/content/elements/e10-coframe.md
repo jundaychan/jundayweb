@@ -28,17 +28,14 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
     <rect x="150" y="44" width="84" height="84" rx="8" fill="#808080" />
     <text x="192" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">深底上：中间灰块显得更亮</text>
     <text x="192" y="196" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">背景 #171614 · 产品 #808080</text>
-
     <!-- 中间等号标尺 -->
     <circle cx="380" cy="86" r="16" fill="rgba(184, 74, 57, 0.14)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" />
     <text x="380" y="91" text-anchor="middle" font-size="15" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">=</text>
-
     <!-- 右：浅底 -->
     <rect x="400" y="16" width="336" height="140" rx="12" fill="#F6F3EC" stroke="var(--jd-border-strong)" stroke-width="1.2" />
     <rect x="526" y="44" width="84" height="84" rx="8" fill="#808080" />
     <text x="568" y="177" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">浅底上：同一块灰显得更暗</text>
     <text x="568" y="196" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">背景 #F6F3EC · 产品 #808080</text>
-
     <!-- 底部结论条 -->
     <rect x="24" y="206" width="712" height="1" fill="var(--jd-border)" />
   </svg>
@@ -53,20 +50,17 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
   <svg viewBox="0 0 780 278" width="100%" style="max-width:780px;height:auto;display:block;margin:0 auto;" role="img" aria-label="同框45度仰角四档阶梯图与参照群体对应">
     <!-- 基准地平线 -->
     <line x1="24" y1="216" x2="756" y2="216" stroke="var(--jd-border-strong)" stroke-width="1.2" />
-
     <!-- 1. 过低 -->
     <rect x="34" y="148" width="164" height="68" rx="10" fill="rgba(138, 132, 122, 0.14)" stroke="var(--jd-border-strong)" stroke-width="1.2" />
     <text x="116" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-serif)">① 过低</text>
     <text x="116" y="192" text-anchor="middle" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">杂乱随意 · 毫无向往</text>
     <text x="116" y="209" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">结果：直接无感划走</text>
-
     <!-- 2. 目标人群本人 -->
     <rect x="216" y="114" width="164" height="102" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.3" />
     <text x="298" y="142" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">② 目标人群本人</text>
     <text x="298" y="164" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">成员群体：像我</text>
     <text x="298" y="184" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">有关联，但没向往</text>
     <text x="298" y="204" text-anchor="middle" font-size="11" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">「跟我现在一样，买它干嘛」</text>
-
     <!-- 3. 高半个身位（黄金甜区） -->
     <rect x="398" y="64" width="176" height="152" rx="10" fill="rgba(45, 106, 79, 0.14)" stroke="var(--jd-green, #2D6A4F)" stroke-width="2.2" />
     <rect x="434" y="48" width="104" height="24" rx="12" fill="var(--jd-green, #2D6A4F)" />
@@ -77,7 +71,6 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
     <text x="486" y="164" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">例：素色针织衫妈妈</text>
     <text x="486" y="182" text-anchor="middle" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">+ 家里的小黑板</text>
     <text x="486" y="204" text-anchor="middle" font-size="11" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">「比我更会想办法的同路人」</text>
-
     <!-- 4. 过高 -->
     <rect x="592" y="24" width="154" height="192" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" stroke-dasharray="5 3" />
     <text x="669" y="54" text-anchor="middle" font-size="14" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">④ 过高（红线）</text>
@@ -87,11 +80,9 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
     <text x="669" y="156" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">结果：彻底无关</text>
     <text x="669" y="176" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">「她跟我不是一类人」</text>
     <text x="669" y="198" text-anchor="middle" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">代入感归零</text>
-
     <!-- 仰角指示虚线 -->
     <line x1="298" y1="114" x2="434" y2="66" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.4" stroke-dasharray="3 3" />
     <text x="352" y="78" text-anchor="middle" font-size="11" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">+45° 仰角</text>
-
     <!-- 底部标注栏 -->
     <rect x="34" y="232" width="712" height="34" rx="8" fill="var(--jd-surface-soft)" />
     <text x="390" y="253" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">参照群体铁律：除了控高低，还要标出「回避群体」（用户最不想成为的人）——画面沾上一点回避群体影子，仰角再对也失效。</text>
@@ -109,43 +100,31 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
     <rect x="20" y="16" width="356" height="202" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" stroke-width="1.2" />
     <text x="38" y="44" font-size="14.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">横向：沿着时间轴排（脚本逻辑）</text>
     <text x="38" y="64" font-size="12" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">信息一个接一个说完，每多讲一层都要花秒数</text>
-
     <rect x="38" y="88" width="96" height="62" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="86" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">0–3 秒</text>
     <text x="86" y="133" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">讲信息 A</text>
-
     <text x="144" y="123" text-anchor="middle" font-size="14" fill="var(--jd-ink-muted)">→</text>
-
     <rect x="154" y="88" width="96" height="62" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="202" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">3–10 秒</text>
     <text x="202" y="133" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">讲信息 B</text>
-
     <text x="260" y="123" text-anchor="middle" font-size="14" fill="var(--jd-ink-muted)">→</text>
-
     <rect x="270" y="88" width="90" height="62" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
     <text x="315" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-mono)">10–30 秒</text>
     <text x="315" y="133" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">讲信息 C</text>
-
     <rect x="38" y="168" width="322" height="34" rx="7" fill="rgba(138, 132, 122, 0.12)" />
     <text x="199" y="189" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">风险：前 3 秒信息太薄，用户等不到 B 就划走</text>
-
     <!-- 右：纵向 -->
     <rect x="396" y="16" width="364" height="202" rx="12" fill="rgba(217, 160, 62, 0.13)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.6" />
     <text x="414" y="44" font-size="14.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">纵向：同一帧内叠 4 层（同框杠杆）</text>
     <text x="414" y="64" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">第 1 帧瞬间交付身份、场域、证据与真实感</text>
-
     <rect x="414" y="76" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
     <text x="426" y="92" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 1 · 人：40 岁妈妈 · 素色针织衫（借同路人身份）</text>
-
     <rect x="414" y="104" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
     <text x="426" y="120" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 2 · 场：家用小黑板 · 黄底黑字「数学 29」（借教学感）</text>
-
     <rect x="414" y="132" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
     <text x="426" y="148" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 3 · 物：满是红叉的试卷 · 手指点着（借亲历真实感）</text>
-
     <rect x="414" y="160" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
     <text x="426" y="176" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 4 · 声：带地方口音的同期声（借「不是演员」感）</text>
-
     <text x="578" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">一帧叠 4–5 个信息元素 · 0 秒时间成本</text>
   </svg>
   <p style="margin:8px 0 0;text-align:center;font-size:12.5px;color:var(--jd-ink-muted);">图 3：纵向信息密度是前 3 秒完播率的隐藏杠杆——信息量大反而不容易划走。</p>
@@ -212,28 +191,24 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
     <!-- 表头 -->
     <text x="168" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">常见翻车症状</text>
     <text x="562" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">标准修正处方</text>
-
     <!-- Row 1 -->
     <rect x="20" y="34" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
     <text x="34" y="57" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">越贵越好：</tspan>豪宅全妆，评论说「有钱人用的」</text>
     <line x1="326" y1="53" x2="386" y2="53" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
     <rect x="394" y="34" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
     <text x="408" y="57" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">退回半个身位：换成用户家里也会有的场景与人</text>
-
     <!-- Row 2 -->
     <rect x="20" y="82" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
     <text x="34" y="105" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">画面只有货：</tspan>截帧里数不出两样陪衬元素</text>
     <line x1="326" y1="101" x2="386" y2="101" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
     <rect x="394" y="82" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
     <text x="408" y="105" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">补一双手 / 一个场景物 / 一种声音，开头叠满 3 层</text>
-
     <!-- Row 3 -->
     <rect x="20" y="130" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
     <text x="34" y="153" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">背景随手乱：</tspan>外卖盒、电线乱入，拆台显廉价</text>
     <line x1="326" y1="149" x2="386" y2="149" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
     <rect x="394" y="130" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
     <text x="408" y="153" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">先清场再布景：留下的每一样都要说得出借什么</text>
-
     <!-- Row 4 -->
     <rect x="20" y="178" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
     <text x="34" y="201" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">把猜测当结论：</tspan>默认某元素有效，从没单测过</text>

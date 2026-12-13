@@ -21,15 +21,12 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
         <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-text-3)"/>
       </marker>
     </defs>
-
     <!-- 顶标题标签 -->
     <rect x="20" y="14" width="780" height="36" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
     <text x="410" y="37" text-anchor="middle" font-size="14" font-weight="700" fill="var(--vp-c-text-1)">全局层（上层设定）：决定整条内容的战略坐标与外在辨识度</text>
-
     <!-- 左侧三大坐标容器 -->
     <rect x="20" y="68" width="540" height="170" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1.2"/>
     <text x="38" y="92" font-size="12" font-weight="700" fill="#B84A39">三大战略坐标（乘法盘子：需求 × 人群 × 类型）</text>
-
     <!-- 01 需求 -->
     <rect x="36" y="106" width="154" height="116" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1.2"/>
     <text x="50" y="128" font-size="11" font-weight="700" fill="#B84A39">01 · 原点坐标</text>
@@ -37,10 +34,8 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
     <text x="50" y="172" font-size="12" fill="var(--vp-c-text-2)">回答：为什么买</text>
     <text x="50" y="191" font-size="11" fill="var(--vp-c-text-3)">前 3–10 秒必现</text>
     <text x="50" y="208" font-size="11" fill="var(--vp-c-text-3)">文案 + 画面双载体</text>
-
     <!-- 乘号 1 -->
     <text x="202" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#B84A39">×</text>
-
     <!-- 02 人群 -->
     <rect x="214" y="106" width="154" height="116" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="228" y="128" font-size="11" font-weight="700" fill="var(--vp-c-yellow-1)">02 · 对象坐标</text>
@@ -48,10 +43,8 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
     <text x="228" y="172" font-size="12" fill="var(--vp-c-text-2)">回答：谁在买</text>
     <text x="228" y="191" font-size="11" fill="var(--vp-c-text-3)">前 1–5 秒贴标签</text>
     <text x="228" y="208" font-size="11" fill="var(--vp-c-text-3)">文案定 + 同框定</text>
-
     <!-- 乘号 2 -->
     <text x="380" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#B84A39">×</text>
-
     <!-- 03 类型 -->
     <rect x="392" y="106" width="154" height="116" rx="10" fill="rgba(45, 106, 79, 0.12)" stroke="var(--vp-c-green-1)" stroke-width="1.2"/>
     <text x="406" y="128" font-size="11" font-weight="700" fill="var(--vp-c-green-1)">03 · 生产坐标</text>
@@ -59,10 +52,8 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
     <text x="406" y="172" font-size="12" fill="var(--vp-c-text-2)">回答：怎么做出来</text>
     <text x="406" y="191" font-size="11" fill="var(--vp-c-text-3)">贯穿整片生产流程</text>
     <text x="406" y="208" font-size="11" fill="var(--vp-c-text-3)">大/小/外壳三层</text>
-
     <!-- 连接箭头到 04 特征 -->
     <line x1="560" y1="154" x2="594" y2="154" stroke="#B84A39" stroke-width="1.8" marker-end="url(#gs-arr)"/>
-
     <!-- 右侧 04 特征 -->
     <rect x="602" y="68" width="198" height="170" rx="12" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.4"/>
     <text x="618" y="92" font-size="11" font-weight="700" fill="var(--vp-c-yellow-1)">04 · 显性兜底层</text>
@@ -72,16 +63,13 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
     <text x="618" y="180" font-size="11" fill="var(--vp-c-text-2)">• 视觉：大字报、构图</text>
     <text x="618" y="198" font-size="11" fill="var(--vp-c-text-2)">• 剪辑 / VO / BGM</text>
     <text x="618" y="220" font-size="11" fill="var(--vp-c-text-3)">塔外千种表达归入此层</text>
-
     <!-- 向下制约中下层 -->
     <line x1="290" y1="238" x2="290" y2="268" stroke="var(--vp-c-text-3)" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#gs-arr-muted)"/>
     <line x1="700" y1="238" x2="700" y2="268" stroke="var(--vp-c-text-3)" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#gs-arr-muted)"/>
-
     <!-- 底部承载层 -->
     <rect x="20" y="276" width="380" height="48" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>
     <text x="210" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">脚本五要素（说服链）</text>
     <text x="210" y="314" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">痛点 → 场景 → 品类 PK → USP → 权威</text>
-
     <rect x="420" y="276" width="380" height="48" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>
     <text x="610" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">视觉五要素（镜头语言）</text>
     <text x="610" y="314" text-anchor="middle" font-size="11" fill="var(--vp-c-text-2)">同框 · 超级效果 · 实验 · 符号动作 · 情绪</text>
@@ -113,28 +101,24 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
 <div style="margin: 24px 0; padding: 20px; border-radius: 14px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider);">
   <svg viewBox="0 0 820 230" width="100%" role="img" aria-label="替换四个全局要素的重构半径对比图" style="display: block; max-width: 820px; margin: 0 auto;">
     <text x="20" y="24" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">改动一个要素，对原素材的影响半径（条形越长 = 重构成本越高）</text>
-
     <!-- 行 1: 需求 -->
     <text x="20" y="64" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">01 换「需求」</text>
     <rect x="150" y="46" width="520" height="28" rx="6" fill="rgba(184, 74, 57, 0.22)" stroke="#B84A39" stroke-width="1"/>
     <rect x="150" y="46" width="520" height="28" rx="6" fill="#B84A39" opacity="0.78"/>
     <text x="164" y="65" font-size="12" font-weight="600" fill="#F9F7F2">100% 重构 — 目的地变了，脚本、画面、证据全部重写重拍</text>
     <text x="684" y="65" font-size="12" font-weight="700" fill="#B84A39">整条重做</text>
-
     <!-- 行 2: 类型 -->
     <text x="20" y="108" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">03 换「类型」</text>
     <rect x="150" y="90" width="520" height="28" rx="6" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>
     <rect x="150" y="90" width="390" height="28" rx="6" fill="rgba(184, 74, 57, 0.52)"/>
     <text x="164" y="109" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">75% 重构 — 内核卖点可留，但演员、场地、拍剪生产线全换</text>
     <text x="684" y="109" font-size="12" font-weight="700" fill="var(--vp-c-text-2)">换生产线</text>
-
     <!-- 行 3: 人群 -->
     <text x="20" y="152" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">02 换「人群」</text>
     <rect x="150" y="134" width="520" height="28" rx="6" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>
     <rect x="150" y="134" width="235" height="28" rx="6" fill="rgba(217, 160, 62, 0.45)"/>
     <text x="164" y="153" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">45% 调整 — 换开头喊话与出镜人</text>
     <text x="684" y="153" font-size="12" font-weight="700" fill="var(--vp-c-yellow-1)">极高杠杆</text>
-
     <!-- 行 4: 特征 -->
     <text x="20" y="196" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">04 换「特征」</text>
     <rect x="150" y="178" width="520" height="28" rx="6" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>

@@ -53,7 +53,6 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
 <div style="margin:22px 0;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 262" role="img" aria-label="ABCD 测新时间轴与接口控制结构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ABCD CONTROL-VARIABLE TIMELINE · 测新结构时间轴</text>
-
     <!-- 时间刻度线 -->
     <line x1="20" y1="44" x2="800" y2="44" stroke="var(--vp-c-divider)" stroke-width="1.5" />
     <circle cx="20" cy="44" r="3.5" fill="#B84A39" />
@@ -66,45 +65,37 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
     <text x="405" y="36" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11" font-family="var(--jd-font-mono),monospace">10s</text>
     <text x="635" y="36" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11" font-family="var(--jd-font-mono),monospace">30s</text>
     <text x="800" y="36" text-anchor="end" fill="var(--vp-c-text-2)" font-size="11" font-family="var(--jd-font-mono),monospace">片尾</text>
-
     <!-- A 段 -->
     <rect x="20" y="60" width="176" height="114" rx="10" fill="rgba(184,74,57,0.12)" stroke="#B84A39" stroke-width="1.3" stroke-opacity="0.7" />
     <text x="34" y="84" fill="#B84A39" font-size="13" font-weight="700" font-family="var(--jd-font-mono),monospace">A 段 · 1–3s</text>
     <text x="34" y="106" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">唯一测新变量位</text>
     <text x="34" y="128" fill="var(--vp-c-text-2)" font-size="12">新要素必须前置放 A</text>
     <text x="34" y="148" fill="var(--vp-c-text-2)" font-size="12">每次只改 1 个变量</text>
-
     <!-- B 段 -->
     <rect x="214" y="60" width="182" height="114" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3" stroke-opacity="0.7" />
     <text x="228" y="84" fill="var(--vp-c-yellow-1)" font-size="13" font-weight="700" font-family="var(--jd-font-mono),monospace">B 段 · 3–10s</text>
     <text x="228" y="106" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">S 级固定对照组</text>
     <text x="228" y="128" fill="var(--vp-c-text-2)" font-size="12">用已验证 S 级片段锁死</text>
     <text x="228" y="148" fill="var(--vp-c-text-2)" font-size="12">稳住承接与停留不掉人</text>
-
     <!-- C 段 -->
     <rect x="414" y="60" width="212" height="114" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-width="1.3" stroke-opacity="0.65" />
     <text x="428" y="84" fill="var(--vp-c-green-1)" font-size="13" font-weight="700" font-family="var(--jd-font-mono),monospace">C 段 · 10–30s</text>
     <text x="428" y="106" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">核心转化内核段</text>
     <text x="428" y="128" fill="var(--vp-c-text-2)" font-size="12">保留结构替换同级画面</text>
     <text x="428" y="148" fill="var(--vp-c-text-2)" font-size="12">或接入已验证内核类型</text>
-
     <!-- D 段 -->
     <rect x="644" y="60" width="156" height="114" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" stroke-width="1.2" />
     <text x="658" y="84" fill="var(--vp-c-text-2)" font-size="13" font-weight="700" font-family="var(--jd-font-mono),monospace">D 段 · 30s+</text>
     <text x="658" y="106" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">低敏收尾促单</text>
     <text x="658" y="128" fill="var(--vp-c-text-2)" font-size="12">福利机制 / 行动场景</text>
     <text x="658" y="148" fill="var(--vp-c-text-2)" font-size="12">可整段复用其他爆款</text>
-
     <!-- 三个接口标识 -->
     <rect x="176" y="186" width="58" height="24" rx="12" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1" />
     <text x="205" y="202" text-anchor="middle" fill="#B84A39" font-size="11" font-weight="700">↑ 接口 1</text>
-
     <rect x="376" y="186" width="58" height="24" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1" />
     <text x="405" y="202" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700">↑ 接口 2</text>
-
     <rect x="606" y="186" width="58" height="24" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1" />
     <text x="635" y="202" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11" font-weight="700">↑ 接口 3</text>
-
     <!-- 底部测新三原则横栏 -->
     <rect x="20" y="222" width="780" height="30" rx="8" fill="var(--vp-c-bg-soft)" />
     <text x="410" y="241" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="600">测新三原则：数量充分（4–5 条起测，别只测 1–2 条） · 控制变量（只动 1 个新要素） · 要点前置（新要素放最前面）</text>
@@ -122,37 +113,28 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
     <text x="34" y="40" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">SELECT · 选专项的 EV 决策公式</text>
     <rect x="34" y="54" width="342" height="46" rx="9" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.45" />
     <text x="205" y="83" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-mono),monospace">EV  ≈  价值 ÷ 成本 × 胜率</text>
-
     <rect x="34" y="114" width="106" height="54" rx="8" fill="rgba(184,74,57,0.10)" />
     <text x="87" y="136" text-anchor="middle" fill="#B84A39" font-size="13" font-weight="700">高价值</text>
     <text x="87" y="155" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">越靠前越值钱</text>
-
     <rect x="152" y="114" width="106" height="54" rx="8" fill="rgba(217,160,62,0.14)" />
     <text x="205" y="136" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="13" font-weight="700">低成本</text>
     <text x="205" y="155" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">金句/单镜快产</text>
-
     <rect x="270" y="114" width="106" height="54" rx="8" fill="var(--vp-c-green-soft)" />
     <text x="323" y="136" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="13" font-weight="700">高胜率</text>
     <text x="323" y="155" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">同行反复验证</text>
-
     <text x="34" y="196" fill="var(--vp-c-text-2)" font-size="12">行动铁律：先摘低垂果实拿小胜利，建正循环；求深不求多。</text>
-
     <!-- 右半：四分法复盘 -->
     <rect x="414" y="14" width="390" height="202" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="432" y="40" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">DIAGNOSE · 内容问题四分法（复盘提问顺序）</text>
-
     <rect x="432" y="54" width="354" height="30" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="446" y="74" fill="#B84A39" font-size="12.5" font-weight="700">1. 数量问题</text>
     <text x="536" y="74" fill="var(--vp-c-text-2)" font-size="12">单条抓到的要素够不够多？（做加法）</text>
-
     <rect x="432" y="92" width="354" height="30" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="446" y="112" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700">2. 权重问题</text>
     <text x="536" y="112" fill="var(--vp-c-text-2)" font-size="12">选的要素重不重要、放没放前段？</text>
-
     <rect x="432" y="130" width="354" height="30" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="446" y="150" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">3. 分数问题</text>
     <text x="536" y="150" fill="var(--vp-c-text-2)" font-size="12">单个具体执行顶不顶？（99→101 打磨）</text>
-
     <rect x="432" y="168" width="354" height="30" rx="7" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.4" />
     <text x="446" y="188" fill="#B84A39" font-size="12.5" font-weight="700">4. 复用/组合</text>
     <text x="536" y="188" fill="var(--vp-c-text-1)" font-size="12">S 级是否配了 C 级？好要素用透了吗？</text>
