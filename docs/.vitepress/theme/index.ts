@@ -28,6 +28,24 @@ const theme: Theme = {
   enhanceApp({ router }) {
     if (typeof window === 'undefined') return
 
+    // 避免 VitePress usePrefetch 在未解锁公开页对受边缘 401 保护的 /assets/content_*.js 发起投机预取产生控制台噪音
+    const head = document.head as HTMLHeadElement & { __jdPrefetchGuard?: boolean }
+    if (head && !head.__jdPrefetchGuard) {
+      head.__jdPrefetchGuard = true
+      const origAppendChild = head.appendChild.bind(head)
+      head.appendChild = ((node: Node) => {
+        if (
+          !gateState.unlocked &&
+          node instanceof HTMLLinkElement &&
+          node.rel === 'prefetch' &&
+          /\/assets\/(?:chunks\/)?content[_-]/i.test(node.getAttribute('href') || '')
+        ) {
+          return node
+        }
+        return origAppendChild(node)
+      }) as typeof head.appendChild
+    }
+
     const prevHook = router.onBeforeRouteChange
     router.onBeforeRouteChange = async (to: string) => {
       if (prevHook) {
