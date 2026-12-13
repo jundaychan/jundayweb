@@ -158,7 +158,8 @@
   --vp-local-search-highlight-bg: rgba(184, 74, 57, 0.16);
   --vp-local-search-highlight-text: #9E3C2D;
 
-  /* --- 侧边栏背景 --- */
+  /* --- 侧边栏背景与悬浮药丸顶栏高度 --- */
+  --vp-nav-height: 86px;
   --vp-sidebar-bg-color: #F2EFE8;
   --vp-nav-bg-color: rgba(249, 247, 242, 0.84);
 }
@@ -293,28 +294,105 @@
 }
 
 /* ============================================================
-   4. 顶部导航栏：玻璃杂志顶栏 + 小海豹专属徽标 + 日/夜刊胶囊
+   4. 顶部导航栏：全站像素级统一居中悬浮磨砂玻璃药丸顶栏
+      （与首页 /、/min-profit-model、/product-selection、/content-science 100% 一致）
    ============================================================ */
-.VPNavBar {
-  background: var(--vp-nav-bg-color) !important;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--vp-c-divider) !important;
+.VPNav {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 120 !important;
+  pointer-events: none !important;
+  background: transparent !important;
 }
 
-.VPNavBar.has-sidebar .content-body,
-.VPNavBar:not(.top) .content-body {
+.VPNavScreen {
+  pointer-events: auto !important;
+  top: 82px !important;
+  background: var(--vp-c-bg) !important;
+}
+
+.VPNavBar,
+.VPNavBar.has-sidebar,
+.VPNavBar.top,
+.VPNavBar.screen-open {
+  position: relative !important;
+  height: auto !important;
+  padding: 16px 16px 0 !important;
   background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: none !important;
+  pointer-events: none !important;
+}
+
+.VPNavBar .divider {
+  display: none !important;
+}
+
+.VPNavBar .wrapper,
+.VPNavBar.has-sidebar .wrapper {
+  padding: 0 !important;
+  pointer-events: none !important;
+}
+
+.VPNavBar .container,
+.VPNavBar.has-sidebar .container {
+  pointer-events: auto !important;
+  position: relative !important;
+  width: 100% !important;
+  max-width: 920px !important;
+  height: 54px !important;
+  margin: 0 auto !important;
+  padding: 0 10px 0 12px !important;
+  border-radius: 999px !important;
+  background: rgba(249, 247, 242, 0.84) !important;
+  border: 1px solid rgba(23, 22, 20, 0.12) !important;
+  box-shadow: 0 10px 30px rgba(23, 22, 20, 0.08) !important;
+  backdrop-filter: blur(18px) saturate(150%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(150%) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+}
+
+.dark .VPNavBar .container,
+.dark .VPNavBar.has-sidebar .container {
+  background: rgba(16, 17, 20, 0.8) !important;
+  border-color: rgba(247, 244, 236, 0.14) !important;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36) !important;
+}
+
+.VPNavBar .title,
+.VPNavBar.has-sidebar .title {
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+  background: transparent !important;
+  flex-shrink: 0 !important;
+}
+
+.VPNavBarTitle.has-sidebar .title {
+  border-bottom-color: transparent !important;
 }
 
 .VPNavBarTitle .title {
   display: inline-flex !important;
-  align-items: center;
-  gap: 10px;
+  align-items: center !important;
+  gap: 9px !important;
+  height: auto !important;
+  padding: 4px 8px 4px 4px !important;
+  border-radius: 999px !important;
   font-family: var(--jd-font-serif) !important;
-  font-size: 18px !important;
+  font-size: 19px !important;
   font-weight: 700 !important;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.01em !important;
+  line-height: 1 !important;
   color: var(--vp-c-text-1) !important;
   border-bottom: none !important;
 }
@@ -328,45 +406,84 @@
 }
 
 .dark .jd-nav-seal {
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.42);
 }
 
-.jd-nav-section-tag {
-  font-family: var(--jd-font-sans);
-  font-size: 12.5px;
-  font-weight: 500;
-  color: var(--vp-c-text-2);
-  white-space: nowrap;
-  letter-spacing: 0.02em;
-  margin-left: -2px;
+.VPNavBar .content,
+.VPNavBar.has-sidebar .content {
+  position: static !important;
+  padding: 0 !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
 }
 
-@media (max-width: 480px) {
-  .jd-nav-section-tag {
-    display: none;
+.VPNavBar .content-body,
+.VPNavBar.has-sidebar .content-body,
+.VPNavBar:not(.top) .content-body {
+  height: 52px !important;
+  background: transparent !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 6px !important;
+}
+
+.VPNavBarMenu {
+  order: 1 !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+}
+
+@media (max-width: 820px) {
+  .VPNavBarMenu {
+    display: none !important;
   }
 }
 
-/* 桌面端隐藏 VitePress 默认小滑块，改用全站统一的「日刊 / 夜刊」胶囊 */
-@media (min-width: 768px) {
-  .VPNavBarAppearance {
+.VPNavBarSearch {
+  order: 2 !important;
+  flex-grow: 0 !important;
+  padding-left: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.VPNavBarAppearance,
+.VPNavBarExtra {
+  display: none !important;
+}
+
+.VPNavBarHamburger {
+  order: 4 !important;
+  width: 34px !important;
+  height: 34px !important;
+  border-radius: 50% !important;
+  border: 1px solid var(--jd-border-strong) !important;
+  flex-shrink: 0 !important;
+}
+
+@media (min-width: 821px) {
+  .VPNavBarHamburger {
     display: none !important;
   }
 }
 
 .jd-theme-pill {
+  order: 3 !important;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 32px;
+  height: 34px;
   padding: 0 12px;
-  margin-left: 10px;
+  margin-left: 0;
   border-radius: 999px;
   border: 1px solid var(--jd-border-strong);
-  background: var(--vp-c-bg-elv);
+  background: transparent;
   color: var(--vp-c-text-1);
   font-family: var(--jd-font-sans);
-  font-size: 12px;
+  font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
@@ -395,12 +512,10 @@
   display: inline-block;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 820px) {
   .jd-theme-pill {
-    height: 30px;
-    padding: 0 9px;
-    margin-left: 6px;
-    margin-right: 4px;
+    height: 34px;
+    padding: 0 10px;
   }
   .jd-theme-pill .jd-label-day,
   .jd-theme-pill .jd-label-night {
@@ -408,31 +523,66 @@
   }
 }
 
-/* 导航链接与下拉菜单 */
+/* 导航链接与下拉菜单（与首页/专题页 .pill-link 像素级一致） */
 .VPNavBarMenuLink {
+  display: inline-flex !important;
+  align-items: center !important;
+  height: 34px !important;
+  line-height: 1 !important;
   font-size: 13.5px !important;
   font-weight: 500 !important;
   color: var(--vp-c-text-2) !important;
-  padding: 0 12px !important;
+  padding: 0 13px !important;
+  border-radius: 999px !important;
   white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  transition: color 0.2s ease, background-color 0.2s ease !important;
 }
 
-.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink:hover {
+  color: var(--vp-c-text-1) !important;
+  background: var(--vp-c-default-soft) !important;
+}
+
 .VPNavBarMenuLink.active {
   color: var(--vp-c-brand-1) !important;
+  background: var(--vp-c-brand-soft) !important;
+  font-weight: 600 !important;
+}
+
+.VPNavBarMenuGroup {
+  display: inline-flex !important;
+  align-items: center !important;
 }
 
 .VPNavBarMenuGroup .button {
+  display: inline-flex !important;
+  align-items: center !important;
+  height: 34px !important;
+  line-height: 1 !important;
   font-size: 13.5px !important;
   font-weight: 500 !important;
   color: var(--vp-c-text-2) !important;
-  padding: 0 12px !important;
+  padding: 0 11px 0 13px !important;
+  border-radius: 999px !important;
   white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  transition: color 0.2s ease, background-color 0.2s ease !important;
 }
 
-.VPNavBarMenuGroup .button:hover,
+.VPNavBarMenuGroup .button:hover {
+  color: var(--vp-c-text-1) !important;
+  background: var(--vp-c-default-soft) !important;
+}
+
 .VPNavBarMenuGroup.active .button {
   color: var(--vp-c-brand-1) !important;
+  background: var(--vp-c-brand-soft) !important;
+  font-weight: 600 !important;
+}
+
+.VPNavBarMenuGroup .menu {
+  top: calc(100% + 10px) !important;
 }
 
 .VPMenu {
@@ -446,35 +596,70 @@
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.52) !important;
 }
 
-/* 搜索按钮：暖纸胶囊化 */
+/* 搜索按钮：克制紧凑圆形放大镜图标（不撑宽药丸，点击照常打开 ⌘K 搜索） */
 .DocSearch-Button {
-  border-radius: 999px !important;
-  border: 1px solid var(--vp-c-border) !important;
-  background: var(--vp-c-bg-elv) !important;
+  width: 34px !important;
   height: 34px !important;
-  padding: 0 12px !important;
+  min-width: 34px !important;
+  padding: 0 !important;
+  border-radius: 999px !important;
+  border: 1px solid var(--jd-border-strong) !important;
+  background: transparent !important;
+  justify-content: center !important;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease !important;
 }
 
 .DocSearch-Button:hover {
   border-color: var(--vp-c-brand-1) !important;
+  background: var(--vp-c-brand-soft) !important;
+}
+
+.DocSearch-Button .DocSearch-Button-Container {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
 }
 
 .DocSearch-Button .DocSearch-Search-Icon {
-  color: var(--vp-c-text-2) !important;
+  color: var(--vp-c-text-1) !important;
+  margin: 0 !important;
+  width: 15px !important;
+  height: 15px !important;
 }
 
-.DocSearch-Button-Key {
-  border-color: var(--vp-c-border) !important;
-  color: var(--vp-c-text-3) !important;
-  font-family: var(--jd-font-mono) !important;
+.DocSearch-Button:hover .DocSearch-Search-Icon {
+  color: var(--vp-c-brand-1) !important;
+}
+
+.DocSearch-Button .DocSearch-Button-Placeholder,
+.DocSearch-Button .DocSearch-Button-Keys {
+  display: none !important;
 }
 
 /* ============================================================
-   5. 侧边栏 & 页面大纲（Outline）
+   5. 侧边栏 & 页面大纲（Outline）—— 预留充足顶部空间避免与悬浮药丸重叠
    ============================================================ */
 .VPSidebar {
   background: var(--vp-sidebar-bg-color) !important;
   border-right: 1px solid var(--vp-c-divider) !important;
+}
+
+@media (min-width: 960px) {
+  .VPSidebar {
+    padding-top: 96px !important;
+  }
+}
+
+.VPLocalNav {
+  top: 78px !important;
+  background: var(--vp-c-bg) !important;
+  border-bottom: 1px solid var(--vp-c-divider) !important;
+}
+
+@media (max-width: 959px) {
+  .VPContent.has-sidebar {
+    padding-top: 86px !important;
+  }
 }
 
 .VPSidebar .group + .group {

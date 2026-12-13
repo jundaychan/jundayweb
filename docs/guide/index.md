@@ -1,10 +1,10 @@
 ---
 layout: home
-title: 板块 01 · AI 培训 — Junday AI 商业指南
+title: 板块 01 · AI 研究 — Junday AI 商业指南
 description: 面向消费品创始人与业务操盘手的 AI 商业实战指南（2026.12 焕新）。承载 Junday「能力 03：比竞争对手拥有更多解决问题的技术选择」，覆盖 4 阶段路线、旗舰模型实测、提示词与 Agent Skills 体系。
 
 hero:
-  name: "板块 01 · AI 培训"
+  name: "板块 01 · AI 研究"
   text: "比竞争对手拥有更多解决问题的技术选择"
   tagline: 《AI 商业指南》· 2026 年 12 月全量焕新。面向消费品创始人、品牌主理人与业务操盘手：从对话基础到多 Agent 并发编排，200+ 核心概念、模型工具实测与可复用工程手册，全部开源免费。
   actions:
@@ -43,7 +43,7 @@ features:
     link: /ai-landing/pitfalls
     linkText: 看避坑清单
   - title: "串联选品与内容科学，形成复利"
-    details: "AI 培训提供工程与工具杠杆，与《选品量化体检》和《内容营销科学》深度咬合，打造以 AI 驱动的消费品创新公司。"
+    details: "AI 研究提供工程与工具杠杆，与《选品量化体检》和《内容营销科学》深度咬合，打造以 AI 驱动的消费品创新公司。"
     link: /content-science
     linkText: 进入内容科学
 ---
@@ -378,7 +378,7 @@ features:
 <div class="journal-guide-body">
   <div class="journal-sec-head">
     <span class="journal-eyebrow">30-SECOND BRIEF · 板块 01 战略定位</span>
-    <h2>为什么消费品公司必须先修「AI 培训」？</h2>
+    <h2>为什么消费品公司必须先修「AI 研究」？</h2>
     <p class="subtitle">本板块直接承载 Junday「打造以 AI 驱动的消费品创新公司」中的核心能力 03——用工程与工具选择的多样性，把选品判断与内容产能放大一个量级。</p>
   </div>
   <div class="tldr-panel">
@@ -399,7 +399,7 @@ features:
     </div>
   </div>
   <div class="svg-frame">
-    <svg viewBox="0 0 860 278" role="img" aria-label="Junday 消费品创新公司三大核心能力闭环与板块 01 AI 培训定位" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <svg viewBox="0 0 860 278" role="img" aria-label="Junday 消费品创新公司三大核心能力闭环与板块 01 AI 研究定位" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
       <text x="430" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2.2" font-family="var(--jd-font-mono),monospace">JUNDAY OPERATING SYSTEM · AI-DRIVEN CONSUMER INNOVATION</text>
       <rect x="20" y="38" width="252" height="114" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" stroke-width="1.2" />
       <text x="38" y="64" fill="#C88A2E" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">CAPABILITY 01 · 选品与爆品</text>
@@ -412,7 +412,7 @@ features:
       <text x="322" y="116" fill="var(--vp-c-text-2)" font-size="12.5">14 维内容要素 × 乘法木桶模型</text>
       <text x="322" y="136" fill="var(--vp-c-text-3)" font-size="11.5">/content-science · 批量造信任</text>
       <rect x="588" y="38" width="252" height="114" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-width="1.6" />
-      <text x="606" y="64" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">CAPABILITY 03 · 本板块（AI 培训）</text>
+      <text x="606" y="64" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">CAPABILITY 03 · 本板块（AI 研究）</text>
       <text x="606" y="92" fill="var(--vp-c-text-1)" font-size="19" font-weight="700" font-family="var(--jd-font-serif),serif">拥有更多技术选择</text>
       <text x="606" y="116" fill="var(--vp-c-text-2)" font-size="12.5">模型路由 × Skills × MCP × 多 Agent</text>
       <text x="606" y="136" fill="#B84A39" font-size="11.5" font-weight="600">★ 当前所在：全链路效率与成本杠杆</text>

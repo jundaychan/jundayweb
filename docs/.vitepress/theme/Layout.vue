@@ -19,10 +19,6 @@ const route = useRoute()
 
 const isBrandHome = computed(() => frontmatter.value.pageClass === 'junday-brand-page')
 const isProtectedPage = computed(() => isProtectedContentRoute(route.path))
-const navSectionSuffix = computed(() => {
-  if (isBrandHome.value) return ''
-  return isProtectedPage.value ? '内容科学' : 'AI 培训'
-})
 const shouldShowLockOverlay = computed(
   () => isProtectedPage.value && gateState.checked && !gateState.unlocked,
 )
@@ -89,11 +85,7 @@ watch(
     </template>
 
     <template #nav-bar-title-before>
-      <JundaySealLogo :size="28" class="jd-nav-seal" />
-    </template>
-
-    <template #nav-bar-title-after>
-      <span v-if="navSectionSuffix" class="jd-nav-section-tag">· {{ navSectionSuffix }}</span>
+      <JundaySealLogo :size="30" class="jd-nav-seal" />
     </template>
 
     <template #nav-bar-content-after>

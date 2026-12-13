@@ -1,11 +1,11 @@
 ---
-title: 学习路线：板块 01 · AI 培训 4 阶段 6 步能力跃迁
+title: 学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁
 description: 2026 年 12 月全量焕新。面向消费品创始人与业务操盘手的 4 阶段 6 步 AI 能力跃迁图：从对话与模型选型，到 Agent Skills、MCP 接数据与多 Agent 业务重构。
 ---
 
 # 学习路线
 
-> **板块 01 · AI 培训 · 全站导航总图** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026 年 12 月
+> **板块 01 · AI 研究 · 全站导航总图** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026 年 12 月
 
 ::: tip 30 秒速览（核心结论）
 - **解决什么问题**：2026 年底的企业 AI 落地早已跳过「背提示词聊天」阶段，但绝大多数团队因为顺序学反（还没写 Skill 就去硬搭复杂工作流）而半途而废。本路线给出经过验证的 **4 阶段 × 6 步最优进阶顺序**。
@@ -300,12 +300,12 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 }
 </style>
 
-## 一、AI 培训 4 阶段能力跃迁全景图
+## 一、AI 研究 4 阶段能力跃迁全景图
 
 绝大多数企业卡在「买了工具但人效没涨」，是因为把阶段 1 当成了终点。下面这张图清晰标出了从 <strong>个人聊天（1.3x 效率）</strong> 到 <strong>多 Agent 与业务系统重构（10x+ 杠杆）</strong> 的真实爬坡路径——注意阶段 2 到阶段 3 之间的 <strong>「赋能拐点」</strong>。
 
 <div class="rm-svg-wrap">
-  <svg viewBox="0 0 860 326" role="img" aria-label="AI 培训 4 阶段 6 步能力跃迁全景图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+  <svg viewBox="0 0 860 326" role="img" aria-label="AI 研究 4 阶段 6 步能力跃迁全景图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="430" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2.2" font-family="var(--jd-font-mono),monospace">AI TRAINING · 4-STAGE CAPABILITY LEAP (2026.12)</text>
     <line x1="48" y1="258" x2="832" y2="258" stroke="var(--vp-c-divider)" stroke-width="1.2" />
     <line x1="48" y1="258" x2="48" y2="46" stroke="var(--vp-c-divider)" stroke-width="1.2" />
@@ -689,4 +689,4 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 - **零基础首站**：[什么是 AI：消费品与商业操盘手的底层认知课](/guide/what-is-ai)
 - **立刻省钱提效**：[2026.12 模型全景对比与 4 类角色抄作业方案](/models/comparison)
 - **直接拿提示词**：[提示词模板库总览](/prompts/index)
-- **返回板块入口**：[板块 01 · AI 培训（指南首页）](/guide/) · [企业最小盈利模型](/min-profit-model)
+- **返回板块入口**：[板块 01 · AI 研究（指南首页）](/guide/) · [企业最小盈利模型](/min-profit-model)

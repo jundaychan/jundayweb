@@ -1,8 +1,8 @@
 /**
  * Junday 品牌官网（junday.net）内容配置文件
  *
- * 定位：以 AI 驱动的消费品创新公司（五种长期底层能力 × 三大核心板块）
- * 三大核心板块：01 AI 培训 · 02 选品与爆品 · 03 内容科学
+ * 定位：以 AI 驱动的消费品创新公司（五种长期底层能力 × 四大核心专栏）
+ * 四大核心专栏：01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学
  */
 
 export interface BrandMeta {
@@ -22,7 +22,7 @@ export interface BrandMeta {
   copyright: string
 }
 
-export type CorePillarId = 'all' | 'ai-training' | 'selection' | 'content-science'
+export type CorePillarId = 'all' | 'ai-research' | 'strategy' | 'selection' | 'content-science'
 
 export interface NowItem {
   code: string
@@ -140,11 +140,11 @@ export interface PhysicsPillItem {
 export const brandMeta: BrandMeta = {
   brandName: 'Junday',
   domain: 'junday.net',
-  eyebrow: 'AI-DRIVEN CONSUMER INNOVATION · AI 培训 × 选品与爆品 × 内容科学',
+  eyebrow: 'AI-DRIVEN CONSUMER INNOVATION · AI 研究 × 战略研究 × 选品与爆品 × 内容科学',
   issueLabel: 'ISSUE 2026.12 · V4 EDITION',
   heroTitle: '打造以 AI 驱动的消费品创新公司。',
   heroLead:
-    '用 AI 实战技术、消费品选品量化引擎与内容营销科学工程，把爆品创新从偶然灵感变成可复现的长期复利。',
+    '用 AI 实战研究、商业战略模型、消费品选品量化引擎与内容营销科学工程，把爆品创新从偶然灵感变成可复现的长期复利。',
   githubUrl: 'https://github.com/jundaychan',
   githubHandle: 'github.com/jundaychan',
   email: 'hi@junday.net',
@@ -161,28 +161,36 @@ export const nowFocus: {
   summary: string
   items: NowItem[]
 } = {
-  label: 'CORE PILLARS / 三大核心板块',
+  label: 'CORE PILLARS / 四大核心专栏',
   edition: '2026 · DEC',
-  summary: '所有实战资产统一收拢为三大板块：技术杠杆、量化选品与科学表达，形成消费品创新闭环。',
+  summary: '全站资产统一收拢为四大专栏：AI 技术研究、商业战略模型、量化选品与科学表达，形成消费品创新闭环。',
   items: [
     {
       code: '01',
-      pillarId: 'ai-training',
-      title: 'AI 培训',
-      detail: '4 阶段实战路线、旗舰模型对比、Skills + MCP 与多 Agent 企业体系。',
+      pillarId: 'ai-research',
+      title: 'AI 研究',
+      detail: '《AI 商业指南》4 阶段路线、旗舰模型对比、Skills + MCP 与多 Agent 企业体系。',
       href: '/guide/',
       badge: '公开免密',
     },
     {
       code: '02',
-      pillarId: 'selection',
-      title: '选品与爆品',
-      detail: '23 要素 V2.0 双轨选品体检、xuanpin 生产工作台与企业最小盈利模型。',
-      href: '/product-selection',
-      badge: '核心引擎',
+      pillarId: 'strategy',
+      title: '战略研究',
+      detail: '《企业最小盈利模型》点线面战略、帕累托分级计算器与五大底层商业原理。',
+      href: '/min-profit-model',
+      badge: '公开免密',
     },
     {
       code: '03',
+      pillarId: 'selection',
+      title: '选品与爆品',
+      detail: '23 要素 V2.0 双轨选品体检、冷启动 30 万资金水位与 xuanpin 生产工作台。',
+      href: '/product-selection',
+      badge: '私享引擎',
+    },
+    {
+      code: '04',
       pillarId: 'content-science',
       title: '内容科学',
       detail: '14 要素交互总控台、47 篇图文手册与 AI 拆解提示词实战库。',
@@ -217,8 +225,8 @@ export const longTermCapabilities: LongTermCapabilityItem[] = [
     title: '比竞争对手拥有更多解决问题的技术选择',
     description:
       '持续掌握全球最新旗舰模型、Skill / MCP 工具链与多 Agent 编排，让 AI 成为研发、内容与运营的超级杠杆。',
-    pillarTag: 'AI 培训',
-    targetPillar: 'ai-training',
+    pillarTag: 'AI 研究',
+    targetPillar: 'ai-research',
   },
   {
     number: '04',
@@ -235,35 +243,37 @@ export const longTermCapabilities: LongTermCapabilityItem[] = [
     title: '比竞争对手更快地从成功和失败中学习',
     description:
       '用单单真净利账本、控制变量测新与数据归因把每一次试错沉淀为组织资产，让增长进入自迭代飞轮。',
-    pillarTag: '盈利模型 × 数据复盘',
-    targetPillar: 'selection',
+    pillarTag: '战略研究 × 数据复盘',
+    targetPillar: 'strategy',
     targetHref: '/min-profit-model',
   },
 ]
 
 export const pillarFilterTabs: PillarFilterTab[] = [
   { id: 'all', label: '全部体系', count: 4 },
-  { id: 'ai-training', code: '01', label: 'AI 培训', count: 1 },
-  { id: 'selection', code: '02', label: '选品与爆品', count: 2 },
-  { id: 'content-science', code: '03', label: '内容科学', count: 1 },
+  { id: 'ai-research', code: '01', label: 'AI 研究', count: 1 },
+  { id: 'strategy', code: '02', label: '战略研究', count: 1 },
+  { id: 'selection', code: '03', label: '选品与爆品', count: 1 },
+  { id: 'content-science', code: '04', label: '内容科学', count: 1 },
 ]
 
 export const preloaderGreetings: string[] = [
-  'AI 培训',
+  'AI 研究',
+  '战略研究',
   '选品与爆品',
   '内容科学',
   'Junday',
 ]
 
 export const scrambleRoles: string[] = [
-  'AI 实战技术',
+  'AI 实战研究',
+  '商业战略研究',
   '选品与爆品引擎',
   '内容营销科学',
-  '五种长期能力',
 ]
 
 export const marqueeText =
-  'Junday — AI-Driven Consumer Innovation · AI 培训 · 选品与爆品 · 内容科学 —'
+  'Junday — AI-Driven Consumer Innovation · AI 研究 · 战略研究 · 选品与爆品 · 内容科学 —'
 
 export const statMetrics: StatMetricItem[] = [
   {
@@ -275,10 +285,10 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 02',
-    value: 3,
+    value: 4,
     suffix: '',
-    label: '大核心业务板块',
-    note: '01 AI 培训 · 02 选品与爆品 · 03 内容科学',
+    label: '大核心研究专栏',
+    note: '01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学',
   },
   {
     code: 'METRIC 03',
@@ -332,19 +342,19 @@ export const toolStackGroups: ToolStackGroup[] = [
 export const selectedWorks: WorkItem[] = [
   {
     index: '01',
-    pillarId: 'ai-training',
-    pillarBadge: '01 · AI 培训',
+    pillarId: 'ai-research',
+    pillarBadge: '01 · AI 研究',
     title: '《AI 商业指南》',
     category: '4 阶段路线 · 旗舰模型 · Coding Agents',
     status: '公开免密',
     year: '2026.12',
     visualId: 'guide',
     summary:
-      '面向企业创始人与业务操盘手的 AI 商业实战培训体系。覆盖 4 阶段学习路线、200+ 核心概念、海内外旗舰模型对比、学会对话、用现成能力、写 Skill + 接 MCP 与多 Agent 企业落地。',
+      '面向企业创始人与业务操盘手的 AI 商业实战研究体系。覆盖 4 阶段学习路线、200+ 核心概念、海内外旗舰模型对比、学会对话、用现成能力、写 Skill + 接 MCP 与多 Agent 企业落地。',
     tags: ['4 阶段学习路线', 'Skills + MCP', '200+ 核心概念'],
     href: '/guide/',
     external: false,
-    ctaText: '进入 AI 培训指南',
+    ctaText: '进入 AI 研究指南',
     secondaryHref: '/roadmap',
     secondaryCtaText: '4 阶段学习路线',
     secondaryOpenInNewTab: false,
@@ -352,11 +362,28 @@ export const selectedWorks: WorkItem[] = [
   },
   {
     index: '02',
+    pillarId: 'strategy',
+    pillarBadge: '02 · 战略研究',
+    title: '《企业最小盈利模型》',
+    category: '点线面战略 · 经营毛利帕累托计算器',
+    status: '公开免密',
+    year: '2026',
+    visualId: 'mpm',
+    summary:
+      '战略研究专栏旗舰首篇：系统拆解点线面战略、产品 × 流量 × 转化三要素、经营毛利 S/A/B/C 帕累托分级计算器与 5 大底层商业原理，帮助团队在扩张前锁定高 ROI 盈利原点。',
+    tags: ['点线面战略', '帕累托分级计算器', '五大商业原理'],
+    href: '/min-profit-model',
+    external: false,
+    openInNewTab: false,
+    ctaText: '进入战略研究旗舰篇',
+  },
+  {
+    index: '03',
     pillarId: 'selection',
-    pillarBadge: '02 · 选品与爆品',
+    pillarBadge: '03 · 选品与爆品',
     title: '《消费品选品量化体检系统》',
     category: '23 维基本面图谱 · V2.0 双轨方程',
-    status: '在线交互',
+    status: '私享交互',
     year: '2026',
     visualId: 'xuanpin',
     summary:
@@ -372,26 +399,9 @@ export const selectedWorks: WorkItem[] = [
     privateAccess: true,
   },
   {
-    index: '03',
-    pillarId: 'selection',
-    pillarBadge: '02 · 选品与爆品 · 算账底座',
-    title: '《企业最小盈利模型》',
-    category: '点线面战略 · 经营毛利帕累托计算器',
-    status: '公开免密',
-    year: '2026',
-    visualId: 'mpm',
-    summary:
-      '爆品与消费品生意的算账底座：系统拆解点线面战略、产品 × 流量 × 转化三要素、经营毛利 S/A/B/C 帕累托分级计算器与 5 大底层商业原理，帮助团队在扩张前算清高 ROI 增长原点。',
-    tags: ['点线面战略', '帕累托分级计算器', '算账底座'],
-    href: '/min-profit-model',
-    external: false,
-    openInNewTab: false,
-    ctaText: '打开最小盈利模型',
-  },
-  {
     index: '04',
     pillarId: 'content-science',
-    pillarBadge: '03 · 内容科学',
+    pillarBadge: '04 · 内容科学',
     title: '《内容营销科学 · 14 要素拆解体系》',
     category: '14 维内容要素 · 47 篇全图文知识库',
     status: '交互总控 + 手册',
@@ -498,7 +508,7 @@ export const featuredEssays: EssayItem[] = [
   {
     id: 'from-ai-tools-to-ai-team',
     issue: 'NO. 03',
-    category: 'AI TRAINING',
+    category: 'AI RESEARCH',
     readTime: '5 MIN READ',
     date: '2026.10',
     title: '从“用 AI 工具”到“建 AI 团队”：消费品创新的新杠杆',
@@ -541,7 +551,7 @@ export const featuredEssays: EssayItem[] = [
 export const collaborationTopics: TopicItem[] = [
   {
     code: 'TOPIC 01',
-    title: 'AI 培训与 Agent 工作流落地',
+    title: 'AI 研究与 Agent 工作流落地',
     description: '探讨消费品与电商团队如何从单点试用跨入 Skills、MCP 与多 Agent 业务流编排。',
   },
   {
@@ -557,7 +567,8 @@ export const collaborationTopics: TopicItem[] = [
 ]
 
 export const v3PreloaderWords: string[] = [
-  'AI TRAINING',
+  'AI RESEARCH',
+  'STRATEGY',
   'PRODUCT SELECTION',
   'CONTENT SCIENCE',
   'JUNDAY',
@@ -575,15 +586,15 @@ export const shockManifestoSegments: { text: string; emphasize?: boolean }[] = [
 
 export const physicsPills: PhysicsPillItem[] = [
   { id: 'ai-consumer-innovation', label: 'AI 驱动消费品创新', style: 'terracotta' },
-  { id: 'pillar-ai-training', label: '01 AI 培训', style: 'obsidian' },
-  { id: 'pillar-selection', label: '02 选品与爆品', style: 'charcoal-accent' },
-  { id: 'pillar-content-science', label: '03 内容科学', style: 'terracotta' },
+  { id: 'pillar-ai-research', label: '01 AI 研究', style: 'obsidian' },
+  { id: 'pillar-strategy', label: '02 战略研究', style: 'ochre' },
+  { id: 'pillar-selection', label: '03 选品与爆品', style: 'charcoal-accent' },
+  { id: 'pillar-content-science', label: '04 内容科学', style: 'terracotta' },
   { id: 'five-capabilities', label: '五种长期能力', style: 'glow' },
   { id: 'factors-23', label: '23 要素选品', style: 'paper' },
   { id: 'elements-14', label: '14 要素拆解', style: 'mono-dark' },
-  { id: 'mpm', label: '最小盈利模型', style: 'ochre' },
-  { id: 'discover-demand', label: '更早发现需求', style: 'pine' },
-  { id: 'understand-user', label: '深度理解消费者', style: 'serif-paper' },
+  { id: 'mpm', label: '最小盈利模型', style: 'pine' },
+  { id: 'discover-demand', label: '更早发现需求', style: 'serif-paper' },
   { id: 'skills-mcp', label: 'Skills + MCP', style: 'obsidian' },
   { id: 'multi-agent', label: '多 Agent 编排', style: 'kraft' },
   { id: 'unit-profit', label: '单单真净利', style: 'paper' },

@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Junday',
-  description: '以 AI 驱动的消费品创新 · AI 培训 × 选品与爆品 × 内容科学',
+  description: '以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学',
 
   head: [
     ['meta', { name: 'robots', content: 'noindex, nofollow, noarchive, nosnippet, noimageindex' }],
@@ -12,18 +12,18 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'author', content: 'Junday' }],
-    ['meta', { name: 'keywords', content: 'Junday, AI驱动消费品创新, AI培训, AI商业指南, 选品与爆品, 消费品选品量化体检, 内容科学, 14要素内容营销, 最小盈利模型' }],
+    ['meta', { name: 'keywords', content: 'Junday, AI驱动消费品创新, AI研究, AI商业指南, 战略研究, 最小盈利模型, 选品与爆品, 消费品选品量化体检, 内容科学, 14要素内容营销' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Junday' }],
-    ['meta', { property: 'og:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 培训 × 选品与爆品 × 内容科学' }],
-    ['meta', { property: 'og:description', content: '打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，涵盖 AI 培训、消费品选品与爆品引擎、内容营销科学三大核心板块。' }],
+    ['meta', { property: 'og:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学' }],
+    ['meta', { property: 'og:description', content: '打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，涵盖 AI 研究、战略研究、选品与爆品、内容科学四大核心专栏。' }],
     ['meta', { property: 'og:url', content: 'https://junday.net/' }],
     ['meta', { property: 'og:image', content: 'https://junday.net/og-image.png' }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 培训 × 选品与爆品 × 内容科学' }],
-    ['meta', { name: 'twitter:description', content: '以 AI 驱动的消费品创新：AI 培训 × 选品与爆品 × 内容科学三大核心板块。' }],
+    ['meta', { name: 'twitter:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学' }],
+    ['meta', { name: 'twitter:description', content: '以 AI 驱动的消费品创新：AI 研究 × 战略研究 × 选品与爆品 × 内容科学四大核心专栏。' }],
     ['meta', { name: 'twitter:image', content: 'https://junday.net/og-image.png' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
@@ -44,11 +44,11 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'Junday',
 
-    // 导航栏：极简「首页 + 三大核心板块」全局统一架构
+    // 导航栏：全站锁死一致的「首页 + 四大核心专栏」悬浮玻璃药丸统一架构
     nav: [
       { text: '首页', link: '/' },
       {
-        text: 'AI 培训',
+        text: 'AI 研究',
         activeMatch: '^/(guide|roadmap|concepts|prompts|practice|ai100|aicode100|tools|models|agent-skills|mcp|rag|agent-guide|agent-harness|workflow|ai-landing|ecommerce|digest|sources|faq|consulting|about)',
         items: [
           {
@@ -91,12 +91,12 @@ export default defineConfig({
           },
         ],
       },
+      { text: '战略研究', link: '/min-profit-model', target: '_self' },
       {
         text: '选品与爆品',
         items: [
           { text: '消费品选品量化体检', link: '/product-selection', target: '_self' },
           { text: '完整选品生产工作台 ↗', link: 'https://xuanpin.junday.net' },
-          { text: '企业最小盈利模型', link: '/min-profit-model', target: '_self' },
         ],
       },
       {

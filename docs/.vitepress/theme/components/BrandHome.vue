@@ -123,7 +123,7 @@ function handlePreloaderReveal() {
 
 const drawerSectionLinks = [
   { id: 'manifesto', label: '愿景与五大能力' },
-  { id: 'works', label: '三大核心板块' },
+  { id: 'works', label: '四大核心专栏' },
   { id: 'essays', label: '精选深度思考' },
   { id: 'about', label: '关于与武器库' },
   { id: 'connect', label: '微信联系' },
@@ -787,30 +787,17 @@ onUnmounted(() => {
 
         <div class="pill-links">
           <a
-            href="#manifesto"
-            class="pill-link"
-            :class="{ 'is-active': activeSection === 'manifesto' || activeSection === 'capabilities' }"
-            @click.prevent="scrollToSection('manifesto')"
+            href="/"
+            class="pill-link is-active"
+            aria-current="page"
+            @click.prevent="scrollToSection('top')"
           >
-            愿景
+            首页
           </a>
-          <a href="/guide/" class="pill-link pill-pillar-link">
-            AI 培训
-          </a>
-          <a href="/product-selection" class="pill-link pill-pillar-link">
-            选品与爆品
-          </a>
-          <a href="/content-science" class="pill-link pill-pillar-link">
-            内容科学
-          </a>
-          <a
-            href="#connect"
-            class="pill-link"
-            :class="{ 'is-active': activeSection === 'connect' }"
-            @click.prevent="scrollToConnectMorph"
-          >
-            联系
-          </a>
+          <a href="/guide/" class="pill-link">AI 研究</a>
+          <a href="/min-profit-model" class="pill-link">战略研究</a>
+          <a href="/product-selection" class="pill-link">选品与爆品</a>
+          <a href="/content-science" class="pill-link">内容科学</a>
         </div>
 
         <div class="pill-actions">
@@ -950,7 +937,7 @@ onUnmounted(() => {
               </span>
             </h1>
 
-            <!-- 底部电影字幕信息带：左身份解密 + CTA，右紧凑三大核心板块卡片 -->
+            <!-- 底部电影字幕信息带：左身份解密 + CTA，右紧凑四大核心专栏卡片 -->
             <div class="hero-lower-band">
               <div class="hero-sub-col">
                 <p class="hero-scramble-sentence">
@@ -969,7 +956,7 @@ onUnmounted(() => {
                 </p>
 
                 <p class="hero-lead">
-                  用 <strong>AI 实战技术</strong>、<strong>消费品选品量化引擎</strong> 与 <strong>内容营销科学工程</strong>，把爆品创新从偶然灵感变成可复现的长期复利。
+                  用 <strong>AI 实战研究</strong>、<strong>商业战略模型</strong>、<strong>消费品选品量化引擎</strong> 与 <strong>内容营销科学工程</strong>，把爆品创新从偶然灵感变成可复现的长期复利。
                 </p>
 
                 <div class="hero-actions">
@@ -978,7 +965,7 @@ onUnmounted(() => {
                     class="btn-primary"
                     @click.prevent="scrollToSection('works')"
                   >
-                    <span>三大核心板块</span>
+                    <span>四大核心专栏</span>
                     <span aria-hidden="true">↓</span>
                   </a>
                   <a
@@ -1000,8 +987,8 @@ onUnmounted(() => {
                 </div>
               </div>
 
-              <!-- 紧凑悬浮三大核心板块直达卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
-              <aside class="now-compact-card" aria-label="三大核心板块">
+              <!-- 紧凑悬浮四大核心专栏直达卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
+              <aside class="now-compact-card" aria-label="四大核心专栏">
                 <div class="now-compact-head">
                   <span class="now-status">
                     <span class="status-dot" aria-hidden="true"></span>
@@ -1116,11 +1103,11 @@ onUnmounted(() => {
               <MagneticCircle
                 :size="150"
                 variant="dark"
-                aria-label="进入三大核心板块实战系统"
+                aria-label="进入四大核心专栏实战系统"
                 @click="scrollToSection('works')"
               >
-                <span class="mc-en">THREE PILLARS</span>
-                <span class="mc-cn">三大核心板块 ↓</span>
+                <span class="mc-en">FOUR PILLARS</span>
+                <span class="mc-cn">四大核心专栏 ↓</span>
               </MagneticCircle>
             </div>
           </div>
@@ -1175,22 +1162,22 @@ onUnmounted(() => {
       </section>
 
       <!-- ========================================================
-           第三幕：深邃暗黑画廊级「三大核心板块」实战系统与 3D 倾角浮卡 (#111214)
+           第三幕：深邃暗黑画廊级「四大核心专栏」实战系统与 3D 倾角浮卡 (#111214)
            ======================================================== -->
       <section id="works" class="dark-gallery-section">
         <div class="container">
           <div class="gallery-head">
             <div>
-              <p class="mono-label gallery-kicker">ACT 03 · THREE CORE PILLARS &amp; SYSTEMS</p>
-              <h2 class="gallery-title" data-cursor="giant">三大核心板块 · 实战系统</h2>
+              <p class="mono-label gallery-kicker">ACT 03 · FOUR CORE PILLARS &amp; SYSTEMS</p>
+              <h2 class="gallery-title" data-cursor="giant">四大核心专栏 · 实战系统</h2>
             </div>
             <p class="gallery-note">
-              全站资产清晰归类为 AI 培训、选品与爆品、内容科学三大核心板块。悬停任意系统行预览 3D 倾角画册浮卡，或按板块快速筛选。
+              全站资产清晰归类为 AI 研究、战略研究、选品与爆品、内容科学四大核心专栏。悬停任意系统行预览 3D 倾角画册浮卡，或按专栏快速筛选。
             </p>
           </div>
 
-          <!-- 三大核心板块交互筛选胶囊条 -->
-          <div class="gallery-filter-bar" role="tablist" aria-label="按三大核心板块筛选">
+          <!-- 四大核心专栏交互筛选胶囊条 -->
+          <div class="gallery-filter-bar" role="tablist" aria-label="按四大核心专栏筛选">
             <button
               v-for="tab in pillarFilterTabs"
               :key="tab.id"
@@ -1472,7 +1459,7 @@ onUnmounted(() => {
                 你好，我是 <strong>Junday</strong>。我正在围绕一个清晰的长期愿景持续实践：<em>打造一家以 AI 驱动的消费品创新公司，把爆品打造从偶然灵感升级为可复现的科学工程。</em>
               </p>
               <p class="bio-paragraph">
-                在 <strong>01 AI 培训</strong> 板块，我持续维护面向创始人与业务团队的公开实战库
+                在 <strong>01 AI 研究</strong> 专栏，我持续维护面向创始人与业务团队的公开实战库
                 <a href="/guide/" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M2.5 3.2h4.2c1 0 1.3.5 1.3 1.3v8.3c0-.7-.6-1.1-1.4-1.1H2.5V3.2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
@@ -1487,7 +1474,14 @@ onUnmounted(() => {
                   </svg>
                   <span>4 阶段学习路线</span>
                 </a>
-                ；在 <strong>02 选品与爆品</strong> 板块，我打造了 23 维双轨方程
+                ；在 <strong>02 战略研究</strong> 专栏，我以
+                <a href="/min-profit-model" class="inline-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                    <path d="M2.5 12.5h11M4 10V7.2M7.3 10V4.5M10.6 10V6M13 10V8.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                  </svg>
+                  <span>企业最小盈利模型</span>
+                </a>
+                为首篇沉淀商业底层方法论；在 <strong>03 选品与爆品</strong> 专栏，我打造了 23 维双轨方程
                 <a href="/product-selection" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
@@ -1510,17 +1504,10 @@ onUnmounted(() => {
                   </svg>
                   <span>xuanpin.junday.net</span>
                 </a>
-                ）及算账底座
-                <a href="/min-profit-model" class="inline-badge">
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
-                    <path d="M2.5 12.5h11M4 10V7.2M7.3 10V4.5M10.6 10V6M13 10V8.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
-                  </svg>
-                  <span>最小盈利模型</span>
-                </a>
-                。
+                ）。
               </p>
               <p class="bio-paragraph">
-                在 <strong>03 内容科学</strong> 板块，我通过
+                在 <strong>04 内容科学</strong> 专栏，我通过
                 <a href="/content-science" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M8 2.2 13 5v6l-5 2.8L3 11V5l5-2.8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
@@ -1652,15 +1639,7 @@ onUnmounted(() => {
             </a>
 
             <a href="/guide/" class="footer-pill-btn">
-              <span>01 AI 培训</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-
-            <a
-              href="/product-selection"
-              class="footer-pill-btn"
-            >
-              <span>02 选品与爆品</span>
+              <span>01 AI 研究</span>
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -1668,7 +1647,15 @@ onUnmounted(() => {
               href="/min-profit-model"
               class="footer-pill-btn"
             >
-              <span>最小盈利模型</span>
+              <span>02 战略研究</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="/product-selection"
+              class="footer-pill-btn"
+            >
+              <span>03 选品与爆品</span>
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -1676,7 +1663,7 @@ onUnmounted(() => {
               href="/content-science"
               class="footer-pill-btn"
             >
-              <span>03 内容科学</span>
+              <span>04 内容科学</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -1832,7 +1819,7 @@ onUnmounted(() => {
 
             <div class="side-drawer-pillars">
               <div class="side-pillar-group">
-                <span class="mono-label side-pillar-kicker">01 · AI 培训</span>
+                <span class="mono-label side-pillar-kicker">01 · AI 研究</span>
                 <div class="side-asset-links">
                   <a href="/guide/" class="side-asset-chip">AI 商业指南首页 ↗</a>
                   <a href="/roadmap" class="side-asset-chip">4 阶段学习路线 ↗</a>
@@ -1842,7 +1829,14 @@ onUnmounted(() => {
               </div>
 
               <div class="side-pillar-group">
-                <span class="mono-label side-pillar-kicker">02 · 选品与爆品</span>
+                <span class="mono-label side-pillar-kicker">02 · 战略研究</span>
+                <div class="side-asset-links">
+                  <a href="/min-profit-model" class="side-asset-chip">企业最小盈利模型 ↗</a>
+                </div>
+              </div>
+
+              <div class="side-pillar-group">
+                <span class="mono-label side-pillar-kicker">03 · 选品与爆品</span>
                 <div class="side-asset-links">
                   <a href="/product-selection" class="side-asset-chip">选品量化体检系统 ↗</a>
                   <a
@@ -1853,12 +1847,11 @@ onUnmounted(() => {
                   >
                     完整选品工作台 ↗
                   </a>
-                  <a href="/min-profit-model" class="side-asset-chip">企业最小盈利模型 ↗</a>
                 </div>
               </div>
 
               <div class="side-pillar-group">
-                <span class="mono-label side-pillar-kicker">03 · 内容科学</span>
+                <span class="mono-label side-pillar-kicker">04 · 内容科学</span>
                 <div class="side-asset-links">
                   <a href="/content-science" class="side-asset-chip">交互总控台 ↗</a>
                   <button
@@ -2144,7 +2137,7 @@ onUnmounted(() => {
   top: 16px;
   left: 0;
   right: 0;
-  z-index: 60;
+  z-index: 120;
   display: flex;
   justify-content: center;
   padding: 0 16px;
@@ -2154,26 +2147,27 @@ onUnmounted(() => {
 .glass-pill-nav {
   pointer-events: all;
   width: 100%;
-  max-width: 900px;
+  max-width: 920px;
+  height: 54px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding: 7px 10px 7px 12px;
+  gap: 12px;
+  padding: 0 10px 0 12px;
   border-radius: 999px;
   background: var(--pill-bg);
   border: 1px solid var(--pill-border);
   box-shadow: var(--pill-shadow);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
   transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
 }
 
 .glass-pill-nav.is-dark-surface {
-  background: rgba(16, 17, 20, 0.78);
-  border-color: rgba(247, 244, 236, 0.16);
+  background: rgba(16, 17, 20, 0.8);
+  border-color: rgba(247, 244, 236, 0.14);
   color: #f5f2ea;
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
 }
 
 .pill-logo {
@@ -2184,6 +2178,7 @@ onUnmounted(() => {
   color: inherit;
   padding: 4px 8px 4px 4px;
   border-radius: 999px;
+  flex-shrink: 0;
 }
 
 .pill-seal-logo {
@@ -2208,7 +2203,8 @@ onUnmounted(() => {
 
 .logo-text {
   font-family: var(--font-serif);
-  font-size: 20px;
+  font-size: 19px;
+  font-weight: 700;
   letter-spacing: 0.01em;
   line-height: 1;
 }
@@ -2221,40 +2217,43 @@ onUnmounted(() => {
 }
 
 .pill-link {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
   text-decoration: none;
   color: var(--ink-secondary);
   font-size: 13.5px;
   font-weight: 500;
-  padding: 7px 13px;
+  padding: 0 13px;
   border-radius: 999px;
   white-space: nowrap;
   flex-shrink: 0;
   transition: color 0.2s ease, background-color 0.2s ease;
 }
 
-.pill-pillar-link {
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.glass-pill-nav.is-dark-surface .pill-pillar-link {
-  color: rgba(249, 247, 242, 0.92);
-}
-
 .glass-pill-nav.is-dark-surface .pill-link {
   color: rgba(245, 242, 234, 0.76);
 }
 
-.pill-link:hover,
-.pill-link.is-active {
+.pill-link:hover {
   color: var(--ink);
   background: var(--badge-bg);
 }
 
-.glass-pill-nav.is-dark-surface .pill-link:hover,
-.glass-pill-nav.is-dark-surface .pill-link.is-active {
+.pill-link.is-active {
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+
+.glass-pill-nav.is-dark-surface .pill-link:hover {
   color: #ffffff;
   background: rgba(255, 255, 255, 0.12);
+}
+
+.glass-pill-nav.is-dark-surface .pill-link.is-active {
+  color: #ff9c8a;
+  background: rgba(217, 98, 79, 0.22);
 }
 
 .pill-guide-link {
@@ -2295,15 +2294,17 @@ onUnmounted(() => {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  height: 32px;
+  height: 34px;
   padding: 0 12px;
   border-radius: 999px;
   border: 1px solid var(--rule);
   background: transparent;
   color: inherit;
-  font-size: 12px;
-  font-weight: 500;
+  font-size: 12.5px;
+  font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 

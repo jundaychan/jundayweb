@@ -6,21 +6,21 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
   <meta name="baiduspider" content="noindex, nofollow" />
-  <title>企业最小盈利模型分析 · 选品与爆品算账底座 | Junday</title>
-  <meta name="description" content="Junday 以 AI 驱动的消费品创新 · 02 选品与爆品算账底座：系统拆解企业最小盈利模型、点线面战略、产品×流量×转化三要素、经营毛利 S/A/B/C 分级计算器与五大底层商业原理。" />
+  <title>企业最小盈利模型分析 · 战略研究 | Junday</title>
+  <meta name="description" content="Junday 以 AI 驱动的消费品创新 · 02 战略研究专栏旗舰首篇：系统拆解企业最小盈利模型、点线面战略、产品×流量×转化三要素、经营毛利 S/A/B/C 分级计算器与五大底层商业原理。" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Junday" />
-  <meta property="og:title" content="企业最小盈利模型分析 · 选品与爆品算账底座 | Junday" />
-  <meta property="og:description" content="以 AI 驱动的消费品创新 · 02 选品与爆品算账底座：点线面战略、经营毛利 S/A/B/C 帕累托分级计算器与五大商业底层方法论。" />
+  <meta property="og:title" content="企业最小盈利模型分析 · 战略研究 | Junday" />
+  <meta property="og:description" content="以 AI 驱动的消费品创新 · 02 战略研究专栏：点线面战略、经营毛利 S/A/B/C 帕累托分级计算器与五大商业底层方法论。" />
   <meta property="og:url" content="https://junday.net/min-profit-model" />
   <meta property="og:image" content="https://junday.net/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="企业最小盈利模型分析 · 选品与爆品算账底座 | Junday" />
-  <meta name="twitter:description" content="以 AI 驱动的消费品创新 · 02 选品与爆品算账底座：点线面战略与经营毛利分级计算器。" />
+  <meta name="twitter:title" content="企业最小盈利模型分析 · 战略研究 | Junday" />
+  <meta name="twitter:description" content="以 AI 驱动的消费品创新 · 02 战略研究专栏：点线面战略与经营毛利分级计算器。" />
   <meta name="twitter:image" content="https://junday.net/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -205,18 +205,19 @@
     .glass-pill-nav {
       pointer-events: all;
       width: 100%;
-      max-width: 900px;
+      max-width: 920px;
+      height: 54px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 7px 10px 7px 12px;
+      padding: 0 10px 0 12px;
       border-radius: 999px;
       background: var(--pill-bg);
       border: 1px solid var(--pill-border);
       box-shadow: var(--pill-shadow);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(18px) saturate(150%);
+      -webkit-backdrop-filter: blur(18px) saturate(150%);
       transition: background-color 0.3s ease, border-color 0.3s ease;
     }
 
@@ -320,7 +321,7 @@
 
     .logo-text {
       font-family: var(--font-serif);
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 700;
       letter-spacing: 0.01em;
       line-height: 1;
@@ -333,13 +334,17 @@
     }
 
     .pill-link {
+      display: inline-flex;
+      align-items: center;
+      height: 34px;
       text-decoration: none;
       color: var(--text-secondary);
       font-size: 13.5px;
       font-weight: 500;
-      padding: 7px 13px;
+      padding: 0 13px;
       border-radius: 999px;
       white-space: nowrap;
+      flex-shrink: 0;
       transition: color 0.2s ease, background-color 0.2s ease;
     }
 
@@ -356,13 +361,11 @@
     .pill-link.is-active {
       color: var(--brand);
       background: var(--brand-soft);
-      border: 1px solid rgba(184, 74, 57, 0.24);
       font-weight: 600;
     }
 
     [data-theme="dark"] .pill-link.is-active {
-      border-color: rgba(217, 98, 79, 0.36);
-      color: #FFD0C6;
+      color: #D9624F;
     }
 
     .pill-actions {
@@ -376,14 +379,14 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      height: 32px;
+      height: 34px;
       padding: 0 12px;
       border-radius: 999px;
       border: 1px solid var(--border-strong);
       background: transparent;
       color: var(--text-primary);
       font-family: var(--font-sans);
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
@@ -2601,8 +2604,9 @@
 
       <div class="pill-links">
         <a href="/" class="pill-link">首页</a>
-        <a href="/guide/" class="pill-link">AI 培训</a>
-        <a href="/product-selection" class="pill-link is-active" aria-current="page">选品与爆品</a>
+        <a href="/guide/" class="pill-link">AI 研究</a>
+        <a href="/min-profit-model" class="pill-link is-active" aria-current="page">战略研究</a>
+        <a href="/product-selection" class="pill-link">选品与爆品</a>
         <a href="/content-science" class="pill-link">内容科学</a>
       </div>
 
@@ -2621,9 +2625,9 @@
 
   <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
     <a href="/">首页</a>
-    <a href="/guide/">AI 培训</a>
+    <a href="/guide/">AI 研究</a>
+    <a href="/min-profit-model" class="is-active">战略研究 · 企业最小盈利模型</a>
     <a href="/product-selection">选品与爆品 · 选品量化体检</a>
-    <a href="/min-profit-model" class="is-active">↳ 选品与爆品 · 企业最小盈利模型</a>
     <a href="/content-science">内容科学</a>
   </nav>
 
@@ -2634,13 +2638,13 @@
     <section id="hero" class="hero">
       <div class="container">
         <div class="hero-meta-bar">
-          <span>板块 02 · 选品与爆品 ｜ JUNDAY · AI 驱动的消费品创新公司</span>
+          <span>专栏 02 · 战略研究 ｜ JUNDAY · AI 驱动的消费品创新公司</span>
           <a href="/" class="back-home-pill">← 返回首页</a>
         </div>
 
-        <div class="pillar-switcher-bar" aria-label="板块 02 战略能力与双旗舰页面切换">
+        <div class="pillar-switcher-bar" aria-label="专栏 02 战略研究与联动入口">
           <div class="pillar-origin">
-            <span class="pillar-tag">板块 02 · 选品与爆品</span>
+            <span class="pillar-tag">专栏 02 · 战略研究</span>
             <div class="capability-chips">
               <span>能力 01 · 更早发现需求</span>
               <span>能力 02 · 更深理解消费者</span>
@@ -3447,7 +3451,7 @@
 
         <div class="footer-capsules">
           <a href="/" class="footer-pill is-primary">返回首页 · junday.net</a>
-          <a href="/guide/" class="footer-pill">AI 培训 ↗</a>
+          <a href="/guide/" class="footer-pill">AI 研究 ↗</a>
           <a href="/product-selection" class="footer-pill">消费品选品量化体检 ↗</a>
           <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="footer-pill">完整选品工作台 ↗</a>
           <a href="/content-science" class="footer-pill">内容科学 ↗</a>
