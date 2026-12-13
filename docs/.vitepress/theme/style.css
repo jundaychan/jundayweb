@@ -293,7 +293,7 @@
 }
 
 /* ============================================================
-   4. 顶部导航栏：玻璃杂志顶栏 + [J] 圆形单字标 + 日/夜刊胶囊
+   4. 顶部导航栏：玻璃杂志顶栏 + 小海豹专属徽标 + 日/夜刊胶囊
    ============================================================ */
 .VPNavBar {
   background: var(--vp-nav-bg-color) !important;
@@ -323,28 +323,12 @@
   display: none !important;
 }
 
-.jd-nav-orb {
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--jd-ink);
-  color: var(--jd-bg);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+.jd-nav-seal {
+  box-shadow: 0 2px 8px rgba(23, 22, 20, 0.14);
 }
 
-.dark .jd-nav-orb {
-  background: var(--jd-accent);
-  color: #FFFFFF;
-}
-
-.VPNavBarTitle .title:hover .jd-nav-orb {
-  transform: rotate(-10deg) scale(1.06);
-  background: var(--jd-accent);
-  color: #FFFFFF;
+.dark .jd-nav-seal {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
 }
 
 /* 桌面端隐藏 VitePress 默认小滑块，改用全站统一的「日刊 / 夜刊」胶囊 */

@@ -32,6 +32,7 @@ import MinimapScrubber, { type ScrubberChapter } from './MinimapScrubber.vue'
 import SpotlightCursor from './SpotlightCursor.vue'
 import PhysicsPillsPlayground from './PhysicsPillsPlayground.vue'
 import WechatVoxelContact from './WechatVoxelContact.vue'
+import JundaySealLogo from './JundaySealLogo.vue'
 
 /* ============================================================
    基础状态：双主题（日刊暖米纸 / 夜刊深曜石黑，全站统一 junday-theme 同步）
@@ -748,18 +749,11 @@ onUnmounted(() => {
           aria-label="Junday 首页顶部"
           @click.prevent="scrollToSection('top')"
         >
-          <span class="logo-orb">
-            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
-              <path
-                d="M14.5 5v9.2c0 2.5-1.6 4.3-4.3 4.3-1.6 0-2.9-.7-3.7-1.9"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-              />
-              <circle cx="14.5" cy="5" r="1.4" fill="currentColor" />
-            </svg>
-          </span>
+          <JundaySealLogo
+            :size="30"
+            :surface="isNavDark ? 'dark' : 'day'"
+            class="pill-seal-logo"
+          />
           <span class="logo-text">Junday</span>
         </a>
 
@@ -1603,9 +1597,12 @@ onUnmounted(() => {
           </div>
 
           <div class="footer-meta-bar">
-            <div class="footer-meta-col">
+            <div class="footer-meta-col footer-brand-col">
               <span class="footer-meta-k">EDITION</span>
-              <span class="footer-meta-v">{{ brandMeta.copyright }}</span>
+              <span class="footer-brand-row">
+                <JundaySealLogo :size="24" surface="dark" />
+                <span class="footer-meta-v">{{ brandMeta.copyright }}</span>
+              </span>
             </div>
 
             <div class="footer-meta-col">
@@ -1720,7 +1717,10 @@ onUnmounted(() => {
 
           <div class="side-drawer-panel">
             <div class="side-drawer-top">
-              <span class="mono-label">NAVIGATION · JUNDAY.NET</span>
+              <span class="side-drawer-brand">
+                <JundaySealLogo :size="24" surface="dark" />
+                <span class="mono-label">NAVIGATION · JUNDAY.NET</span>
+              </span>
               <button
                 type="button"
                 class="side-drawer-close"
@@ -2072,27 +2072,24 @@ onUnmounted(() => {
   border-radius: 999px;
 }
 
-.logo-orb {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--paper);
+.pill-seal-logo {
+  box-shadow: 0 2px 8px rgba(23, 22, 20, 0.14);
+}
+
+.glass-pill-nav.is-dark-surface .pill-seal-logo {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.42);
+}
+
+.footer-brand-row {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  transition: transform 0.25s ease, background-color 0.25s ease;
+  gap: 8px;
 }
 
-.glass-pill-nav.is-dark-surface .logo-orb {
-  background: #e05d42;
-  color: #ffffff;
-}
-
-.pill-logo:hover .logo-orb {
-  transform: rotate(-10deg) scale(1.06);
-  background: var(--accent);
-  color: #fff;
+.side-drawer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .logo-text {

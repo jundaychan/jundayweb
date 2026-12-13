@@ -9,6 +9,7 @@ import {
   readStoredTheme,
   VP_APPEARANCE_KEY,
 } from './themeSync'
+import JundaySealLogo from './components/JundaySealLogo.vue'
 
 const { Layout } = DefaultTheme
 const { isDark, frontmatter } = useData()
@@ -57,18 +58,7 @@ watch(isDark, (dark) => {
     </template>
 
     <template #nav-bar-title-before>
-      <span class="jd-nav-orb" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="15" height="15">
-          <path
-            d="M14.5 5v9.2c0 2.5-1.6 4.3-4.3 4.3-1.6 0-2.9-.7-3.7-1.9"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-          />
-          <circle cx="14.5" cy="5" r="1.4" fill="currentColor" />
-        </svg>
-      </span>
+      <JundaySealLogo :size="28" class="jd-nav-seal" />
     </template>
 
     <template #nav-bar-content-after>

@@ -6,9 +6,22 @@ export default defineConfig({
   description: '面向企业创始人的 AI 概念普及与实践指南',
 
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'author', content: 'Junday' }],
     ['meta', { name: 'keywords', content: 'Junday, 个人品牌, 内容营销, AI商业指南, 人工智能, 企业AI, 品牌增长, 大语言模型, AI转型' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'Junday' }],
+    ['meta', { property: 'og:title', content: 'Junday — 内容营销 · AI · 品牌' }],
+    ['meta', { property: 'og:description', content: '用 AI 重构内容营销，做有复利的个人与商业品牌。涵盖《AI 商业指南》、消费品选品量化体检与企业最小盈利模型。' }],
+    ['meta', { property: 'og:url', content: 'https://junday.net/' }],
+    ['meta', { property: 'og:image', content: 'https://junday.net/og-image.png' }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:title', content: 'Junday — 内容营销 · AI · 品牌' }],
+    ['meta', { name: 'twitter:description', content: '用 AI 重构内容营销，做有复利的个人与商业品牌。' }],
+    ['meta', { name: 'twitter:image', content: 'https://junday.net/og-image.png' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     [

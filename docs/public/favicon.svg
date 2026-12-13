@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <style>
+    .seal-bg { fill: #171614; stroke: none; }
+    .seal-body { fill: #F9F7F2; }
+    .seal-scarf { fill: #B84A39; }
+    .seal-scarf-tail { fill: #983526; }
+    .seal-face { fill: #171614; }
+    @media (prefers-color-scheme: dark) {
+      .seal-bg { fill: #1C1D20; stroke: rgba(243, 239, 230, 0.52); stroke-width: 2.2px; }
+      .seal-body { fill: #F3EFE6; }
+      .seal-scarf { fill: #E26650; }
+      .seal-scarf-tail { fill: #BD4B38; }
+      .seal-face { fill: #141517; }
+    }
+  </style>
+  <circle class="seal-bg" cx="32" cy="32" r="30.2" />
+  <!-- 针对 16px-32px 浏览器标签页光学优化：饱满放大 1.11x、适当放大圆眼与鼻头、省略极细高光点防糊 -->
+  <g transform="translate(32 32) scale(1.11) translate(-32 -32)">
+    <path class="seal-body" d="M13.8 34.0C16.6 33.1 19.8 35.0 21.8 37.8C24.8 37.5 27.3 36.4 29.2 34.7C25.5 33.3 23.1 30.0 23.1 25.8C23.1 19.6 27.4 15.1 34.1 15.1C42.3 15.1 48.3 22.0 48.3 31.6C48.3 42.7 40.9 49.5 30.1 49.5C21.5 49.5 16.4 46.2 15.8 41.3C13.6 39.4 12.4 36.1 13.8 34.0Z" />
+    <path class="seal-scarf-tail" d="M40.6 32.6C43.3 33.2 45.6 35.4 46.7 39.0C45.0 40.2 42.9 40.5 41.2 39.7C40.7 37.6 40.3 35.1 40.6 32.6Z" />
+    <path class="seal-scarf" d="M27.4 31.4C32.3 33.5 38.8 33.4 44.2 30.5C45.1 32.5 45.3 34.6 44.7 36.4C38.8 39.2 31.8 38.9 26.3 36.3C26.4 34.5 26.8 32.8 27.4 31.4Z" />
+    <circle class="seal-face" cx="33.1" cy="22.9" r="2.85" />
+    <ellipse class="seal-face" cx="27.3" cy="25.7" rx="2.2" ry="1.55" />
+  </g>
+</svg>

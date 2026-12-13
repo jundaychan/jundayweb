@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { v3PreloaderWords } from '../../data/brandHome'
+import JundaySealLogo from './JundaySealLogo.vue'
 
 const emit = defineEmits<{
   (e: 'reveal'): void
@@ -146,7 +147,10 @@ onUnmounted(() => {
     <!-- 前景高能信息层 -->
     <div class="preloader-stage">
       <div class="preloader-meta-top">
-        <span>JUNDAY.NET // V3 EDITION</span>
+        <span class="preloader-brand-mark">
+          <JundaySealLogo :size="22" surface="dark" :interactive="false" />
+          <span>JUNDAY.NET // V3 EDITION</span>
+        </span>
         <span>LOADING EXPERIENCE</span>
       </div>
 
@@ -277,6 +281,12 @@ onUnmounted(() => {
   font-size: 11px;
   letter-spacing: 0.16em;
   color: rgba(244, 241, 234, 0.48);
+}
+
+.preloader-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
 }
 
 .preloader-center-word {
