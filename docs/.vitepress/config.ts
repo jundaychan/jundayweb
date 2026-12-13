@@ -111,9 +111,11 @@ export default defineConfig({
         text: '选品与爆品',
         activeMatch: '^/selection',
         items: [
-          { text: '爆品产品学知识库', link: '/selection/', target: '_self' },
-          { text: '微观选品十三讲', link: '/selection/thirteen-lessons', target: '_self' },
+          { text: '选品与爆品双段总览', link: '/selection/', target: '_self' },
+          { text: '00–04 选品底座与 5 级梯队', link: '/selection/thirteen-lessons', target: '_self' },
           { text: '颈枕产品定义方法论', link: '/selection/product-methodology', target: '_self' },
+          { text: '战略大单品爆品锻造', link: '/selection/blockbuster-ccppr', target: '_self' },
+          { text: '14 大经典案例库', link: '/selection/blockbuster-cases', target: '_self' },
           { text: '23 要素量化体检', link: '/product-selection', target: '_self' },
           { text: 'xuanpin 工作台 ↗', link: 'https://xuanpin.junday.net' },
         ],
@@ -595,25 +597,46 @@ export default defineConfig({
         },
       ],
 
-      // === 选品与爆品 · 爆品产品学知识库（6 篇全量侧边栏） ===
+      // === 选品与爆品 · 终极双段体系知识库（15 篇 + 互动页全量侧边栏） ===
       '/selection/': [
         {
-          text: '互动测算引擎直达',
+          text: '互动体检与总览',
           collapsed: false,
           items: [
             { text: '↗ 23 要素选品量化体检互动页', link: '/product-selection', target: '_self' },
+            { text: '选品与爆品双段闭环总览', link: '/selection/' },
           ],
         },
         {
-          text: '爆品产品学知识库（6 篇）',
+          text: '上半场 · 守门定生死（23 要素升级版 4 篇）',
           collapsed: false,
           items: [
-            { text: '选品与爆品双轮总览', link: '/selection/' },
-            { text: '选品微观全景十三讲', link: '/selection/thirteen-lessons' },
+            { text: '00–04 概率底座与 5 级梯队', link: '/selection/thirteen-lessons' },
+            { text: '05–12 消费特质与利益四象限', link: '/selection/traits-and-experience' },
+            { text: '13–19 七大竞争壁垒', link: '/selection/seven-moats' },
+            { text: '20–23 宏观生命周期与定价 6 象限', link: '/selection/macro-and-pricing' },
+          ],
+        },
+        {
+          text: '产品定义与渠道实操（4 篇）',
+          collapsed: false,
+          items: [
             { text: '颈枕产品定义方法论', link: '/selection/product-methodology' },
             { text: '新消费品牌选品硬标准', link: '/selection/new-consumer-criteria' },
             { text: '直播电商零售组品与转化', link: '/selection/live-commerce-selection' },
             { text: '消费升降级周期定价带策略', link: '/selection/consumption-cycles' },
+          ],
+        },
+        {
+          text: '下半场 · 进攻打爆品（战略大单品 6 篇）',
+          collapsed: false,
+          items: [
+            { text: 'CCPPR 品类杂交与差评金矿', link: '/selection/blockbuster-ccppr' },
+            { text: '价值锚、尖叫值与 10 级控制点', link: '/selection/value-anchor-scream' },
+            { text: '视觉穿越、First MOT 6 秒与产品 IP', link: '/selection/visual-crossing-mot' },
+            { text: '爆品表达 131 与暴力 PK 四法', link: '/selection/expression-131-pk' },
+            { text: '热启动上榜与 ≤30 万护栏', link: '/selection/hot-launch-fusion' },
+            { text: '14 大战略大单品实战案例库', link: '/selection/blockbuster-cases' },
           ],
         },
       ],
