@@ -1,6 +1,6 @@
-# 避坑篇：95% 企业 AI 项目失败的 8 大模式
+# 避坑篇：95% 企业 AI 项目失败的 10 大模式
 
-> **一句话核心价值**：MIT 与 IBM 大样本调研反复印证——高达 **95% 的试点项目未能产生可衡量财务回报**，只有 16% 成功走出试点进入全公司规模化。避开下面 8 个几乎每家公司都会踩的坑，胜率立刻翻倍。
+> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：MIT 与 IBM 大样本调研反复印证——高达 **95% 的试点项目未能产生可衡量财务回报**，只有 16% 成功走出试点进入全公司规模化。避开下面 **8 大管理死坑 + 2 大工程新坑（盲改 Prompt 不做 EDD / 过度脚手架与上下文腐烂）**，胜率立刻翻倍。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：为什么 95% 企业 AI 项目没有回报？">
@@ -12,7 +12,7 @@
   </figcaption>
 </figure>
 
-## 一、企业 AI 失败 8 大模式速诊表
+## 一、企业 AI 失败 10 大模式速诊表（8 大管理坑 + 2 大工程新坑）
 
 | 失败模式 | 典型症状 | 致命根因 | 立刻纠偏动作 |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@
 | **6. 中层管理者断档** | 老板在喊、基层在试，中层装看不见甚至暗中阻挠 | 中层不知道怎么管「AI + 人」团队、怕话语权被削弱 | **先培训中层主管**：教他们定验收标准、调分工与重设 KPI |
 | **7. 部门各自为政** | 市场、客服、设计各买各的，数据孤岛且重复付费 | 缺乏跨部门统筹角色 | 指定 1–2 名 **内部 AI 协调人（内部 FDE）** 统一沉淀共享 Skill 与工具库 |
 | **8. 上线即撒手** | 跑通第一个月很好，半年后政策变了没人更新彻底废掉 | 把 AI 当成一次性软件而非活系统 | 设固定周巡检机制，随新品上架与模型迭代持续维护知识库 |
+| **9. 凭感觉盲改 Prompt** | 觉得答得不好就随手加两句规矩，修好 A 却改坏 B | 缺乏 **EDD（评测驱动开发）** 与真实 Trace 归因 | 建 50 题黄金回归测试集 + 代码/独立裁判自动打分（详见 [EDD 实战](/agent-guide/testing)） |
+| **10. 过度脚手架与上下文腐烂** | 硬把全公司文档塞进窗口、写满屏死板每步校验与咆哮指令 | 触发 **Context Rot（上下文腐烂）** 且违背 **Unhobbling** 原则，成本暴涨 20%–90% | 按需加载 [Agent Skills](/agent-skills/index) + 裁剪压缩上下文 + 每季度做脚手架瘦身 |
 
 ---
 
@@ -54,3 +56,5 @@
 
 - 搞清楚「内部 FDE」是谁、怎么零代码选拔与授权：[FDE 篇：每个公司都需要一个 AI 落地负责人](/ai-landing/fde)
 - 把消费品电商具体提效打法落下去：[电商 AI 实战概览](/ecommerce/index)
+
+> **延伸权威信源**：Andrew Ng / DeepLearning.AI *Evaluation-Driven Development (EDD)*；Anthropic Engineering *Unhobbling & Context Engineering*；MIT / BCG / IBM *Enterprise AI Adoption Studies*。

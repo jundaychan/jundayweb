@@ -1,6 +1,6 @@
 # 如何设计好的 Agent Skills
 
-> **一句话核心价值**：Anthropic 在工程实践中发现「花在工具/Skill 设计上的时间比调提示词更有回报」——遵循 **6 条防错铁律 + 5 种高频设计模式 + 3 级审批护栏**，即可把 Agent 的稳定执行率从 60% 拉升到 95% 以上。
+> **板块 01 · AI 研究 · 声明式赋能** · 最后更新：2026 年 12 月 · **一句话核心价值**：Anthropic 在工程实践中发现「花在工具/Skill 设计上的时间比调提示词更有回报」——遵循 **渐进式披露按需加载 + 6 条防错铁律 + 5 种高频设计模式 + 3 级审批护栏**，即可把 Agent 的稳定执行率从 60% 拉升到 95% 以上。
 
 ## 适用场景与前置条件
 
@@ -21,6 +21,7 @@
 | **4. 防呆设计（Poka-yoke）** | 用枚举限制可选值、强制必填字段、系统自动注入已知上下文 | 状态码强制枚举 `pending / shipped / completed`；登录态 `user_id` 由后端注入，别让 AI 猜 |
 | **5. 返回高信号精炼数据** | 只返回决策所需的 4–6 个核心字段，勿丢 50 个字段的原始大 JSON | 只返 `order_id / status / tracking / eta`，省 Token 又防注意力分散 |
 | **6. 命名空间分组** | 统一 `业务域_动作` 前缀，让模型一眼分清职责边界 | `order_query / order_refund`、`crm_lookup / crm_update` |
+| **7. 渐进式披露（防膨胀）** | 把超长范文库与校验逻辑拆到 `references/` 和 `scripts/` 按需读取，主 `SKILL.md` 精炼在 1–2 页内；**忌写满屏 `CRITICAL/MUST` 咆哮式警告** | ❌ 5,000 字巨型全局提示词 → ✅ 精炼主流程 + 按需加载范例与确定性校验脚本 |
 
 ---
 
@@ -64,3 +65,5 @@
 - 按设计铁律动手搭第一个 Skill：[手把手搭建教程](/agent-skills/build)
 - 直接抄现成消费品/企业蓝图：[Agent Skills 实战案例](/agent-skills/cases)
 - 补齐生产级工程护栏：[Agent Harness 核心组件](/agent-harness/what)
+
+> **延伸权威信源**：Anthropic Engineering *Building Effective Agents*, *Writing Tools for Agents* & *Agent Skills Progressive Disclosure*。

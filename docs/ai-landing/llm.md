@@ -1,6 +1,6 @@
-# 大模型篇：选对组合与上下文工程
+# 大模型篇：选对组合、降级省钱与上下文工程
 
-> **一句话核心价值**：2026 年底根本不存在「唯一最强模型」——**80% 以上的成熟企业都在同时混用 3 个以上模型**；更关键的是，当你觉得 AI 答得不好时，**90% 的根因不在模型不够聪明，而在于你喂给它的「上下文」太脏或太缺**。
+> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：2026 年底根本不存在「唯一最强模型」——**80% 以上的成熟企业都在同时混用 3 个以上模型**，坚持 **「原型用顶配探天花板，生产靠 Evals 降级省 10 倍成本」**；更关键的是，当你觉得 AI 答得不好时，**90% 的根因不在模型不够聪明，而在于你喂给它的「上下文」太脏或太缺**。
 
 ## 适用场景与前置条件
 
@@ -22,7 +22,7 @@
 ### 按月度预算直接抄作业
 - **¥0 起步（国内直连）**：豆包 2.1（营销脚本）+ Kimi K3（长文档合同）+ DeepSeek-V4（数据与逻辑）+ 通义千问 Qwen4-Max（公文表格）。
 - **¥150–300/月（核心操盘手）**：国产免费底座 + 按需叠加 1–2 个海外旗舰个人版（Claude Pro $20 / ChatGPT Plus $20 / Google AI Pro $19.99）。
-- **企业级部署**：采用多模型网关路由 + 标准化 [Agent Skills](/agent-skills/index) + [MCP](/mcp/index) 解耦，任一模型涨价或波动可分钟级切换。
+- **企业级部署（Model Degradation 降本闭环）**：原型验证阶段 **先用顶配推理模型摸清业务天花板**（避免因弱模型表现差而误判场景不可行），跑通后将高分样例沉淀为 [EDD 回归评测集](/agent-guide/testing)，再用评测集逐步降级到性价比高 10 倍的轻量模型（DeepSeek-V4.1-Flash / 豆包 2.1 Turbo / Decision 1）跑生产，并通过 [Agent Skills](/agent-skills/index) + [MCP](/mcp/index) 解耦防锁定。
 
 ---
 
@@ -53,3 +53,5 @@ Anthropic 将企业用好大模型的核心分水岭定义为 **上下文工程�
 
 - 用真实企业数据算清 AI 到底能省多少钱：[提效篇](/ai-landing/productivity)
 - 查看完整 2026.12 价格明细矩阵：[模型全景对比与 4 类角色方案](/models/comparison)
+
+> **延伸权威信源**：OpenAI *A Practical Guide to Building Agents (Model Degradation)*；Anthropic Engineering *Effective Context Engineering*；Andrew Ng / DeepLearning.AI *The Batch*。

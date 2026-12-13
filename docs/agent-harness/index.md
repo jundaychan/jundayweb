@@ -1,6 +1,6 @@
 # Agent Harness 实战系列：生产级智能体工程护栏
 
-> **一句话核心价值**：大模型能力正在快速趋同，**Agent Harness（智能体运行框架与护栏系统）才是 2026 年底企业真正的竞争壁垒**——模型负责「推理思考」，Harness 负责「状态持久化、上下文瘦身、工具防呆、权限审批、独立验收与成本熔断」。
+> **板块 01 · AI 研究 · 生产架构** · 最后更新：2026 年 12 月 · **一句话核心价值**：大模型能力正在快速趋同，**Agent Harness（智能体运行框架与护栏系统）才是 2026 年底企业真正的竞争壁垒**——模型负责「推理思考」，Harness 负责「状态持久化、上下文瘦身、工具防呆、权限审批、独立验收与成本熔断」，同时严守 **Less is More / Unhobbling（去冗余脚手架）** 的克制哲学。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-agent-harness.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Agent Harness：让 AI 从玩具变成生产系统">
@@ -63,5 +63,7 @@
 
 ## 下一步去哪
 
-- 从第一性原理搞清为什么需要护栏系统：[为什么要懂 Agent Harness](/agent-harness/why)
+- 从第一性原理搞清为什么需要护栏系统与「去冗余脚手架」哲学：[为什么要懂 Agent Harness](/agent-harness/why)
 - 先动手搭出第一个可测 Agent：[Agent 搭建实战指南](/agent-guide/index)
+
+> **延伸权威信源**：Anthropic Engineering *Building Effective Agents*, *Effective Harnesses for Long-Running Agents* & *Context Engineering*；Lilian Weng *LLM Powered Autonomous Agents*。

@@ -105,6 +105,6 @@ description: 板块 01 · AI 研究第 2 课。用公开实证数据拆解消费
 ## 下一步推荐阅读
 
 - **下一课**：[如何开始 AI 转型：老板 7 天起步到全员落地的 90 天 Checklist](/guide/getting-started)
-- **避开 95% 失败率**：[企业落地 AI 避坑指南：8 种最常见的烧钱死法](/ai-landing/pitfalls)
+- **避开 95% 失败率**：[企业落地 AI 避坑指南：10 大最常见的管理与工程死坑](/ai-landing/pitfalls)
 - **算清经营原点**：先用 [企业最小盈利模型](/min-profit-model) 找到贡献 80% 毛利的 S 级业务点，再把 AI 火力集中打穿它
 - **看消费品实战**：[电商 AI 全链路实战攻略](/ecommerce/index) · [内容营销科学交互总控台](/content-science)

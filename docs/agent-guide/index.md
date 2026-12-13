@@ -1,6 +1,6 @@
 # Agent 搭建实战指南：从 0 到生产级运行
 
-> **一句话核心价值**：看再多概念也不如亲手跑通一个能解决真实业务的 Agent——本系列用 **1–2 小时搭出初版、1–2 天跑完黄金评测、1–4 周配齐生产监控与降本路由** 的三步法，帮你跨越从 Demo 到稳定上线的鸿沟。
+> **板块 01 · AI 研究 · Agent 实战** · 最后更新：2026 年 12 月 · **一句话核心价值**：看再多概念也不如亲手跑通一个能解决真实业务的 Agent——本系列严格对标 OpenAI 实践指南与吴恩达评测驱动开发（EDD），用 **单 Agent 2–4 工具极简起步 → Trace 归因评测 → 沙箱与降本路由上生产** 的三步法，帮你跨越从 Demo 到 7×24 稳定运行的鸿沟。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Workflow 流水线 vs Agent 智能体本质区别">
@@ -15,9 +15,13 @@
 ## 适用场景与前置条件
 
 - **适合对象**：已经配齐基础工具，并了解 [Agent Skills](/agent-skills/index)、[MCP](/mcp/index) 与 [RAG 知识库](/rag/index)，准备正式把 AI 组装进客服、选品、运营或研发流程的团队。
+- **核心起步铁律（OpenAI *A Practical Guide to Building Agents*）**：
+  1. **能用确定性 Workflow 解决的绝不上 Agent**；
+  2. **上 Agent 永远先从「单 Agent + 2–4 个精准工具」起步**——只有当单个 Agent 的工具定义过载、指令开始互相打架或需要严格权限隔离时，才拆分成多 Agent；
+  3. 按 **Tool Use → Reflection（自我反思）→ Planning（自主规划）→ Multi-Agent（多角色协同）** 的顺序渐进升级，绝不一步到位过度设计。
 - **核心路线**：
 ```text
-学会对话 → 用现成工具 → 写 Skill / 接 MCP / 建 RAG → 【搭建 → 测试 → 上生产】 → Agent Harness 体系
+学会对话 → 用现成工具 → 写 Skill / 接 MCP / 建 RAG → 【单 Agent 搭建 → EDD 评测驱动 → 沙箱与路由上生产】 → Agent Harness 体系
 ```
 
 ---
@@ -47,3 +51,5 @@
 
 - 立刻动手做出你的第一个可用 Agent：[搭建你的第一个 Agent](/agent-guide/first-agent)
 - 如果你的任务步骤完全固定，建议先用更稳的方案：[工作流自动化](/workflow/index)
+
+> **延伸权威信源**：OpenAI *A Practical Guide to Building Agents*；Andrew Ng / DeepLearning.AI *Agentic Workflows & Evaluation-Driven Development*；Lilian Weng *LLM Powered Autonomous Agents*。

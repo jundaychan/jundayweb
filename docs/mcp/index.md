@@ -1,6 +1,6 @@
 # MCP 实战教程：AI 世界的通用 USB-C 接口
 
-> **一句话核心价值**：**MCP（Model Context Protocol）** 是连接 AI 与外部业务系统的通用开放标准——以前给每个 AI 平台对接订单库、ERP 或飞书都要重写一遍胶水代码，有了 MCP，**做一次接口，所有主流 AI 与 Agent 通用**。
+> **板块 01 · AI 研究 · 协议与安全** · 最后更新：2026 年 12 月 · **一句话核心价值**：**MCP（Model Context Protocol）** 是连接 AI 与外部业务系统的通用开放标准——以前给每个 AI 平台对接订单库、ERP 或飞书都要重写一遍胶水代码，有了 MCP，**做一次接口，所有主流 AI 与 Agent 通用**。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-mcp-protocol.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：MCP 协议：AI 世界的 Type-C 万能插头">

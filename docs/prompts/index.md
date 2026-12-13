@@ -23,9 +23,14 @@ description: 板块 01 · AI 研究提示词总览。精选全球高星开源商
   </figcaption>
 </figure>
 
-## 一、2026 年底提示词工程的 3 阶跃迁
+## 一、2026 年底范式跃迁：从 Prompt Engineering 到 Context Engineering
 
-在 2026 年底，提示词不再是「背诵神秘咒语」，而是 **把隐性商业判断翻译成 AI 可稳定执行标准的第一步**——当你把一条高频提示词跑通后，下一步就是把它沉淀为跨平台复用的 **Agent Skill**，变成团队资产。
+在 2026 年底，**Anthropic Engineering** 与 **吴恩达（DeepLearning.AI）** 均明确指出一个行业分水岭：**单轮「提示词工程（Prompt Engineering）」只是入门基本功，真正的企业级核心能力已经演进为「上下文工程（Context Engineering）」。**
+
+- **提示词工程** 管的是「这一句话怎么措辞更清晰」；
+- **上下文工程** 管的是 **「在模型推理的那一瞬间，把最精准的规则、少样本范例、实时检索到的事实、工具定义与工作状态装进上下文窗口，同时把噪音与过期信息拒之门外」**。
+
+换句话说，提示词是把隐性商业判断翻译成 AI 可稳定执行标准的第一步；当你把一条高频提示词跑通后，下一步就是用 **上下文工程 + Agent Skills** 把它变成团队可复用的资产。
 
 <div style="margin:20px 0 26px;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 860 248" role="img" aria-label="提示词工程 3 阶跃迁图：从临时问答到角色系统 Prompt 再到可复用 Agent Skills" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
@@ -82,9 +87,23 @@ description: 板块 01 · AI 研究提示词总览。精选全球高星开源商
 
 ---
 
+## 四、警惕「Context Rot（上下文腐烂）」：窗口越大，越不能乱塞
+
+很多老板听说现在模型都有 1M（百万字级）上下文窗口，就以为「把公司 3 年聊天记录、50 份旧 PPT 和新旧价目表一股脑全丢进去，AI 自然会看懂」。这是 2026 年底最容易翻车的认知误区——一线工程研究称之为 <strong>Context Rot（上下文腐烂）</strong>：随着上下文里混入过多冗余、过时或矛盾的 Token，模型的注意力会被迅速稀释，**不仅 API 账单暴涨，指令遵循度与事实准确率还会显著下滑**。
+
+| 治理动作 | 大白话怎么做 | 消费品实操案例 |
+| --- | --- | --- |
+| **按需加载（Just-in-Time）** | 只把当前任务必须用到的资料放进窗口，其余交给 [RAG / Agentic Search](/rag/index) 或 [MCP](/mcp/index) 现场查 | 写新品主图卖点只喂该 SKU 参数与竞品 Top 10 差评，不喂整本品牌百科 |
+| **裁剪与压缩（Pruning & Compaction）** | 长对话聊过 10 轮或切换新需求时，主动压缩历史只留「已确认结论」，或直接开新窗口 | 写完一轮活动策划后先让 AI 总结 5 条定稿共识，开新会话继续拆执行表 |
+| **结构化记忆（Agentic Memory）** | 把品牌调性、禁用词、老客偏好写成简洁固定文档或 `SKILL.md`，跨会话复用 | 不在每次对话里反复啰嗦 500 字背景，改为挂载团队标准 Skill |
+
+---
+
 ## 下一步推荐阅读
 
 - **重度商业顾问**：[商业角色系统提示词（8 套完整框架）](/prompts/business)
 - **轻量高频角色**：[万能角色扮演提示词（20 个企业精选）](/prompts/roles)
-- **系统调优方法**：[提示词工程 10 大技巧（2026.12 实操版）](/prompts/techniques)
+- **系统调优方法**：[提示词工程 10 大技巧与上下文工程（2026.12 实操版）](/prompts/techniques)
 - **进阶跃迁**：[Agent Skills 设计与搭建](/agent-skills/index) · [2026.12 模型选型方案](/models/comparison) · [选品量化体检](/product-selection)
+
+> **延伸权威信源**：Anthropic Engineering *Effective Context Engineering for AI Agents*；Andrew Ng / DeepLearning.AI *The Batch*；DAIR.AI *Prompt Engineering Guide*。

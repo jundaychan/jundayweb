@@ -1,6 +1,6 @@
 # 执行型 Agent 与多 Agent 编排指南（2026 年 12 月）
 
-> **一句话核心价值**：2026 年底 AI 提效的分水岭，是从「在聊天框里复制粘贴」跨向「让执行型 Agent 直接读项目、改文件、跑脚本、调接口，并用多 Agent 并行编排同时推进 3–5 条业务线」。
+> **板块 01 · AI 研究 · 工具与执行层** · 最后更新：2026 年 12 月 · **一句话核心价值**：2026 年底 AI 提效的分水岭，是从「在聊天框里复制粘贴」跨向「让执行型 Agent 直接读项目、改文件、跑脚本、调接口，并用多 Agent 并行编排同时推进 3–5 条业务线」——同时用 **沙箱隔离 + 人工审批** 守住安全底线。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-coding-agents.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Coding Agents 新范式：从手写代码到指挥工程师团队">
@@ -49,14 +49,17 @@
 
 ---
 
-## 三、安全红线与避坑清单
+## 三、安全红线：警惕「YOLO Mode」，守住沙箱与人工审批底线
 
-::: warning 授权最小化三条底线
-执行型 Agent 能直接读写本地文件、执行终端命令、甚至调用外部 API，务必守住三条红线：
-1. **目录隔离**：只授权当前项目专用文件夹，绝不把整块硬盘或存有客户名单、财务账本、密钥明文的目录直接开放。
-2. **Git 版本保护**：所有修改必须在 Git 仓库的独立分支中运行，随时支持一键回滚，严禁直接覆盖生产主分支。
-3. **高危动作人工卡点**：发送外部邮件、退款、删库、推送线上发布等不可逆操作，必须配置人工审批确认（参见 [Agent Harness](/agent-harness/index) 与 [MCP 安全须知](/mcp/security)）。
+::: warning 为什么切忌在宿主机盲开「YOLO Mode（全自动免审批模式）」？
+Simon Willison 与一线工程安全社区多次复盘真实事故：一旦给执行型 Agent 开了「所有终端命令免确认自动放行（YOLO Mode）」，它只要在读网页、拉第三方依赖或处理外部文档时撞上 **间接提示词注入（Prompt Injection）**，或者自己写错一条 `rm -rf` / 误推生产库命令，几秒钟就能删光本地源码或把 `.env` 密钥发到外部服务器。
 :::
+
+### 生产级安全四条硬底线
+1. **Sandboxing（沙箱隔离优先）**：若确实需要跑长时间无人值守的自主编码或自动化任务，**必须把它放进 Docker 容器、微虚拟机（MicroVM）或云托管沙箱（如 Claude Managed Agents / Codex Cloud）中运行**，绝不在存有客户名单、财务账本与生产密钥的宿主机裸开全自动权限。
+2. **目录与凭证最小化**：本地运行仅授权当前项目专用文件夹；严禁把整块硬盘或生产数据库写账号环境变量暴露在 Agent 进程中。
+3. **Git Worktree 隔离保护**：多 Agent 并行作业必须各自运行在独立 Git Worktree 分支，随时一键回滚，严禁直接覆盖 `main` 生产主干。
+4. **高危写操作 Human-in-the-Loop（人工审批）**：凡涉及 **发送外部邮件、触发退款、删库/批量改写、推送线上发布** 等不可逆动作，100% 保留人工弹窗审批确认（深度原理解析见 [MCP 安全须知](/mcp/security) 与 [Agent Harness](/agent-harness/index)）。
 
 ---
 
@@ -67,3 +70,5 @@
   - 编程小白试水自动化与长任务 → [Codex 完全上手指南](/tools/codex-guide)
   - 追求最强代码工程与团队 Skill → [Claude Code 完全上手指南](/tools/claude-code-guide)
 - 给执行型 Agent 装上标准工具与流程规范：[Agent Skills 教程](/agent-skills/index) · [MCP 实战教程](/mcp/index)
+
+> **延伸权威信源**：Simon Willison *YOLO Mode, Sandboxing & Prompt Injection*；Anthropic Engineering *Claude Code Sandboxing Best Practices*；OpenAI *Codex & Practical Guide to Building Agents*。

@@ -1,6 +1,6 @@
 # 企业落地 AI 实战：从工具采购到真实 ROI
 
-> **一句话核心价值**：近 90% 的企业都在「买 AI」，但真正拿回可衡量利润的不到 10%——本系列剥离技术黑话与焦虑营销，结合 Anthropic、OpenAI 与全球标杆企业实录，给创始人一套 **选模型、用 Agent、算账单、设内部 FDE、避开 8 大死坑** 的落地手册。
+> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：近 90% 的企业都在「买 AI」，但真正拿回可衡量利润的不到 10%——本系列剥离技术黑话与焦虑营销，结合 Anthropic、OpenAI、吴恩达 DeepLearning.AI 与全球标杆企业实录，给创始人一套 **选模型、用 Agent、算账单、设内部 FDE、避开 10 大死坑** 的落地手册。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：为什么 95% 企业 AI 项目没有回报？">
@@ -34,7 +34,7 @@
 | **[大模型篇：选对模型与上下文工程](/ai-landing/llm)** | 2026.12 模型组合表、为什么「上下文比提示词更值钱」与 4 周试跑法 | 正在选型、纠结预算 |
 | **[提效篇：真实数据与 ROI 自算表](/ai-landing/productivity)** | 10 万次对话实测提效、全球案例账单与 5 步算出自家月净省额 | 需要立项算投入产出比 |
 | **[案例篇：全球与消费品企业实录](/ai-landing/cases)** | Klarna / Shopify / Walmart / 字节 / 阿里及中小零售真实数据与 6 条铁律 | 寻找本行业对标参考 |
-| **[避坑篇：95% 失败项目的 8 大模式](/ai-landing/pitfalls)** | 拆解试点炼狱、中层断档、脏数据陷阱与 4 类员工管理策略 | 推进遇到阻力或准备启动 |
+| **[避坑篇：95% 失败项目的 10 大模式](/ai-landing/pitfalls)** | 拆解 8 大管理坑 + 2 大工程新坑（盲改 Prompt 不做 EDD / 过度脚手架与上下文腐烂）及 4 类员工管理策略 | 推进遇到阻力或准备启动 |
 | **[FDE 篇：设立你的内部 AI 落地官](/ai-landing/fde)** | 巨头重金抢 FDE 背后的真相，以及中小企业零代码设立「内部 FDE」四步法 | 一把手搭建组织推进机制 |
 
 ---

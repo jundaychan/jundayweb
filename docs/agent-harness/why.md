@@ -1,6 +1,6 @@
 # 为什么要懂 Agent Harness：为什么 90% 的 Agent 死在上线前
 
-> **一句话核心价值**：Agent 是「聪明的新员工」，**Agent Harness** 是「公司的管理制度与风控红线」——没有 Harness，再强的模型在真实生产环境也会烂尾、跳过测试或失控烧钱；懂 Harness，创始人就能用 5 个问题秒辨方案真伪。
+> **板块 01 · AI 研究 · 生产架构** · 最后更新：2026 年 12 月 · **一句话核心价值**：Agent 是「聪明的新员工」，**Agent Harness** 是「公司的管理制度与风控红线」——没有 Harness，再强的模型在真实生产环境也会烂尾或失控烧钱；但 **过度工程化的冗余脚手架（把强模型五花大绑）同样会让成本暴涨 20%–90%、准确率反降**。懂 Harness，创始人就能把握「护栏」与「松绑（Unhobbling）」的黄金平衡。
 
 ## 适用场景与前置条件
 
@@ -46,13 +46,25 @@ Anthropic 在长链路工程实验中总结了裸跑 Agent 最常踩的 4 个大
 
 ---
 
-## 四、避坑提醒：Harness 不是一次性雕塑
+## 四、Anthropic 2026 前沿铁律：「Less is More / Unhobbling（去冗余脚手架）」
 
-> **Anthropic 忠告**：Harness 里的每一个补丁都编码了对「当前模型局限」的假设。随着底层模型升级到 **Claude Fable 5.2、GPT-6.3 Astra、Gemini 4** 等新一代旗舰，过去为了防笨而写的繁琐约束可能反而拖慢速度——**每季度必须复查一次，把不再需要的补丁果断删掉**。
+很多技术团队走完「无护栏裸奔」的极端后，立刻滑向另一个同样致命的极端——**过度工程化（Over-scaffolding）**。Anthropic Engineering 在 2025–2026 年的真实生产复盘中提出了一个极其反直觉的词：**Unhobbling（给模型松绑）**。
+
+### 为什么「死板脚手架 + 咆哮式提示词」反而害了你的 Agent？
+
+| 过度工程化雷区 | 研发以为的好处 | 2026.12 旗舰模型下的真实反噬 | 正确的 Unhobbling 做法 |
+| --- | --- | --- | --- |
+| **死板的每步强制校验循环** | 每调一次工具就强行多插一轮思考/复核状态机 | **成本与耗时暴涨 20%–90%**，且把原本一气呵成的推理强行打断，导致准确率反降 | 只在「高风险写操作」与「最终交付验收」设硬关口，中间推理过程放手让前沿模型自主推进 |
+| **满屏 `CRITICAL / IMPORTANT / MUST NEVER` 咆哮式指令** | 怕模型漏掉规矩，拼命加感叹号与大写警告 | 早期弱模型需要强提示；对 Claude Fable 5.2 / GPT-6.3 等强推理模型，满屏咆哮反而诱发 **过度保守、死板拒绝或注意力稀释** | 用 **清晰结构 + 2–3 个正反范例 + 确定性代码校验脚本** 替代情绪化咆哮 |
+| **塞满 50 个细碎定制工具** | 给每个小动作都单独包一个微工具 | 工具描述吃掉数万 Token 引发 Context Rot，模型选工具频频张冠李戴 | 优先给 **通用基础原语**（如 Bash / 文件读写 / 检索）+ 按需加载的 [Agent Skills](/agent-skills/index) |
+
+> **Anthropic 黄金忠告**：Harness 里的每一个补丁都编码了对「上一代模型局限」的假设。随着底层模型升级到 **Claude Fable 5.2、GPT-6.3 Astra、Gemini 4** 等新一代旗舰，**每季度必须做一次「脚手架瘦身审计」——把不再需要的死板补丁果断删掉，边删边跑 [EDD 回归测试集](/agent-guide/testing) 验证，往往越删越快、越删越准、越删越省钱！**
 
 ---
 
 ## 下一步去哪
 
-- 学习 5 种从简单到复杂的官方认证编排模式：[怎么搭建 Agent Harness](/agent-harness/how)
-- 逐项拆解生产级 Harness 的 11 个标准模块：[Agent Harness 核心组件](/agent-harness/what)
+- 学习 5 种从简单到复杂的官方认证编排模式与通用原语设计：[怎么搭建 Agent Harness](/agent-harness/how)
+- 逐项拆解生产级 Harness 的 11 个标准模块与长程防失忆架构：[Agent Harness 核心组件](/agent-harness/what)
+
+> **延伸权威信源**：Anthropic Engineering *Building Effective Agents*, *Effective Harnesses for Long-Running Agents* & *Unhobbling Models*。

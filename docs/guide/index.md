@@ -23,7 +23,7 @@ hero:
 
 features:
   - title: "4 阶段 × 6 步，跳出聊天框困局"
-    details: "对话基础 → 工具提效 → Agent Skills + MCP 接业务数据 → 多 Agent 并发编排 + 决策模型分流，40+ 篇体系化实战。"
+    details: "对话基础 → 工具提效 → Agent Skills + MCP 接业务数据 → 多 Agent 并发编排 + 决策模型分流，60+ 篇体系化实战。"
     link: /roadmap
     linkText: 查看完整路线
   - title: "2026.12 模型全景实测，不交智商税"
@@ -373,6 +373,44 @@ features:
   font-size: 13px;
   font-weight: 600;
 }
+.authority-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+@media (max-width: 820px) {
+  .authority-grid { grid-template-columns: 1fr; }
+}
+.authority-card {
+  border: 1px solid var(--vp-c-border);
+  border-radius: 14px;
+  padding: 20px;
+  background: var(--vp-c-bg-elv);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.authority-kicker {
+  font-family: var(--jd-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vp-c-brand-1);
+}
+.authority-card h3 {
+  margin: 0;
+  font-family: var(--jd-font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+.authority-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.68;
+  color: var(--vp-c-text-2);
+}
 </style>
 
 <div class="journal-guide-body">
@@ -460,7 +498,7 @@ features:
     </div>
     <div class="pain-card">
       <span class="pain-idx">02 / MODEL ROUTING</span>
-      <h3>GPT-6.3、Claude 5.2、Gemini 4、DeepSeek-V4 怎么搭？</h3>
+      <h3>GPT-6.3、Claude Fable 5.2、Gemini 4、DeepSeek-V4 怎么搭？</h3>
       <p>同样一百万 Token，旗舰模型与高性价比/决策模型价差可达 50 倍以上。选错模型，不是效果差，就是账单白白多花 80%。</p>
     </div>
     <div class="pain-card">
@@ -548,7 +586,44 @@ features:
     </a>
   </div>
   <div class="journal-sec-head">
-    <span class="journal-eyebrow">SECTION 05 · EDITOR</span>
+    <span class="journal-eyebrow">SECTION 05 · AUTHORITATIVE SOURCES · SYNCED WEEKLY</span>
+    <h2>每周持续同步的全球一线权威信源</h2>
+    <p class="subtitle">本专栏拒绝二手焦虑营销与过时教程——核心方法论与工程实践均直接对标并持续同步全球顶级实验室与一线工程师的一手发布，再翻译成消费品创业者可直接落地的实战框架</p>
+  </div>
+  <div class="authority-grid">
+    <div class="authority-card">
+      <span class="authority-kicker">AGENTIC ENGINEERING</span>
+      <h3>吴恩达 / DeepLearning.AI</h3>
+      <p>持续跟踪 <em>The Batch</em> 与 Agentic Engineering 课程体系：Agentic Workflows 四大设计模式（Reflection / Tool Use / Planning / Multi-Agent）、上下文腐烂治理与评测驱动开发（EDD）。</p>
+    </div>
+    <div class="authority-card">
+      <span class="authority-kicker">CONTEXT &amp; HARNESS</span>
+      <h3>Anthropic Engineering</h3>
+      <p>同步 <em>Building Effective Agents</em>、<em>Context Engineering</em>、Agent Skills 渐进式披露、Less is More / Unhobbling 去冗余脚手架原则及长程任务防失忆架构。</p>
+    </div>
+    <div class="authority-card">
+      <span class="authority-kicker">PRACTICAL AGENTS &amp; EVALS</span>
+      <h3>OpenAI</h3>
+      <p>对标 <em>A Practical Guide to Building Agents</em>、Responses API 与 Evals 最佳实践：Workflow vs Agent 决策边界、单 Agent 起步原则与原型用顶配/生产靠 Evals 降级省成本策略。</p>
+    </div>
+    <div class="authority-card">
+      <span class="authority-kicker">MULTIMODAL &amp; ROUTING</span>
+      <h3>Google DeepMind</h3>
+      <p>跟踪 Gemini 4 分层推理体系、Gemini Decision 1 零输出成本路由/重排、Nano Banana 3 分层精修、Veo 3.1 / Flow 与 Google Antigravity 工程实践。</p>
+    </div>
+    <div class="authority-card">
+      <span class="authority-kicker">SECURITY &amp; FIELD NOTES</span>
+      <h3>Lilian Weng &amp; Simon Willison</h3>
+      <p>吸收全球顶级 AI 研究员与独立工程师的一手洞察：Agent 记忆与规划架构、Prompt Injection 致命三要素防线、沙箱隔离与高危操作人工审批底线。</p>
+    </div>
+    <div class="authority-card">
+      <span class="authority-kicker">CHINA FRONTLINE RELEASES</span>
+      <h3>国内一线官方技术发布</h3>
+      <p>实时校准 DeepSeek（V4 / V4.1-Flash 峰谷定价）、月之暗面 Kimi（K3 / K3.1）、阿里云通义千问 Qwen4-Max、字节豆包 2.1 / 即梦及快手可灵 4.0 官方实测口径。</p>
+    </div>
+  </div>
+  <div class="journal-sec-head">
+    <span class="journal-eyebrow">SECTION 06 · EDITOR</span>
     <h2>关于主理人</h2>
   </div>
   <div class="about-me">

@@ -1,6 +1,6 @@
 # RAG 知识库：让 AI 基于你的真实业务数据回答
 
-> **一句话核心价值**：大模型再聪明也不知道你家新款面霜的保质期、最新退换货口径或内部招商政策。**RAG（检索增强生成）** 是把私有业务文档变成 AI「外挂精确记忆」的标准工程方法——先精准翻资料、再按资料作答，把商品问答幻觉率压到 5% 以下。
+> **板块 01 · AI 研究 · 数据与检索底座** · 最后更新：2026 年 12 月 · **一句话核心价值**：大模型再聪明也不知道你家新款面霜的保质期、最新退换货口径或内部招商政策。**RAG（检索增强生成）** 与 2026 年底兴起的 **Agentic Search（智能体动态检索）** 是把私有业务文档变成 AI「外挂精确记忆」的两大核心架构——先精准翻资料、再按资料作答，把商品问答幻觉率压到 5% 以下。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-rag-principle.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：RAG 检索增强原理：消灭 AI 瞎编">
@@ -43,7 +43,23 @@
 
 ---
 
-## 二、2026.12 平台选型速查表
+## 二、2026.12 前沿演进：静态 RAG vs Agentic Search（动态工具检索）
+
+**Anthropic Engineering** 与 **吴恩达（DeepLearning.AI）** 在 2025–2026 年反复强调一个重要转向：**不要把粗糙的全量向量切块（Naive RAG）当成唯一答案，更不要迷信「1M 上下文全塞进去就行」导致 Context Rot（上下文腐烂）。**
+
+在 2026 年底，企业私有数据检索已演进为 **「静态混合 RAG + Agentic Search（动态工具检索）+ Agentic Memory（结构化记忆）」** 三者混搭：
+
+| 检索形态 | 工作方式 | 核心优势 | 消费品 / 企业最佳适用场景 |
+| --- | --- | --- | --- |
+| **传统混合 RAG** | 文档预先切片 + 向量/BM25 检索 + 重排后一次喂给模型 | 延迟低（毫秒级）、单次成本极低、适合高并发标准化问答 | 电商客服 Top 500 商品 FAQ、售后政策、成分说明 |
+| **Agentic Search（动态检索）** | 不预先盲灌，让 Agent 像人类研究员一样自主 `grep` 搜索、看目录、按需翻具体章节或调 SQL/MCP 查证 | 精度极高、无切块截断损失、擅长跨多文档交叉核对 | 复杂代工合同条款比对、代码库改造、多表经营复盘、竞品研报深挖 |
+| **Agentic Memory（跨会话记忆）** | 把人工高频纠偏、客户偏好与业务变更沉淀为结构化记忆条目 | 越用越懂公司口径，避免每次对话从零教起 | VIP 客户跟进、品牌专属禁忌词、持续迭代的选品标准 |
+
+**老板决策口诀**：高并发客服与标准手册继续用 **混合检索 RAG**（稳且便宜）；复杂调研、合同核对与代码/报表分析，直接让具备工具调用能力的 Agent 用 **Agentic Search** 按需精查，绝不把几十万字全量硬塞进上下文窗口。
+
+---
+
+## 三、2026.12 平台选型速查表
 
 | 平台 | 部署方式 | 核心优势 | 最适合 |
 | --- | --- | --- | --- |
@@ -55,12 +71,14 @@
 
 ---
 
-## 三、系列导览与下一步
+## 四、系列导览与下一步
 
 | 篇目 | 解决什么问题 |
 | --- | --- |
 | [搭建知识库](/rag/build) | 阿里百炼 5 分钟、Dify 私有化、RAGFlow 表格解析三种手把手实操 |
-| [RAG 优化和排错](/rag/optimize) | 7 大失败点定位、混合检索与 `Gemini Decision 1` 零输出成本重排方案 |
+| [RAG 优化和排错](/rag/optimize) | 7 大失败点定位、上下文裁剪压缩与 `Gemini Decision 1` 零输出成本重排方案 |
 
 - 立刻动手上传第一批商品文档：[搭建知识库](/rag/build)
 - 区分静态文档与实时数据：[MCP 实战教程](/mcp/index) · [Agent Skills 实战](/agent-skills/index)
+
+> **延伸权威信源**：Anthropic Engineering *Contextual Retrieval & Effective Context Engineering*；Andrew Ng / DeepLearning.AI *The Batch: Agentic Search & Context Management*。

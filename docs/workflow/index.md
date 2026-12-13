@@ -1,6 +1,6 @@
 # 工作流自动化：把重复业务交给确定性流水线
 
-> **一句话核心价值**：不是所有业务都需要复杂 Agent——**工作流（Workflow）** 把「拉数据 → AI 分析 → 规则校验 → 推送通知」固化成确定性流水线，零失控风险、每步可追踪，是消费品团队见效最快、ROI 最高的 AI 落地第一步。
+> **板块 01 · AI 研究 · 流程与自动化** · 最后更新：2026 年 12 月 · **一句话核心价值**：不是所有业务都需要复杂 Agent——**工作流（Workflow）** 把「拉数据 → AI 分析 → 规则校验 → 推送通知」固化成确定性流水线，零失控风险、每步可追踪，是消费品团队见效最快、ROI 最高的 AI 落地第一步。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Workflow 流水线 vs Agent 智能体本质区别">
@@ -14,17 +14,36 @@
 
 ## 适用场景与前置条件
 
-- **核心决策铁律（Anthropic 最佳实践）**：**步骤固定、流程清晰的事用工作流；开放式探索、路径不确定的事才用 Agent。** 先用工作流把高频重复活跑稳，再把确实需要自主决策的节点升级为 Agent。
+- **核心决策铁律（OpenAI *A Practical Guide to Building Agents* & Anthropic 联合共识）**：**确定性、步骤可枚举的流程用 Workflow；只有面对模糊多变决策、复杂多步工具探索或非结构化长尾例外时，才升级为 Agent。** 即使需要上 Agent，也 **永远先从单 Agent + 2–4 个精准工具起步**，绝不盲目堆多智能体。
 
 | 维度 | 确定性工作流（Workflow） | 自主智能体（Agent） |
 | --- | --- | --- |
 | **执行路径** | 预先设计固定步骤，100% 可预测 | AI 自主规划下一步，路径动态变化 |
 | **出错与成本风险** | 极低，每一步独立日志、易排错 | 较高，存在死循环与判断跑偏风险 |
+| **适用触发信号** | 能用 `if/else` 和 3–8 个清晰节点画完流程图 | 分支规则超过 10 种、输入高度非标、需要边查边改计划 |
 | **消费品最佳场景** | 每日销售日报、竞品调价预警、差评自动归因、库存告急播报 | 复杂客诉协商、开放式新品选品调研、跨代码库功能开发 |
+
+### 30 秒判断：你的场景该用 Workflow 还是 Agent？
+- [ ] 这件事的步骤是否几乎每天固定不变？ → **是，用 Workflow**；
+- [ ] 一旦 AI 自由发挥出错，是否会导致资损或客诉？ → **是，先用 Workflow 锁死路径**；
+- [ ] 是否必须根据上一步查到的未知结果，动态决定下一步调什么工具？ → **是，局部节点升级为单 Agent**。
 
 ---
 
-## 一、消费品团队 AI 自动化工作流全景架构
+## 一、吴恩达 Agentic Workflows 4 大核心设计模式
+
+就算在工作流内部，引入 **吴恩达（Andrew Ng / DeepLearning.AI）** 总结的 **4 大 Agentic 设计模式**，也能让产出质量比单次裸调大模型高出一个量级：
+
+| 模式 | 大白话原理 | 在消费品工作流里的最高性价比用法 |
+| --- | --- | --- |
+| **1. Reflection（自我反思）** ★ | 先出初稿，再让模型换「严格审稿人」角色自查重写 | 种草文案或详页初稿完成后，自动串一轮「去 AI 味 + 广告法自检」反思节点——**往往性价比模型加反思就能打赢裸跑旗舰模型** |
+| **2. Tool Use（工具调用）** | 让 AI 动态调用代码、数据库查询或外部 API | 遇到毛利/补货测算强制调 Python 脚本算账；遇到查订单走只读 MCP |
+| **3. Planning（任务拆解规划）** | 复杂大目标先生成执行计划清单，再逐步推进 | 新品上市全案调研：先拆「竞品价格带 / 差评痛点 / 卖点切口 / 脚本方向」再逐项落盘 |
+| **4. Multi-Agent Collaboration（多角色协同）** | 按职能拆成多个专精角色接力或交叉审查 | 仅在单 Agent 工具过载或职责冲突时启用（如「写手 Agent + 独立合规审稿 Agent」） |
+
+---
+
+## 二、消费品团队 AI 自动化工作流全景架构
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 278" role="img" aria-label="消费品团队 AI 自动化工作流四阶段架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
@@ -70,7 +89,7 @@
 
 ---
 
-## 二、消费品团队最值得自动化的 6 个场景与平台选型
+## 三、消费品团队最值得自动化的 6 个场景与平台选型
 
 | 高频痛点 | 自动化前 | 自动化后 | 首选平台 |
 | --- | --- | --- | --- |
@@ -95,3 +114,5 @@
 - 跟着手把手搭出第一条流水线：[工作流平台实操指南](/workflow/platforms)
 - 直接抄 6 套现成消费品模板：[常用工作流配方](/workflow/recipes)
 - 当流程分支超过 10 个需要升级自治能力：[Agent 搭建实战指南](/agent-guide/index)
+
+> **延伸权威信源**：Andrew Ng / DeepLearning.AI *Agentic Workflows (4 Design Patterns)*；OpenAI *A Practical Guide to Building Agents*；Anthropic Engineering *Building Effective Agents*。

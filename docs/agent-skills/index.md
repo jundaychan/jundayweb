@@ -1,6 +1,6 @@
 # Agent Skills 实战教程
 
-> **一句话核心价值**：大模型只是「大脑」，**Agent Skills** 才是教给 AI 的「岗位手艺」——把资深运营、产品经理与研发脑子里的默会经验写成可复用规范（`SKILL.md` 或工具接口），让能力沉淀在组织里，而不是锁在某一个聊天窗口或单一厂商里。
+> **板块 01 · AI 研究 · 声明式赋能** · 最后更新：2026 年 12 月 · **一句话核心价值**：大模型只是「大脑」，**Agent Skills** 才是教给 AI 的「岗位手艺」——通过 **模块化按需加载（Progressive Disclosure）**，把资深运营、产品经理与研发脑子里的默会经验写成可复用规范（`SKILL.md`），既彻底解决全局提示词膨胀导致的「上下文腐烂」，又让能力沉淀在组织里而非锁在单一厂商里。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-agent-skills.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Agent Skills：把老员工 SOP 变成可复用技能包">
@@ -59,8 +59,12 @@
 
 ---
 
-## 二、为什么 2026 年底必须先写 Skill
+## 二、为什么 2026 年底必须先写 Skill（Anthropic 渐进式披露架构）
 
+- **平衡「提示词膨胀」与「上下文盲区」的最佳工程解**：很多团队一开始把公司 20 份 SOP 全塞进系统提示词，结果每次对话白烧上万 Token 还引发 **Context Rot（上下文腐烂）**；如果不塞，AI 又不懂公司规矩。**Anthropic 提出的 Agent Skills 模块化按需加载（Progressive Disclosure，渐进式披露）** 彻底终结了这个两难：
+  1. **L1 元数据索引层（常驻，仅几十 Token）**：启动时只告诉 Agent「公司有哪几个 Skill、各自叫什么、什么时候触发」；
+  2. **L2 技能正文层（命中才加载）**：只有用户真的要写小红书种草或审广告法时，才按需读取对应 `SKILL.md` 正文；
+  3. **L3 附带参考与脚本层（执行到具体步骤才加载）**：范文库 `references/` 与校验脚本 `scripts/` 按需读取或直接执行，不占多余窗口！
 - **把默会知识显性化**：十年经验的消费品运营做活动复盘、审主图卖点靠的是「手感」。把这套手感写成结构化 Skill，新人调用也能稳定产出 85 分基准线。
 - **跨平台零锁定**：2026 年底，基于文件夹 + `SKILL.md` 的标准规范已被 **Claude Code、OpenAI Codex、Google Antigravity、腾讯 WorkBuddy** 等主流执行型 Agent 广泛采纳；同一套品牌文案 Skill 今天在 Claude Code 跑，明天切到 Codex 或 Antigravity 无缝沿用。
 
@@ -82,3 +86,5 @@
 
 - 零基础第一篇：[什么是 Agent Skills](/agent-skills/what)
 - 给 Skill 接上真实业务数据：[MCP 实战教程](/mcp/index) · [RAG 知识库教程](/rag/index)
+
+> **延伸权威信源**：Anthropic Engineering *Equipping Agents for the Real World with Agent Skills* & *Effective Context Engineering*。

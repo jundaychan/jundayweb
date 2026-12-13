@@ -1,6 +1,6 @@
 # Agent 篇：企业如何用好 AI 智能体
 
-> **一句话核心价值**：普通 AI 是「问一句答一句的顾问」，**AI Agent** 是「领了目标能自己查系统、调工具、交结果的初级员工」——2026 年底企业落地 Agent 的核心心法不是堆复杂多智能体，而是 **先跑通确定性工作流、用 Skills + MCP 防厂商锁定、用零输出决策模型控账单**。
+> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：普通 AI 是「问一句答一句的顾问」，**AI Agent** 是「领了目标能自己查系统、调工具、交结果的初级员工」——2026 年底企业落地 Agent 的核心心法不是堆复杂多智能体，而是 **确定性流程用工作流、开放任务从「单 Agent + 2–4 个精准工具」起步、用 Skills + MCP 防锁定、用零输出决策模型控账单**。
 
 ## 适用场景与能力边界
 
@@ -64,3 +64,5 @@
 
 - 选对底层模型并用好上下文工程：[大模型篇：选对模型用对方法](/ai-landing/llm)
 - 拿真实数据算清自家回报率：[提效篇](/ai-landing/productivity)
+
+> **延伸权威信源**：OpenAI *A Practical Guide to Building Agents*；Anthropic Engineering *Building Effective Agents*；Andrew Ng / DeepLearning.AI *Agentic Workflows*。
