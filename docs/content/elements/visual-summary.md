@@ -1,0 +1,220 @@
+---
+title: 视觉五要素总览：按「眼睛想确认什么」排的信任链
+description: 为什么视觉要素必须单列？一文打通同框、超级效果、实验、符号动作、情绪五大视觉要素的底层关系、战场分工与跨品类重心。
+---
+
+# 视觉五要素总览：同框 · 超级效果 · 实验 · 符号动作 · 情绪
+
+> 视觉主要影响人的潜意识，是感性的、快速的、不受控的。它往往先于思考一步占领心智——**脚本讲道理，视觉给证据、给感觉。**
+
+在 14 要素内容科学拆解体系中，[全局四要素](/content/elements/global-summary)定下「卖给谁、为什么买、怎么生产、什么风格」，[脚本五要素](/content/elements/script-summary)构成「唤起 → 否定 → 差异 → 代入 → 背书」的理性说服链，而**视觉五要素**则是先于语言发生作用的潜意识信任链。
+
+::: important 为什么视觉五要素必须单列？
+**视觉的「语言组织方式」和脚本完全不同：**
+- **脚本是线性的（沿着时间轴展开）**：0–3 秒讲 A，3–10 秒讲 B，10–30 秒讲 C，信息必须一句接一句传递，消耗用户的时间。
+- **视觉是并行的（同一帧里同时叠多层）**：同一张画面里，可以同时存在人物穿着、背景场域、核心道具、眼神微表情和产品特写，在 0 秒内完成多维心智定锚。
+
+因此，**只看文字转写拆素材，视觉五要素会 100% 漏掉**；必须按帧拆解、独立建专项。此外，视觉五要素并非「只存在于画面」的封闭分类，而是「不看画面就永远发现不了」的专项入口——关于跨层性修正，务必配合阅读 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)。
+:::
+
+---
+
+## 一、总览图解：按「眼睛想确认什么」排的五道视觉关
+
+用户刷到一条内容时，大脑还没听清第一句台词，眼睛就已经在飞速核对五个问题。视觉五要素正是按照**眼睛想确认的顺序**依次排开，形成一条完整的信任与转化链：
+
+<div style="margin:24px 0;padding:18px 16px 14px;border-radius:14px;border:1px solid var(--jd-border);background:var(--jd-surface);">
+  <svg viewBox="0 0 820 330" width="100%" style="max-width:820px;height:auto;display:block;margin:0 auto;" role="img" aria-label="视觉五要素按眼睛想确认什么排列的信任链总览图">
+    <defs>
+      <marker id="vs-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--jd-accent, #B84A39)" />
+      </marker>
+    </defs>
+
+    <!-- 顶层：全片底色（同框） -->
+    <rect x="24" y="16" width="772" height="68" rx="12" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.4" />
+    <rect x="40" y="30" width="62" height="24" rx="12" fill="var(--jd-amber, #B87A1E)" />
+    <text x="71" y="46" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-mono)">要素 10</text>
+    <text x="116" y="47" font-size="16" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">同框 · 全片底色（借势定锚）</text>
+    <text x="372" y="46" font-size="12.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">眼睛先问：「这是给谁用的？大概值多少钱？」</text>
+    <text x="116" y="70" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">从第 1 帧贯穿全片 · 借人、场、物、声的属性 · 45° 仰角高半个身位 · 纵向同一帧叠 3–5 层信息</text>
+
+    <!-- 连接箭头向下分流 -->
+    <line x1="160" y1="84" x2="160" y2="112" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
+    <line x1="410" y1="84" x2="410" y2="112" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
+    <line x1="660" y1="84" x2="660" y2="112" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
+
+    <!-- 中层三主将：超级效果 / 实验 / 符号动作 -->
+    <!-- 11 超级效果 -->
+    <rect x="24" y="118" width="240" height="106" rx="12" fill="rgba(184, 74, 57, 0.12)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.6" />
+    <rect x="38" y="130" width="58" height="22" rx="11" fill="var(--jd-accent, #B84A39)" />
+    <text x="67" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-mono)">要素 11</text>
+    <text x="106" y="146" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">超级效果 · 暴击</text>
+    <text x="38" y="170" font-size="12" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">问：「用了之后有多好？」</text>
+    <text x="38" y="191" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">演到 101 分的「卧槽」镜头</text>
+    <text x="38" y="210" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">可做外壳拿停留，也可做内核拿转化</text>
+
+    <!-- 箭头 11 -> 12 -->
+    <line x1="264" y1="171" x2="284" y2="171" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
+
+    <!-- 12 实验 -->
+    <rect x="290" y="118" width="240" height="106" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.5" />
+    <rect x="304" y="130" width="58" height="22" rx="11" fill="var(--jd-green, #2D6A4F)" />
+    <text x="333" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-mono)">要素 12</text>
+    <text x="372" y="146" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">实验 · 证据</text>
+    <text x="304" y="170" font-size="12" font-weight="600" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-sans)">问：「证明给我看，是真的吗？」</text>
+    <text x="304" y="191" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">画面版的形容词名词化</text>
+    <text x="304" y="210" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">从文案类比到随手捏/照/对照四档</text>
+
+    <!-- 箭头 12 -> 13 -->
+    <line x1="530" y1="171" x2="550" y2="171" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" marker-end="url(#vs-arrow)" />
+
+    <!-- 13 符号动作 -->
+    <rect x="556" y="118" width="240" height="106" rx="12" fill="rgba(217, 160, 62, 0.12)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.5" />
+    <rect x="570" y="130" width="58" height="22" rx="11" fill="var(--jd-amber, #B87A1E)" />
+    <text x="599" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-mono)">要素 13</text>
+    <text x="638" y="146" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">符号动作 · 抓手</text>
+    <text x="570" y="170" font-size="12" font-weight="600" fill="var(--jd-amber, #B87A1E)" font-family="var(--jd-font-sans)">问：「有没有让我停下记住的动作？」</text>
+    <text x="570" y="191" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">合理反常 + 放大核心卖点</text>
+    <text x="570" y="210" font-size="11.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">停留与转化双 4 分，长期沉淀为招牌</text>
+
+    <!-- 汇聚至底层情绪乘数 -->
+    <line x1="160" y1="224" x2="360" y2="250" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" marker-end="url(#vs-arrow)" />
+    <line x1="410" y1="224" x2="410" y2="248" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" marker-end="url(#vs-arrow)" />
+    <line x1="660" y1="224" x2="460" y2="250" stroke="var(--jd-accent, #B84A39)" stroke-width="1.4" marker-end="url(#vs-arrow)" />
+
+    <!-- 底层：全片乘数（情绪） -->
+    <rect x="24" y="254" width="772" height="62" rx="12" fill="rgba(184, 74, 57, 0.14)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.8" />
+    <rect x="40" y="266" width="62" height="24" rx="12" fill="var(--jd-accent, #B84A39)" />
+    <text x="71" y="282" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-mono)">要素 14</text>
+    <text x="116" y="283" font-size="16" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">情绪 · 全片放大系数（× 1.5 乘数）</text>
+    <text x="412" y="282" font-size="12.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">问：「我信不信、心动不动？」</text>
+    <text x="116" y="305" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">打三份工：① 开头做情绪外壳拿停留 · ② 叠在痛点/实验/超效上做放大乘数 · ③ 名词化与实验缺位时，用笃定兜住信任</text>
+  </svg>
+  <p style="margin:10px 0 0;text-align:center;font-size:12.5px;color:var(--jd-ink-muted);">图 1：视觉五要素结构全景——同框铺底、超效/实验/动作三路攻坚、情绪作为全片放大乘数。</p>
+</div>
+
+> **一条视觉满分素材的典型链路**：好的同框借势定锚 → 一个合理反常的符号动作把眼睛钩住 → 一个 101 分的超级效果镜头让人脱口而出「想要」→ 一个一镜到底的随手小实验打消怀疑 → 全程有起伏的真实情绪把前面所有得分乘上 1.5。
+
+---
+
+## 二、视觉五要素速查对比表
+
+| 序号 | 要素 | 眼睛想确认的问题 | 核心作用 | 主战位置 | 典型标杆案例 | 深度精讲 |
+|---|---|---|---|---|---|---|
+| **10** | **同框** | 这是给谁的、值多少钱？ | 借人、场、物、声的属性，定在「高半个身位」 | 第 1 帧起贯穿全片 | 素色针织衫妈妈 + 家用小黑板 + 红叉试卷 + 口音同期声 | [进入精讲 →](/content/elements/e10-coframe) |
+| **11** | **超级效果** | 用了之后到底有多好？ | 把核心效果镜头磨到 101 分，跨过用户感知线 | 前 1–3 秒（外壳）或 20–35 秒（内核高潮） | 睫毛膏刷完先垂眼再抬眼对上补光灯，眼里出高光带微笑 | [进入精讲 →](/content/elements/e11-super-effect) |
+| **12** | **实验** | 证明给我看，是不是真的？ | 把抽象形容词演成看得见的事实，轻重分四档 | 10–35 秒证据段（内核） | 分屏双秒表 18:00 对 00:48；马桶圈喷前喷后培养皿对照 | [进入精讲 →](/content/elements/e12-experiment) |
+| **13** | **符号动作** | 有没有让我停下记住的动作？ | 合理反常且放大核心卖点，沉淀为账号记号 | 前 1–3 秒露一下 + 效果段完整做一遍 | 沿睫毛根部「随手刷几下」；医美红笔干脆划掉多余项目 | [进入精讲 →](/content/elements/e13-signature-action) |
+| **14** | **情绪** | 我信不信、心动不动？ | 做外壳拿停留、叠要素做乘数、用笃定兜住信任 | 0–5 秒外壳 + 全片起伏曲线 | 无奈抖收据 → 7–12 秒「后来我才知道」转笃定 → 含泪笑 | [进入精讲 →](/content/elements/e14-emotion) |
+
+::: tip 同一个镜头可以记在多个要素下
+视觉是并行的，同一秒画面常常同时承载多个要素。拆解时的铁律是：**每个要素只记它管的那一面**。
+例如睫毛膏名场面里：
+- 明星身份与剧组背景 → 记 [权威](/content/elements/e09-authority) 与 [同框](/content/elements/e10-coframe)
+- 「沿睫毛根部随手刷几下」的手部操作 → 记 [符号动作](/content/elements/e13-signature-action)
+- 刷完垂眼转抬眼、正对补光灯的高光瞬间 → 记 [超级效果](/content/elements/e11-super-effect)
+- 抬眼瞬间嘴角那一抹笑 → 记超级效果的最后一步，同时记一笔 [情绪](/content/elements/e14-emotion)
+:::
+
+---
+
+## 三、线性脚本 vs 并行视觉：拆解与生产的底层差异
+
+很多内容团队把视觉当成「脚本写完后的配图」，导致拍出来的画面平淡如说明书。下面这张对照图把两种「语言系统」的分工讲透：
+
+<div style="margin:24px 0;padding:18px 16px 14px;border-radius:14px;border:1px solid var(--jd-border);background:var(--jd-surface);">
+  <svg viewBox="0 0 800 245" width="100%" style="max-width:800px;height:auto;display:block;margin:0 auto;" role="img" aria-label="脚本线性通道与视觉并行通道的工作机制对比图">
+    <!-- 左半区：脚本五要素 -->
+    <rect x="20" y="18" width="365" height="208" rx="12" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" stroke-width="1.2" />
+    <text x="40" y="46" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">脚本通道：线性说服链（理性慢思考）</text>
+    <text x="40" y="66" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">沿时间轴依次推进，每多说一层都要消耗秒数</text>
+
+    <!-- 5个横向小块 -->
+    <rect x="38" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
+    <text x="67" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">痛点</text>
+    <text x="67" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">唤起</text>
+
+    <rect x="106" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
+    <text x="135" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">PK</text>
+    <text x="135" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">否定</text>
+
+    <rect x="174" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
+    <text x="203" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">USP</text>
+    <text x="203" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">差异</text>
+
+    <rect x="242" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
+    <text x="271" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">场景</text>
+    <text x="271" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">代入</text>
+
+    <rect x="310" y="86" width="58" height="44" rx="8" fill="var(--jd-surface)" stroke="var(--jd-border-strong)" />
+    <text x="339" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">权威</text>
+    <text x="339" y="122" text-anchor="middle" font-size="10" fill="var(--jd-ink-muted)" font-family="var(--jd-font-sans)">背书</text>
+
+    <line x1="38" y1="150" x2="368" y2="150" stroke="var(--jd-border-strong)" stroke-dasharray="4 3" />
+    <text x="40" y="174" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 拆解方式：看口播文案、按段落/句式切分</text>
+    <text x="40" y="196" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 核心短板：形容词容易被用户打折扣</text>
+    <text x="40" y="214" font-size="11.5" font-weight="600" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">CHANNEL: SEQUENTIAL / TIME-BOUND</text>
+
+    <!-- 右半区：视觉五要素 -->
+    <rect x="415" y="18" width="365" height="208" rx="12" fill="rgba(184, 74, 57, 0.08)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" />
+    <text x="435" y="46" font-size="15" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">视觉通道：并行信任链（潜意识快判断）</text>
+    <text x="435" y="66" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">同一帧内多层叠加，0 秒内同时交付身份、证据与情绪</text>
+
+    <!-- 叠层示意 -->
+    <rect x="435" y="82" width="325" height="24" rx="6" fill="rgba(217, 160, 62, 0.22)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
+    <text x="448" y="98" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">Layer 1 · 同框底色：人 + 场 + 物 + 声音定锚</text>
+
+    <rect x="435" y="110" width="325" height="24" rx="6" fill="rgba(184, 74, 57, 0.18)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
+    <text x="448" y="126" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">Layer 2 · 画面主攻：超级效果 / 实验 / 符号动作</text>
+
+    <rect x="435" y="138" width="325" height="24" rx="6" fill="rgba(45, 106, 79, 0.16)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
+    <text x="448" y="154" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">Layer 3 · 感染放大：眼神、微表情与语气曲线</text>
+
+    <text x="435" y="182" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 拆解方式：关声音看帧、留截帧、拆步骤 SOP</text>
+    <text x="435" y="202" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 核心优势：先于思考占领心智，眼见为实</text>
+    <text x="435" y="218" font-size="11.5" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">CHANNEL: PARALLEL / ZERO-SECOND STACK</text>
+  </svg>
+  <p style="margin:10px 0 0;text-align:center;font-size:12.5px;color:var(--jd-ink-muted);">图 2：脚本按时间轴线性展开，视觉在同一帧内纵向叠层——决定两者必须采用截然不同的拆解动作。</p>
+</div>
+
+---
+
+## 四、信任三路径：贯穿脚本与视觉的出街铁律
+
+让陌生观众掏钱，本质上是一个**从不信任到信任**的过程。所有脚本和视觉技法归根结底都在做一件事——**把容易被忽视的形容词，变成用户愿意相信的事实**。全站通用的信任路径只有三条：
+
+1. **脚本层 · 形容词名词化 / 数字化**：不说「不结块」，说「没有苍蝇腿」；不说「很快」，说「18 分钟对 48 秒」。
+2. **视觉层 · 视觉实验**：不说「干净、柔软」，直接用紫光灯照、用手压枕头看回弹、用双秒表一镜到底演出来。
+3. **人物层 · 笃定的情绪**：当名词化和视觉实验都受限时，出镜人发自内心的笃定与真诚也能托住信任底线。
+
+> **出街自检铁律**：一条素材要被信任，上述三条路径**至少要有一样**。如果一条片子既没有名词化/数字化，又没有视觉实验，又没有笃定的情绪，那它就是一条注定无法转化的「空话广告」。而 [权威](/content/elements/e09-authority) 属于「他证」（请第三方担保），可以叠加在任意路径之上。
+
+---
+
+## 五、不同品类的视觉发力重心（不要平均用力）
+
+14 要素不是每条片都要凑满的清单。受产品物理特性与合规边界制约，不同品类的视觉主力截然不同：
+
+| 品类 | 视觉绝对主力 | 次主力 / 补位路径 | 容易踩的误区 |
+|---|---|---|---|
+| **美妆 / 个护** | 超级效果、符号动作 | 同框（氛围借势）、实验（肤感/质地） | 只拍刷完结果，漏掉「先暗后亮」的前置落差与微笑收尾 |
+| **家清 / 日百** | 超级效果、对照实验 | 符号动作（一擦即净） | 污渍造假被拆穿，或每步只做到 8 分卡在「64 分状态」 |
+| **服饰 / 鞋包** | 符号动作、同框 | 超级效果（上身对比） | 硬造不合理的实验室测试，或用偏瘦模特拍大码女装导致仰角失真 |
+| **食品 / 零食** | 情绪（表情替味觉说话）、随手小实验 | 符号动作（掰/拉丝/咬） | 试图用静止特写证明「好吃」，忽略吃播反差反应与感官音效 |
+| **教育 / 知识 / 虚拟服务** | 同框（真实家庭感）、情绪曲线、**随手小实验** | 效果词 + 人的反应镜头 | 认为拍不出超效就放弃「效果」——实则 [效果词与小实验](/content/elements/cross-layer-matrix) 才是低成本富矿 |
+| **医美 / 强监管类目** | 同框（专业克制）、符号动作（减法面诊）、验真实验 | 平稳笃定的情绪 | 违规拍前后对比或制造容貌焦虑；应转向原理示意、正品验真与医生专业度 |
+
+---
+
+## 六、本模块学习路径
+
+建议按「眼睛想确认的顺序」依次精读五篇视觉要素，再进入两篇必读进阶指南完成体系收官：
+
+1. [要素 10 · 同框](/content/elements/e10-coframe)：用 45° 仰角与纵向信息密度，搞定第 1 帧的潜意识定锚
+2. [要素 11 · 超级效果](/content/elements/e11-super-effect)：跨越 99→101 感知线，用七步分镜与效果链五环打磨暴击镜头
+3. [要素 12 · 实验](/content/elements/e12-experiment)：用描述可视法把嘴上的形容词变成眼见为实的证据
+4. [要素 13 · 符号动作](/content/elements/e13-signature-action)：按「合理反常」设计停留与转化双 4 分的账号招牌动作
+5. [要素 14 · 情绪](/content/elements/e14-emotion)：画一条有起伏的共振曲线，把所有要素乘上 1.5 倍
+6. **必读进阶**：[要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)（修正「效果=视觉」与「权威=脚本」的结构性盲区）
+7. **体系收官**：[要素评级权重、出现位置地图与拆解逻辑精讲](/content/elements/rating-and-weights)（从拆单条到建 S 级资产库）
