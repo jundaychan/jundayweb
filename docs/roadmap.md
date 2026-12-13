@@ -1,6 +1,6 @@
 # 学习路线
 
-> 从"AI是什么"到"用AI重构业务"，6个阶段、40+篇实战内容。核心洞察：**赋能比编排更有杠杆**——先给AI能力，再让它自己编排。
+> **最后更新：2026 年 12 月** · 面向 2026 年底的企业 AI 落地现实：早已跨越“纯聊天/背提示词”阶段，演进为 **「对话基础 → 工具提效 → Agent Skills + MCP 协议连接业务数据 → 多 Agent 并发编排（Claude Code / Codex / Google Antigravity / Orca / OpenHands）+ 决策模型低成本分流（Gemini Decision 1）」** 4 大阶段、6 步实操、40+ 篇实战内容。核心洞察：**赋能比编排更有杠杆**——先给 AI 标准化能力与数据接口，再让多 Agent 协同交付。
 
 <style>
 .roadmap-page { max-width: 860px; margin: 0 auto; }
@@ -310,27 +310,27 @@
 
 <div class="persona-grid">
   <div class="persona">
-    <h4>完全不懂AI</h4>
-    <p>从阶段1开始，花2小时建立认知。</p>
+    <h4>完全不懂 AI</h4>
+    <p>从第 1 步（阶段一：对话基础）开始，花 2 小时建立 2026 年底最新 AI 认知。</p>
   </div>
   <div class="persona">
-    <h4>用过ChatGPT</h4>
-    <p>跳到阶段2选工具，或阶段3写Skill。</p>
+    <h4>日常已在用对话 AI</h4>
+    <p>跳到第 2 步选对 2026.12 旗舰模型与工具组合，或直接进第 3 步写 Skill 沉淀团队经验。</p>
   </div>
   <div class="persona">
-    <h4>技术负责人</h4>
-    <p>直接进阶段5搭Agent，或阶段6看体系。</p>
+    <h4>技术 / 业务负责人</h4>
+    <p>直接进第 4-5 步接 MCP、搭多 Agent 编排与决策模型分流，或第 6 步看企业系统重构。</p>
   </div>
 </div>
 
 ---
 
-<div class="stage-card stage-1">
+<div class="stage-card stage-1" id="学会对话">
   <div class="stage-header">
     <div class="stage-num">1</div>
     <div>
-      <h3 class="stage-title">学会对话</h3>
-      <p class="stage-subtitle">理解AI是什么，学会跟AI说话</p>
+      <h3 class="stage-title">学会对话 <span class="stage-type type-declarative">阶段一 · 对话基础</span></h3>
+      <p class="stage-subtitle">理解 2026 年底大模型能力边界，学会用结构化指令稳定产出</p>
     </div>
   </div>
   <div class="stage-goal">
@@ -372,46 +372,46 @@
 
 <div class="connector">↓</div>
 
-<div class="stage-card stage-2">
+<div class="stage-card stage-2" id="用现成能力">
   <div class="stage-header">
     <div class="stage-num">2</div>
     <div>
-      <h3 class="stage-title">用现成能力</h3>
-      <p class="stage-subtitle">选对工具，用AI处理实际业务</p>
+      <h3 class="stage-title">用现成能力 <span class="stage-type type-declarative">阶段二 · 工具提效</span></h3>
+      <p class="stage-subtitle">按场景抄作业选对 2026.12 最新模型与工具组合，不交智商税</p>
     </div>
   </div>
   <div class="stage-goal">
-    <strong>学完你能：</strong>选出最适合你业务的AI工具（不花冤枉钱）、用AI出图/出视频/做客服、算清楚AI工具的ROI。
+    <strong>学完你能：</strong>根据业务与预算选出最优模型组合（海外旗舰 / 国产四大模型 / 免费与低成本 API），用 AI 稳定出图、出视频、做客服、写代码，算清楚每一笔订阅与 API 的 ROI。
   </div>
   <div class="stage-modules">
     <div class="module">
       <h4><a href="/tools/index">工具对比总览</a></h4>
-      <p>一张表看清：价格、中国能不能用、适合什么场景。</p>
+      <p>2026 年 12 月最新全景表：真实价格、国内能否直连、适用场景一键对照。</p>
       <span class="tag tag-s2">实测</span>
     </div>
     <div class="module">
-      <h4><a href="/tools/writing">文字AI工具</a></h4>
-      <p>豆包、通义千问、Kimi、ChatGPT、Claude 实测对比。</p>
+      <h4><a href="/tools/writing">文字 AI 工具</a></h4>
+      <p>GPT-6.3 Astra、Claude Fable 5.2、Gemini 4、DeepSeek-V4、Kimi K3、Qwen4-Max、豆包 2.1 实测对比。</p>
       <span class="tag tag-s2">实测</span>
     </div>
     <div class="module">
-      <h4><a href="/tools/image">AI作图工具</a></h4>
-      <p>即梦、通义万相、SD、Midjourney 横向对比。</p>
+      <h4><a href="/tools/image">AI 作图工具</a></h4>
+      <p>Nano Banana 3、Midjourney V9、即梦 Seedream、通义万相横向对比。</p>
       <span class="tag tag-s2">实测</span>
     </div>
     <div class="module">
-      <h4><a href="/tools/video">AI视频工具</a></h4>
-      <p>可灵、即梦视频、Runway、Pika 能力边界在哪。</p>
+      <h4><a href="/tools/video">AI 视频工具</a></h4>
+      <p>可灵 4.0、即梦 Seedance、Google Veo / Flow 实战边界与选型（含 Sora 关停后替代方案）。</p>
       <span class="tag tag-s2">实测</span>
     </div>
     <div class="module">
-      <h4><a href="/tools/service">AI客服工具</a></h4>
-      <p>晓多AI、快商通、腾讯企点、科大讯飞对比。</p>
-      <span class="tag tag-s2">实测</span>
+      <h4><a href="/tools/coding-agents">执行型 Agent</a></h4>
+      <p>Claude Code、Codex、Google Antigravity、Orca、OpenHands 实操对比。</p>
+      <span class="tag tag-s2">2026 必学</span>
     </div>
     <div class="module">
-      <h4><a href="/models/index">模型选择指南</a></h4>
-      <p>不同任务用不同模型。文字/图片/音频/视频怎么选。</p>
+      <h4><a href="/models/comparison">模型对比与选型</a></h4>
+      <p>2026.12 API 价格矩阵 + 决策模型（Gemini Decision 1）分流省钱策略。</p>
       <span class="tag tag-s2">决策</span>
     </div>
   </div>
@@ -454,12 +454,12 @@
 
 <div class="connector">↓</div>
 
-<div class="stage-card stage-3">
+<div class="stage-card stage-3" id="写自己的-skill">
   <div class="stage-header">
     <div class="stage-num">3</div>
     <div>
-      <h3 class="stage-title">写自己的 Skill <span class="stage-type type-declarative">声明式 · 比想象中简单</span></h3>
-      <p class="stage-subtitle">把你脑子里的经验写成AI能用的文档</p>
+      <h3 class="stage-title">写自己的 Skill <span class="stage-type type-declarative">阶段三 · 赋能与数据（声明式）</span></h3>
+      <p class="stage-subtitle">把团队脑子里的 SOP 与判断标准，封装成跨平台复用的 Agent Skills</p>
     </div>
   </div>
   <div class="stage-goal">
@@ -501,12 +501,12 @@
 
 <div class="connector">↓</div>
 
-<div class="stage-card stage-4">
+<div class="stage-card stage-4" id="接-mcp">
   <div class="stage-header">
     <div class="stage-num">4</div>
     <div>
-      <h3 class="stage-title">接 MCP <span class="stage-type type-declarative">声明式 · 边界清晰</span></h3>
-      <p class="stage-subtitle">告诉AI可以用什么工具，输入什么输出什么</p>
+      <h3 class="stage-title">接 MCP <span class="stage-type type-declarative">阶段三 · 赋能与数据（协议层）</span></h3>
+      <p class="stage-subtitle">用标准 MCP 协议把 AI 接入企业内部数据、SaaS 与业务系统</p>
     </div>
   </div>
   <div class="stage-goal">
@@ -548,16 +548,16 @@
 
 <div class="connector">↓</div>
 
-<div class="stage-card stage-5">
+<div class="stage-card stage-5" id="搭-agent">
   <div class="stage-header">
     <div class="stage-num">5</div>
     <div>
-      <h3 class="stage-title">搭 Agent</h3>
-      <p class="stage-subtitle">让AI自主决策和执行，有了Skill和MCP，Agent才有手有脚</p>
+      <h3 class="stage-title">搭 Agent 与多 Agent 编排 <span class="stage-type type-imperative">阶段四 · 多 Agent 体系</span></h3>
+      <p class="stage-subtitle">多 Agent 并发协同（Claude Code / Codex / Antigravity / Orca / OpenHands）+ 决策模型低成本分流</p>
     </div>
   </div>
   <div class="stage-goal">
-    <strong>学完你能：</strong>搭建能自主完成任务的AI Agent、用工作流处理复杂业务逻辑、设计Agent Harness架构。
+    <strong>学完你能：</strong>搭建能自主完成任务的单/多 Agent 系统、用 Gemini Decision 1 等低成本决策模型做高并发分流降本、设计稳健的 Agent Harness 生产架构。
   </div>
   <div class="stage-modules">
     <div class="module">
@@ -595,12 +595,12 @@
 
 <div class="connector">↓</div>
 
-<div class="stage-card stage-6">
+<div class="stage-card stage-6" id="系统构建">
   <div class="stage-header">
     <div class="stage-num">6</div>
     <div>
-      <h3 class="stage-title">系统构建</h3>
-      <p class="stage-subtitle">用AI重构业务流程和组织</p>
+      <h3 class="stage-title">系统构建 <span class="stage-type type-imperative">阶段四 · 业务与组织重构</span></h3>
+      <p class="stage-subtitle">把 AI 嵌入电商、内容营销与企业运营主干流程</p>
     </div>
   </div>
   <div class="stage-goal">

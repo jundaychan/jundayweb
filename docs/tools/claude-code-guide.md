@@ -1,6 +1,6 @@
 # Claude Code 完全上手指南：最强编程 AI（小白版）
 
-> Claude Code 是 Anthropic（Claude 那家公司）出品的编程 AI，被很多程序员认为是目前**编程能力最强**的工具。它的玩法比 Codex 更"硬核"一点，需要在电脑上敲几行命令。这篇把每一步都拆给完全不懂技术的人看。
+> **2026 年 12 月更新**：Claude Code 现已全面由 **Claude Fable 5.2** 驱动，并支持 **Agent Teams** 多角色并行协作、标准化 Agent Skills 与 MCP 协议。它是 Anthropic 出品的终端编程 Agent，被广泛视为当前工程与代码交付主力。这篇把每一步都拆给完全不懂技术的人看。
 
 <img src="/images/guides/logo-anthropic.svg" alt="Anthropic" style="height:26px;margin:8px 0" /><br><sub>Claude Code 由 Anthropic 出品（上方为其官方标识，仅用于指代该产品）</sub>
 
@@ -131,15 +131,15 @@ AI 的"注意力"有限，对话堆太长反而会变笨。**下面这些都是�
 - **改坏能退回**：配合"存档/历史版本"，可回到上一个好版本。
 - **钥匙看好**：API key 不要发给别人、不要截图外传。
 
-## 七、Codex 还是 Claude Code？
+## 七、Claude Code、Codex 还是 Google Antigravity？
 
-| | Claude Code | Codex |
-|---|---|---|
-| 能力上限 | 公认更强 | 强，对小白更友好 |
-| 上手门槛 | 要敲几行命令 | 有专门的小白中文教程 |
-| 适合 | 想要最强效果 | 第一次接触这类工具 |
+| | Claude Code | Codex | Google Antigravity |
+|---|---|---|---|
+| 底层旗舰（2026.12） | **Claude Fable 5.2** | **GPT-6.3 Astra** | **Gemini 4 Neon / Carbon** |
+| 突出优势 | 工程代码与 Agent Teams 协作最强 | 最长 24h Persistent 长链路自主执行、小白友好 | 全栈多模态（含 Nano Banana 3）、性价比高 |
+| 适合 | 想要最强代码工程效果 | 第一次接触编程 Agent 或跑长链路任务 | 追求全栈可视化交付与 Google 生态联动 |
 
-不冲突，预算够两个都装来对比。Codex 看 → [Codex 完全上手指南](/tools/codex-guide)。
+不冲突，进阶团队常用 **Orca / OpenHands** 将它们并发编排在一起。Codex 看 → [Codex 完全上手指南](/tools/codex-guide)；总览看 → [执行型 Agent 指南](/tools/coding-agents)。
 完全不想碰命令、只想处理办公文档 → [腾讯 WorkBuddy 指南](/tools/workbuddy-guide)。
 
 ---

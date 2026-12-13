@@ -125,7 +125,7 @@ export const brandMeta: BrandMeta = {
   brandName: 'Junday',
   domain: 'junday.net',
   eyebrow: 'PERSONAL BRAND JOURNAL · CONTENT MARKETING × AI × BRAND',
-  issueLabel: 'ISSUE 2026 · DIGITAL EDITION',
+  issueLabel: 'ISSUE 2026.12 · DIGITAL EDITION',
   heroTitle: '用 AI 重构内容营销，做有复利的个人与商业品牌。',
   heroLead:
     '我是 Junday。长期实践于 AI 工程落地、内容营销体系与品牌增长模型的交叉地带——不追逐转瞬即逝的流量噪音，专注把前沿技术与底层商业逻辑，打磨成可复制的增长系统。',
@@ -146,7 +146,7 @@ export const nowFocus: {
   items: NowItem[]
 } = {
   label: 'NOW / 当期焦点',
-  edition: '2026 · Q4',
+  edition: '2026 · DEC',
   summary: '把一线业务中的技术红利与商业洞察，沉淀为可长期运转的内容资产与轻量化产品。',
   items: [
     {
@@ -157,7 +157,7 @@ export const nowFocus: {
     {
       code: '02',
       title: 'AI Agent 实战',
-      detail: '从单点 Prompt 转向多 Agent 协同工作流，重构研究、创作与交付效率。',
+      detail: '从单点 Prompt 跃迁至 Skills + MCP + 多 Agent 并发编排，重构研究、创作与交付效率。',
     },
     {
       code: '03',
@@ -247,11 +247,11 @@ export const toolStackGroups: ToolStackGroup[] = [
   {
     code: 'STACK 01',
     title: '模型与 Agent 编排',
-    subtitle: '将个人判断封装为多角色协作工作流',
+    subtitle: '将个人判断封装为多角色协作与低成本分流系统',
     items: [
-      { name: 'Claude / GPT / Gemini', role: '深度推理与多视角交叉验证' },
-      { name: 'Agent Skills & MCP', role: '方法论规则化与外部上下文连接' },
-      { name: 'Coding Agents', role: '快速原型、交互专题与站点自动化' },
+      { name: 'Claude 5.2 / GPT-6.3 / Gemini 4', role: '旗舰推理、长链路交付与 Decision 1 分流' },
+      { name: 'DeepSeek-V4 / Kimi K3 / 豆包 2.1', role: '高性价比 API、长文档核对与中文营销语感' },
+      { name: 'Skills + MCP + 多 Agent 编排', role: 'Claude Code / Codex / Antigravity / Orca 协同' },
     ],
   },
   {
@@ -260,8 +260,8 @@ export const toolStackGroups: ToolStackGroup[] = [
     subtitle: '让每一次调研、写作与复盘沉淀为复利资产',
     items: [
       { name: 'VitePress + Markdown', role: '结构化商业知识库与双主题出版' },
-      { name: '信息雷达工作流', role: '信源聚合、摘要提炼与趋势跟踪' },
-      { name: '多形态衍生管线', role: '长文拆解、图表视觉与矩阵分发' },
+      { name: '信息雷达工作流', role: '一手信源聚合、摘要提炼与趋势跟踪' },
+      { name: '多模态衍生管线', role: 'Nano Banana 3 / 即梦 Seedance / 可灵 4.0 视觉衍生' },
     ],
   },
   {
@@ -269,7 +269,7 @@ export const toolStackGroups: ToolStackGroup[] = [
     title: '设计表达与独立门户',
     subtitle: '以克制的编辑部审美建立差异化信任感',
     items: [
-      { name: 'Canvas 2D & SVG 动效', role: '原生 60fps 物理阻尼与轻量交互' },
+      { name: 'Canvas 2D & Three.js 动效', role: '原生 60fps 物理阻尼与轻量交互体验' },
       { name: 'Cloudflare Pages', role: '独立域名全球边缘高速分发' },
       { name: '最小盈利模型工具', role: '高 ROI 单点测算与帕累托复盘' },
     ],
@@ -281,12 +281,12 @@ export const selectedWorks: WorkItem[] = [
     index: '01',
     title: '《AI 商业指南》',
     category: '知识库文档站',
-    status: '持续更新',
+    status: '2026.12 焕新',
     year: '2026',
     visualId: 'guide',
     summary:
-      '面向企业创始人与业务操盘手的 AI 概念普及与落地实践指南。覆盖学习路线、200+ 核心概念、工具实测、Agent Skills、MCP 与电商 AI 实战。',
-    tags: ['VitePress 知识库', '200+ 概念', '企业落地'],
+      '面向企业创始人与业务操盘手的 AI 商业实战指南（2026 年 12 月全量刷新）。覆盖 4 阶段学习路线、200+ 核心概念、海内外最新旗舰模型与工具实测、Agent Skills、MCP、多 Agent 编排与电商 AI 实战。',
+    tags: ['2026.12 最新版', '200+ 概念', '企业落地'],
     href: '/guide/',
     external: false,
     ctaText: '进入指南',
@@ -395,7 +395,7 @@ export const featuredEssays: EssayItem[] = [
       {
         heading: '三、用工程思维做内容，守住最关键的 20%',
         paragraphs: [
-          '强调真实视角，绝不意味着排斥 AI。高段位的内容操盘手，不会把 AI 当成替代思考的代笔，而是把它当作研究助理和分发引擎：用它交叉验证公开数据、梳理竞品脉络、将一篇深度长文拆解成多平台适配的表达形式。',
+          '强调真实视角，绝不意味着排斥 AI。高段位的内容操盘手，不会把 AI 当成替代思考的代笔，而是把它当作研究助理和分发引擎：用 Kimi K3 或 GPT-6.3 Astra 交叉验证公开数据、用 Claude Fable 5.2 配合个人文风 Skill 打磨长文结构、再借豆包 2.1、Nano Banana 3 与即梦/可灵将一篇母稿拆解成多平台适配的图文与短视频。',
           '把重复劳动交给系统，把 80% 的精力留给田野调研、一线业务实践和最后一遍定稿的审美把关。AI 拉平了信息的起跑线，却把“真实、克制、有锋芒”的个人品牌溢价推到了前所未有的高度。',
         ],
       },
@@ -468,9 +468,9 @@ export const featuredEssays: EssayItem[] = [
         ],
       },
       {
-        heading: '二、把个人方法论封装成 Skill 与工作流',
+        heading: '二、把个人方法论封装成 Skill、MCP 与多 Agent 编排',
         paragraphs: [
-          '个人品牌最核心的护城河，是你的思考框架、行业判断与审美红线。把这些原本只存在于脑子里的默会知识，写进清晰的规则文档（Skill）、接入你的资料库与工具链（MCP），再通过多 Agent 协同把调研、写作、代码实现与质检拆分成明确角色——一支专属你的“数字团队”就成型了。',
+          '个人品牌最核心的护城河，是你的思考框架、行业判断与审美红线。把这些原本只存在于脑子里的默会知识，写进跨平台复用的规则文档（Agent Skills）、通过 MCP 协议接入你的资料库与工具链，再借助 Claude Code、Codex、Google Antigravity 或 Orca 把调研、写作、编码与质检拆分成多 Agent 并发协作，高频筛选环节配合 Gemini Decision 1 或 DeepSeek-V4.1-Flash 做低成本分流——一支专属你的“数字团队”就成型了。',
           '这套系统最大的威力不在于炫技，而在于可复用与可持续进化：每一次你纠正了 AI 的一次表述偏差、补充了一条审美偏好，整个工作流都会永久记住它，下一次交付自动站在更高的基准线上。',
         ],
       },

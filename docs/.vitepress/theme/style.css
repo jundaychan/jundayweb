@@ -651,6 +651,15 @@
   background: var(--vp-c-bg-soft);
 }
 
+@media (max-width: 768px) {
+  .vp-doc table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    max-width: 100%;
+  }
+}
+
 /* 代码块 & 行内代码 */
 .vp-doc div[class*="language-"] {
   border: 1px solid var(--vp-c-border);

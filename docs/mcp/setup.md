@@ -1,6 +1,6 @@
 # MCP 快速上手
 
-> 10 分钟配置完成，让 Claude 或 Cursor 能直接读你电脑上的文件、查 GitHub、搜网页。
+> **2026 年 12 月更新**：10 分钟配置完成，让 Claude Desktop、Claude Code、Codex、Google Antigravity、Cursor、Dify 或腾讯 WorkBuddy 直接读写你电脑上的文件、查 GitHub、连数据库与企业内部 ERP。
 
 ## 先搞清楚三个角色
 

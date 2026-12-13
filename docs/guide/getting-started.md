@@ -10,9 +10,9 @@
 
 ### 第 1-2 天：注册工具，开始对话
 
-**推荐起步工具**（二选一）：
-- **国内用**：[豆包](https://www.doubao.com)（免费，字节出品）或 [Kimi](https://kimi.moonshot.cn)（免费，长文本强）
-- **有科学上网**：[ChatGPT](https://chat.openai.com) 或 [Claude](https://claude.ai)
+**推荐起步工具（2026.12 实测）**（二选一）：
+- **国内直连**：[豆包](https://www.doubao.com)（豆包 2.1，免费，中文口语与营销文案自然）或 [Kimi](https://kimi.moonshot.cn)（K3 系列，免费，长文档/财报/合同解析强）或 [DeepSeek](https://chat.deepseek.com)（V4 系列，推理强）
+- **有科学上网**：[ChatGPT](https://chatgpt.com)（GPT-6.3 Astra）、[Claude](https://claude.ai)（Claude Fable 5.2）或 [Gemini](https://gemini.google.com)（Gemini 4）
 
 **今天就做这件事**：打开工具，把你今天要做的一件事交给 AI 试试。比如：
 - "帮我写一段朋友圈文案，推广我们的新款 xxx 产品"
@@ -143,13 +143,13 @@ AI 使用基本规范（参考）
 
 ## 预算到底要多少
 
-### 起步阶段（1-4 周）
+### 起步阶段（1-4 周，2026.12 参考价）
 
 | 项目 | 费用 | 说明 |
 |------|------|------|
-| AI 助手订阅 | 0-200元/月 | 豆包免费，ChatGPT Plus ¥140/月 |
-| 图片生成 | 0-100元/月 | Nano Banana 通过 Gemini 免费使用 |
-| **合计** | **0-300元/月** | 一个人的成本 |
+| AI 助手订阅 | 0-150元/月 | 豆包 2.1 / Kimi K3 / DeepSeek 免费起步；海外 ChatGPT Plus / Claude Pro / Google AI Pro 约 $20/月 |
+| 图片与视频生成 | 0-100元/月 | Nano Banana 3（Gemini 内置）、即梦（Seedance/Seedream）、可灵 4.0 均有免费额度或百元内月卡 |
+| **合计** | **0-250元/月** | 一个人的起步成本 |
 
 ### 团队试点（1-2 个月）
 

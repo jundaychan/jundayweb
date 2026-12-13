@@ -110,7 +110,7 @@ docker compose up -d
 ### 第二步：创建 Agent 应用
 
 1. 新建应用 → 选择"Agent"类型
-2. 配置模型：选择通义千问（国内免费）或 GPT-4（需翻墙）
+2. 配置模型：国内推荐 **DeepSeek-V4.1-Flash / 豆包 2.1 Turbo / 通义千问 Qwen4-Max**；海外推荐 **Gemini 4 Neon / Claude Fable 5.2 / GPT-6.3 Astra**
 3. 写系统提示词：
    ```
    你是 XX 品牌的产品顾问。

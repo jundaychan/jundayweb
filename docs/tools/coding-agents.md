@@ -1,101 +1,59 @@
-# 会动手的 AI：执行型 Agent 工具指南
+# 会动手的 AI：执行型 Agent 与多 Agent 编排工具指南（2026 年 12 月最新）
 
-> 普通聊天 AI 只会"动嘴"给你建议；这一类 **执行型 Agent** 会"动手"——直接在你电脑上改文件、写代码、做 PPT、跑任务。它们不是助手，是**会干活的数字员工**。
+> **最后更新：2026 年 12 月** · 2026 年底的 AI 落地早已告别“在聊天框复制粘贴”。**执行型 Agent** 能直接读你的项目、改文件、写代码、跑测试、做 PPT、接 MCP 调外部系统；而**多 Agent 并发编排**让你一个人像项目总监一样，同时指挥多个 Agent 并行交付。
 
-这页讲三个最值得老板关注的执行型 Agent，按"中国能不能直接用"排序：
+## 一、2026.12 主流执行型 Agent 全景表
 
-| 工具 | 出品方 | 擅长 | 中国直接用 | 上手门槛 |
-|------|--------|------|:----:|------|
-| **腾讯 WorkBuddy** | 腾讯云 | 办公（PPT/Word/Excel、文件批处理） | ✅ | 低，下载即用 |
-| **Codex** | OpenAI | 写代码、技术任务 | ❌ 需翻墙 | 中 |
-| **Claude Code** | Anthropic | 写代码、技术任务（公认最强） | ❌ 需翻墙 | 中 |
+| 工具 | 出品方 / 生态 | 底层旗舰模型 | 核心定位 | 国内直连 | 适合人群 |
+|------|-------------|-------------|---------|---------|---------|
+| **腾讯 WorkBuddy** | 腾讯云 | 混元 / 多模型接入 | 桌面办公数字同事（PPT/Word/Excel、本地文件批处理、企微/飞书/钉钉联动） | ✅ | 非技术老板、运营与行政团队 |
+| **Claude Code** | Anthropic | **Claude Fable 5.2** | 终端与 IDE 编程 Agent 标杆，支持 **Agent Teams** 多角色协作与标准 Skills/MCP | ❌ 需翻墙 | 研发团队、独立开发者、一人公司 |
+| **OpenAI Codex** | OpenAI | **GPT-6.3 Astra** | 云端 + 本地终端编程 Agent，支持 Persistent 长链路自主规划与定时任务 | ❌ 需翻墙 | 编程新手到专业开发者、自动化任务 |
+| **Google Antigravity** | Google | **Gemini 4（Neon / Carbon）** | 新一代 Agentic 开发环境，深度集成 Gemini 4、Nano Banana 3、浏览器验证与多任务并发 | ❌ 需翻墙 | 全栈开发、视觉+代码一体交付、Google AI Pro/Ultra 用户 |
+| **Orca / OpenHands** | 多 Agent 编排生态 | 支持跨厂商混搭（Claude / Codex / Gemini 等） | **多 Agent 并发编排与多工作树协同**：拆分任务 DAG，让多个 Agent 在隔离 Worktree 并行改仓、互相 Review | 视底层模型 | 进阶一人公司、高效产研团队 |
 
-::: tip 老板视角的一句话
-**不懂技术、想让 AI 帮你处理日常办公** → 直接看 WorkBuddy。
-**你或团队有人写代码 / 想做点小工具** → 看 Codex 和 Claude Code。
+::: tip 一句话选型
+- **不懂代码、只想让 AI 动手处理本地办公文档** → **腾讯 WorkBuddy**（国内直连，门槛最低）；
+- **写代码、做独立站/内部工具、自动化业务流** → **Claude Code**（工程主力）/ **Codex**（长链路自主）/ **Google Antigravity**（性价比与全栈多模态强）；
+- **要同时并行跑 3–5 个模块或让不同模型互相交叉审查** → 上 **Orca / OpenHands** 多 Agent 编排。
 :::
 
 ---
 
-## 一、腾讯 WorkBuddy：国内能直接用的"数字同事"
+## 二、核心工具速览
 
-**是什么**：腾讯云推出的桌面级 AI Agent。你用一句大白话描述任务，它自己拆解步骤、读取你本地文件夹里的资料、自动干活。
+### 1. 腾讯 WorkBuddy：国内直连的“桌面办公数字同事”
+- 批量把几十份 PDF/报表整理成 Excel 汇总，一句话产出 PPT/Word；
+- 支持接入企业微信、飞书、钉钉、QQ 与 MCP 协议，人在外面用手机就能远程派活。
+- 📖 完整实操：[腾讯 WorkBuddy 完全上手指南](/tools/workbuddy-guide)
 
-**能帮老板干什么**：
+### 2. Claude Code（驱动自 Claude Fable 5.2）
+- 理解整个代码库与业务文档，跨多文件修改、执行终端测试、管理 Git，并支持 **Agent Teams** 拆分子任务并行推进；
+- 核心心法：**先 Plan 再动手**、用 `CLAUDE.md` 写清项目规矩、把高频 SOP 封装成 **Agent Skills**、通过 **MCP** 连接内部系统。
+- 📖 完整实操：[Claude Code 完全上手指南](/tools/claude-code-guide)
 
-- **批量处理文件**：把一个文件夹里的几十份资料，自动整理成 Excel 表 / 汇总报告
-- **自动生成办公成果**：PPT 演示文稿、Word 文档、Excel 表格、PDF，一句话生成
-- **远程指挥电脑**：配置好企业微信或 QQ 后，**人在外面用手机发条消息，就能让办公室的电脑帮你跑任务**
-- **接入你常用的工具**：微信、飞书、钉钉、企业微信、QQ 都能连，还支持 MCP 协议和 Skills 扩展
+### 3. OpenAI Codex（驱动自 GPT-6.3 Astra）
+- 结合 **GPT-6.3 Astra** 最长 24 小时 Persistent 长链路自主推理能力，适合“把一份明确的需求与验收标准扔给它，让它在沙盒里自己写完、跑通测试再交卷”；
+- 支持线程并发、Skills 扩展与定时任务。
+- 📖 完整实操：[Codex 完全上手指南](/tools/codex-guide)
 
-**为什么值得重点看**：这是少有的**国内厂商出品、国内直接可用、不用翻墙**的执行型 Agent。对不懂技术的老板和团队，这是上手门槛最低的一个。
+### 4. Google Antigravity（驱动自 Gemini 4 系列）
+- Google 推出的新一代 Agent-First 开发环境，原生内置 **Gemini 4 Neon / Carbon**、图片生成（Nano Banana 3）、子 Agent 调度与浏览器自动化验收；
+- 配合 **Google AI Pro（$19.99/月）** 即可享受充裕额度，重度团队可升级 **Google AI Ultra（5x $99.99 / 20x $199.99/月）** 解锁 Carbon 旗舰与最高并发配额。
 
-**怎么上手**：去腾讯云官网下载 Windows / macOS 安装包，按向导装好，首次启动授权访问文件夹即可。
+### 5. 多 Agent 并发编排（Orca / OpenHands）
+2026 年底最高杠杆的工作方式不再是“盯一个 Agent 干完再派下一个”，而是：
+1. **按模块拆任务**（例如 Agent A 写后端接口，Agent B 改前端页面，Agent C 写测试与审核文档）；
+2. **隔离工作区并行跑**（各自独立 Git Worktree，互不污染）；
+3. **跨模型交叉质检**（用 Claude Fable 5.2 写代码，用 GPT-6.3 Astra 或 Gemini 4 Carbon 做独立 Review，并用 **Gemini Decision 1** 做批量合规/质量初筛）。
 
-> 📖 **看完整指南** → [腾讯 WorkBuddy 完全上手指南](/tools/workbuddy-guide)（安装、接入微信/飞书/钉钉、典型场景、安全提醒）
-> 原始出处：[WorkBuddy 使用指南（腾讯云开发者社区）](https://cloud.tencent.com/developer/article/2638410)
+---
 
-::: warning 安全提醒
-执行型 Agent 能读写你的本地文件、操作电脑。授权访问的文件夹**只给它该看的**，别一上来就把整个 D 盘的资料都开放。重要数据先在隔离的测试文件夹里跑通再说。
+## 三、安全底线（必读）
+
+::: warning 授权最小化原则
+执行型 Agent 能直接读写本地文件、执行终端命令、甚至推送代码与调用外部 API。请牢记三条底线：
+1. **目录隔离**：只授权当前项目文件夹，绝不把整块硬盘或存有密码/财务明文的目录直接开放；
+2. **Git 版本保护**：所有修改必须在 Git 仓库与独立分支中进行，随时可一键回滚；
+3. **敏感动作人工确认**：发外部邮件、退款、删库、推送生产环境等高风险操作，必须保留人工审批卡点（参见 [Agent Harness](/agent-harness/index) 与 [MCP 安全须知](/mcp/security)）。
 :::
-
----
-
-## 二、OpenAI Codex：把写代码这件事"外包"给 AI
-
-**是什么**：OpenAI 出品的编程 Agent。它不是聊天框，而是一个能**真正读你的项目、自己写代码、运行测试、改 bug** 的执行型工具，能在终端、编辑器和云端运行。
-
-**能帮老板干什么**：
-
-- 把"我想要一个能自动统计每天订单的小工具"这种需求，**从想法变成能跑的程序**
-- 改网站、做小程序原型、写自动化脚本——以前要外包给程序员的小活，自己也能试
-- 一个有意思的观点：**编程小白可能比老程序员更受益**——因为你没有"必须自己写"的包袱，更愿意把活完全交给 AI
-
-**中国可用性**：需要 ChatGPT 付费账号 + 翻墙，存在合规风险（用 VPN 访问违反平台条款）。
-
-**怎么上手**：
-
-> 📖 **看完整指南** → [Codex 完全上手指南](/tools/codex-guide)（获取方式、项目/线程、Plan 模式、实战习惯）
-> 原始出处：[gpt-codex 中文教程（MaynorAI，2026 更新）](https://github.com/xianyu110/gpt-codex)——专为国内用户和编程小白写的，含完整操作截图。
-
----
-
-## 三、Claude Code：技术圈公认最强的编程 Agent
-
-**是什么**：Anthropic（Claude 母公司）出品的终端编程 Agent，由 Claude 模型驱动。它能理解你**整个代码库**，跨多个文件干活，执行写功能、修 bug、处理 Git 等工程任务。在程序员群体里，它被普遍认为是当前编程能力最强的 AI 工具之一。
-
-**能帮老板干什么**：和 Codex 类似——把技术需求交给 AI 执行。如果你团队里有技术人员，这是提效最猛的工具之一；Anthropic 自己内部团队大量用它来开发。
-
-**几个实用心法**（来自官方最佳实践）：
-
-- **先规划、再动手**：用 Plan 模式让它先想清楚方案，确认后再让它写——避免它一头扎进错误方向
-- **管好上下文**：长对话用 `/clear` 重置、`/compact` 压缩，别让它"记太多反而糊涂"
-- **给它一份"项目说明书"**：在项目里放一个 `CLAUDE.md`，写清项目背景和规矩，它每次都会读
-
-**中国可用性**：和 Codex 一样，国内无法直接访问，需翻墙 + 海外账号，有合规风险。
-
-**怎么上手**：
-
-> 📖 **看完整指南** → [Claude Code 完全上手指南](/tools/claude-code-guide)（国内怎么用、三条核心心法、CLAUDE.md）
-> 原始出处：[官方文档](https://code.claude.com/docs/en/overview) · [claude-code-guide 中文指南](https://github.com/claude-code-chinese/claude-code-guide)
-
----
-
-## 怎么选：一张决策图
-
-```
-你想让 AI 帮你干什么？
-│
-├─ 处理办公文档 / 不懂技术 / 不想翻墙
-│     └─→ 腾讯 WorkBuddy（国内直接用）
-│
-└─ 写代码 / 做小工具 / 技术团队提效
-      ├─ 想要最友好的中文入门 → Codex（看 MaynorAI 教程）
-      └─ 想要最强能力、不在乎折腾 → Claude Code
-```
-
-::: tip 共同的正确用法
-不管哪个工具，**从一个低风险小场景开始**：挑一件做错了也没损失的小事，让 AI 完整跑一遍，你在旁边看它怎么干。跑通了、信得过了，再交给它更重要的活。这和我们在 [Agent 篇](/ai-landing/agents) 里反复强调的"从简单开始、不要跳步"是一个道理。
-:::
-
-> **参考来源**：[腾讯 WorkBuddy 使用指南](https://cloud.tencent.com/developer/article/2638410)、[gpt-codex 中文教程（MaynorAI）](https://github.com/xianyu110/gpt-codex)、[Claude Code 官方文档](https://code.claude.com/docs/en/overview) 及 [claude-code-guide 中文指南](https://github.com/claude-code-chinese/claude-code-guide)。各工具能力与价格请以官方最新信息为准。

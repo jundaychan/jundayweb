@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "Junday 的 AI 商业指南"
   text: "让 AI 帮你赚钱，而不是帮你焦虑"
-  tagline: 我是俊达，一个用 AI 做业务的创业者。这个网站是我让 AI 写的 AI 实战指南 —— 200+ 概念、真实案例、踩坑经验，全部免费。
+  tagline: 我是俊达，一个用 AI 做业务的创业者。这个网站是我让 AI 写的 AI 实战指南 —— 200+ 概念、2026 年 12 月最新模型与工具实测、真实案例与踩坑经验，全部免费。（最后更新：2026 年 12 月）
   actions:
     - theme: brand
       text: 开始学习路线 →
@@ -20,28 +20,28 @@ hero:
       link: /
 
 features:
-  - title: "4 个阶段，从入门到重构业务"
-    details: "对话 → 工具 → 能力 → 体系。40+ 篇实战内容，每个阶段都有明确产出。不管你在哪个阶段，都能找到下一步。"
+  - title: "4 大阶段，从对话迈向多 Agent 体系"
+    details: "对话基础 → 工具提效 → Agent Skills + MCP 接数据 → 多 Agent 并发编排 + 决策模型分流。40+ 篇实战内容，2026 年 12 月全量刷新。"
     link: /roadmap
     linkText: 看学习路线
   - title: "你的竞品已经在用 AI 了"
-    details: "Klarna 用 AI 砍掉 40% 人力，收入翻倍。电商商家用 AI 出图成本从万元降到 3 毛。你还在观望？"
+    details: "Klarna 用 AI 砍掉 40% 人力，收入翻倍。电商商家用 AI 出图成本从万元降到几毛钱。你还在观望？"
     link: /ai-landing/cases
     linkText: 看真实案例
-  - title: "哪个 AI 工具好用？实测告诉你"
-    details: "豆包、通义千问、Kimi、即梦、可灵……真实价格、中国能不能用、适合什么场景，一张表看清。"
+  - title: "2026 年底哪个 AI 最好用？实测告诉你"
+    details: "GPT-6.3 Astra、Claude Fable 5.2、Gemini 4、DeepSeek-V4、Kimi K3、Qwen4-Max、豆包 2.1、即梦与可灵 4.0——真实价格与选型一张表看清。"
     link: /tools/index
     linkText: 看工具对比
   - title: "电商老板的 AI 提效全攻略"
-    details: "出图成本降 99%、5 秒出片、一品多链接裂变。基于实战课程的全链路方法论。"
+    details: "出图成本降 99%、Nano Banana 3 + 即梦 + 可灵 4.0 视觉流水线、一品多链接裂变与智能体替代 SOP。"
     link: /ecommerce/index
     linkText: 看电商实战
-  - title: "提示词直接抄作业"
-    details: "来自 GitHub 143K Star 的顶级开源项目，翻译成中文。商业角色、万能模板、工程技巧，复制粘贴就能用。"
+  - title: "提示词 + Skills 直接抄作业"
+    details: "从经典商业提示词模板到 2026 标准化 Agent Skills 工作手册，覆盖决策、营销、客服与电商实战，复制就能用。"
     link: /prompts/index
     linkText: 拿提示词模板
   - title: "95% 的 AI 项目没回报，为什么？"
-    details: "MIT 2025 研究数据。不是 AI 没用，是用法不对。看看成功的企业做对了什么，失败的踩了哪些坑。"
+    details: "MIT 2025 研究揭示的残酷规律在 2026 年依然成立：不是模型不够强，而是还停留在聊天框。看清成功企业的做法与避坑清单。"
     link: /ai-landing/pitfalls
     linkText: 避开大坑
 ---
@@ -380,8 +380,8 @@ features:
   </div>
   <div class="pain-card">
     <span class="pain-idx">02 / MODEL</span>
-    <h3>GPT、Claude、Gemini 选哪个？</h3>
-    <p>模型太多，每个都说自己最好，你根本分不清各自适用什么业务场景。</p>
+    <h3>GPT-6.3、Claude 5.2、Gemini 4、DeepSeek-V4 选哪个？</h3>
+    <p>海内外模型几乎月月迭代，价格差几十倍，你根本分不清各自适用什么业务场景，也不知道怎么搭配最省钱。</p>
   </div>
   <div class="pain-card">
     <span class="pain-idx">03 / COST</span>
@@ -421,9 +421,9 @@ features:
 </div>
 
 <div class="journal-sec-head">
-  <span class="journal-eyebrow">SECTION 03 · LEARNING PATH</span>
-  <h2>六步学习路线</h2>
-  <p class="subtitle">从第一次对话到构建企业级 AI 业务体系</p>
+  <span class="journal-eyebrow">SECTION 03 · LEARNING PATH · UPDATED DEC 2026</span>
+  <h2>2026 年底 AI 落地四阶段 · 六步路线</h2>
+  <p class="subtitle">对话基础 → 工具提效 → Skills + MCP 接数据 → 多 Agent 并发编排与决策模型分流</p>
 </div>
 
 <div class="roadmap">

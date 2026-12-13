@@ -237,9 +237,9 @@ tools = [{
     "strict": True
 }]
 
-# 调用 Agent
+# 调用 Agent（以 OpenAI 旗舰模型为例，实际可按需替换为最新模型 ID）
 response = client.responses.create(
-    model="gpt-4.1",
+    model="gpt-6.3-astra",
     input="我的订单 A12345 到哪了？",
     tools=tools
 )
@@ -274,9 +274,9 @@ tools = [{
     }
 }]
 
-# 调用
+# 调用（以 Anthropic 旗舰模型为例）
 response = client.messages.create(
-    model="claude-sonnet-4-6",
+    model="claude-fable-5-2",
     max_tokens=1024,
     tools=tools,
     messages=[{"role": "user", "content": "我的订单 A12345 到哪了？"}]
@@ -304,6 +304,21 @@ def query_order(order_id: str) -> str:
 ```
 
 来源：[LangChain Tools](https://docs.langchain.com/oss/python/langchain/tools)
+
+---
+
+## 方案四：2026 年底最推荐——跨平台标准化 `SKILL.md` 封装
+
+到了 2026 年底，**Claude Code、OpenAI Codex、Google Antigravity、Cursor、腾讯 WorkBuddy** 等主流 Agent 均已支持基于文件夹 + `SKILL.md` 的标准化 Skill 封装方式——不需要绑定任何封闭 SaaS 平台，用纯 Markdown 就能把团队 SOP 变成“一次编写、全员全模型复用”的资产：
+
+```text
+skills/brand-copywriter/
+├── SKILL.md          # 触发条件、角色标准、执行步骤与禁区清单
+├── references/       # 品牌调性范文、竞品案例、违禁词表
+└── scripts/          # 可选：自动校验字数/敏感词的本地脚本
+```
+
+**优势**：像代码一样用 Git 管理版本，今天用 Claude Code 跑，明天切到 Codex 或 Antigravity 一样无缝继承，完全避免厂商锁定。
 
 ---
 

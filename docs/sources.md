@@ -19,8 +19,8 @@ AI 行业信息噪音极大。一条 OpenAI 的博客发出来，24 小时内会
 | 来源 | 链接 | 为什么要看 | 更新 |
 |------|------|-----------|------|
 | **Anthropic Research** | [anthropic.com/research](https://www.anthropic.com/research) | Claude 背后的公司。Agent 架构、Harness 设计、Context Engineering 等方法论的原产地。本站多个板块的核心来源 | 周更 |
-| **OpenAI Blog** | [openai.com/news](https://openai.com/news/research/) | GPT、o 系列模型发布公告。行业风向标，每次发布都会引发全行业讨论 | 周更 |
-| **Google DeepMind** | [deepmind.google/blog](https://deepmind.google/blog/) | Gemini 系列、AlphaFold 等前沿研究。Google 的 AI 研究实力常被低估 | 周更 |
+| **OpenAI Blog** | [openai.com/news](https://openai.com/news/research/) | GPT-6.3 Astra、Codex 等模型与产品发布公告。行业风向标 | 周更 |
+| **Google DeepMind** | [deepmind.google/blog](https://deepmind.google/blog/) | Gemini 4、Gemini Decision 1、Nano Banana 3、Veo 等前沿研究与发布 | 周更 |
 | **Meta AI (FAIR)** | [ai.meta.com/blog](https://ai.meta.com/blog/) | Llama 开源模型系列。开源 AI 生态的最大推动者 | 周更 |
 | **Mistral AI** | [mistral.ai/news](https://mistral.ai/news) | 欧洲最强开源模型团队，Apache 2.0 完全开源 | 不定期 |
 
@@ -28,8 +28,8 @@ AI 行业信息噪音极大。一条 OpenAI 的博客发出来，24 小时内会
 
 | 来源 | 链接 | 为什么要看 | 更新 |
 |------|------|-----------|------|
-| **DeepSeek** | [deepseek.ai](https://deepseek.ai) | 中国最受关注的 AI 研究团队，R1/V3 系列模型震动全球 | 不定期 |
-| **通义千问 (Qwen)** | [qwen.ai](https://qwen.ai) | 阿里大模型，全球开源下载量超 3 亿次，国内最活跃的开源力量 | 不定期 |
+| **DeepSeek** | [deepseek.ai](https://deepseek.ai) | 中国最受关注的 AI 研究团队，从早期 R1/V3 到 2026 年底 DeepSeek-V4 系列持续震动全球 | 不定期 |
+| **通义千问 (Qwen)** | [qwen.ai](https://qwen.ai) | 阿里大模型，Qwen4-Max 与庞大开源生态是国内最活跃的技术力量 | 不定期 |
 | **百度 AI 研究院** | [research.baidu.com](https://research.baidu.com) | 文心一言背后团队，中文 NLP 积累深 | 不定期 |
 
 ::: tip 最低限度

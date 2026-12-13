@@ -128,13 +128,18 @@ Anthropic 的研究表明，多轮对话中 AI 的输出质量会随反馈逐步
 
 ---
 
+## 2026 年底新范式：从“背提示词”到“写 Agent Skills”
+
+如果你发现自己每天都在反复粘贴同一段长提示词，说明你已经到了升级的临界点。2026 年底的企业最佳实践不再靠个人记忆或收藏夹里的散装提示词，而是把高频有效的提示词 + 业务规则 + 验收清单封装成标准化的 **[Agent Skills](/agent-skills/index)**：一次写好，团队里每个人、每个 Agent（Claude Code、Codex、Antigravity、Dify 等）都能稳定复用。
+
 ## 再往前走一步
 
 当你掌握了跟 AI 对话的技巧，接下来可以：
 
+- 把高频提示词升级为可复用能力 → [Agent Skills 教程](/agent-skills/index)
 - 学习让 AI 用你自己的数据回答 → [RAG 知识库](/rag/index)
-- 让重复性工作自动执行 → [工作流自动化](/workflow/index)
-- 了解 AI 的高级概念 → [AI Agent](/concepts/agents)
+- 让 AI 连接内部业务系统 → [MCP 协议教程](/mcp/index)
+- 了解 AI 的自主执行体系 → [AI Agent](/concepts/agents)
 
 ## 下一步
 

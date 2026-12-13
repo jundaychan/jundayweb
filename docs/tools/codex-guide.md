@@ -1,6 +1,6 @@
 # Codex 完全上手指南：让 AI 替你写代码（小白版）
 
-> OpenAI Codex 是一个**会自己动手写代码的 AI 助手**。你不用懂编程，把想做的东西用大白话讲清楚，它就能帮你写出来、跑起来。这篇专门写给**完全不懂技术的老板**，每个英文词都翻成人话。
+> **2026 年 12 月更新**：OpenAI Codex 现已由 **GPT-6.3 Astra**（支持最长 24 小时 Persistent 自主长链路推理）驱动，是一个**会自己动手写代码、跑测试、修 bug 的执行型 AI 助手**。这篇专门写给**完全不懂技术的老板**，每个英文词都翻成人话。
 
 <img src="/images/guides/logo-openai.svg" alt="OpenAI" style="height:34px;margin:6px 0" /><br><sub>Codex 由 OpenAI 出品（上方为其官方标识，仅用于指代该产品）</sub>
 
@@ -115,15 +115,15 @@ Codex 用"两层结构"组织工作，搞懂这个就不会越用越乱：
 - **改坏了能退回**：配合上面说的"存档/历史版本"，可以回到上一个好的版本，它不会动你其他文件。
 - **花钱可控**：按用量付费的渠道，建议先小额充值试水，跑顺了再加。
 
-## 九、Codex vs Claude Code 怎么选
+## 九、Codex、Claude Code 与 Google Antigravity 怎么选
 
-| | Codex | Claude Code |
-|---|---|---|
-| 出品方 | OpenAI（ChatGPT 那家） | Anthropic（Claude 那家） |
-| 上手友好度 | 对小白更友好 | 偏技术，能力公认更强 |
-| 适合 | 第一次接触这类工具 | 想要最强效果、不怕折腾 |
+| | Codex | Claude Code | Google Antigravity |
+|---|---|---|---|
+| 出品方与底层（2026.12） | OpenAI（**GPT-6.3 Astra**） | Anthropic（**Claude Fable 5.2**） | Google（**Gemini 4 Neon / Carbon**） |
+| 突出特点 | 对小白友好，长链路自主执行强 | 工程代码上限最高，支持 Agent Teams | 全栈多模态、浏览器验证与性价比高 |
+| 适合 | 第一次接触这类工具、定时/长任务 | 追求最强代码工程效果 | 希望一站式全栈开发与多模态交付 |
 
-两个都值得试。Claude Code 的玩法看 → [Claude Code 完全上手指南](/tools/claude-code-guide)。
+两个都值得试，详细横评看 → [执行型 Agent 总览](/tools/coding-agents)，Claude Code 看 → [Claude Code 完全上手指南](/tools/claude-code-guide)。
 完全不写代码、只想处理办公文档？看国内能直接用的 → [腾讯 WorkBuddy 指南](/tools/workbuddy-guide)。
 
 ---

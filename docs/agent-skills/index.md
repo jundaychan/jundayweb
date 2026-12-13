@@ -32,6 +32,9 @@ Polanyi 说过，**我们知道的永远比我们能说出来的多。** 写 Ski
 | [如何设计好的 Skills](/agent-skills/design) | 5 种设计模式 + Anthropic/OpenAI 的最佳实践 | 技术负责人 |
 | [手把手搭建教程](/agent-skills/build) | 用扣子和 Dify 零代码搭建 Skills | 想动手的人 |
 | [实战案例](/agent-skills/cases) | 电商、客服、内容、财务的真实 Skills | 找灵感的人 |
+| [热门 Skills 推荐](/agent-skills/recommended) | 营销/电商/客服/数据分析，按场景抄作业 | 想直接用现成方案的人 |
+
+> **2026 年 12 月升级亮点**：如今标准化 `SKILL.md` 目录规范已被 Claude Code、Codex、Google Antigravity、WorkBuddy 等主流 Agent 广泛采纳——把核心业务流程沉淀为 Skill 文档 + [MCP 数据接口](/mcp/index)，是摆脱厂商锁定、实现团队能力复利的最佳路径。
 
 ## 一句话理解
 
