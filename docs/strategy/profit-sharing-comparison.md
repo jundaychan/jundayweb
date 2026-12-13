@@ -10,7 +10,7 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
   <div style="font-size:14.5px;line-height:1.78;color:var(--vp-c-text-1);">
     <div>1. <strong>六大分钱模式构成了从「零分钱」到「近单干」的连续光谱</strong>：工资解决生存底盘，提成/奖金撬动基层产出，阿米巴与身股激活中层经营，股权绑定高层风险共担，而承包制本质是「甩包袱」而非管理升级。</div>
     <div style="margin-top:6px;">2. <strong>30–100 人是分钱体系的生死分水岭</strong>：30 人以下别硬套阿米巴（财务成本吃光利润），也绝不要轻易用承包制（短期行为必然掏空品牌与资产）；选身股还是选改良阿米巴，取决于老板更看重「利益重绑定」还是「人才可裂变」。</div>
-    <div style="margin-top:6px;">3. <strong>组合使用永远优于单点豪赌</strong>：没有任何一种工具能通吃全公司。用 [激励体系总览](/strategy/incentive-system) 的分层思想组合出拳，再在 [最小盈利模型](/min-profit-model) 里提前验算安全边际。</div>
+    <div style="margin-top:6px;">3. <strong>组合使用永远优于单点豪赌</strong>：没有任何一种工具能通吃全公司。用 <a href="/strategy/incentive-system">激励体系总览</a> 的分层思想组合出拳，再在 <a href="/min-profit-model">最小盈利模型</a> 里提前验算安全边际。</div>
   </div>
 </div>
 

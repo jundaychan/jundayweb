@@ -8,7 +8,7 @@ description: 把电商客服从「成本中心」改造为「转化率最后一�
 <div style="margin:20px 0 26px;padding:20px 22px;border-radius:14px;border:1px solid var(--jd-border);border-left:4px solid #B84A39;background:var(--jd-surface);">
   <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;text-transform:uppercase;margin-bottom:8px;">EXECUTIVE BRIEF · 老板 30 秒速览</div>
   <div style="font-size:14.5px;color:var(--jd-ink);line-height:1.75;">
-    <strong>核心铁律：客服绝不是「纯接单成本部门」，而是转化率的最后一道闸门、退款率的生死防线。</strong>前端花重金买来的流量，咨询转化率从 35% 提到 48%、退款率压降 60%，直接多出来的每一分钱都是纯净利润（可用 [最小盈利模型计算器](/min-profit-model) 立刻测算杠杆弹性）。
+    <strong>核心铁律：客服绝不是「纯接单成本部门」，而是转化率的最后一道闸门、退款率的生死防线。</strong>前端花重金买来的流量，咨询转化率从 35% 提到 48%、退款率压降 60%，直接多出来的每一分钱都是纯净利润（可用 <a href="/min-profit-model">最小盈利模型计算器</a> 立刻测算杠杆弹性）。
   </div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:14px;">
     <div style="padding:11px 13px;border-radius:10px;background:var(--jd-surface-soft);border:1px solid var(--jd-border);">

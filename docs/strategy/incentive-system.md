@@ -10,7 +10,7 @@ description: 告别「今天给提成、明天发奖金、后天送股权」的�
   <div style="font-size:14.5px;line-height:1.78;color:var(--vp-c-text-1);">
     <div>1. <strong>激励不是「发奖金」，而是自下而上的分层系统</strong>：基层靠工资、福利、提成、过程奖与 PK 解决「愿意来、干得动」；中层靠身股或级别对赌解决「像老板一样经营」；高层靠期权、实股与合伙解决「共担风险」。层级错配，工具必废。</div>
     <div style="margin-top:6px;">2. <strong>没有唯一标准答案，只有行业与周期的匹配</strong>：实业/连锁偏重超额利润身股，电商强控组织偏重级别工资与 <strong>SABCD</strong>，高协同组织偏重机制化五段合伙。选型前先判断自身所处的行业流动率与红利周期。</div>
-    <div style="margin-top:6px;">3. <strong>分配制度是企业最强的底层律法</strong>：激励让人不离开，系统不怕人离开，平台让人离不开。先在 [最小盈利模型](/min-profit-model) 里算清利润底盘，再把老板想要的和担心的，写成员工看得见、算得清、兑现快的利益机制。</div>
+    <div style="margin-top:6px;">3. <strong>分配制度是企业最强的底层律法</strong>：激励让人不离开，系统不怕人离开，平台让人离不开。先在 <a href="/min-profit-model">最小盈利模型</a> 里算清利润底盘，再把老板想要的和担心的，写成员工看得见、算得清、兑现快的利益机制。</div>
   </div>
 </div>
 
