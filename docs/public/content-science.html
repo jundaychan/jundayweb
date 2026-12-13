@@ -1,0 +1,3343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>内容营销科学 · 14 要素拆解体系 | Junday</title>
+  <meta name="description" content="内容要素化 · 获取专项化 · 创作乘法化。用要素乘法模拟器、14 要素 60 秒 ABCD 交互时间轴、EV 专项决策计算器与 5 大卡关分诊台，把玄学爆款变成可复现的科学工程。" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Junday" />
+  <meta property="og:title" content="内容营销科学 · 14 要素拆解体系 | Junday" />
+  <meta property="og:description" content="内容要素化 · 获取专项化 · 创作乘法化。交互式要素乘法实验室、14 要素时间轴与 45 篇图文知识库总控页。" />
+  <meta property="og:url" content="https://junday.net/content-science" />
+  <meta property="og:image" content="https://junday.net/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="内容营销科学 · 14 要素拆解体系 | Junday" />
+  <meta name="twitter:description" content="内容要素化 · 获取专项化 · 创作乘法化。交互式要素乘法实验室、14 要素时间轴与 45 篇图文知识库总控页。" />
+  <meta name="twitter:image" content="https://junday.net/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap"
+  />
+  <script>
+    (function () {
+      try {
+        var k = 'junday-theme', v = localStorage.getItem(k);
+        if (v !== 'night' && v !== 'day') {
+          var vp = localStorage.getItem('vitepress-theme-appearance');
+          if (vp === 'dark') v = 'night';
+          else if (vp === 'light') v = 'day';
+          else {
+            var legacy = localStorage.getItem('junday_ps_theme_v1') || localStorage.getItem('junday_editorial_theme_v3') || localStorage.getItem('mpm_theme');
+            v = (legacy === 'night' || legacy === 'dark') ? 'night' : 'day';
+          }
+        }
+        var isNight = v === 'night';
+        localStorage.setItem(k, v);
+        localStorage.setItem('vitepress-theme-appearance', isNight ? 'dark' : 'light');
+        document.documentElement.classList.toggle('dark', isNight);
+        document.documentElement.setAttribute('data-theme', isNight ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    /* ============================================================
+       Junday Journal Design System（与 junday.net 全站 100% 统一）
+       日刊暖米纸 #F9F7F2 × 赤陶红 #B84A39 | 夜刊黑胶杂志 #0E0F11 × 炽热赤陶 #D9624F
+       ============================================================ */
+    :root {
+      --font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      --bg-page: #F9F7F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EFE8;
+      --bg-muted: #EAE5DA;
+      --bg-dark: #111214;
+      --bg-dark-card: #17181B;
+      --bg-dark-subtle: #1C1D20;
+
+      --ink: #171614;
+      --ink-secondary: #5E5A53;
+      --ink-muted: #8A847A;
+      --ink-faint: #A7A096;
+
+      --border-soft: rgba(23, 22, 20, 0.10);
+      --border-strong: rgba(23, 22, 20, 0.20);
+
+      --accent: #B84A39;
+      --accent-hover: #9E3C2D;
+      --accent-light: #D9624F;
+      --accent-soft: rgba(184, 74, 57, 0.10);
+      --accent-softer: rgba(184, 74, 57, 0.05);
+
+      --amber: #B87A1E;
+      --amber-bg: rgba(184, 122, 30, 0.13);
+      --green: #2D6A4F;
+      --green-bg: rgba(45, 106, 79, 0.11);
+      --red: #C44530;
+      --red-bg: rgba(196, 69, 48, 0.10);
+      --slate: #4B5563;
+      --slate-bg: rgba(75, 85, 99, 0.10);
+
+      --pill-bg: rgba(249, 247, 242, 0.86);
+      --pill-border: rgba(23, 22, 20, 0.12);
+      --pill-shadow: 0 12px 34px rgba(23, 22, 20, 0.09);
+
+      --shadow-card: 0 1px 2px rgba(23, 22, 20, 0.04), 0 10px 30px -14px rgba(23, 22, 20, 0.09);
+      --shadow-elevated: 0 18px 46px -18px rgba(23, 22, 20, 0.16);
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --nav-height: 76px;
+    }
+
+    [data-theme="dark"] {
+      --bg-page: #0E0F11;
+      --bg-surface: #1C1D20;
+      --bg-subtle: #17181B;
+      --bg-muted: #24262B;
+      --bg-dark: #0A0B0D;
+      --bg-dark-card: #15171A;
+      --bg-dark-subtle: #1E2025;
+
+      --ink: #F3EFE6;
+      --ink-secondary: #A49E94;
+      --ink-muted: #7C776E;
+      --ink-faint: #5D5952;
+
+      --border-soft: rgba(249, 247, 242, 0.10);
+      --border-strong: rgba(249, 247, 242, 0.20);
+
+      --accent: #D9624F;
+      --accent-hover: #C9523F;
+      --accent-light: #EA806E;
+      --accent-soft: rgba(217, 98, 79, 0.16);
+      --accent-softer: rgba(217, 98, 79, 0.08);
+
+      --amber: #E5A93C;
+      --amber-bg: rgba(229, 169, 60, 0.16);
+      --green: #48A87E;
+      --green-bg: rgba(72, 168, 126, 0.15);
+      --red: #E8634B;
+      --red-bg: rgba(232, 99, 75, 0.15);
+      --slate: #A49E94;
+      --slate-bg: rgba(249, 247, 242, 0.08);
+
+      --pill-bg: rgba(23, 24, 27, 0.86);
+      --pill-border: rgba(249, 247, 242, 0.13);
+      --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
+
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px -12px rgba(0, 0, 0, 0.55);
+      --shadow-elevated: 0 22px 54px -16px rgba(0, 0, 0, 0.72);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--nav-height) + 18px);
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-page);
+      color: var(--ink);
+      line-height: 1.68;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ============================================================
+       全局胶片微噪点 + 居中悬浮磨砂玻璃药丸顶栏
+       ============================================================ */
+    .film-grain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      pointer-events: none;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    [data-theme="dark"] .film-grain-overlay { opacity: 0.04; }
+
+    .floating-pill-header {
+      position: fixed;
+      top: 16px;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      display: flex;
+      justify-content: center;
+      padding: 0 16px;
+      pointer-events: none;
+    }
+
+    .glass-pill-nav {
+      pointer-events: all;
+      width: 100%;
+      max-width: 960px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 10px 7px 12px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      box-shadow: var(--pill-shadow);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .pill-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: var(--ink);
+      padding: 4px 8px 4px 4px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .seal-logo {
+      --seal-bg: #171614;
+      --seal-ring: transparent;
+      --seal-ring-width: 0px;
+      --seal-body: #F9F7F2;
+      --seal-scarf: #B84A39;
+      --seal-scarf-hover: #D45843;
+      --seal-scarf-tail: #983526;
+      --seal-scarf-tail-hover: #B84533;
+      --seal-face: #171614;
+      --seal-glint: #F9F7F2;
+
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(23, 22, 20, 0.14);
+      transition: transform 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    [data-theme="dark"] .seal-logo,
+    .dark .seal-logo {
+      --seal-bg: #1C1D20;
+      --seal-ring: rgba(243, 239, 230, 0.34);
+      --seal-ring-width: 1.6px;
+      --seal-body: #F3EFE6;
+      --seal-scarf: #E26650;
+      --seal-scarf-hover: #F27862;
+      --seal-scarf-tail: #BD4B38;
+      --seal-scarf-tail-hover: #D45A45;
+      --seal-face: #141517;
+      --seal-glint: #FFFFFF;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.42);
+    }
+
+    .seal-logo svg { display: block; width: 100%; height: 100%; overflow: visible; }
+    .seal-logo .seal-badge { fill: var(--seal-bg); stroke: var(--seal-ring); stroke-width: var(--seal-ring-width); transition: fill 0.28s ease, stroke 0.28s ease; }
+    .seal-logo .seal-character { transform-box: fill-box; transform-origin: 54% 58%; transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    .seal-logo .seal-body { fill: var(--seal-body); transition: fill 0.28s ease; }
+    .seal-logo .seal-scarf { fill: var(--seal-scarf); transition: fill 0.24s ease; }
+    .seal-logo .seal-scarf-tail { fill: var(--seal-scarf-tail); transition: fill 0.24s ease; }
+    .seal-logo .seal-face { fill: var(--seal-face); transition: fill 0.28s ease; }
+    .seal-logo .seal-glint { fill: var(--seal-glint); }
+
+    .pill-logo:hover .seal-logo { transform: scale(1.05); }
+    .pill-logo:hover .seal-logo .seal-character { transform: rotate(-6deg) translateY(-0.5px); }
+    .pill-logo:hover .seal-logo .seal-scarf { fill: var(--seal-scarf-hover); }
+    .pill-logo:hover .seal-logo .seal-scarf-tail { fill: var(--seal-scarf-tail-hover); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .seal-logo, .seal-logo .seal-character { transition: none !important; }
+      .pill-logo:hover .seal-logo, .pill-logo:hover .seal-logo .seal-character { transform: none !important; }
+    }
+
+    .logo-text {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+
+    .pill-links {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .pill-link {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 7px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .pill-link:hover {
+      color: var(--ink);
+      background: rgba(23, 22, 20, 0.06);
+    }
+
+    [data-theme="dark"] .pill-link:hover {
+      color: #FFFFFF;
+      background: rgba(249, 247, 242, 0.08);
+    }
+
+    .pill-link.is-active {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(184, 74, 57, 0.24);
+      font-weight: 600;
+    }
+
+    [data-theme="dark"] .pill-link.is-active {
+      border-color: rgba(217, 98, 79, 0.36);
+      color: #FFD0C6;
+    }
+
+    .pill-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .theme-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-switch-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .pill-mobile-menu {
+      display: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .pill-mobile-menu span {
+      display: block;
+      width: 14px;
+      height: 1.5px;
+      background: currentColor;
+      border-radius: 2px;
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      position: fixed;
+      top: 72px;
+      left: 16px;
+      right: 16px;
+      z-index: 119;
+      padding: 12px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-elevated);
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-nav-drawer.is-open { display: flex; }
+
+    .mobile-nav-drawer a {
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .mobile-nav-drawer a.is-active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* ============================================================
+       通用排版与按钮
+       ============================================================ */
+    section.page-section {
+      padding: 68px 0;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .section-eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 1.5px;
+      background: var(--accent);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.2vw, 38px);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      font-size: 15px;
+      color: var(--ink-secondary);
+      max-width: 760px;
+      line-height: 1.72;
+    }
+
+    .btn-primary, .btn-secondary, .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 44px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border: 1px solid var(--accent);
+      box-shadow: 0 10px 26px -10px rgba(184, 74, 57, 0.52);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-softer);
+    }
+
+    .btn-sm {
+      height: 36px;
+      padding: 0 15px;
+      font-size: 13px;
+    }
+
+    /* ============================================================
+       板块 1：Hero 封面 & 三句真言
+       ============================================================ */
+    .hero-section {
+      padding: 108px 0 64px;
+      border-bottom: 1px solid var(--border-soft);
+      position: relative;
+    }
+
+    .hero-meta-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .back-home-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 11px;
+      text-transform: none;
+      letter-spacing: 0.02em;
+      transition: all 0.2s ease;
+    }
+
+    .back-home-pill:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .page-toc-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .nav-link:hover { border-color: var(--accent); color: var(--accent); }
+    .nav-link.active { color: var(--accent); background: var(--accent-soft); border-color: rgba(184, 74, 57, 0.30); }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--amber-bg);
+      color: var(--amber);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+
+    .live-pulse {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px var(--accent-soft);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(32px, 4.4vw, 52px);
+      font-weight: 700;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-lead {
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      line-height: 1.75;
+      margin-bottom: 22px;
+    }
+
+    .mantra-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .mantra-pill {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-top: 2.5px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 13px 14px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .mantra-pill .m-idx {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      margin-bottom: 3px;
+    }
+
+    .mantra-pill strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .mantra-pill span {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      line-height: 1.48;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .hero-footnote {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .hero-footnote span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Hero 右侧科学视觉卡 */
+    .science-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 22px 22px 20px;
+      box-shadow: var(--shadow-elevated);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .sc-block-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .sc-block-head h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .sc-badge {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .grad-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .grad-row {
+      display: grid;
+      grid-template-columns: 98px 1fr 56px;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .grad-row .g-name { color: var(--ink-secondary); font-weight: 600; }
+    .grad-row.is-focus .g-name { color: var(--accent); font-weight: 700; }
+
+    .grad-track {
+      height: 8px;
+      border-radius: 99px;
+      background: var(--bg-muted);
+      overflow: hidden;
+    }
+
+    .grad-fill {
+      height: 100%;
+      border-radius: 99px;
+      background: var(--ink-faint);
+    }
+
+    .grad-row.is-focus .grad-fill {
+      background: linear-gradient(90deg, var(--accent) 0%, var(--amber) 100%);
+    }
+
+    .grad-pct {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .grad-row.is-focus .grad-pct { color: var(--accent); }
+
+    .sc-callout {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border-left: 3px solid var(--amber);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    .sc-callout strong { color: var(--ink); }
+
+    .loop-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .loop-node {
+      position: relative;
+      padding: 10px 8px;
+      border-radius: 12px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      text-align: center;
+    }
+
+    .loop-node .l-num {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--accent);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .loop-node strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .loop-node span {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    .sc-formula-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-strong);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+    }
+
+    /* ============================================================
+       板块 2：互动工坊①｜要素乘法交互模拟器
+       ============================================================ */
+    .presets-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin: 24px 0 22px;
+    }
+
+    .preset-btn {
+      text-align: left;
+      padding: 13px 14px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: var(--font-sans);
+    }
+
+    .preset-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .preset-btn.is-active {
+      border-color: var(--accent);
+      background: var(--accent-softer);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+
+    .preset-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+
+    .preset-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .preset-tag.t-red { background: var(--red-bg); color: var(--red); }
+    .preset-tag.t-green { background: var(--green-bg); color: var(--green); }
+    .preset-tag.t-amber { background: var(--amber-bg); color: var(--amber); }
+    .preset-tag.t-accent { background: var(--accent-soft); color: var(--accent); }
+
+    .preset-val {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .preset-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .preset-desc {
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    .lab-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .lab-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .slider-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .slider-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .slider-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .slider-sub {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-left: 6px;
+      font-weight: 400;
+    }
+
+    .slider-val-badge {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+    }
+
+    .slider-val-badge.is-low { background: var(--red-bg); color: var(--red); }
+    .slider-val-badge.is-mid { background: var(--amber-bg); color: var(--amber); }
+    .slider-val-badge.is-high { background: var(--green-bg); color: var(--green); }
+    .slider-val-badge.is-s { background: var(--accent-soft); color: var(--accent); }
+
+    input[type="range"].j-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--bg-muted);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].j-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2.5px solid var(--bg-surface);
+      box-shadow: 0 2px 8px rgba(184, 74, 57, 0.35);
+      transition: transform 0.15s ease;
+    }
+
+    input[type="range"].j-range::-webkit-slider-thumb:hover { transform: scale(1.14); }
+
+    input[type="range"].j-range::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2.5px solid var(--bg-surface);
+      box-shadow: 0 2px 8px rgba(184, 74, 57, 0.35);
+    }
+
+    .range-scale {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--ink-faint);
+    }
+
+    .mult-hero-result {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+    }
+
+    .mult-score-big {
+      font-family: var(--font-mono);
+      font-size: clamp(34px, 4vw, 46px);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .mult-grade-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .mult-eq-line {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 6px;
+      word-break: break-all;
+    }
+
+    /* 柱状图与 1.0 红虚线 */
+    .bar-chart-wrap {
+      position: relative;
+      padding: 16px 14px 12px;
+      border-radius: var(--radius-md);
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+    }
+
+    .bar-chart-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    .chart-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .baseline-line {
+      position: absolute;
+      top: -6px;
+      bottom: -4px;
+      left: calc(116px + (100% - 174px) * 0.4);
+      border-left: 1.5px dashed var(--red);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .baseline-label {
+      position: absolute;
+      top: -18px;
+      left: 4px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--red);
+      white-space: nowrap;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 108px 1fr 50px;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .bar-row.is-total {
+      padding-top: 8px;
+      margin-top: 4px;
+      border-top: 1px dashed var(--border-strong);
+      font-weight: 700;
+    }
+
+    .bar-label { color: var(--ink-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bar-row.is-total .bar-label { color: var(--ink); }
+
+    .bar-track {
+      height: 14px;
+      border-radius: 6px;
+      background: var(--bg-muted);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 6px;
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+
+    .bar-num {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .diag-box {
+      padding: 15px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border-left: 3.5px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .diag-box h4 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .diag-box p {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.64;
+    }
+
+    .diag-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* ============================================================
+       板块 3：互动工坊②｜14 要素 × 60 秒 ABCD 交互时间轴地图
+       ============================================================ */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 22px 0 18px;
+    }
+
+    .filter-chip {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .filter-chip.is-active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .timeline-shell {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      overflow-x: auto;
+    }
+
+    .timeline-inner {
+      min-width: 720px;
+    }
+
+    .abcd-header {
+      display: grid;
+      grid-template-columns: 158px 1.2fr 1.4fr 2.2fr 1.2fr;
+      gap: 6px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .abcd-col-title {
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      font-size: 12px;
+    }
+
+    .abcd-col-title strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+    }
+
+    .abcd-col-title span {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .abcd-col-title.c-a { border-top: 2.5px solid var(--accent); }
+    .abcd-col-title.c-b { border-top: 2.5px solid var(--amber); }
+    .abcd-col-title.c-c { border-top: 2.5px solid var(--green); }
+    .abcd-col-title.c-d { border-top: 2.5px solid var(--slate); }
+
+    .tl-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .tl-row {
+      display: grid;
+      grid-template-columns: 158px 1fr;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 6px;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.16s ease;
+    }
+
+    .tl-row:hover {
+      background: var(--bg-subtle);
+      border-color: var(--border-soft);
+    }
+
+    .tl-row.is-selected {
+      background: var(--accent-softer);
+      border-color: var(--accent);
+    }
+
+    .tl-meta {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .tl-id {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .tl-id.l-global { background: var(--amber-bg); color: var(--amber); }
+    .tl-id.l-script { background: var(--accent-soft); color: var(--accent); }
+    .tl-id.l-visual { background: var(--green-bg); color: var(--green); }
+
+    .tl-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tl-cross-dot {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--bg-muted);
+      color: var(--ink-secondary);
+      flex-shrink: 0;
+    }
+
+    .tl-track {
+      position: relative;
+      height: 26px;
+      border-radius: 7px;
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      overflow: hidden;
+    }
+
+    .tl-grid-bg {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      grid-template-columns: 1.2fr 1.4fr 2.2fr 1.2fr;
+      pointer-events: none;
+    }
+
+    .tl-grid-bg span {
+      border-right: 1px dashed var(--border-soft);
+    }
+
+    .tl-grid-bg span:last-child { border-right: none; }
+
+    .tl-bar {
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      padding: 0 8px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #FFFFFF;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tl-bar.b-global { background: var(--amber); }
+    .tl-bar.b-script { background: var(--accent); }
+    .tl-bar.b-visual { background: var(--green); }
+    .tl-bar.is-secondary { opacity: 0.58; }
+
+    /* 选中要素详情面板 */
+    .el-detail-card {
+      margin-top: 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .el-detail-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .el-detail-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .el-badges {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .el-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+    }
+
+    .el-detail-name {
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 2.5vw, 30px);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .el-detail-def {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      max-width: 720px;
+    }
+
+    .el-info-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .el-info-cell {
+      padding: 14px 15px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+    }
+
+    .el-info-cell .cell-k {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .el-info-cell p {
+      font-size: 13px;
+      color: var(--ink);
+      line-height: 1.58;
+    }
+
+    .el-footer-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border-soft);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    /* ============================================================
+       板块 4：互动工坊③｜EV 专项决策计算器 + 5 大卡关分诊台
+       ============================================================ */
+    .ev-triage-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+      gap: 22px;
+      margin-top: 24px;
+    }
+
+    .ev-presets {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .ev-preset-btn {
+      text-align: left;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-subtle);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .ev-preset-btn:hover, .ev-preset-btn.is-active {
+      border-color: var(--accent);
+      background: var(--accent-softer);
+      color: var(--accent);
+    }
+
+    .ev-preset-btn span {
+      display: block;
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .ev-result-card {
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ev-score-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ev-num {
+      font-family: var(--font-mono);
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    /* 5 大卡关分诊台 */
+    .symptom-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .symptom-btn {
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-subtle);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: all 0.16s ease;
+    }
+
+    .symptom-btn:hover { border-color: var(--accent); }
+    .symptom-btn.is-active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .symptom-btn .s-stage {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      opacity: 0.78;
+      flex-shrink: 0;
+    }
+
+    .rx-card {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--bg-page);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .rx-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .rx-k {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .rx-v {
+      font-size: 13.5px;
+      color: var(--ink);
+      line-height: 1.62;
+    }
+
+    .rx-v.is-quote {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .rx-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* ============================================================
+       板块 5：三大阅读路线 & 8 大篇章图文导航地图
+       ============================================================ */
+    .routes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin: 24px 0 36px;
+    }
+
+    .route-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .route-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .route-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+    }
+
+    .route-time {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--amber-bg);
+      color: var(--amber);
+    }
+
+    .route-card h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .route-card p {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .route-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: auto;
+    }
+
+    .route-step-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      transition: all 0.16s ease;
+    }
+
+    .route-step-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateX(2px);
+    }
+
+    .route-step-link span.arrow {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* 8 大篇章全站导航矩阵 */
+    .chapters-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .chapter-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .chapter-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .chapter-idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .chapter-count {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-muted);
+    }
+
+    .chapter-card h4 {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .chapter-links {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .chapter-links a {
+      text-decoration: none;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      transition: color 0.16s ease;
+    }
+
+    .chapter-links a:last-child { border-bottom: none; }
+    .chapter-links a:hover { color: var(--accent); }
+
+    /* ============================================================
+       全站统一精简版 SVG 弧形深炭黑页脚（#1C1D20）
+       ============================================================ */
+    footer.signature-dark-footer {
+      position: relative;
+      background: #1C1D20;
+      color: #F3EFE6;
+      margin-top: -1px;
+    }
+
+    .footer-arc-wrap {
+      width: 100%;
+      height: clamp(44px, 6vw, 84px);
+      background: var(--bg-page);
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .footer-arc-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .footer-body { padding: 40px 0 48px; }
+
+    .footer-top-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(249, 247, 242, 0.10);
+    }
+
+    .footer-brand-block { display: flex; flex-direction: column; gap: 10px; }
+
+    .footer-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #D9624F;
+    }
+
+    .footer-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 700;
+      line-height: 1.18;
+      color: #F3EFE6;
+    }
+
+    .footer-heading em { font-style: italic; color: #D9624F; }
+
+    .footer-capsules {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .footer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      height: 40px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 247, 242, 0.16);
+      background: rgba(249, 247, 242, 0.04);
+      color: #F3EFE6;
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .footer-pill:hover {
+      border-color: #D9624F;
+      background: rgba(217, 98, 79, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .footer-pill.is-primary {
+      background: #F3EFE6;
+      color: #171614;
+      border-color: #F3EFE6;
+      font-weight: 600;
+    }
+
+    .footer-pill.is-primary:hover {
+      background: #D9624F;
+      border-color: #D9624F;
+      color: #FFFFFF;
+    }
+
+    .footer-meta-row {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(249, 247, 242, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #A49E94;
+    }
+
+    .footer-top-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 247, 242, 0.18);
+      color: #F3EFE6;
+      text-decoration: none;
+      font-size: 11.5px;
+      transition: all 0.2s ease;
+    }
+
+    .footer-top-btn:hover { border-color: #D9624F; color: #D9624F; }
+
+    /* ============================================================
+       响应式适配
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .lab-grid,
+      .ev-triage-grid {
+        grid-template-columns: 1fr;
+      }
+      .presets-bar,
+      .el-info-grid,
+      .chapters-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .routes-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .pill-links { display: none; }
+      .pill-mobile-menu { display: inline-flex; }
+      .theme-label { display: none; }
+      .theme-switch-btn { padding: 0 9px; }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 16px; }
+      section.page-section { padding: 48px 0; }
+      .hero-section { padding: 92px 0 48px; }
+      .mantra-strip,
+      .presets-bar,
+      .el-info-grid,
+      .chapters-grid,
+      .ev-presets {
+        grid-template-columns: 1fr;
+      }
+      .loop-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .hero-ctas { flex-direction: column; align-items: stretch; }
+      .btn-primary, .btn-secondary { width: 100%; }
+      .bar-row { grid-template-columns: 88px 1fr 44px; font-size: 11.5px; }
+      .baseline-line { left: calc(96px + (100% - 148px) * 0.4); }
+    }
+  </style>
+</head>
+<body>
+  <div class="film-grain-overlay" aria-hidden="true"></div>
+
+  <!-- 全站统一居中悬浮磨砂玻璃药丸顶栏 -->
+  <header class="floating-pill-header">
+    <nav class="glass-pill-nav" aria-label="全站主导航">
+      <a href="/" class="pill-logo" aria-label="返回 Junday 首页">
+        <span class="seal-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="30" height="30" fill="none" focusable="false">
+            <circle class="seal-badge" cx="32" cy="32" r="30" />
+            <g class="seal-character">
+              <g transform="translate(32 32) scale(1.04) translate(-32 -32)">
+                <path class="seal-body" d="M13.8 34.0C16.6 33.1 19.8 35.0 21.8 37.8C24.8 37.5 27.3 36.4 29.2 34.7C25.5 33.3 23.1 30.0 23.1 25.8C23.1 19.6 27.4 15.1 34.1 15.1C42.3 15.1 48.3 22.0 48.3 31.6C48.3 42.7 40.9 49.5 30.1 49.5C21.5 49.5 16.4 46.2 15.8 41.3C13.6 39.4 12.4 36.1 13.8 34.0Z" />
+                <path class="seal-scarf-tail" d="M40.6 32.6C43.3 33.2 45.6 35.4 46.7 39.0C45.0 40.2 42.9 40.5 41.2 39.7C40.7 37.6 40.3 35.1 40.6 32.6Z" />
+                <path class="seal-scarf" d="M27.4 31.4C32.3 33.5 38.8 33.4 44.2 30.5C45.1 32.5 45.3 34.6 44.7 36.4C38.8 39.2 31.8 38.9 26.3 36.3C26.4 34.5 26.8 32.8 27.4 31.4Z" />
+                <circle class="seal-face" cx="33.1" cy="22.9" r="2.4" />
+                <circle class="seal-glint" cx="33.85" cy="22.1" r="0.78" />
+                <ellipse class="seal-face" cx="27.3" cy="25.7" rx="1.95" ry="1.42" />
+              </g>
+            </g>
+          </svg>
+        </span>
+        <span class="logo-text">Junday</span>
+      </a>
+
+      <div class="pill-links">
+        <a href="/" class="pill-link">首页</a>
+        <a href="/guide/" class="pill-link">AI 商业指南</a>
+        <a href="/content-science" class="pill-link is-active" aria-current="page">内容科学</a>
+        <a href="/product-selection" class="pill-link">选品体检</a>
+        <a href="/min-profit-model" class="pill-link">最小盈利模型</a>
+      </div>
+
+      <div class="pill-actions">
+        <button type="button" id="themeToggle" class="theme-switch-btn" aria-label="切换日刊或夜刊主题">
+          <span id="themeIcon" style="display:inline-flex;align-items:center;"></span>
+          <span id="themeLabel" class="theme-label">日刊</span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="pill-mobile-menu" aria-label="展开全站导航" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
+    <a href="/">首页 · Junday</a>
+    <a href="/guide/">AI 商业指南</a>
+    <a href="/content-science" class="is-active">内容科学 · 14 要素拆解体系</a>
+    <a href="/product-selection">选品体检 · Product Selection OS</a>
+    <a href="/min-profit-model">最小盈利模型</a>
+  </nav>
+
+  <main>
+    <!-- ============================================================
+         板块 1：Hero 封面 & 三句真言
+         ============================================================ -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-meta-bar">
+          <span>JUNDAY.NET · COMMERCIAL METHODOLOGY SERIES NO. 03</span>
+          <a href="/" class="back-home-pill">← 返回 junday.net 首页</a>
+        </div>
+
+        <nav class="page-toc-bar" aria-label="页面章节索引">
+          <a href="#hero" class="nav-link active">01 科学基石</a>
+          <a href="#lab-multiply" class="nav-link">02 要素乘法实验室</a>
+          <a href="#lab-timeline" class="nav-link">03 14 要素时间轴</a>
+          <a href="#lab-ev-triage" class="nav-link">04 EV 决策 &amp; 分诊台</a>
+          <a href="#roadmap" class="nav-link">05 路线与全景地图</a>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <div class="hero-kicker">
+              <span class="live-pulse"></span>
+              <span>CONTENT MARKETING SCIENCE · 14 ELEMENTS OS</span>
+            </div>
+
+            <h1 class="hero-title">内容营销科学 · <em>14 要素</em>拆解体系</h1>
+
+            <p class="hero-lead">
+              把「一条爆款视频」这个不可复现的玄学整体，拆成 14 类可命名、可统计、可单独测新、可相乘的最小单元；用「专项」批量获取 S 级要素，再用「乘法组合 + 控制变量测新」建立可复现的内容产能。
+            </p>
+
+            <div class="mantra-strip">
+              <div class="mantra-pill">
+                <span class="m-idx">MANTRA 01</span>
+                <strong>内容要素化</strong>
+                <span>把感性的爆款拆成可命名、可统计的最小零件</span>
+              </div>
+              <div class="mantra-pill">
+                <span class="m-idx">MANTRA 02</span>
+                <strong>获取专项化</strong>
+                <span>分类、聚焦、突破：别人都在练圈，你在练弯道</span>
+              </div>
+              <div class="mantra-pill">
+                <span class="m-idx">MANTRA 03</span>
+                <strong>创作乘法化</strong>
+                <span>先做 S 级配件再叉乘组装，N × M 批量裂变</span>
+              </div>
+            </div>
+
+            <div class="hero-ctas">
+              <a href="#lab-multiply" class="btn-primary">体验交互实验室 ↓</a>
+              <a href="/content/" class="btn-secondary">进入完整 45 篇图文知识库 →</a>
+            </div>
+
+            <div class="hero-footnote">
+              <span>◆ 2 大思维 · 3 大模型 · 14 核心要素</span>
+              <span>◆ 22 套方法工具 · AI 拆解提示词库</span>
+              <span>◆ 3 大真实类目实战 + 投放数据复盘</span>
+            </div>
+          </div>
+
+          <!-- 右侧精致视觉卡：学科可复现度梯度 + 内容科学四环 -->
+          <aside class="science-card" aria-label="内容科学底层定位">
+            <div>
+              <div class="sc-block-head">
+                <h3>学科可复现度梯度 · 内容属于社会科学</h3>
+                <span class="sc-badge">50% ~ 80%</span>
+              </div>
+              <div class="grad-list">
+                <div class="grad-row">
+                  <span class="g-name">数学 · 逻辑</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:100%"></div></div>
+                  <span class="grad-pct">≈ 100%</span>
+                </div>
+                <div class="grad-row">
+                  <span class="g-name">物理 · 工程</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:99%"></div></div>
+                  <span class="grad-pct">99%</span>
+                </div>
+                <div class="grad-row">
+                  <span class="g-name">化学 · 材料</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:95%"></div></div>
+                  <span class="grad-pct">95%</span>
+                </div>
+                <div class="grad-row">
+                  <span class="g-name">生物 · 医学</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:85%"></div></div>
+                  <span class="grad-pct">85%</span>
+                </div>
+                <div class="grad-row is-focus">
+                  <span class="g-name">内容 · 社科 ★</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:72%"></div></div>
+                  <span class="grad-pct">50–80%</span>
+                </div>
+              </div>
+              <div class="sc-callout" style="margin-top:12px;">
+                <strong>第一性定位：</strong>内容科学不保证单条必爆，而是把出爆款的概率从玄学 10% 拉到工程化 50–80%，并让每一次失败<strong>可归因、可复盘</strong>。
+              </div>
+            </div>
+
+            <div>
+              <div class="sc-block-head">
+                <h3>内容科学四环 · 从看懂到复利</h3>
+                <span class="sc-badge">4-STEP LOOP</span>
+              </div>
+              <div class="loop-grid">
+                <div class="loop-node">
+                  <span class="l-num">01</span>
+                  <strong>看懂</strong>
+                  <span>识别爆款真正起作用的因子</span>
+                </div>
+                <div class="loop-node">
+                  <span class="l-num">02</span>
+                  <strong>拆出</strong>
+                  <span>100+ 专拆，统计要素频率</span>
+                </div>
+                <div class="loop-node">
+                  <span class="l-num">03</span>
+                  <strong>留下</strong>
+                  <span>沉淀词库、句式库、镜头库</span>
+                </div>
+                <div class="loop-node">
+                  <span class="l-num">04</span>
+                  <strong>再用</strong>
+                  <span>控制变量测新，S×S 叉乘放大</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sc-formula-foot">
+              <span>GMV = 要素₁ × 要素₂ × … × 要素ₖ</span>
+              <a href="/content/foundations/why-science" style="color:var(--accent);text-decoration:none;font-weight:700;">读《为什么要做内容科学》→</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         板块 2：互动工坊①｜要素乘法交互模拟器
+         ============================================================ -->
+    <section id="lab-multiply" class="page-section">
+      <div class="container">
+        <div class="section-eyebrow">INTERACTIVE LAB 01 · MULTIPLICATION MODEL</div>
+        <h2 class="section-title">要素乘法交互模拟器：为什么「每个都还行」等于「整体掉队」？</h2>
+        <p class="section-subtitle">
+          将每个要素相对同行平均水平记为 <span class="mono" style="font-weight:700;color:var(--ink);">1.0×</span>（低于 1.0 拖后腿，高于 1.0 领先）。拖动下方 5 个核心因子滑块，或一键切换 4 个经典团队情景，实时观察连乘效应与红虚线分水岭。
+        </p>
+
+        <div class="presets-bar" id="multPresetsBar" role="group" aria-label="四个经典团队情景预设">
+          <button type="button" class="preset-btn" data-preset="teamA">
+            <div class="preset-top">
+              <span class="preset-tag t-red">A 团队 · 整体掉队</span>
+              <span class="preset-val">0.59×</span>
+            </div>
+            <div class="preset-name">全部 0.9（单看都还行）</div>
+            <div class="preset-desc">抄了七八成，在推荐流里就是零分</div>
+          </button>
+
+          <button type="button" class="preset-btn" data-preset="teamB">
+            <div class="preset-top">
+              <span class="preset-tag t-green">B 团队 · 微弱复利</span>
+              <span class="preset-val">1.61×</span>
+            </div>
+            <div class="preset-name">全部 1.1（略好于同行）</div>
+            <div class="preset-desc">每个只领先 10%，连乘放大 61%</div>
+          </button>
+
+          <button type="button" class="preset-btn" data-preset="teamC">
+            <div class="preset-top">
+              <span class="preset-tag t-amber">C 团队 · 短板拖垮</span>
+              <span class="preset-val">0.73×</span>
+            </div>
+            <div class="preset-name">4 个 1.1 配 1 个 0.5</div>
+            <div class="preset-desc">S 级金句配 C 级画面，一块短板全盘拉平</div>
+          </button>
+
+          <button type="button" class="preset-btn is-active" data-preset="teamD">
+            <div class="preset-top">
+              <span class="preset-tag t-accent">D 团队 · 专项爆发</span>
+              <span class="preset-val">2.25×</span>
+            </div>
+            <div class="preset-name">2 个 S 级 1.5 + 3 个 1.0</div>
+            <div class="preset-desc">先把一两个要素磨到 S 级，其他守住平均线</div>
+          </button>
+        </div>
+
+        <div class="lab-grid">
+          <!-- 左：5 个滑块控制 -->
+          <div class="lab-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+              <strong style="font-size:15px;">调节 5 大核心要素倍数（相对同行 1.0×）</strong>
+              <button type="button" id="resetMultBtn" class="btn-secondary btn-sm" style="height:30px;font-size:12px;padding:0 11px;">重置为 1.0×</button>
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="sl1" class="slider-title">① 需求 / 人群外壳 <span class="slider-sub">前 3s 喊准谁在买</span></label>
+                <span class="slider-val-badge" id="val1">1.50×</span>
+              </div>
+              <input type="range" id="sl1" class="j-range" min="0.5" max="1.5" step="0.05" value="1.5" />
+              <div class="range-scale"><span>0.5× 严重偏靶</span><span>1.0× 同行平均</span><span>1.5× S 级精准</span></div>
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="sl2" class="slider-title">② 痛点 / PK 接口 <span class="slider-sub">3–10s 留住往下看</span></label>
+                <span class="slider-val-badge" id="val2">1.00×</span>
+              </div>
+              <input type="range" id="sl2" class="j-range" min="0.5" max="1.5" step="0.05" value="1.0" />
+              <div class="range-scale"><span>0.5× 生硬像广告</span><span>1.0× 同行平均</span><span>1.5× 扎心无缝</span></div>
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="sl3" class="slider-title">③ USP 最小内核 <span class="slider-sub">10–30s 凭什么买我</span></label>
+                <span class="slider-val-badge" id="val3">1.00×</span>
+              </div>
+              <input type="range" id="sl3" class="j-range" min="0.5" max="1.5" step="0.05" value="1.0" />
+              <div class="range-scale"><span>0.5× 泛泛而谈</span><span>1.0× 同行平均</span><span>1.5× 脱口而出</span></div>
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="sl4" class="slider-title">④ 超级效果 / 实验证据 <span class="slider-sub">眼睛一看就信</span></label>
+                <span class="slider-val-badge" id="val4">1.50×</span>
+              </div>
+              <input type="range" id="sl4" class="j-range" min="0.5" max="1.5" step="0.05" value="1.5" />
+              <div class="range-scale"><span>0.5× 纯口播无证</span><span>1.0× 同行平均</span><span>1.5× 101 分暴击</span></div>
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="sl5" class="slider-title">⑤ 情绪 / 权威放大 <span class="slider-sub">全片信任放大系数</span></label>
+                <span class="slider-val-badge" id="val5">1.00×</span>
+              </div>
+              <input type="range" id="sl5" class="j-range" min="0.5" max="1.5" step="0.05" value="1.0" />
+              <div class="range-scale"><span>0.5× 僵硬像念稿</span><span>1.0× 同行平均</span><span>1.5× 极强代入</span></div>
+            </div>
+          </div>
+
+          <!-- 右：动态柱状图与四分法自动诊断 -->
+          <div class="lab-panel">
+            <div class="mult-hero-result">
+              <div>
+                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);letter-spacing:0.08em;margin-bottom:4px;">综合内容势能倍数（相对同行 1.00×）</div>
+                <div class="mult-score-big" id="multTotalScore">2.25×</div>
+                <div class="mult-eq-line" id="multEqLine">1.50 × 1.00 × 1.00 × 1.50 × 1.00 = 2.25×</div>
+              </div>
+              <span class="mult-grade-pill" id="multGradePill">S 级爆发区</span>
+            </div>
+
+            <div class="bar-chart-wrap">
+              <div class="bar-chart-head">
+                <span>各要素与综合倍数对比（满格 = 2.50×）</span>
+                <span class="mono" style="color:var(--red);font-weight:700;">┊ 1.0× 同行分水岭</span>
+              </div>
+              <div class="chart-stage" id="multBarChart">
+                <div class="baseline-line" aria-hidden="true"><span class="baseline-label">1.0×</span></div>
+                <!-- JS 动态渲染 -->
+              </div>
+            </div>
+
+            <div class="diag-box" id="multDiagBox">
+              <h4 id="multDiagTitle">四分法诊断 · 专项突破模型（建议立刻组合裂变）</h4>
+              <p id="multDiagBody">当前没有拖后腿的短板因子，且已将 2 个核心要素打磨至 S 级（≥1.4×）。这正是「专项思维」的最优解：先单点打穿，再做 S × S 组合乘法。</p>
+              <div class="diag-links">
+                <a href="/content/foundations/multiplication-model" class="btn-secondary btn-sm">精读《要素乘法模型》→</a>
+                <a href="/content/workflow/testing-and-attribution" class="btn-secondary btn-sm">看《四分法归因与测新》→</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         板块 3：互动工坊②｜14 要素 × 60 秒 ABCD 交互时间轴地图
+         ============================================================ -->
+    <section id="lab-timeline" class="page-section">
+      <div class="container">
+        <div class="section-eyebrow">INTERACTIVE LAB 02 · 14 ELEMENTS × ABCD TIMELINE</div>
+        <h2 class="section-title">14 要素 × 60 秒 ABCD 交互时间轴地图</h2>
+        <p class="section-subtitle">
+          记住两条铁律：<strong>① 出现越靠前，权重越高</strong>；<strong>② 「全局 / 脚本 / 视觉」分的是专项入口通道，而非唯一归属</strong>（14 要素中仅「同框」与「符号动作」为纯视觉单通道）。点击下方任意要素查看 S 级标准、典型案例并直达全图文精讲。
+        </p>
+
+        <div class="filter-bar" id="elFilterBar" role="tablist" aria-label="14 要素层级筛选">
+          <button type="button" class="filter-chip is-active" data-filter="all">全部要素 (14)</button>
+          <button type="button" class="filter-chip" data-filter="global">全局四要素 (4)</button>
+          <button type="button" class="filter-chip" data-filter="script">脚本五要素 (5)</button>
+          <button type="button" class="filter-chip" data-filter="visual">视觉五要素 (5)</button>
+          <button type="button" class="filter-chip" data-filter="cross">跨层核心 (7)</button>
+        </div>
+
+        <div class="timeline-shell">
+          <div class="timeline-inner">
+            <div class="abcd-header">
+              <div class="abcd-col-title">
+                <strong>ELEMENT</strong>
+                <span>点击任意要素查看详情</span>
+              </div>
+              <div class="abcd-col-title c-a">
+                <strong>A · 外壳 (0–3s)</strong>
+                <span>拿停留 · 测新放这</span>
+              </div>
+              <div class="abcd-col-title c-b">
+                <strong>B · 接口 (3–10s)</strong>
+                <span>接卖点 · 固定 S 级</span>
+              </div>
+              <div class="abcd-col-title c-c">
+                <strong>C · 内核 (10–30s)</strong>
+                <span>拿转化 · 最小内核</span>
+              </div>
+              <div class="abcd-col-title c-d">
+                <strong>D · 收尾 (30s+)</strong>
+                <span>促下单 · 场景/好换</span>
+              </div>
+            </div>
+
+            <div class="tl-rows" id="timelineRows">
+              <!-- JS 渲染 14 要素时间轴 -->
+            </div>
+          </div>
+        </div>
+
+        <!-- 选中要素沉浸式详情面板 -->
+        <article class="el-detail-card" id="elDetailCard" aria-live="polite">
+          <div class="el-detail-top">
+            <div class="el-detail-title-wrap">
+              <div class="el-badges" id="elBadges"></div>
+              <h3 class="el-detail-name" id="elName">E01 · 需求</h3>
+              <p class="el-detail-def" id="elDef"></p>
+            </div>
+            <a href="/content/elements/e01-demand" id="elReadBtn" class="btn-primary">精读该要素全图文指南 →</a>
+          </div>
+
+          <div class="el-info-grid">
+            <div class="el-info-cell">
+              <span class="cell-k">01 · 主战位置（时间轴 &amp; 结构）</span>
+              <p id="elPos"></p>
+            </div>
+            <div class="el-info-cell">
+              <span class="cell-k">02 · 可承载载体通道</span>
+              <p id="elChannel"></p>
+            </div>
+            <div class="el-info-cell">
+              <span class="cell-k">03 · S 级判定标准</span>
+              <p id="elSGrade"></p>
+            </div>
+            <div class="el-info-cell">
+              <span class="cell-k">04 · 典型爆款案例</span>
+              <p id="elCase"></p>
+            </div>
+          </div>
+
+          <div class="el-footer-strip">
+            <span>提示：点击上方时间轴中任意一条，即可切换对应要素详情并直达完整图文指南。</span>
+            <div style="display:flex;gap:14px;flex-wrap:wrap;">
+              <a href="/content/elements/cross-layer-matrix" style="color:var(--accent);font-weight:600;text-decoration:none;">查看跨层二维矩阵 &amp; 效果链五环 →</a>
+              <a href="/content/elements/rating-and-weights" style="color:var(--accent);font-weight:600;text-decoration:none;">S 级两步评级与权重标准 →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         板块 4：互动工坊③｜EV 专项决策计算器 + 卡关分诊台
+         ============================================================ -->
+    <section id="lab-ev-triage" class="page-section">
+      <div class="container">
+        <div class="section-eyebrow">INTERACTIVE LAB 03 · EV DECISION &amp; TRIAGE</div>
+        <h2 class="section-title">EV 专项决策计算器 + 5 大卡关症状一键分诊台</h2>
+        <p class="section-subtitle">
+          人手和预算永远有限：左边用 <strong>EV ≈ 价值 ÷ 成本 × 胜率</strong> 决定「先做哪个专项拿小胜利」；右边按数据表现定位「观众心里到底卡在哪一关」，一次只修卡得最死的那一关。
+        </p>
+
+        <div class="ev-triage-grid">
+          <!-- 左栏：EV 计算器 -->
+          <div class="lab-panel">
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;">
+                <h3 style="font-family:var(--font-serif);font-size:21px;font-weight:700;">EV 专项立项计算器</h3>
+                <span class="mono" style="font-size:11.5px;color:var(--accent);font-weight:700;">EV = 价值 ÷ 成本 × 胜率</span>
+              </div>
+              <p style="font-size:13px;color:var(--ink-secondary);">优先摘「高价值 · 低成本 · 高胜率」的低垂果实，先建正循环。</p>
+            </div>
+
+            <div class="ev-presets" id="evPresets">
+              <button type="button" class="ev-preset-btn is-active" data-v="9" data-c="2" data-p="85">
+                公域外壳金句 / 单镜头
+                <span>高价值 · 低成本 · 高胜率</span>
+              </button>
+              <button type="button" class="ev-preset-btn" data-v="8" data-c="3" data-p="75">
+                AI 外壳 / Live 小趋势
+                <span>高价值 · 较低成本 · 高胜率</span>
+              </button>
+              <button type="button" class="ev-preset-btn" data-v="8" data-c="6" data-p="65">
+                重实验 / 现场反应实拍
+                <span>高价值 · 中成本 · 中高胜率</span>
+              </button>
+              <button type="button" class="ev-preset-btn" data-v="5" data-c="9" data-p="30">
+                纯脑爆剧情大片
+                <span>中价值 · 高成本 · 低胜率</span>
+              </button>
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="evV" class="slider-title">价值（前端权重）<span class="slider-sub">越靠前/越贴近转化越高</span></label>
+                <span class="slider-val-badge" id="evVVal">9 / 10</span>
+              </div>
+              <input type="range" id="evV" class="j-range" min="1" max="10" step="1" value="9" />
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="evC" class="slider-title">成本（获取难度）<span class="slider-sub">1 = 直接拿来用，10 = 搭实景</span></label>
+                <span class="slider-val-badge" id="evCVal">2 / 10</span>
+              </div>
+              <input type="range" id="evC" class="j-range" min="1" max="10" step="1" value="2" />
+            </div>
+
+            <div class="slider-item">
+              <div class="slider-head">
+                <label for="evP" class="slider-title">胜率（验证程度）<span class="slider-sub">公域反复爆 vs 首次拍脑袋</span></label>
+                <span class="slider-val-badge" id="evPVal">85%</span>
+              </div>
+              <input type="range" id="evP" class="j-range" min="10" max="100" step="5" value="85" />
+            </div>
+
+            <div class="ev-result-card">
+              <div class="ev-score-row">
+                <div>
+                  <span style="display:block;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-muted);">综合 EV 期望值</span>
+                  <span class="ev-num" id="evScoreNum">3.83</span>
+                </div>
+                <span class="mult-grade-pill" id="evPriorityBadge">P0 立刻立项 · 低垂的果实</span>
+              </div>
+              <p id="evAdvice" style="font-size:13px;color:var(--ink-secondary);line-height:1.6;"></p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
+                <a href="/content/workflow/production-sop" class="btn-secondary btn-sm">查看十阶段 SOP &amp; EV 表 →</a>
+                <a href="/content/foundations/specialized-thinking" class="btn-secondary btn-sm">精读《专项思维》→</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右栏：5 大卡关症状分诊台 -->
+          <div class="lab-panel">
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;">
+                <h3 style="font-family:var(--font-serif);font-size:21px;font-weight:700;">5 大卡关症状一键分诊台</h3>
+                <span class="mono" style="font-size:11.5px;color:var(--accent);font-weight:700;">还原过程 · 看看内容</span>
+              </div>
+              <p style="font-size:13px;color:var(--ink-secondary);">前面的关没过，修后面的关没用——人都没留到那里。点选你当前最痛的数据症状：</p>
+            </div>
+
+            <div class="symptom-list" id="symptomList" role="tablist" aria-label="五大卡关症状">
+              <button type="button" class="symptom-btn is-active" data-sym="0">
+                <span>① 前 3 秒就划走（完播低、起量难）</span>
+                <span class="s-stage">0–3s 外壳关</span>
+              </button>
+              <button type="button" class="symptom-btn" data-sym="1">
+                <span>② 看到中段就走（前 3s 稳，中段断崖）</span>
+                <span class="s-stage">3–15s 痛点关</span>
+              </button>
+              <button type="button" class="symptom-btn" data-sym="2">
+                <span>③ 评论在问「和 XX 有啥区别」</span>
+                <span class="s-stage">15–30s 差异关</span>
+              </button>
+              <button type="button" class="symptom-btn" data-sym="3">
+                <span>④ 评论在问「真的假的 / 是托吧」</span>
+                <span class="s-stage">证据信任关</span>
+              </button>
+              <button type="button" class="symptom-btn" data-sym="4">
+                <span>⑤ 有人问价，但就是不下单 / 不留资</span>
+                <span class="s-stage">30s+ 临门一脚</span>
+              </button>
+            </div>
+
+            <div class="rx-card" id="triageRxCard" aria-live="polite">
+              <div class="rx-row">
+                <span class="rx-k">观众心里卡在哪</span>
+                <div class="rx-v is-quote" id="rxMind"></div>
+              </div>
+              <div class="rx-row">
+                <span class="rx-k">下一个必做专项</span>
+                <div class="rx-v" id="rxNext"></div>
+              </div>
+              <div class="rx-row">
+                <span class="rx-k">实操避坑提醒</span>
+                <div class="rx-v" id="rxTip" style="color:var(--ink-secondary);"></div>
+              </div>
+              <div class="rx-actions" id="rxLinks"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         板块 5：三大阅读路线 & 8 大篇章图文导航地图
+         ============================================================ -->
+    <section id="roadmap" class="page-section" style="border-bottom:none;">
+      <div class="container">
+        <div class="section-eyebrow">LEARNING ROUTES &amp; KNOWLEDGE ARCHITECTURE</div>
+        <h2 class="section-title">三大阅读路线 &amp; 8 大篇章全站图文导航地图</h2>
+        <p class="section-subtitle">
+          无论你是想 2 小时建立全局认知、1 小时把 AI 拆片提示词跑起来，还是直接对照真实业务抄作业，按下面三条路线一键进入对应知识库文档。
+        </p>
+
+        <!-- 3 条阅读路线 -->
+        <div class="routes-grid">
+          <article class="route-card">
+            <div class="route-head">
+              <span class="route-num">ROUTE 01 · 体系全景</span>
+              <span class="route-time">约 2 小时</span>
+            </div>
+            <h3>先彻底吃透这套科学体系</h3>
+            <p>适合创始人、内容负责人与投流主管：统一团队语言，避开「把专项入口当成要素归属」的系统性漏拆坑。</p>
+            <div class="route-steps">
+              <a href="/content/overview/system-map" class="route-step-link"><span>1. 核心概述与体系全貌</span><span class="arrow">→</span></a>
+              <a href="/content/overview/dictionary" class="route-step-link"><span>2. 要素字典（E/F/R 唯一清单）</span><span class="arrow">→</span></a>
+              <a href="/content/elements/cross-layer-matrix" class="route-step-link"><span>3. 要素跨层性与二维矩阵 ★必读</span><span class="arrow">→</span></a>
+              <a href="/content/workflow/production-sop" class="route-step-link"><span>4. 内容制作十阶段 SOP</span><span class="arrow">→</span></a>
+              <a href="/content/overview/quick-card" class="route-step-link"><span>5. 一页速查卡（打印贴墙）</span><span class="arrow">→</span></a>
+            </div>
+          </article>
+
+          <article class="route-card">
+            <div class="route-head">
+              <span class="route-num">ROUTE 02 · 动手跑 AI</span>
+              <span class="route-time">约 1 小时</span>
+            </div>
+            <h3>马上动手拆片、跑 AI 提示词库</h3>
+            <p>适合编导、内容中台与 AI 自动化团队：直接拿 P0–P15 与 B1–B5 批量提示词跑通 100+ 素材专拆与建库。</p>
+            <div class="route-steps">
+              <a href="/content/prompts/guide" class="route-step-link"><span>1. 提示词总控与使用说明</span><span class="arrow">→</span></a>
+              <a href="/content/prompts/14-elements-prompts" class="route-step-link"><span>2. 14 条要素专项拆解提示词</span><span class="arrow">→</span></a>
+              <a href="/content/prompts/batch-prompts" class="route-step-link"><span>3. 批量专项提示词（20–100 条）</span><span class="arrow">→</span></a>
+              <a href="/content/workflow/case-walkthrough" class="route-step-link"><span>4. 串起 14 要素完整拆一条片</span><span class="arrow">→</span></a>
+              <a href="/content/playbook/roadmap-templates" class="route-step-link"><span>5. 90 天落地路线图 &amp; 13 张模板</span><span class="arrow">→</span></a>
+            </div>
+          </article>
+
+          <article class="route-card">
+            <div class="route-head">
+              <span class="route-num">ROUTE 03 · 进阶与实战</span>
+              <span class="route-time">实战对照</span>
+            </div>
+            <h3>高阶反直觉 &amp; 三大真实类目实战</h3>
+            <p>适合操盘手与一线项目组：看透 5 个反直觉铁律，并直接对照定制歌曲、定制冰箱贴、医美医院 IP 与投放爆款抄作业。</p>
+            <div class="route-steps">
+              <a href="/content/playbook/advanced-pitfalls" class="route-step-link"><span>1. 高阶反直觉技巧与 48 条避坑</span><span class="arrow">→</span></a>
+              <a href="/content/cases/" class="route-step-link"><span>2. 类目实战总览 &amp; 跨类目借鉴</span><span class="arrow">→</span></a>
+              <a href="/content/cases/custom-song" class="route-step-link"><span>3. 实战 01 · 定制歌曲全链路</span><span class="arrow">→</span></a>
+              <a href="/content/cases/custom-magnet" class="route-step-link"><span>4. 实战 02 · 定制冰箱贴全链路</span><span class="arrow">→</span></a>
+              <a href="/content/cases/medical-aesthetics" class="route-step-link"><span>5. 实战 03 · 医美医院 IP（含红线）</span><span class="arrow">→</span></a>
+              <a href="/content/cases/gift-teardown" class="route-step-link"><span>6. 礼物赛道投放爆款 6 招拆解</span><span class="arrow">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <!-- 8 大篇章全站导航矩阵 -->
+        <div class="chapters-grid">
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 01</span>
+              <span class="chapter-count">5 篇</span>
+            </div>
+            <h4>总览入口与统一口径</h4>
+            <div class="chapter-links">
+              <a href="/content/"><span>知识库首页总览</span><span>→</span></a>
+              <a href="/content/overview/quick-card"><span>一页速查卡</span><span>→</span></a>
+              <a href="/content/overview/system-map"><span>核心概述与体系全貌</span><span>→</span></a>
+              <a href="/content/overview/dictionary"><span>要素字典 v1</span><span>→</span></a>
+              <a href="/content/overview/boundaries"><span>统一口径与边界</span><span>→</span></a>
+            </div>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 02</span>
+              <span class="chapter-count">6 篇</span>
+            </div>
+            <h4>底层基石（2 思维 3 模型）</h4>
+            <div class="chapter-links">
+              <a href="/content/foundations/why-science"><span>为什么要做内容科学</span><span>→</span></a>
+              <a href="/content/foundations/what-is-element"><span>什么是要素</span><span>→</span></a>
+              <a href="/content/foundations/specialized-thinking"><span>专项思维</span><span>→</span></a>
+              <a href="/content/foundations/pyramid-model"><span>要素金字塔 2.0</span><span>→</span></a>
+              <a href="/content/foundations/shell-core-model"><span>外壳—内核模型</span><span>→</span></a>
+              <a href="/content/foundations/multiplication-model"><span>要素乘法模型</span><span>→</span></a>
+            </div>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 03</span>
+              <span class="chapter-count">5 篇</span>
+            </div>
+            <h4>全局四要素（坐标与形态）</h4>
+            <div class="chapter-links">
+              <a href="/content/elements/global-summary"><span>全局四要素总览</span><span>→</span></a>
+              <a href="/content/elements/e01-demand"><span>E01 · 需求要素</span><span>→</span></a>
+              <a href="/content/elements/e02-audience"><span>E02 · 人群要素</span><span>→</span></a>
+              <a href="/content/elements/e03-type"><span>E03 · 类型要素</span><span>→</span></a>
+              <a href="/content/elements/e04-feature"><span>E04 · 特征要素</span><span>→</span></a>
+            </div>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 04</span>
+              <span class="chapter-count">6 篇</span>
+            </div>
+            <h4>脚本五要素（说服链）</h4>
+            <div class="chapter-links">
+              <a href="/content/elements/script-summary"><span>脚本五要素总览</span><span>→</span></a>
+              <a href="/content/elements/e05-pain-point"><span>E05 · 痛点要素</span><span>→</span></a>
+              <a href="/content/elements/e06-scenario"><span>E06 · 场景要素</span><span>→</span></a>
+              <a href="/content/elements/e07-category-pk"><span>E07 · 品类 PK 要素</span><span>→</span></a>
+              <a href="/content/elements/e08-usp"><span>E08 · USP 要素</span><span>→</span></a>
+              <a href="/content/elements/e09-authority"><span>E09 · 权威要素</span><span>→</span></a>
+            </div>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 05</span>
+              <span class="chapter-count">8 篇</span>
+            </div>
+            <h4>视觉五要素 &amp; 评级矩阵</h4>
+            <div class="chapter-links">
+              <a href="/content/elements/visual-summary"><span>视觉五要素总览</span><span>→</span></a>
+              <a href="/content/elements/e10-coframe"><span>E10 · 同框要素</span><span>→</span></a>
+              <a href="/content/elements/e11-super-effect"><span>E11 · 超级效果</span><span>→</span></a>
+              <a href="/content/elements/e12-experiment"><span>E12 · 实验要素</span><span>→</span></a>
+              <a href="/content/elements/e13-signature-action"><span>E13 · 符号动作</span><span>→</span></a>
+              <a href="/content/elements/e14-emotion"><span>E14 · 情绪要素</span><span>→</span></a>
+              <a href="/content/elements/cross-layer-matrix"><span>跨层二维矩阵</span><span>→</span></a>
+              <a href="/content/elements/rating-and-weights"><span>评级权重与逻辑</span><span>→</span></a>
+            </div>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 06</span>
+              <span class="chapter-count">5 篇</span>
+            </div>
+            <h4>制作流程与测新归因</h4>
+            <div class="chapter-links">
+              <a href="/content/workflow/case-walkthrough"><span>串起 14 要素拆一条片</span><span>→</span></a>
+              <a href="/content/workflow/new-product-order"><span>新品专项顺序</span><span>→</span></a>
+              <a href="/content/workflow/production-sop"><span>内容制作流程 SOP</span><span>→</span></a>
+              <a href="/content/workflow/testing-and-attribution"><span>测新与控制变量归因</span><span>→</span></a>
+              <a href="/content/workflow/master-workflow"><span>高手实操流程还原</span><span>→</span></a>
+            </div>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 07</span>
+              <span class="chapter-count">7 篇</span>
+            </div>
+            <h4>AI 提示词库 &amp; 工具词典</h4>
+            <div class="chapter-links">
+              <a href="/content/prompts/guide"><span>提示词总控与说明</span><span>→</span></a>
+              <a href="/content/prompts/14-elements-prompts"><span>14 条要素拆解提示词</span><span>→</span></a>
+              <a href="/content/prompts/batch-prompts"><span>批量专项提示词</span><span>→</span></a>
+              <a href="/content/playbook/tools-methods"><span>22 个工具与方法</span><span>→</span></a>
+              <a href="/content/playbook/glossary"><span>78 条行业黑话词典</span><span>→</span></a>
+              <a href="/content/playbook/advanced-pitfalls"><span>高阶反直觉与避坑</span><span>→</span></a>
+              <a href="/content/playbook/roadmap-templates"><span>90 天路线图与模板</span><span>→</span></a>
+            </div>
+          </div>
+
+          <div class="chapter-card">
+            <div class="chapter-head">
+              <span class="chapter-idx">CHAPTER 08</span>
+              <span class="chapter-count">5 篇</span>
+            </div>
+            <h4>三大真实类目实战库</h4>
+            <div class="chapter-links">
+              <a href="/content/cases/"><span>类目实战总览 &amp; 跨类目借鉴</span><span>→</span></a>
+              <a href="/content/cases/custom-song"><span>实战 01 · 定制歌曲全链路</span><span>→</span></a>
+              <a href="/content/cases/custom-magnet"><span>实战 02 · 定制冰箱贴全链路</span><span>→</span></a>
+              <a href="/content/cases/medical-aesthetics"><span>实战 03 · 医美医院 IP</span><span>→</span></a>
+              <a href="/content/cases/gift-teardown"><span>礼物赛道投放爆款拆解</span><span>→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 全站统一精简版 SVG 弧形深炭黑页脚 -->
+  <footer class="signature-dark-footer">
+    <div class="footer-arc-wrap" aria-hidden="true">
+      <svg class="footer-arc-svg" viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,90 L0,64 Q720,0 1440,64 L1440,90 Z" fill="#1C1D20" />
+      </svg>
+    </div>
+    <div class="footer-body">
+      <div class="container">
+        <div class="footer-top-row">
+          <div class="footer-brand-block">
+            <span class="footer-kicker">JUNDAY JOURNAL · CONTENT MARKETING SCIENCE</span>
+            <h2 class="footer-heading">把感性的爆款<em>要素化</em>，让每一次内容增长都有复利。</h2>
+          </div>
+          <svg viewBox="0 0 220 56" width="150" height="38" aria-label="Junday 手写体签名">
+            <path d="M28 12 C28 32, 24 46, 13 47 C6 47, 5 40, 12 36 C22 31, 36 28, 44 25 C43 34, 48 39, 55 34 C60 30, 63 23, 66 23 C65 32, 69 37, 75 33 C80 29, 84 22, 88 23 C87 32, 92 36, 98 32 C104 28, 108 21, 114 23 C111 33, 117 37, 124 31 C131 25, 136 10, 140 8 C136 22, 133 36, 141 35 C148 34, 154 24, 160 23 C156 32, 162 37, 169 31 C175 26, 180 21, 184 23 C181 34, 178 46, 168 49 C161 51, 162 43, 175 38 C189 33, 202 31, 212 30" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18 14 C30 11, 44 10, 56 12" fill="none" stroke="#D9624F" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="footer-capsules">
+          <a href="/content/" class="footer-pill is-primary">进入完整 45 篇知识库 →</a>
+          <a href="/" class="footer-pill">返回首页 · junday.net</a>
+          <a href="/#connect" class="footer-pill">微信联系 ↗</a>
+          <a href="/guide/" class="footer-pill">AI 商业指南 ↗</a>
+          <a href="/product-selection" class="footer-pill">选品体检 ↗</a>
+          <a href="/min-profit-model" class="footer-pill">最小盈利模型 ↗</a>
+        </div>
+
+        <div class="footer-meta-row">
+          <span>© 2026 Junday · junday.net · Content Marketing Science OS</span>
+          <a href="#hero" class="footer-top-btn">回到顶部 ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+
+    /* ============================================================
+       1. 日刊 / 夜刊主题同步（与全站 junday-theme / vitepress-theme-appearance 互通）
+       ============================================================ */
+    const THEME_KEY = "junday-theme";
+    const VP_THEME_KEY = "vitepress-theme-appearance";
+    const SUN_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+    const MOON_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+
+    function readUnifiedTheme() {
+      try {
+        const v = localStorage.getItem(THEME_KEY);
+        if (v === "night" || v === "day") return v;
+        const vp = localStorage.getItem(VP_THEME_KEY);
+        if (vp === "dark") return "night";
+        if (vp === "light") return "day";
+      } catch {}
+      return "day";
+    }
+
+    function applyTheme(dark, persist) {
+      document.documentElement.classList.toggle("dark", dark);
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      $("themeLabel").textContent = dark ? "夜刊" : "日刊";
+      $("themeIcon").innerHTML = dark ? SUN_SVG : MOON_SVG;
+      if (persist) {
+        try {
+          localStorage.setItem(THEME_KEY, dark ? "night" : "day");
+          localStorage.setItem(VP_THEME_KEY, dark ? "dark" : "light");
+        } catch {}
+      }
+    }
+
+    function initThemeAndNav() {
+      applyTheme(readUnifiedTheme() === "night", true);
+      $("themeToggle").addEventListener("click", () => {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        applyTheme(!isDark, true);
+      });
+      window.addEventListener("storage", (e) => {
+        if (e.key === THEME_KEY || e.key === VP_THEME_KEY) {
+          applyTheme(readUnifiedTheme() === "night", false);
+        }
+      });
+
+      const menuBtn = $("mobileMenuBtn");
+      const drawer = $("mobileNavDrawer");
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener("click", () => {
+          const open = drawer.classList.toggle("is-open");
+          menuBtn.setAttribute("aria-expanded", String(open));
+        });
+        document.addEventListener("click", (e) => {
+          if (!drawer.contains(e.target) && !menuBtn.contains(e.target)) {
+            drawer.classList.remove("is-open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          }
+        });
+      }
+    }
+
+    /* ============================================================
+       2. 互动工坊①｜要素乘法交互模拟器
+       ============================================================ */
+    const MULT_FACTORS = [
+      { id: "sl1", valId: "val1", short: "需求/人群外壳" },
+      { id: "sl2", valId: "val2", short: "痛点/PK 接口" },
+      { id: "sl3", valId: "val3", short: "USP 最小内核" },
+      { id: "sl4", valId: "val4", short: "超效/实验证据" },
+      { id: "sl5", valId: "val5", short: "情绪/权威放大" },
+    ];
+
+    const MULT_PRESETS = {
+      teamA: [0.9, 0.9, 0.9, 0.9, 0.9],
+      teamB: [1.1, 1.1, 1.1, 1.1, 1.1],
+      teamC: [1.1, 1.1, 1.1, 0.5, 1.1],
+      teamD: [1.5, 1.0, 1.0, 1.5, 1.0],
+    };
+
+    function badgeClassForFactor(v) {
+      if (v < 0.95) return "is-low";
+      if (v <= 1.05) return "is-mid";
+      if (v < 1.35) return "is-high";
+      return "is-s";
+    }
+
+    function barColorForScore(v) {
+      if (v < 0.95) return "var(--red)";
+      if (v <= 1.05) return "var(--amber)";
+      if (v < 1.55) return "var(--green)";
+      return "var(--accent)";
+    }
+
+    function updateMultLab() {
+      const vals = MULT_FACTORS.map((f) => parseFloat($(f.id).value));
+      const total = vals.reduce((acc, n) => acc * n, 1);
+
+      MULT_FACTORS.forEach((f, idx) => {
+        const v = vals[idx];
+        const badge = $(f.valId);
+        badge.textContent = v.toFixed(2) + "×";
+        badge.className = "slider-val-badge " + badgeClassForFactor(v);
+      });
+
+      const scoreEl = $("multTotalScore");
+      scoreEl.textContent = total.toFixed(2) + "×";
+      scoreEl.style.color = barColorForScore(total);
+      $("multEqLine").textContent = vals.map((v) => v.toFixed(2)).join(" × ") + " = " + total.toFixed(2) + "×";
+
+      const pill = $("multGradePill");
+      if (total < 0.85) {
+        pill.textContent = "C 级掉队区 · 跑不动";
+        pill.style.background = "var(--red-bg)";
+        pill.style.color = "var(--red)";
+      } else if (total < 1.05) {
+        pill.textContent = "B 级平庸线 · 随大流";
+        pill.style.background = "var(--amber-bg)";
+        pill.style.color = "var(--amber)";
+      } else if (total < 1.6) {
+        pill.textContent = "A 级跑赢区 · 可放量";
+        pill.style.background = "var(--green-bg)";
+        pill.style.color = "var(--green)";
+      } else {
+        pill.textContent = "S 级爆发区 · 爆款势能";
+        pill.style.background = "var(--accent-soft)";
+        pill.style.color = "var(--accent)";
+      }
+
+      // 渲染柱状图（满格 2.50x，1.0x 在 40% 处）
+      const maxScale = 2.5;
+      const chart = $("multBarChart");
+      const rowsHtml = MULT_FACTORS.map((f, idx) => {
+        const v = vals[idx];
+        const pct = Math.min(100, (v / maxScale) * 100);
+        return `
+          <div class="bar-row">
+            <span class="bar-label">${f.short}</span>
+            <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%;background:${barColorForScore(v)};"></div></div>
+            <span class="bar-num" style="color:${barColorForScore(v)};">${v.toFixed(2)}×</span>
+          </div>
+        `;
+      }).join("");
+
+      const totalPct = Math.min(100, (total / maxScale) * 100);
+      chart.innerHTML = `
+        <div class="baseline-line" aria-hidden="true"><span class="baseline-label">1.0×</span></div>
+        ${rowsHtml}
+        <div class="bar-row is-total">
+          <span class="bar-label">综合势能（连乘）</span>
+          <div class="bar-track"><div class="bar-fill" style="width:${totalPct.toFixed(1)}%;background:${barColorForScore(total)};"></div></div>
+          <span class="bar-num" style="color:${barColorForScore(total)};">${total.toFixed(2)}×</span>
+        </div>
+      `;
+
+      // 自动输出四分法诊断结论
+      const minVal = Math.min(...vals);
+      const minIdx = vals.indexOf(minVal);
+      const sCount = vals.filter((v) => v >= 1.35).length;
+      const lowCount = vals.filter((v) => v < 0.95).length;
+
+      let dTitle = "";
+      let dBody = "";
+      if (minVal <= 0.7 && vals.some((v) => v >= 1.05)) {
+        dTitle = `四分法诊断 · 复用/组合短板拖垮（短板：${MULT_FACTORS[minIdx].short} ${minVal.toFixed(2)}×）`;
+        dBody = `其他要素已经在及格线以上，但「${MULT_FACTORS[minIdx].short}」严重失分（${minVal.toFixed(2)}×），把整条视频的势能直接拉到 ${total.toFixed(2)}×。处方：不要盲目重拍整片，控制变量只把这块短板补回 1.0× 以上。`;
+      } else if (lowCount >= 3) {
+        dTitle = "四分法诊断 · 典型「抄到七八成 = 零分」（分数问题）";
+        dBody = `共有 ${lowCount} 个要素低于同行平均线，单看每个都差一点点，连乘后只剩 ${total.toFixed(2)}×。处方：立刻停止「整片复刻」，按专项思维挑最靠前的 1 个要素（外壳/效果）先打磨到 1.3× 以上。`;
+      } else if (sCount >= 2 && minVal >= 0.95) {
+        dTitle = `四分法诊断 · 专项突破成功（${sCount} 个 S 级因子驱动 ${total.toFixed(2)}×）`;
+        dBody = "零短板 + S 级长板，这是内容科学的理想态！处方：锁定当前已验证的 S 级内核，进入「组合乘法」阶段——用 N 个外壳/时节 × M 个镜头做矩阵裂变放大消耗。";
+      } else if (total >= 1.05) {
+        dTitle = "四分法诊断 · 稳健跑赢线（建议打造 1 个 S 级王牌因子）";
+        dBody = `各项要素均衡高于同行（综合 ${total.toFixed(2)}×），已具备跑量基础。处方：按「先深后宽」原则，从「需求外壳」或「超级效果/实验」中选 1 项做专项突破，冲刺 2.0×+ 爆发区。`;
+      } else {
+        dTitle = "四分法诊断 · 权重/分数平庸区（缺乏停留或转化锚点）";
+        dBody = `综合倍数 ${total.toFixed(2)}× 贴近行业平均线，推荐流中极易淹没。处方：检查最弱的「${MULT_FACTORS[minIdx].short}」，同时对照四分法复盘（数量 → 权重 → 分数 → 组合）找到突破口。`;
+      }
+      $("multDiagTitle").textContent = dTitle;
+      $("multDiagBody").textContent = dBody;
+    }
+
+    function initMultLab() {
+      MULT_FACTORS.forEach((f) => {
+        $(f.id).addEventListener("input", () => {
+          document.querySelectorAll("#multPresetsBar .preset-btn").forEach((b) => b.classList.remove("is-active"));
+          updateMultLab();
+        });
+      });
+
+      document.querySelectorAll("#multPresetsBar .preset-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const vals = MULT_PRESETS[btn.dataset.preset];
+          if (!vals) return;
+          vals.forEach((v, idx) => { $(MULT_FACTORS[idx].id).value = String(v); });
+          document.querySelectorAll("#multPresetsBar .preset-btn").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          updateMultLab();
+        });
+      });
+
+      $("resetMultBtn").addEventListener("click", () => {
+        MULT_FACTORS.forEach((f) => { $(f.id).value = "1.0"; });
+        document.querySelectorAll("#multPresetsBar .preset-btn").forEach((b) => b.classList.remove("is-active"));
+        updateMultLab();
+      });
+
+      updateMultLab();
+    }
+
+    /* ============================================================
+       3. 互动工坊②｜14 要素 × 60 秒 ABCD 交互时间轴地图
+       严格匹配全站统一路由契约：
+       e01-demand, e02-audience, e03-type, e04-feature,
+       e05-pain-point, e06-scenario, e07-category-pk, e08-usp, e09-authority,
+       e10-coframe, e11-super-effect, e12-experiment, e13-signature-action, e14-emotion
+       ============================================================ */
+    const ELEMENTS_DATA = [
+      {
+        id: "E01", name: "需求", layer: "global", layerLabel: "全局四要素", grain: "中间级", cross: true,
+        slug: "/content/elements/e01-demand",
+        bars: [{ left: 0, width: 42, label: "前 3–10s 必现（核心外壳）" }],
+        def: "用户掏钱下单的核心理由，必须用用户白话表达（需求 = 人群 × 场景 × 卡点）。",
+        pos: "A 外壳 → B 接口（前 3~10 秒必现；决定整条片的方向与人群天花板）",
+        channel: "脚本 + 视觉双通道均可承载（跨层核心）",
+        sGrade: "覆盖「强度×广度×急度×兑现度÷拥挤度」前列，直击第二层结果需求，用户一眼产生「这跟我有关」。",
+        example: "定制歌曲：「问他想要啥他说都行，结果第一句就绷不住了」；冰箱贴：「把婚纱照放到每天开冰箱都看得到的地方」。"
+      },
+      {
+        id: "E02", name: "人群", layer: "global", layerLabel: "全局四要素", grain: "中间级", cross: true,
+        slug: "/content/elements/e02-audience",
+        bars: [{ left: 0, width: 26, label: "0–5s 精准喊人" }],
+        def: "带有特定标签和需求集合的目标群体。核心铁律：内容定人群 ≠ 投放工具人群。",
+        pos: "A 外壳（前 1~5 秒贴标签，用场合喊人比报年龄准 10 倍）",
+        channel: "文案喊人 + 视觉同框定人（跨层核心）",
+        sGrade: "一句话或一个画面就让目标用户对号入座，泛人群换曝光、窄节点换高点击率（14%~19%）。",
+        example: "「下个月要当伴娘的姐妹」「当爸爸后的第一个生日」「结婚五年被吐槽从没写过情话的老公」。"
+      },
+      {
+        id: "E03", name: "类型", layer: "global", layerLabel: "全局四要素", grain: "分子级", cross: false,
+        slug: "/content/elements/e03-type",
+        bars: [{ left: 0, width: 100, label: "整片生产方式属性（大类型 → 小类型 → 外壳类型）" }],
+        def: "按素材生产方式划分的分类体系，需要专有认知，用来提高团队人效与爆款胜率。",
+        pos: "贯穿整片（决定拍法与流程；起好名字的「外壳类型」可直接做系列）",
+        channel: "生产方式（图文实况 / 聊天截图 / 混剪 / 素人口播 / 现场记录）",
+        sGrade: "低制作成本却能反复跑出高停留，且具备可系列化复用的外壳结构（如「拆礼物偷拍反应」「劝停清单」）。",
+        example: "医美 IP 的「面诊单划掉开场」「黑话翻译双人对话」；礼品的「不同预算分档攻略」。"
+      },
+      {
+        id: "E04", name: "特征", layer: "global", layerLabel: "全局四要素", grain: "分子级", cross: true,
+        slug: "/content/elements/e04-feature",
+        bars: [{ left: 0, width: 100, label: "全片叠加表达（金句句式 / 形容词名词化 / 字幕与剪辑包装）" }],
+        def: "一眼认出来的显性组合表达（常以 A+B+C 描述），金句、效果词库与视觉包装都在这层。",
+        pos: "全片叠加（其中外壳金句与数字化标题位于前 3 秒，权重极高）",
+        channel: "脚本 + 视觉 + 剪辑 + VO 全通道叠加（跨层核心）",
+        sGrade: "把虚浮形容词变成具体数字或名词，观众过目不忘且能跨品复用句式。",
+        example: "睫毛膏「苍蝇腿 / 太阳花」；定制歌「藏了 7 个暗号，他听懂 6 个」；礼品「把名字藏在项链里」。"
+      },
+      {
+        id: "E05", name: "痛点", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: true,
+        slug: "/content/elements/e05-pain-point",
+        bars: [{ left: 4, width: 38, label: "外壳钩子 + 接口转折" }, { left: 44, width: 18, label: "原理展开", secondary: true }],
+        def: "用户本身就存在、不解决就会持续「不爽」的问题；隐性痛点比显性痛点更能洗量。",
+        pos: "A/B 外壳接口（1~10s 唤起共鸣）或 C 内核前段（10~20s 痛点原理法洗量）",
+        channel: "脚本用户原话 + 视觉痛点画面（跨层核心）",
+        sGrade: "走「痛点 → 讲清原理 → 用户认同 → 引出方案」四步，挖出用户自己没意识到的根因。",
+        example: "医美：「不是你不懂，是你一直在听别人替你选」；礼品：「不是礼物不够贵，是里面没有你们的事」。"
+      },
+      {
+        id: "E06", name: "场景", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: true,
+        slug: "/content/elements/e06-scenario",
+        bars: [{ left: 0, width: 24, label: "时节钩子" }, { left: 44, width: 32, label: "使用代入演示" }, { left: 82, width: 18, label: "截止日促单", secondary: true }],
+        def: "与购买及使用强绑定的时空切片（时节场景 / 使用场景 / 带入型人生高光场景）。",
+        pos: "开头 0~5s（时节钩子）+ 内核 10~30s（使用代入）+ 收尾 30s+（倒推截止日促单）",
+        channel: "脚本情境句 + 视觉真实场景（跨层核心）",
+        sGrade: "不止给地点，更给「时刻 + 动作」，能沉淀进全年时节年历库循环复用。",
+        example: "「秋天早上起来不想化妆」「每天早上开冰箱拿牛奶第一眼就看到」「想圣诞前收到，12 月 12 日前下单」。"
+      },
+      {
+        id: "E07", name: "品类 PK", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: false,
+        slug: "/content/elements/e07-category-pk",
+        bars: [{ left: 20, width: 36, label: "8–20s 接口 → 内核前段（先破后立）" }],
+        def: "对比解决同一需求的旧品类 / 老办法，戳破结构性缺陷，再把换新方案的门槛说小（好换）。",
+        pos: "B 接口后段 → C 内核前段（8~20s，承上启下把注意力无缝接到 USP）",
+        channel: "脚本 AABB 对比为主，可叠加视觉对比",
+        sGrade: "只比解法不拉踩具体品牌，用 AABB 句式一击破旧，并给出极低的迁移门槛。",
+        example: "「一束花 399 三天就谢，一首歌 299 能听一辈子」「79 元对比 888 红包，她记住的是这个」。"
+      },
+      {
+        id: "E08", name: "USP", layer: "script", layerLabel: "脚本五要素", grain: "分子级", cross: false,
+        slug: "/content/elements/e08-usp",
+        bars: [{ left: 42, width: 42, label: "15–40s 内核主体（1 + 3 + N 骨架）" }],
+        def: "独特的产品物理卖点或虚拟价值主张——用户听完能脱口复述的那一点差异。",
+        pos: "C 内核主体（15~40s，整条片转化成交的承重墙）",
+        channel: "脚本 1+3+N 结构为主 + 视觉可交付证明",
+        sGrade: "自解释、可交付、同行没说透：1 个核心概念 + 3 个支撑理由 + N 项背书。",
+        example: "医美「减法面诊（三层看脸 + 三栏面诊单 + 风险先讲）」；定制歌「暗号歌词：每首藏 3 个暗号」。"
+      },
+      {
+        id: "E09", name: "权威", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: true,
+        slug: "/content/elements/e09-authority",
+        bars: [{ left: 0, width: 20, label: "开局背书", secondary: true }, { left: 52, width: 34, label: "20–40s 证明段" }],
+        def: "借有信用背书的人、场、事替你担保卖点与效果。权威可以是免费的，更是一种思维习惯。",
+        pos: "A 开头（0~5s 建立听的资格）或 C 内核后段（20~40s 证明卖点可信）",
+        channel: "视觉为主（人/场/证书）+ 脚本引用（跨层核心，只拉文案会漏一半）",
+        sGrade: "行内人身份 + 专业场域 + 可核对细节（如改稿记录、扫码验真），比空喊「8000+ 好评」可信十倍。",
+        example: "「前迪奥粉底产品经理」「写过 N 首定制歌的词作者」「院长穿白大褂站诊室讲风险」。"
+      },
+      {
+        id: "E10", name: "同框", layer: "visual", layerLabel: "视觉五要素", grain: "原子级", cross: false,
+        slug: "/content/elements/e10-coframe",
+        bars: [{ left: 0, width: 100, label: "第一帧起贯穿全片 · 与什么同框，就借什么属性（高半个身位）" }],
+        def: "与货出现在同一画框内的人、场、物、声。决定用户潜意识对「贵不贵、像不像我」的第一判断。",
+        pos: "第一帧起贯穿全片（纯视觉单通道核心要素）",
+        channel: "纯视觉（人 / 场景 / 道具 / 包装）",
+        sGrade: "遵循「45 度仰角 / 高半个身位」原则，用礼盒、丝带、真实生活空间或专业诊室精准借势。",
+        example: "奶油礼盒丝带把百元礼物拍出几百质感；老家冰箱门配外卖单瞬间锁定「送爸妈」人群。"
+      },
+      {
+        id: "E11", name: "超级效果", layer: "visual", layerLabel: "视觉五要素", grain: "分子级", cross: false,
+        slug: "/content/elements/e11-super-effect",
+        bars: [{ left: 0, width: 22, label: "0–3s 超效外壳" }, { left: 54, width: 30, label: "20–35s 转化高潮" }],
+        def: "一个看了就想买的决定性镜头：不是 99 分，是 101 分（含效果链 6 步逐帧打磨）。",
+        pos: "A 外壳（前 1~3s 拿停留）或 C 内核高潮（20~35s 拿转化暴击）",
+        channel: "视觉镜头为主（脚本层效果词/承诺记入效果链 F2/F3）",
+        sGrade: "先暗后亮、节奏定格、结果一眼看穿——观众不用听声音就被这一帧钉住。",
+        example: "定制歌第一句歌词与收礼人愣住同帧；冰箱贴原照与立体浮雕 45 度侧光同框。"
+      },
+      {
+        id: "E12", name: "实验", layer: "visual", layerLabel: "视觉五要素", grain: "中间级", cross: false,
+        slug: "/content/elements/e12-experiment",
+        bars: [{ left: 40, width: 44, label: "10–35s 内核证据段（把形容词演出来）" }],
+        def: "广义实验：用「描述可视法」把一切文字和口头形容词，变成一镜到底的可视对照事实。",
+        pos: "C 内核证明段（10~35s，专门打消「真的假的」怀疑）",
+        channel: "视觉实拍对照为主 + 脚本类比",
+        sGrade: "单变量左右对照 + 一镜到底不剪辑，让观众把视频当工具收藏。",
+        example: "美妆「眼影从后往前 vs 从前往后扫」（21 万藏）；冰箱贴「平面 vs 浮雕侧面拿尺子量」「吸住一沓 A4 纸」。"
+      },
+      {
+        id: "E13", name: "符号动作", layer: "visual", layerLabel: "视觉五要素", grain: "原子级", cross: false,
+        slug: "/content/elements/e13-signature-action",
+        bars: [{ left: 0, width: 22, label: "0–3s 停留抓手" }, { left: 48, width: 24, label: "卖点放大动作", secondary: true }],
+        def: "一个/一组可放大产品卖点、同时具备「停留 + 转化」双属性的标志性身体动作。",
+        pos: "A 外壳（前 1~3s 钩住）+ C 效果展示段（纯视觉单通道要素）",
+        channel: "纯视觉动作 + 同期音效",
+        sGrade: "遵循「合理反常」原则，可固定为整套系列的视觉指纹，让人看动作就想起品牌。",
+        example: "医美院长红笔「唰」划掉面诊单；定制歌「把一只耳机塞进他耳朵」；冰箱贴「啪一下贴上冰箱」。"
+      },
+      {
+        id: "E14", name: "情绪", layer: "visual", layerLabel: "视觉五要素", grain: "中间级", cross: true,
+        slug: "/content/elements/e14-emotion",
+        bars: [{ left: 0, width: 28, label: "0–5s 情绪外壳" }, { left: 28, width: 72, label: "全片放大系数（信任第三条路径）", secondary: true }],
+        def: "画面里的人有真实情绪波动，并能带动观众同频波动；既是外壳，也是所有要素的乘数。",
+        pos: "A 外壳（前 1~5s 钩住）+ 全片曲线（怀疑→愣住→破防→笑）",
+        channel: "人脸微表情 + VO 笃定语气 + 脚本节奏（跨层核心）",
+        sGrade: "反差越真实可信度越高（如嘴硬直男破防、老人偷偷抹泪、院长笃定劝退），无实验时可作信任兜底。",
+        example: "「男生感到被爱也会哭」「姥姥翻完绘本偷偷抹泪」「院长自嘲：天天劝人别做，财务找我谈话」。"
+      },
+    ];
+
+    let activeElFilter = "all";
+    let selectedElId = "E01";
+
+    function renderElementDetail(el) {
+      $("elBadges").innerHTML = `
+        <span class="el-tag" style="background:var(--accent-soft);color:var(--accent);">${el.id} · ${el.layerLabel}</span>
+        <span class="el-tag">颗粒度：${el.grain}</span>
+        ${el.cross ? '<span class="el-tag" style="background:var(--amber-bg);color:var(--amber);">★ 跨层核心要素</span>' : '<span class="el-tag">单通道主战</span>'}
+      `;
+      $("elName").textContent = `${el.id} · ${el.name}要素`;
+      $("elDef").textContent = el.def;
+      $("elPos").textContent = el.pos;
+      $("elChannel").textContent = el.channel;
+      $("elSGrade").textContent = el.sGrade;
+      $("elCase").textContent = el.example;
+      $("elReadBtn").href = el.slug;
+    }
+
+    function renderTimeline() {
+      const list = ELEMENTS_DATA.filter((el) => {
+        if (activeElFilter === "all") return true;
+        if (activeElFilter === "cross") return el.cross;
+        return el.layer === activeElFilter;
+      });
+
+      if (!list.some((el) => el.id === selectedElId) && list.length > 0) {
+        selectedElId = list[0].id;
+      }
+
+      const container = $("timelineRows");
+      container.innerHTML = list.map((el) => {
+        const isSel = el.id === selectedElId;
+        const barsHtml = el.bars.map((b) => `
+          <div class="tl-bar b-${el.layer} ${b.secondary ? "is-secondary" : ""}" style="left:${b.left}%;width:${b.width}%;" title="${b.label}">
+            ${b.label}
+          </div>
+        `).join("");
+
+        return `
+          <div class="tl-row ${isSel ? "is-selected" : ""}" data-el-id="${el.id}" tabindex="0" role="button" aria-pressed="${isSel}">
+            <div class="tl-meta">
+              <span class="tl-id l-${el.layer}">${el.id}</span>
+              <span class="tl-name">${el.name}</span>
+              ${el.cross ? '<span class="tl-cross-dot">跨层</span>' : ''}
+            </div>
+            <div class="tl-track">
+              <div class="tl-grid-bg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+              ${barsHtml}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".tl-row").forEach((row) => {
+        const select = () => {
+          selectedElId = row.dataset.elId;
+          renderTimeline();
+        };
+        row.addEventListener("click", select);
+        row.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            select();
+          }
+        });
+      });
+
+      const current = ELEMENTS_DATA.find((e) => e.id === selectedElId) || list[0];
+      if (current) renderElementDetail(current);
+    }
+
+    function initTimeline() {
+      document.querySelectorAll("#elFilterBar .filter-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          activeElFilter = chip.dataset.filter;
+          document.querySelectorAll("#elFilterBar .filter-chip").forEach((c) => c.classList.remove("is-active"));
+          chip.classList.add("is-active");
+          renderTimeline();
+        });
+      });
+      renderTimeline();
+    }
+
+    /* ============================================================
+       4. 互动工坊③｜EV 专项决策计算器 + 5 大卡关分诊台
+       ============================================================ */
+    function updateEvCalc() {
+      const v = parseFloat($("evV").value);
+      const c = parseFloat($("evC").value);
+      const p = parseFloat($("evP").value);
+      const ev = (v / c) * (p / 100);
+
+      $("evVVal").textContent = `${v} / 10`;
+      $("evCVal").textContent = `${c} / 10`;
+      $("evPVal").textContent = `${p}%`;
+      $("evScoreNum").textContent = ev.toFixed(2);
+
+      const badge = $("evPriorityBadge");
+      const advice = $("evAdvice");
+
+      if (ev >= 2.0) {
+        $("evScoreNum").style.color = "var(--accent)";
+        badge.textContent = "P0 立刻立项 · 低垂的果实";
+        badge.style.background = "var(--accent-soft)";
+        badge.style.color = "var(--accent)";
+        advice.textContent = "极高投入产出比！立刻按「找 5 家对标 → 专拆 100+ 条 → 统计频率 → 控制变量测 4~5 条」启动专项，快速拿小胜利建正循环。";
+      } else if (ev >= 1.0) {
+        $("evScoreNum").style.color = "var(--green)";
+        badge.textContent = "P1 择机推进 · 稳健专项";
+        badge.style.background = "var(--green-bg)";
+        badge.style.color = "var(--green)";
+        advice.textContent = "具备不错的期望回报。建议先确认最小内核已跑通，再投入资源执行该专项，并尽量拆分更细的颗粒度以压低制作成本。";
+      } else if (ev >= 0.5) {
+        $("evScoreNum").style.color = "var(--amber)";
+        badge.textContent = "P2 降本重构 · 暂缓直接拍";
+        badge.style.background = "var(--amber-bg)";
+        badge.style.color = "var(--amber)";
+        advice.textContent = "成本偏高或胜率偏低。不要直接整片开拍，先尝试用图文/混剪/AI 替代实拍把成本降到 4 以下，或用 100+ 专拆补足胜率证据。";
+      } else {
+        $("evScoreNum").style.color = "var(--red)";
+        badge.textContent = "P3 果断放弃 · 避开资源黑洞";
+        badge.style.background = "var(--red-bg)";
+        badge.style.color = "var(--red)";
+        advice.textContent = "典型的「高成本 + 低胜率」陷阱（例如凭空脑爆大制作剧情片）。果断砍掉，把人力和预算调往视频前 3 秒外壳或公域已验证句式。";
+      }
+    }
+
+    const TRIAGE_CASES = [
+      {
+        mind: "「这跟我有关吗？」",
+        next: "先判断内核是否已验证：若内核已跑通，立刻做【外壳专项】（类型外壳、符号动作、开头超级效果）；若内核未验证，先查【需求】与【人群】是不是喊错了人。",
+        tip: "前 3 秒是生死线：不要用「大家好我是某某」或宏大品牌名开头，直接甩用户原话、反差动作或 101 分结果帧。",
+        links: [
+          { text: "新品专项顺序 →", href: "/content/workflow/new-product-order" },
+          { text: "E01 需求要素 →", href: "/content/elements/e01-demand" },
+          { text: "E13 符号动作 →", href: "/content/elements/e13-signature-action" }
+        ]
+      },
+      {
+        mind: "「我有这个问题吗？我什么时候用得上？」",
+        next: "做【痛点专项】与【场景专项】：把书面卖点全部替换成评论区用户原话，用「痛点原理法」讲清根因，并补上「出事那一刻」的真实使用画面。",
+        tip: "看到中段就划走，往往是外壳很吸睛但接口一转折就露出广告味；测新时 B 段接口必须用 S 级验证片段固定。",
+        links: [
+          { text: "E05 痛点要素 →", href: "/content/elements/e05-pain-point" },
+          { text: "E06 场景要素 →", href: "/content/elements/e06-scenario" },
+          { text: "外壳—内核模型 →", href: "/content/foundations/shell-core-model" }
+        ]
+      },
+      {
+        mind: "「为什么不用老办法？你凭什么更好？」",
+        next: "做【品类 PK 专项】与【USP 专项】：换掉无感的 PK 对象，用 AABB 句式一击破旧，并把 USP 提炼成用户听完能脱口复述的一句话（1+3+N）。",
+        tip: "永远比解法、不比品牌。例如定制歌的对手不是别家定制歌，而是「399 三天就谢的花」和「已经有 20 支的口红」。",
+        links: [
+          { text: "E07 品类 PK →", href: "/content/elements/e07-category-pk" },
+          { text: "E08 USP 要素 →", href: "/content/elements/e08-usp" },
+          { text: "跨类目借鉴案例 →", href: "/content/cases/" }
+        ]
+      },
+      {
+        mind: "「我凭什么信你？这不会是演的/托吧？」",
+        next: "做【实验专项】与【权威专项】：先补一个一镜到底、单变量左右对照的可视化实验，再叠免费的「行内人身份 + 专业场域 + 细节过程」权威。",
+        tip: "信任三路径（形容词名词化/数字化、视觉实验、笃定情绪）至少要占一样；三样全无的内容天生不被信任。",
+        links: [
+          { text: "E12 实验要素 →", href: "/content/elements/e12-experiment" },
+          { text: "E09 权威要素 →", href: "/content/elements/e09-authority" },
+          { text: "E14 情绪要素 →", href: "/content/elements/e14-emotion" }
+        ]
+      },
+      {
+        mind: "「现在买值不值？麻不麻烦？做不好怎么办？」",
+        next: "补【品类 PK 的「好换」】与【场景的截止日】：把下单流程压缩成「三步、先看效果满意再做」，把试错门槛降到最低，并给出倒推最晚下单日。",
+        tip: "如果是客资私信赛道，还要做「正文报价 vs 评论区接私信」的 A/B 测新，同时盯住开口成本与线索成本。",
+        links: [
+          { text: "礼物爆款 6 招拆解 →", href: "/content/cases/gift-teardown" },
+          { text: "测新与控制变量 →", href: "/content/workflow/testing-and-attribution" },
+          { text: "E06 场景收尾促单 →", href: "/content/elements/e06-scenario" }
+        ]
+      }
+    ];
+
+    function renderTriage(idx) {
+      const c = TRIAGE_CASES[idx] || TRIAGE_CASES[0];
+      $("rxMind").textContent = c.mind;
+      $("rxNext").textContent = c.next;
+      $("rxTip").textContent = c.tip;
+      $("rxLinks").innerHTML = c.links.map((l) => `<a href="${l.href}" class="btn-secondary btn-sm">${l.text}</a>`).join("");
+    }
+
+    function initEvAndTriage() {
+      ["evV", "evC", "evP"].forEach((id) => {
+        $(id).addEventListener("input", () => {
+          document.querySelectorAll("#evPresets .ev-preset-btn").forEach((b) => b.classList.remove("is-active"));
+          updateEvCalc();
+        });
+      });
+
+      document.querySelectorAll("#evPresets .ev-preset-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          $("evV").value = btn.dataset.v;
+          $("evC").value = btn.dataset.c;
+          $("evP").value = btn.dataset.p;
+          document.querySelectorAll("#evPresets .ev-preset-btn").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          updateEvCalc();
+        });
+      });
+
+      document.querySelectorAll("#symptomList .symptom-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#symptomList .symptom-btn").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          renderTriage(parseInt(btn.dataset.sym, 10));
+        });
+      });
+
+      updateEvCalc();
+      renderTriage(0);
+    }
+
+    /* ============================================================
+       5. 页内章节滚动监听
+       ============================================================ */
+    function initScrollSpy() {
+      const ids = ["hero", "lab-multiply", "lab-timeline", "lab-ev-triage", "roadmap"];
+      const links = document.querySelectorAll(".page-toc-bar .nav-link");
+      window.addEventListener("scroll", () => {
+        let active = ids[0];
+        const y = window.scrollY + 130;
+        for (const id of ids) {
+          const el = $(id);
+          if (el && el.offsetTop <= y) active = id;
+        }
+        links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + active));
+      }, { passive: true });
+    }
+
+    initThemeAndNav();
+    initMultLab();
+    initTimeline();
+    initEvAndTriage();
+    initScrollSpy();
+  </script>
+</body>
+</html>
