@@ -33,6 +33,16 @@ description: 深度拆解企业最小盈利模型、点线面乘法引擎、产�
 2. <strong>线（复制成线 · 提规律）</strong>：把原点里跑通的动作拆解成颗粒度极细的低门槛 SOP，摆脱对老板个人或“天才销冠”的依赖，做到换人、换号、换店仍能复现 80 分以上的 ROI。
 3. <strong>面（批量放大 · 扩规模）</strong>：将验证成功的最小盈利引擎，跨人群、跨场景、跨渠道或跨区域矩阵化铺开，收割规模效应与品类份额壁垒。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-point-line-plane.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：点线面战略：加法扩张 vs 乘法扩张">
+    <img src="https://cdn.junday.net/concepts/st-point-line-plane.webp" alt="点线面战略：加法扩张 vs 乘法扩张：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 点线面战略：加法扩张 vs 乘法扩张</strong> — 先把一个高 ROI 单点打透成最小盈利模型，再沉淀 SOP 复制成线、最后跨渠道批量铺面。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-point-line-plane.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 840 358" role="img" aria-label="加法思维陷阱与点线面乘法引擎对比架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="420" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.8" font-family="var(--jd-font-mono),monospace">ADDITION TRAP VS. MULTIPLICATION ENGINE · 加法内耗与点线面复利对比</text>
@@ -98,6 +108,16 @@ description: 深度拆解企业最小盈利模型、点线面乘法引擎、产�
 ## 三、战略财务算账底座：经营毛利与 S/A/B/C 帕累托分级
 
 财务报表的职责是合规记账与报税，而<strong>经营毛利表</strong>的职责是让老板每天、每周都能精准踩油门或踩刹车。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-pareto-profit.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：经营毛利 S/A/B/C 帕累托分级">
+    <img src="https://cdn.junday.net/concepts/st-pareto-profit.webp" alt="经营毛利 S/A/B/C 帕累托分级：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 经营毛利 S/A/B/C 帕累托分级</strong> — 剥离固定成本扯皮，算清每条线的真实经营毛利，把 80% 资源重仓 S/A 级造血原点、砍掉 C 级黑洞。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-pareto-profit.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
 ### 1. 经营毛利核心公式
 
@@ -183,6 +203,16 @@ description: 深度拆解企业最小盈利模型、点线面乘法引擎、产�
 ## 五、老板第一职责与方法论适用边界
 
 再锋利的工具也有适用区间。真正成熟的经营者既懂得把最小盈利模型用到极致，也清醒地知道<strong>什么时候必须警惕衰减、什么时候必须切换视角</strong>。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-boss-dual-track.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：老板核心职责：基本盘 vs 创新盘双盘切分">
+    <img src="https://cdn.junday.net/concepts/st-boss-dual-track.webp" alt="老板核心职责：基本盘 vs 创新盘双盘切分：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 老板核心职责：基本盘 vs 创新盘双盘切分</strong> — ≥80% 资源严守现金流基本盘打透利润，≤20% 资源独立隔离小队试错，绝不拿同一把尺子考核。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-boss-dual-track.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
 ### 老板的两条生死纪律
 

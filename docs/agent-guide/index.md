@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：看再多概念也不如亲手跑通一个能解决真实业务的 Agent——本系列用 **1–2 小时搭出初版、1–2 天跑完黄金评测、1–4 周配齐生产监控与降本路由** 的三步法，帮你跨越从 Demo 到稳定上线的鸿沟。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Workflow 流水线 vs Agent 智能体本质区别">
+    <img src="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" alt="Workflow 流水线 vs Agent 智能体本质区别：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · Workflow 流水线 vs Agent 智能体本质区别</strong> — 确定性重复流程用低成本可控的 Workflow，复杂开放目标交给能自主规划纠错的 Agent。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **适合对象**：已经配齐基础工具，并了解 [Agent Skills](/agent-skills/index)、[MCP](/mcp/index) 与 [RAG 知识库](/rag/index)，准备正式把 AI 组装进客服、选品、运营或研发流程的团队。

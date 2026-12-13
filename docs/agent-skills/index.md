@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：大模型只是「大脑」，**Agent Skills** 才是教给 AI 的「岗位手艺」——把资深运营、产品经理与研发脑子里的默会经验写成可复用规范（`SKILL.md` 或工具接口），让能力沉淀在组织里，而不是锁在某一个聊天窗口或单一厂商里。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-agent-skills.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Agent Skills：把老员工 SOP 变成可复用技能包">
+    <img src="https://cdn.junday.net/concepts/ai-agent-skills.webp" alt="Agent Skills：把老员工 SOP 变成可复用技能包：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · Agent Skills：把老员工 SOP 变成可复用技能包</strong> — 将散落的经验与长提示词封装为标准 Skill 文件夹，实现全团队按需加载与一键复用。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-agent-skills.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **适用场景**：团队已有明确重复 SOP（如爆款笔记拆解、新品卖点提炼、广告法违禁词审核、周报数据汇总、订单异常排查），但每次都要重新粘贴一大段提示词、不同员工产出质量参差不齐。

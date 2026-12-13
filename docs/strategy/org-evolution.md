@@ -10,6 +10,16 @@ description: 深度拆解消费品与电商企业的五阶段组织演化路线�
   <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>企业绝不存在“一套架构用到底”的万能图纸，每跨过一道人数台阶，上一阶段的成功做法就会变成下一阶段的致命瓶颈。</strong> 管理破局的第一起手式是<strong>「先拆再管」</strong>——先拆清策略与执行、再拆清管理与策略、最后拆清前台小组织（3–6 人）与共享中台。严防“5 人团队搞大厂 KPI”或“50 人公司仍靠老板一管到底”的阶段错配，让组织形态永远领先业务半步。</div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-org-evolution.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：组织架构 4 阶段演化路径">
+    <img src="https://cdn.junday.net/concepts/st-org-evolution.webp" alt="组织架构 4 阶段演化路径：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 组织架构 4 阶段演化路径</strong> — 顺应 0-10、10-50、50-100 到 100+ 规模阶段演化架构，及时化解格雷纳成长危机、拒绝阶段错配。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-org-evolution.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、企业五阶段演化全景与格雷纳成长危机

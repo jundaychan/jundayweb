@@ -13,6 +13,16 @@ description: 板块 01 · AI 研究提示词总览。精选全球高星开源商
 - **看完立刻拿走**：8 套生产级商业决策系统提示词、20 个高频岗位角色模板、10 项经论文验证的提示词工程技巧，以及把高频提示词升级为 [Agent Skills](/agent-skills/index) 的清晰路径。
 :::
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-prompt-formula.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：高转化提示词 4 要素公式">
+    <img src="https://cdn.junday.net/concepts/ai-prompt-formula.webp" alt="高转化提示词 4 要素公式：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 高转化提示词 4 要素公式</strong> — 告别模糊提问，用角色身份、任务受众、边界约束与好样例四模块拼出稳定 S 级输出。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-prompt-formula.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、2026 年底提示词工程的 3 阶跃迁
 
 在 2026 年底，提示词不再是「背诵神秘咒语」，而是 **把隐性商业判断翻译成 AI 可稳定执行标准的第一步**——当你把一条高频提示词跑通后，下一步就是把它沉淀为跨平台复用的 **Agent Skill**，变成团队资产。

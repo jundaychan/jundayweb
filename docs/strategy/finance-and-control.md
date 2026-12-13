@@ -10,6 +10,16 @@ description: 全面拆解企业财务与经营控制系统：四组核心成本�
   <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>没有数字就没有管理，但僵化的数字官僚会扼杀企业活力。</strong> 真正的经营财务不是事后记账，而是帮老板看穿四件事：用<strong>作业成本法（ABC）与经营毛利</strong>识别吞噬利润的伪爆款与差客户；用<strong>杜邦 ROE 与现金秒针</strong>守住“黎明点”生死线；用<strong>平衡计分卡战略地图</strong>把战略翻译为仪表盘；用<strong>西蒙斯四杠杆（信仰/边界/指标/交互）</strong>在放权活力与风险可控之间找到黄金平衡点。</div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-finance-dupont.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：老板必懂杜邦财务三驾马车（ROE）">
+    <img src="https://cdn.junday.net/concepts/st-finance-dupont.webp" alt="老板必懂杜邦财务三驾马车（ROE）：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 老板必懂杜邦财务三驾马车（ROE）</strong> — 看穿净利率、资产周转率与财务杠杆三驾马车，兼顾利润表与现金流生死线，让每一分投入算得清回报。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-finance-dupont.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、财务决策地基：老板必须分清的四组成本概念

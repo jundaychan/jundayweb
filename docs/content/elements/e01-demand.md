@@ -9,6 +9,16 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 >
 > 再往深一层：**需求 ＝ 人群 × 场景 × 卡点**——某一类人在某一刻想做成一件事却卡住了。需求分三层，挖到第三层才算挖透；排优先级看「强度 × 广度 × 急度 × 兑现度 ÷ 拥挤度」；怎么开口，取决于用户此刻知道多少。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e01-demand.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：01 需求要素：问题型 vs 欲望型与推拉模型">
+    <img src="https://cdn.junday.net/concepts/cs-e01-demand.webp" alt="01 需求要素：问题型 vs 欲望型与推拉模型：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 01 需求要素：问题型 vs 欲望型与推拉模型</strong> — 区分急迫解决的问题型需求与向往升级的欲望型需求，用推拉模型找准用户掏钱的原点理由。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e01-demand.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

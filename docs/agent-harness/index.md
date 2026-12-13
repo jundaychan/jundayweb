@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：大模型能力正在快速趋同，**Agent Harness（智能体运行框架与护栏系统）才是 2026 年底企业真正的竞争壁垒**——模型负责「推理思考」，Harness 负责「状态持久化、上下文瘦身、工具防呆、权限审批、独立验收与成本熔断」。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-agent-harness.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Agent Harness：让 AI 从玩具变成生产系统">
+    <img src="https://cdn.junday.net/concepts/ai-agent-harness.webp" alt="Agent Harness：让 AI 从玩具变成生产系统：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · Agent Harness：让 AI 从玩具变成生产系统</strong> — 裸模型只是引擎，必须加上编排循环、权限边界、记忆管理与自动验证回滚四层护栏才能上线生产。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-agent-harness.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **适用对象**：需要评估供应商/研发团队 Agent 方案的创始人，以及正把 AI 从演示 Demo 推向 7×24 生产环境的技术负责人。

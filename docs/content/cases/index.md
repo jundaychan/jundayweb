@@ -7,6 +7,16 @@ description: 把 14 要素拆解体系落到定制歌曲、定制冰箱贴、医
 
 > **15 秒速读**：本模块把 [14 要素拆解体系](/content/) 落到三大高差异化商业战场——**客资私信型**（定制歌曲）、**电商挂车型**（定制冰箱贴）与**强监管高信任 IP 型**（医美医院 IP），并叠加 **礼品 × 美妆跨类目借鉴** 与 **161 条聚光真实花费复盘**，每篇都附可直接开拍的要素总卡与脚本骨架。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-cases-transfer.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：跨类目要素迁移：一套公式打穿不同赛道">
+    <img src="https://cdn.junday.net/concepts/cs-cases-transfer.webp" alt="跨类目要素迁移：一套公式打穿不同赛道：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 跨类目要素迁移：一套公式打穿不同赛道</strong> — 提炼底层通用要素结构而非照抄表面脚本，用同一套内容科学公式打穿美妆、礼品、家清等不同赛道。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-cases-transfer.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、三大真实类目实战入口与先测清单

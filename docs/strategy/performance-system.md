@@ -14,6 +14,16 @@ description: 绩效不是年底算旧账的「会计账」，而是面向未来�
   </div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-performance-sabcd.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：绩效管理：SABCD 强制分布与激励挂钩">
+    <img src="https://cdn.junday.net/concepts/st-performance-sabcd.webp" alt="绩效管理：SABCD 强制分布与激励挂钩：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 绩效管理：SABCD 强制分布与激励挂钩</strong> — 用 SABCD 与 2332 强制分布打破大锅饭，把战略目标拆成看得见、算得清、直接挂钩奖惩的执行力。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-performance-sabcd.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、重新定义绩效：合身的「业绩外衣」与五大共识

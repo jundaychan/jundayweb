@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：传统消费品上新拍一次图花上万元、等 14 天，AI 视觉把单张成本打到几毛钱、5 秒直出——本系列打通 **「视觉工业化 → 4+1 指令框架 → 老品多人群裂变与种草获客 → 活的 SOP 智能体组织」** 全链路，帮消费品团队把视觉与内容从「烧钱瓶颈」变成「高 ROI 增长飞轮」。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-ecommerce-visual.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：消费品电商 AI 视觉降本流水线">
+    <img src="https://cdn.junday.net/concepts/ai-ecommerce-visual.webp" alt="消费品电商 AI 视觉降本流水线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 消费品电商 AI 视觉降本流水线</strong> — 用 AI 视觉产线替代高成本长周期商拍，30 分钟生成 50 套测试图与短视频，把单张成本打到几毛钱。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-ecommerce-visual.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **适用对象**：消费品品牌创始人、电商运营总监、视觉设计与内容投放操盘手。

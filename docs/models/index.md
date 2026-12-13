@@ -13,6 +13,16 @@ description: 板块 01 · AI 研究核心选型入口。2026 年 12 月文字推
 - **看完立刻拿走**：1 张混合路由降本架构图、1 张全模态速选对照表、1 棵 10 秒决策树与 2026.12 真实成本基准线。
 :::
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-2026-models.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：2026.12 四大业务角色模型选型地图">
+    <img src="https://cdn.junday.net/concepts/ai-2026-models.webp" alt="2026.12 四大业务角色模型选型地图：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 2026.12 四大业务角色模型选型地图</strong> — 按决策、内容品牌、电商视觉、技术全栈四大岗位匹配最优模型组合，追求场景与成本最佳平衡。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-2026-models.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、核心原则：2026.12 混合路由降本架构
 
 2026 年底的 AI 生态已经高度分化，成熟团队绝不再靠「一个模型打天下」，而是把业务流拆成 **三层路由**：高频初筛交给零输出费决策模型，批量生产交给高性价比主力，只把真正决定商业成败的 10% 关键节点交给旗舰推理模型。

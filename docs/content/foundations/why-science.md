@@ -7,6 +7,16 @@ description: 从 5 条第一性原理出发，推导为什么爆款不该靠人�
 
 > **15 秒速读**：爆款不该靠某个高手，也不该靠运气。**内容科学要做的，是让好内容能被看懂、被拆出、被留下、被再用**，并在 AI 时代沉淀为可复用的 Skill、工作流与内容工程。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-social-science-prob.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：内容属于社会科学：把爆款概率从 10% 拉到 50–80%">
+    <img src="https://cdn.junday.net/concepts/cs-social-science-prob.webp" alt="内容属于社会科学：把爆款概率从 10% 拉到 50–80%：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 内容属于社会科学：把爆款概率从 10% 拉到 50–80%</strong> — 内容科学不赌单条玄学奇迹，而是通过要素拆解与控制变量，把长期爆款概率从 10% 拉升到 50–80%。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-social-science-prob.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、第一性原理推导：从五条基本事实往上推
 
 先抛开所有术语与框架，只从五条拆不下去的客观事实出发，看看为什么「内容科学」是唯一通往稳定增长的解。

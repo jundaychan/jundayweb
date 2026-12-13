@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：测试过关只是起点，生产环境要经受 7×24 小时真实流量、异常输入与账单冲击——配齐 **5 大监控告警 + 四层模型路由省 60%+ + 预算熔断 + 4 类应急预案**，才能在你不盯着屏幕时依然稳健创收。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-multi-agent.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：多 Agent 蜂群协同架构">
+    <img src="https://cdn.junday.net/concepts/ai-multi-agent.webp" alt="多 Agent 蜂群协同架构：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 多 Agent 蜂群协同架构</strong> — 总管拆解划界、多个专精 Agent 独立并行、总装验收统一质检，避免单 Agent 失控。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-multi-agent.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与现实预期
 
 - **适用场景**：Agent 已通过 [50 题测试评估](/agent-guide/testing)，准备全量对外服务或接入公司日常核心运营。

@@ -13,6 +13,16 @@ description: 板块 01 · AI 研究核心方法论。基于 DAIR.AI 权威指南
 - **看完立刻拿走**：1 张 10 大技巧场景速查矩阵、每个技巧的消费品实战示例，以及覆盖 80% 日常需求的 **TOP 3 黄金技法**。
 :::
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-prompt-formula.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：高转化提示词 4 要素公式">
+    <img src="https://cdn.junday.net/concepts/ai-prompt-formula.webp" alt="高转化提示词 4 要素公式：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 高转化提示词 4 要素公式</strong> — 告别模糊提问，用角色身份、任务受众、边界约束与好样例四模块拼出稳定 S 级输出。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-prompt-formula.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ::: info 权威来源说明
 本页方法论源自 [DAIR.AI Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)（GitHub 72,800+ Stars，MIT 开源协议）。我们剔除了晦涩的学术推导，全部改写为面向中国消费品与商业操盘手的实战案例，并补充了 2026 年底最新推理模型下的适用边界。
 :::

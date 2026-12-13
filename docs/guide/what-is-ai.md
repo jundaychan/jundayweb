@@ -13,6 +13,16 @@ description: 板块 01 · AI 研究第 1 课。用 5 分钟建立 2026.12 大模
 - **看完立刻拿走**：1 张 AI 技术版图、1 套 2026.12 海内外模型速选决策树、1 份「AI 擅长 vs 必须人工把关」红黑清单。
 :::
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-what-is-ai.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：AI 的本质：业务放大器，不是替代人">
+    <img src="https://cdn.junday.net/concepts/ai-what-is-ai.webp" alt="AI 的本质：业务放大器，不是替代人：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · AI 的本质：业务放大器，不是替代人</strong> — 从把 AI 当搜索引擎的误区，转向提效降本、复制经验、重塑增长的三层商业杠杆。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-what-is-ai.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、先立第一条认知：AI 不是单一软件，而是「技术选择库」
 
 很多老板对 AI 的第一反应是把某个 App 当成全部。但在真实商业竞争里，**ChatGPT、Claude、豆包只是水龙头，背后的大语言模型、决策模型、视觉与视频引擎，才是新的水电煤**。

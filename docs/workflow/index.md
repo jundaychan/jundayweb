@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：不是所有业务都需要复杂 Agent——**工作流（Workflow）** 把「拉数据 → AI 分析 → 规则校验 → 推送通知」固化成确定性流水线，零失控风险、每步可追踪，是消费品团队见效最快、ROI 最高的 AI 落地第一步。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Workflow 流水线 vs Agent 智能体本质区别">
+    <img src="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" alt="Workflow 流水线 vs Agent 智能体本质区别：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · Workflow 流水线 vs Agent 智能体本质区别</strong> — 确定性重复流程用低成本可控的 Workflow，复杂开放目标交给能自主规划纠错的 Agent。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-workflow-vs-agent.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **核心决策铁律（Anthropic 最佳实践）**：**步骤固定、流程清晰的事用工作流；开放式探索、路径不确定的事才用 Agent。** 先用工作流把高频重复活跑稳，再把确实需要自主决策的节点升级为 Agent。

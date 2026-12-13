@@ -46,6 +46,16 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
   <a href="/content-science" style="display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:#B84A39;color:#F9F7F2;font-weight:600;font-size:13.5px;border:none;text-decoration:none;white-space:nowrap;">进入交互总控页 →</a>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：内容科学金字塔 2.0：14 要素三层架构">
+    <img src="https://cdn.junday.net/concepts/cs-pyramid-model.webp" alt="内容科学金字塔 2.0：14 要素三层架构：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 内容科学金字塔 2.0：14 要素三层架构</strong> — 纵切 14 要素为全局战略、脚本结构与视觉呈现三层，先定方向再造说服与停留，层层支撑。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、全站八大篇章导航

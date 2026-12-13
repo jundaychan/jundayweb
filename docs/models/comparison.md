@@ -13,6 +13,16 @@ description: 板块 01 · AI 研究核心决策文档。汇总 2026.12 海外旗
 - **看完立刻拿走**：1 张 2026.12 四大角色模型选型矩阵图、海内外官方 API 真实价目表、4 大高频业务场景横评与 4 套预算透明的抄作业组合。
 :::
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-2026-models.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：2026.12 四大业务角色模型选型地图">
+    <img src="https://cdn.junday.net/concepts/ai-2026-models.webp" alt="2026.12 四大业务角色模型选型地图：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 2026.12 四大业务角色模型选型地图</strong> — 按决策、内容品牌、电商视觉、技术全栈四大岗位匹配最优模型组合，追求场景与成本最佳平衡。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-2026-models.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、2026.12 四大角色模型选型矩阵图
 
 不用背诵参数表——按你团队的真实岗位，直接对号入座下面这张 **四角色 × 四产线选型总图**：

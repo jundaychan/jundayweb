@@ -9,6 +9,16 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
 >
 > **最锋利的理解方式**：实验就是**画面版的「形容词名词化」**。它不需要复杂器材或白大褂，随手捏一下吐司、压一下枕头、倒一下猫砂，只要把看不见的抽象描述变成了看得见的物理事实，就是一次高转化实验。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e12-experiment.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：12 实验要素：把“嘴上说的”变成“演出来的”">
+    <img src="https://cdn.junday.net/concepts/cs-e12-experiment.webp" alt="12 实验要素：把“嘴上说的”变成“演出来的”：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 12 实验要素：把“嘴上说的”变成“演出来的”</strong> — 告别苍白形容词，把「好用/透气/去污强」设计成直观可验证的对比实验，让用户眼见为实。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e12-experiment.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

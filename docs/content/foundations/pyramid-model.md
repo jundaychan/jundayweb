@@ -7,6 +7,16 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 
 > **15 秒速读**：三大核心模型的第一个。纵切一条内容的上下游依赖——回答<strong>这么多要素，彼此是什么上下游依赖关系？</strong>上层定整片设定，中层过十道心理关，底层收拢成可复用的最小内核。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：内容科学金字塔 2.0：14 要素三层架构">
+    <img src="https://cdn.junday.net/concepts/cs-pyramid-model.webp" alt="内容科学金字塔 2.0：14 要素三层架构：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 内容科学金字塔 2.0：14 要素三层架构</strong> — 纵切 14 要素为全局战略、脚本结构与视觉呈现三层，先定方向再造说服与停留，层层支撑。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、三层金字塔与塔外特征全景
 
 要素金字塔是一张**纵切结构图**：上一层决定了下一层能用什么、该用什么；底层收拢到最能促成下单的那一个高复用片段。

@@ -9,6 +9,16 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 >
 > 同框是 14 个要素中仅有的两个纯视觉要素之一（另一个是 [符号动作](/content/elements/e13-signature-action)）。只要有画面就有同框——你不能「不做同框」，只能「做好」或「做差」。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e10-coframe.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：10 同框要素：一帧画面叠 4 层信息">
+    <img src="https://cdn.junday.net/concepts/cs-e10-coframe.webp" alt="10 同框要素：一帧画面叠 4 层信息：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 10 同框要素：一帧画面叠 4 层信息</strong> — 优化第 1 帧构图与 45° 仰角，把人群、场景、痛点与产品卖点同时装进同一画面拉满信息密度。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e10-coframe.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

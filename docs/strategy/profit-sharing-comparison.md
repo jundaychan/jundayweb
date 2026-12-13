@@ -14,6 +14,16 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
   </div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：五大分钱模式适用边界一目了然">
+    <img src="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" alt="五大分钱模式适用边界一目了然：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 五大分钱模式适用边界一目了然</strong> — 横向看清提成、超额利润奖、身股、阿米巴、期权与合伙的适用边界与致命雷区，选对分钱工具。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、六大主流分钱模式光谱全景

@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：**MCP（Model Context Protocol）** 是连接 AI 与外部业务系统的通用开放标准——以前给每个 AI 平台对接订单库、ERP 或飞书都要重写一遍胶水代码，有了 MCP，**做一次接口，所有主流 AI 与 Agent 通用**。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-mcp-protocol.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：MCP 协议：AI 世界的 Type-C 万能插头">
+    <img src="https://cdn.junday.net/concepts/ai-mcp-protocol.webp" alt="MCP 协议：AI 世界的 Type-C 万能插头：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · MCP 协议：AI 世界的 Type-C 万能插头</strong> — 用统一标准协议终结重复对接，让任意大模型与 Agent 无缝连接企业各类数据与工具。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-mcp-protocol.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **适用场景**：需要让 AI 直接查公司商品数据库、读本地/云端文档、抓取竞品页面、读写飞书/钉钉/企微或调用内部 ERP，同时不想被某一家大模型厂商锁死。

@@ -14,6 +14,16 @@ description: 工资与身股能让骨干「像老板一样想」，只有股权�
   </div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-equity-redlines.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：创始人股权控制权 3 条生命线">
+    <img src="https://cdn.junday.net/concepts/st-equity-redlines.webp" alt="创始人股权控制权 3 条生命线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 创始人股权控制权 3 条生命线</strong> — 守住 67% 绝对控制、51% 相对控制与 34% 一票否决三条生死线，配合退出机制做到分得出去、收得回来。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-equity-redlines.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、从身股到合伙：顶层激励的质变与演进路径

@@ -304,6 +304,16 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 
 绝大多数企业卡在「买了工具但人效没涨」，是因为把阶段 1 当成了终点。下面这张图清晰标出了从 <strong>个人聊天（1.3x 效率）</strong> 到 <strong>多 Agent 与业务系统重构（10x+ 杠杆）</strong> 的真实爬坡路径——注意阶段 2 到阶段 3 之间的 <strong>「赋能拐点」</strong>。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-4-stage-roadmap.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：AI 实战 4 阶段能力跃迁路线">
+    <img src="https://cdn.junday.net/concepts/ai-4-stage-roadmap.webp" alt="AI 实战 4 阶段能力跃迁路线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · AI 实战 4 阶段能力跃迁路线</strong> — 从结构化对话到工具提效、Skill+MCP 封装接通业务，最终迈向多 Agent 自动作战。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-4-stage-roadmap.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 <div class="rm-svg-wrap">
   <svg viewBox="0 0 860 326" role="img" aria-label="AI 研究 4 阶段 6 步能力跃迁全景图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="430" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2.2" font-family="var(--jd-font-mono),monospace">AI TRAINING · 4-STAGE CAPABILITY LEAP (2026.12)</text>

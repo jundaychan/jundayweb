@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：2026 年底 AI 提效的分水岭，是从「在聊天框里复制粘贴」跨向「让执行型 Agent 直接读项目、改文件、跑脚本、调接口，并用多 Agent 并行编排同时推进 3–5 条业务线」。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-coding-agents.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Coding Agents 新范式：从手写代码到指挥工程师团队">
+    <img src="https://cdn.junday.net/concepts/ai-coding-agents.webp" alt="Coding Agents 新范式：从手写代码到指挥工程师团队：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · Coding Agents 新范式：从手写代码到指挥工程师团队</strong> — 开发重心从逐行敲代码转向定义目标与验收标准，由 Coding Agent 自动完成读库、编码、测试与修 Bug。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-coding-agents.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **适用场景**：批量处理几十份选品报表与经销商对账表、快速搭建品牌官网/活动落地页、自动化素材改名与批量转码脚本、独立站与内部运营工具开发、多模块并行迭代与交叉代码审查。

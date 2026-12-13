@@ -1139,6 +1139,39 @@ onUnmounted(() => {
               </div>
             </article>
           </div>
+
+          <div class="capabilities-concept-wrap">
+            <figure class="jd-concept-figure jd-home-concept">
+              <a
+                class="jd-concept-media"
+                href="https://cdn.junday.net/concepts/ai-five-capabilities.webp"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="查看高清原图：AI 驱动消费品创新公司的五种长期底层能力闭环"
+              >
+                <img
+                  src="https://cdn.junday.net/concepts/ai-five-capabilities.webp"
+                  alt="AI 驱动的消费品创新公司：五种长期底层能力闭环图解"
+                  width="1536"
+                  height="1024"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>
+                <span class="jd-fig-copy">
+                  <span class="jd-fig-dot" aria-hidden="true"></span>
+                  <strong>一图看懂 · AI 驱动消费品创新公司的五种长期底层能力闭环</strong> — 以 AI 驱动消费品创新为核心，串联选品、洞察、技术选择、内容科学与复盘五大正向飞轮。
+                </span>
+                <a
+                  class="jd-fig-zoom"
+                  href="https://cdn.junday.net/concepts/ai-five-capabilities.webp"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >看大图 ↗</a>
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -3146,6 +3179,56 @@ onUnmounted(() => {
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
+}
+
+.capabilities-concept-wrap {
+  margin-top: 36px;
+}
+
+.jd-home-concept {
+  margin: 0 auto;
+  max-width: 960px;
+  border-color: var(--rule);
+  background: var(--paper-elevated);
+}
+
+.jd-home-concept figcaption {
+  border-top-color: var(--rule);
+  background: var(--paper-elevated);
+  color: var(--ink-secondary);
+}
+
+.jd-home-concept figcaption strong {
+  color: var(--ink);
+}
+
+.jd-home-concept .jd-fig-dot {
+  background: var(--accent);
+}
+
+.jd-home-concept .jd-fig-zoom {
+  border-color: var(--rule) !important;
+  background: var(--paper-subtle);
+  color: var(--ink-secondary) !important;
+}
+
+.jd-home-concept .jd-fig-zoom:hover {
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+}
+
+.editorial-root.is-night .jd-home-concept {
+  border-color: rgba(243, 239, 230, 0.14);
+  background: #17181B;
+}
+
+.editorial-root.is-night .jd-home-concept img {
+  filter: brightness(0.92) contrast(1.03);
+}
+
+.editorial-root.is-night .jd-home-concept figcaption {
+  border-top-color: rgba(243, 239, 230, 0.12);
+  background: #17181B;
 }
 
 .capability-link-label {

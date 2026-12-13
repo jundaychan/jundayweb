@@ -9,6 +9,16 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
 >
 > 如果说[类型](/content/elements/e03-type)回答「怎么做出来」，特征就回答「做出来之后长什么样、哪里一眼和别人不一样」。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e03-e04-type-feature.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：03 类型三层树 + 04 特征红利衰减规律">
+    <img src="https://cdn.junday.net/concepts/cs-e03-e04-type-feature.webp" alt="03 类型三层树 + 04 特征红利衰减规律：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 03 类型三层树 + 04 特征红利衰减规律</strong> — 用类型三层树衔接拍摄生产方式，同时警惕显性特征的红利衰减周期，在别人追旧时抢先迭代新特征。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e03-e04-type-feature.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

@@ -9,6 +9,16 @@ description: 脚本五要素收官关：人/场/事×付费/免费六宫格、�
 >
 > 多数团队一提权威就只盯着花大钱请明星；其实权威既可以付费，更有一整排**一分钱不花的免费权威**（职业、地域、自家工作台、回购截图）。它不仅是一个要素，更是一种**把已有信用摆到镜头前的思维习惯**。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e09-authority.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：09 权威要素：人·场·事 × 付费/免费六宫格">
+    <img src="https://cdn.junday.net/concepts/cs-e09-authority.webp" alt="09 权威要素：人·场·事 × 付费/免费六宫格：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 09 权威要素：人·场·事 × 付费/免费六宫格</strong> — 用人·场·事 × 付费/免费六宫格立体叠加信任背书，把低成本免费权威叠出顶级公信力。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e09-authority.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

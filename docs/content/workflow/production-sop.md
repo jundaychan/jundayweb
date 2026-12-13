@@ -20,6 +20,16 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
   </div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-control-var-testing.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：控制变量测新：一次只换一个要素精准归因">
+    <img src="https://cdn.junday.net/concepts/cs-control-var-testing.webp" alt="控制变量测新：一次只换一个要素精准归因：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 控制变量测新：一次只换一个要素精准归因</strong> — 每次测新只换一个核心要素变量，把投放数据精准归因到单个零件，让失败可复盘、胜出可裂变。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-control-var-testing.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 > **要素，是内容的最小单元；专项，是获得要素的主要方式；流程，是针对要素的发现、测试与放大。**
 > **铁律顺序**：要素共识 → 标准化流程 → 组织岗位与绩效（顺序绝不可倒置）。
 

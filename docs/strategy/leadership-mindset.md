@@ -10,6 +10,16 @@ description: 系统拆解创始人的四阶段修炼路径（做事人 → 用�
   <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>企业最大的天花板，永远是创始人停留在上一阶段的角色惯性。</strong> 老板的本质修炼是一场连续四阶的自我迭代：从亲力亲为的<strong>「做事人」</strong>，进化为懂授权与分利的<strong>「用人者」</strong>，跃迁为搭机制建系统的<strong>「做局者」</strong>，最终成为成就众人的<strong>「做平台者」</strong>。核心口诀只有三句：<strong>激励让人不离开，系统不怕人离开，平台让人离不开。</strong></div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-leadership-4-stages.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：老板修炼四阶跃迁：从干活到做平台">
+    <img src="https://cdn.junday.net/concepts/st-leadership-4-stages.webp" alt="老板修炼四阶跃迁：从干活到做平台：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 老板修炼四阶跃迁：从干活到做平台</strong> — 从亲力亲为干活、带队管人、搭建系统，最终跃迁为做平台与定规则，把个人英雄主义变成组织机器。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-leadership-4-stages.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、老板的四阶进化路线与「老板四件大事」

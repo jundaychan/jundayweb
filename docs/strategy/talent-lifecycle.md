@@ -14,6 +14,16 @@ description: 留人的本质是从一开始就选对人。全链条拆解跨界�
   </div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-talent-lifecycle.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：用人全链条：招·选·用·留·淘 5 步飞轮">
+    <img src="https://cdn.junday.net/concepts/st-talent-lifecycle.webp" alt="用人全链条：招·选·用·留·淘 5 步飞轮：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 用人全链条：招·选·用·留·淘 5 步飞轮</strong> — 打通跨界招聘、九维选人、授权用人、市场价留人与友好淘汰五步飞轮，建立反内卷的人才供应链。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-talent-lifecycle.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、招、选、用、留、淘全链条闭环全景

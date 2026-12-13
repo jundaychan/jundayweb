@@ -26,6 +26,16 @@ description: 把电商客服从「成本中心」改造为「转化率最后一�
   </div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-cs-conversion-funnel.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：高转化客服分型与询单成交漏斗">
+    <img src="https://cdn.junday.net/concepts/st-cs-conversion-funnel.webp" alt="高转化客服分型与询单成交漏斗：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 高转化客服分型与询单成交漏斗</strong> — 按业务分型招对客服，用话术三段位与现金墙日清奖惩盯紧询单到成交每一步漏斗转化。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-cs-conversion-funnel.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、先分型再招人：4 类客服的排班、画像与薪酬配置

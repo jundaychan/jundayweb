@@ -7,6 +7,16 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
 
 > **一句话定义**：人群是**这条内容在叫谁**——一群有共同标签、又有共同需求的人。拆的不是投放后台给的「八大人群」，而是能让掏钱的那个人隔着屏幕心里一动、脱口而出「这说的就是我」的**内容人群**。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e02-audience.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：02 人群要素：三层递进锁定高价值机会">
+    <img src="https://cdn.junday.net/concepts/cs-e02-audience.webp" alt="02 人群要素：三层递进锁定高价值机会：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 02 人群要素：三层递进锁定高价值机会</strong> — 从泛标签、细分场景到精准状态三层递进，隔着屏幕精准喊出目标用户的名字，在前 5 秒完成人群筛选。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e02-audience.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

@@ -26,6 +26,16 @@ description: 面向消费品与电商老板的小红书运营团队全链路搭�
   </div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-xhs-team-28days.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：小红书运营 4 岗协作与 28 天上岗路线">
+    <img src="https://cdn.junday.net/concepts/st-xhs-team-28days.webp" alt="小红书运营 4 岗协作与 28 天上岗路线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 小红书运营 4 岗协作与 28 天上岗路线</strong> — 明确种草编导、图文视觉、投流优化与数据复盘四岗协作，用 28 天通关节点把新人快速锻造成战力。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-xhs-team-28days.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、为什么不能拿货架电商逻辑招小红书运营？

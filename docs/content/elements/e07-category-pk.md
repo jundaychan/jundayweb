@@ -9,6 +9,16 @@ description: 脚本五要素第三关：需求→老方案→老问题→我的�
 >
 > 只要一个需求存在得够久，用户手里早就有一套默认解法（成绩差就报补习班、送礼就买花和口红）。品类 PK 守在说服链第三关，负责把杯子里的旧水倒掉，回答用户心里那句<strong>「我早就有办法了，为什么要换？」</strong>，给接下来的 [USP](/content/elements/e08-usp) 腾出位置。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e07-category-pk.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：07 品类 PK：四步推开老办法">
+    <img src="https://cdn.junday.net/concepts/cs-e07-category-pk.webp" alt="07 品类 PK：四步推开老办法：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 07 品类 PK：四步推开老办法</strong> — 比解法不比品牌：用四步 AABB 结构推开老办法，让用户亲口认同新方案才是更优解。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e07-category-pk.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

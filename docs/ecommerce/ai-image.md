@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：AI 视觉带来的远不只是「省下拍摄费」，而是把消费品团队的 **测款周期从 14 天压到半天、单次试错成本压到几乎归零**——让中小创新品牌第一次在视觉质感与反应速度上与大牌同台竞技。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-ecommerce-visual.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：消费品电商 AI 视觉降本流水线">
+    <img src="https://cdn.junday.net/concepts/ai-ecommerce-visual.webp" alt="消费品电商 AI 视觉降本流水线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 消费品电商 AI 视觉降本流水线</strong> — 用 AI 视觉产线替代高成本长周期商拍，30 分钟生成 50 套测试图与短视频，把单张成本打到几毛钱。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-ecommerce-visual.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置认知
 
 - **核心金句**：**以前你的视觉上限取决于拍摄预算，现在你的上限取决于对人群场景的洞察力。**

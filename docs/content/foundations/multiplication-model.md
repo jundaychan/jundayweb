@@ -7,6 +7,16 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 
 > **15 秒速读**：[要素金字塔 2.0](/content/foundations/pyramid-model) 讲要素分几层，[外壳内核模型](/content/foundations/shell-core-model) 讲每段管什么，这一篇是整套体系最底层的数学直觉：<strong>要素之间怎么相互作用、怎么组合裂变出持续爆款。</strong>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-multiplication-barrel.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：内容乘法模型：GMV = 要素₁ × 要素₂ × … × 要素ₖ">
+    <img src="https://cdn.junday.net/concepts/cs-multiplication-barrel.webp" alt="内容乘法模型：GMV = 要素₁ × 要素₂ × … × 要素ₖ：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 内容乘法模型：GMV = 要素₁ × 要素₂ × … × 要素ₖ</strong> — 爆款是要素连乘而非平均：哪怕只有一个核心因子掉队拖成短板，整体 GMV 就会呈指数级塌缩。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-multiplication-barrel.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 **内容 GMV = 要素₁ × 要素₂ × … × 要素ₙ**。这句话包含两层截然不同、但缺一不可的乘法：
 1. **打分的乘法**：每个要素都是其他要素的放大系数，一个短板就会把整条拉平；
 2. **组合的乘法**：N 个验证句式 × M 个验证画面 = N × M 条内容，把好配件用透成系列。

@@ -7,6 +7,16 @@ description: 14要素终极收官指南。一文打通拆解逻辑四层次、14
 
 > **体系收官总控篇**：拿到一条爆款，为什么这样拆？14 个要素分别在 60 秒的什么位置发力？权重和分数怎么分？S 级要素到底用什么硬标准判？这是把「拆解」从主观体感变成**可决策资产**的最后一块拼图。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-60s-timeline.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：14 要素 60 秒短视频黄金位置地图">
+    <img src="https://cdn.junday.net/concepts/cs-60s-timeline.webp" alt="14 要素 60 秒短视频黄金位置地图：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 14 要素 60 秒短视频黄金位置地图</strong> — 一张 60 秒时间轴看清 14 要素的黄金排布位置：前 3 秒钩人群痛点，中段立 USP 证据，尾段促单。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-60s-timeline.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、拆解逻辑的四重阶梯（Why → What → How → How Deep）

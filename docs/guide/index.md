@@ -398,6 +398,15 @@ features:
       <p>1 张 2026.12 角色模型抄作业表、4 阶段落地路线图、28 套即拿即用商业提示词，以及接入选品与内容科学的实操入口。</p>
     </div>
   </div>
+  <figure class="jd-concept-figure">
+    <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-what-is-ai.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：AI 的本质：业务放大器，不是替代人">
+      <img src="https://cdn.junday.net/concepts/ai-what-is-ai.webp" alt="AI 的本质：业务放大器，不是替代人：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+    </a>
+    <figcaption>
+      <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · AI 的本质：业务放大器，不是替代人</strong> — 从把 AI 当搜索引擎的误区，转向提效降本、复制经验、重塑增长的三层商业杠杆。</span>
+      <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-what-is-ai.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+    </figcaption>
+  </figure>
   <div class="svg-frame">
     <svg viewBox="0 0 860 278" role="img" aria-label="Junday 消费品创新公司三大核心能力闭环与板块 01 AI 研究定位" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
       <text x="430" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2.2" font-family="var(--jd-font-mono),monospace">JUNDAY OPERATING SYSTEM · AI-DRIVEN CONSUMER INNOVATION</text>

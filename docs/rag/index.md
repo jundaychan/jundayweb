@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：大模型再聪明也不知道你家新款面霜的保质期、最新退换货口径或内部招商政策。**RAG（检索增强生成）** 是把私有业务文档变成 AI「外挂精确记忆」的标准工程方法——先精准翻资料、再按资料作答，把商品问答幻觉率压到 5% 以下。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-rag-principle.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：RAG 检索增强原理：消灭 AI 瞎编">
+    <img src="https://cdn.junday.net/concepts/ai-rag-principle.webp" alt="RAG 检索增强原理：消灭 AI 瞎编：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · RAG 检索增强原理：消灭 AI 瞎编</strong> — 把企业私有文档建库并按需检索，让大模型从闭卷盲答升级为有据可查的开卷答题。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-rag-principle.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与前置条件
 
 - **适用场景**：电商客服商品参数/尺码/售后问答、消费品经销商/导购内部培训助手、企业规章制度查询、历史爆款案例库与研发配方资料检索。

@@ -10,6 +10,16 @@ description: 系统拆解消费品与成长型企业的战略规划全流程：�
   <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>好战略不是填满四象限的年终 PPT，而是在有限资源下识别关键障碍、集中兵力打穿壁垒的整体行动方案。</strong> 顺境看愿景，困境看问题：先用<strong>外部三层漏斗（PESTEL → 波特五力 → 战略集团）</strong>找准低烈度高毛利战场，再用<strong>内部 VRIO 与价值链</strong>锁定真正可复用的核心能力，最终收束为<strong>1–2 个关键策略与 1 个可复制的超级盈利模型</strong>，并用团队共识推动落地。</div>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-strategic-planning.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：企业战略规划 4 步闭环">
+    <img src="https://cdn.junday.net/concepts/st-strategic-planning.webp" alt="企业战略规划 4 步闭环：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 企业战略规划 4 步闭环</strong> — 以问题导向贯穿外部漏斗、内部能力、竞争取舍与关键策略落地，让战略变成团队共识而非口号。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-strategic-planning.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、战略的本体：四词菱形与「问题导向」

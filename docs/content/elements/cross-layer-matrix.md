@@ -7,6 +7,16 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
 
 > **核心修正前置**：传统的「全局 4 / 脚本 5 / 视觉 5」分层，切分的不是「这个要素只存在于哪个通道」，而是<strong>「做这个专项时，从哪个通道去拆效率最高」</strong>。把 14 个要素全部审计一遍后会发现：**真正「纯单一载体」的要素只有 2 个（同框、符号动作），其余绝大多数都是跨层的。**
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-cross-layer-matrix.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：跨层二维矩阵：承诺 ↔ 兑现效果链五环">
+    <img src="https://cdn.junday.net/concepts/cs-cross-layer-matrix.webp" alt="跨层二维矩阵：承诺 ↔ 兑现效果链五环：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 跨层二维矩阵：承诺 ↔ 兑现效果链五环</strong> — 叠加「内容对象」第二维度，穿透分类表象看懂承诺与兑现效果链五环，彻底消除跨层漏拆。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-cross-layer-matrix.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、触发点：一个刺破分类假象的真问题

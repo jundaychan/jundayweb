@@ -9,6 +9,16 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
 >
 > 痛点让用户承认「我有问题」，场景把问题钉在具体日期和时刻上，把「以后再说」变成「就是现在」。它是 14 要素里**最容易落地、成本最低、最适合排列组合、一次做功年年复用**的一维。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e06-scenario.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：06 场景要素：三类场景与片中位置分工">
+    <img src="https://cdn.junday.net/concepts/cs-e06-scenario.webp" alt="06 场景要素：三类场景与片中位置分工：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 06 场景要素：三类场景与片中位置分工</strong> — 按高频日常、节点刚需与突发情绪三类时间尺度布排场景，明确片头抓人、中段代入与尾段促单的分工。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e06-scenario.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

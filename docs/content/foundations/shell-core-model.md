@@ -8,6 +8,16 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
 > **15 秒速读**：[要素金字塔 2.0](/content/foundations/pyramid-model) 是**纵切**（按层看依赖），这一篇是**横切**（按时间轴看分工）。
 > 一句话核心：<strong>外壳负责让人停下来，内核负责让人买单。内核磨稳之后基本不动，外壳高频批量换新——这就是「换壳不换核」。</strong>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-shell-core-model.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：外壳 × 内核双轨模型：先留人，再成交">
+    <img src="https://cdn.junday.net/concepts/cs-shell-core-model.webp" alt="外壳 × 内核双轨模型：先留人，再成交：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 外壳 × 内核双轨模型：先留人，再成交</strong> — 用高吸睛外壳留住前 3 秒与完播，用硬核内核完成说服下单，跑通「换壳不换核」的批量放量。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-shell-core-model.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、四段式时间轴结构与连续小钩子
 
 一条转化型内容在时间轴上自然分成四段，每一段对应用户脑子里的一个独立决定：

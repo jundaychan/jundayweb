@@ -9,6 +9,16 @@ description: 情绪是画面里的人起波动且观众跟着动。深度精讲�
 >
 > 视觉前四个要素各管一关，情绪不单独管某一关——它是全片的**放大乘数**，叠在痛点、品类 PK、实验、超级效果和权威上把分值一起乘大；也能在名词化和实验都受限时，用真挚的「笃定」替整条片兜住信任。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e14-emotion.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：14 情绪要素：短视频情绪起伏曲线">
+    <img src="https://cdn.junday.net/concepts/cs-e14-emotion.webp" alt="14 情绪要素：短视频情绪起伏曲线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 14 情绪要素：短视频情绪起伏曲线</strong> — 规划痛点共鸣、转折惊喜到价值释放的短视频情绪起伏曲线，用情绪乘数放大整条片子的信任与转化。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e14-emotion.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

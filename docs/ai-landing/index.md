@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：近 90% 的企业都在「买 AI」，但真正拿回可衡量利润的不到 10%——本系列剥离技术黑话与焦虑营销，结合 Anthropic、OpenAI 与全球标杆企业实录，给创始人一套 **选模型、用 Agent、算账单、设内部 FDE、避开 8 大死坑** 的落地手册。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：为什么 95% 企业 AI 项目没有回报？">
+    <img src="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" alt="为什么 95% 企业 AI 项目没有回报？：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 为什么 95% 企业 AI 项目没有回报？</strong> — 避开只买工具不接业务的漏水陷阱，选一个高频高痛点跑通最小闭环并算清 ROI 后再复制。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 适用场景与核心纠偏
 
 - **适用对象**：消费品品牌创始人、业务负责人与准备在公司推行 AI 提效的管理者。

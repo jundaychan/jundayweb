@@ -9,6 +9,16 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
 >
 > 伤其十指，不如断其一指。一条片把五个优点平均讲一遍，用户看完只会记住「嗯，一件毛衣」；用 **1 + 3 + N** 死磕一个点，用户才能记住「那件不扎人的毛衣」。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e08-usp.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：08 USP 要素：1+3+N 凳子结构">
+    <img src="https://cdn.junday.net/concepts/cs-e08-usp.webp" alt="08 USP 要素：1+3+N 凳子结构：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 08 USP 要素：1+3+N 凳子结构</strong> — 告别五点平铺谁都记不住，用 1 个核心差异点 + 3 个强支撑 + N 个感知细节搭稳说服力凳子。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e08-usp.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

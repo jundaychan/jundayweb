@@ -11,6 +11,16 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
 「超级效果」的全称应该是<strong>「超级效果镜头」</strong>——它只是「效果」在视觉层的出口。像「三天就能变白」「白到反光」「不结块苍蝇腿」这些文案层的效果表达，同样属于「效果」对象，必须在**效果链五环**里一起拆解，绝不能因为拍不出超效镜头，就误判「我们类目做不了效果」（深度论证见 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)）。
 :::
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e11-super-effect.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：11 超级效果：从 99 分跨过 101 分感知线">
+    <img src="https://cdn.junday.net/concepts/cs-e11-super-effect.webp" alt="11 超级效果：从 99 分跨过 101 分感知线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 11 超级效果：从 99 分跨过 101 分感知线</strong> — 打磨视觉与节奏跨过 99→101 感知阈值，沿着效果链五环把产品价值放大到一眼就想下单。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e11-super-effect.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

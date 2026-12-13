@@ -2,6 +2,16 @@
 
 > **一句话核心价值**：MIT 与 IBM 大样本调研反复印证——高达 **95% 的试点项目未能产生可衡量财务回报**，只有 16% 成功走出试点进入全公司规模化。避开下面 8 个几乎每家公司都会踩的坑，胜率立刻翻倍。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：为什么 95% 企业 AI 项目没有回报？">
+    <img src="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" alt="为什么 95% 企业 AI 项目没有回报？：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 为什么 95% 企业 AI 项目没有回报？</strong> — 避开只买工具不接业务的漏水陷阱，选一个高频高痛点跑通最小闭环并算清 ROI 后再复制。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ## 一、企业 AI 失败 8 大模式速诊表
 
 | 失败模式 | 典型症状 | 致命根因 | 立刻纠偏动作 |

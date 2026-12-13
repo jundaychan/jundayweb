@@ -2588,6 +2588,127 @@
       color: #ffffff;
       border-color: var(--brand);
     }
+
+    /* 统一「一图看懂概念」出版级视觉容器 */
+    .jd-concept-figure {
+      margin: 1.5rem 0 2rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-subtle);
+      box-shadow: 0 12px 32px -20px rgba(28, 29, 32, 0.18);
+      max-width: 100%;
+    }
+    .jd-concept-figure .jd-concept-media {
+      display: block;
+      text-decoration: none;
+      overflow: hidden;
+      background: #F9F7F2;
+    }
+    .jd-concept-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), filter 0.25s ease;
+    }
+    .jd-concept-figure .jd-concept-media:hover img {
+      transform: scale(1.012);
+    }
+    .jd-concept-figure figcaption {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px 14px;
+      padding: 13px 18px;
+      border-top: 1px solid var(--border-soft);
+      background: var(--bg-subtle);
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+    .jd-concept-figure .jd-fig-copy { flex: 1; min-width: 0; }
+    .jd-concept-figure .jd-fig-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--brand, #B84A39);
+      margin-right: 8px;
+      vertical-align: 1px;
+    }
+    .jd-concept-figure figcaption strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+    .jd-concept-figure .jd-fig-zoom {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      text-decoration: none;
+      transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+    .jd-concept-figure .jd-fig-zoom:hover {
+      color: var(--brand, #B84A39);
+      border-color: var(--brand, #B84A39);
+      background: var(--brand-soft, rgba(184, 74, 57, 0.1));
+    }
+    .jd-concept-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin: 24px 0 8px;
+    }
+    .jd-concept-grid .jd-concept-figure {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .jd-concept-grid .jd-concept-figure figcaption {
+      flex: 1;
+      align-items: flex-start;
+    }
+    html.dark .jd-concept-figure,
+    [data-theme="dark"] .jd-concept-figure {
+      border-color: rgba(243, 239, 230, 0.14);
+      background: #17181B;
+      box-shadow: 0 16px 38px -20px rgba(0, 0, 0, 0.65);
+    }
+    html.dark .jd-concept-figure .jd-concept-media,
+    [data-theme="dark"] .jd-concept-figure .jd-concept-media {
+      background: #17181B;
+    }
+    html.dark .jd-concept-figure img,
+    [data-theme="dark"] .jd-concept-figure img {
+      filter: brightness(0.92) contrast(1.03);
+    }
+    html.dark .jd-concept-figure figcaption,
+    [data-theme="dark"] .jd-concept-figure figcaption {
+      border-top-color: rgba(243, 239, 230, 0.12);
+      background: #17181B;
+    }
+    @media (max-width: 860px) {
+      .jd-concept-grid { grid-template-columns: 1fr; gap: 16px; }
+    }
+    @media (max-width: 640px) {
+      .jd-concept-figure figcaption {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 14px;
+        gap: 8px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2864,6 +2985,16 @@
           </div>
         </div>
 
+        <figure class="jd-concept-figure">
+          <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-point-line-plane.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：点线面战略：加法扩张 vs 乘法扩张">
+            <img src="https://cdn.junday.net/concepts/st-point-line-plane.webp" alt="点线面战略：加法扩张 vs 乘法扩张" width="1536" height="1024" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>
+            <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 点线面战略：加法扩张 vs 乘法扩张</strong> — 先把一个高 ROI 单点打透成最小盈利模型，再沉淀 SOP 复制成线、最后跨渠道批量铺面。</span>
+            <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-point-line-plane.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+          </figcaption>
+        </figure>
+
         <!-- 4个实战案例 -->
         <div class="cases-header">
           <h3>四大实战案例拆解：点线面如何跑出惊人利润</h3>
@@ -3119,6 +3250,16 @@
             </p>
           </div>
         </div>
+
+        <figure class="jd-concept-figure">
+          <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-pareto-profit.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：经营毛利 S/A/B/C 帕累托分级">
+            <img src="https://cdn.junday.net/concepts/st-pareto-profit.webp" alt="经营毛利 S/A/B/C 帕累托分级" width="1536" height="1024" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>
+            <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 经营毛利 S/A/B/C 帕累托分级</strong> — 算清每条业务线的真实经营毛利，把 80% 资源重仓 S/A 级造血原点，果断止损 C 级黑洞。</span>
+            <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-pareto-profit.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+          </figcaption>
+        </figure>
 
         <!-- KPI 汇总 -->
         <div class="kpi-grid">

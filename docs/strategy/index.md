@@ -19,6 +19,16 @@ description: Junday 战略研究专栏总览：面向 AI 驱动消费品创新�
   <a href="/min-profit-model" style="display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:#B84A39;color:#F9F7F2;font-weight:600;font-size:13.5px;border:none;text-decoration:none;white-space:nowrap;">打开最小盈利模型计算器 →</a>
 </div>
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-boss-dual-track.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：老板核心职责：基本盘 vs 创新盘双盘切分">
+    <img src="https://cdn.junday.net/concepts/st-boss-dual-track.webp" alt="老板核心职责：基本盘 vs 创新盘双盘切分：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 老板核心职责：基本盘 vs 创新盘双盘切分</strong> — ≥80% 资源严守现金流基本盘打透利润，≤20% 资源独立隔离小队试错，绝不拿同一把尺子考核。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-boss-dual-track.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 一、消费品创新公司的全景经营闭环

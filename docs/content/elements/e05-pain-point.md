@@ -9,6 +9,16 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
 >
 > 显性痛点人人都在喊，在红海里早已沦为标配；真正能洗大量的是用户平时没意识到、你一说他就拍大腿认领的**隐性痛点**。所以痛点这个要素，**挖比说更重要**。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e05-pain-point.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：05 痛点要素：显性痛点 vs 隐性痛点冰山图">
+    <img src="https://cdn.junday.net/concepts/cs-e05-pain-point.webp" alt="05 痛点要素：显性痛点 vs 隐性痛点冰山图：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 05 痛点要素：显性痛点 vs 隐性痛点冰山图</strong> — 潜入水面之下挖掘用户说不出口却深有共鸣的隐性痛点，并用痛点原理法把痛感讲透而非盲目恐吓。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e05-pain-point.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用

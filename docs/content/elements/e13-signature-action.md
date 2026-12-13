@@ -9,6 +9,16 @@ description: 符号动作是同时具备停留与转化属性的招牌动作。�
 >
 > 它是 14 个要素里另一个**纯视觉要素**（与 [同框](/content/elements/e10-coframe) 并列）：动作一旦退化成纯文字（「随手刷几下」），停留力瞬间清零，必须看画面逐帧拆解。
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e13-signature-action.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：13 符号动作：合理反常放大核心卖点">
+    <img src="https://cdn.junday.net/concepts/cs-e13-signature-action.webp" alt="13 符号动作：合理反常放大核心卖点：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 13 符号动作：合理反常放大核心卖点</strong> — 设计合乎产品逻辑又打破常规预期的招牌动作，在前几秒瞬间制造强记忆点与高停留。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-e13-signature-action.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 落地卡：拿到产品就能用
