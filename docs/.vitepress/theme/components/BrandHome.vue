@@ -31,6 +31,7 @@ import WorkVisualPreview from './WorkVisualPreview.vue'
 import MinimapScrubber, { type ScrubberChapter } from './MinimapScrubber.vue'
 import SpotlightCursor from './SpotlightCursor.vue'
 import PhysicsPillsPlayground from './PhysicsPillsPlayground.vue'
+import WechatVoxelContact from './WechatVoxelContact.vue'
 
 /* ============================================================
    基础状态：双主题（日刊暖米纸 / 夜刊深曜石黑，全站统一 junday-theme 同步）
@@ -148,6 +149,20 @@ function scrollToSection(id: string) {
   const el = document.getElementById(id)
   if (!el) return
   el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
+/** 从页脚滚回 3D 联系区的「小人 + 右侧微信二维码同框」拼合完成位置 */
+function scrollToConnectMorph(e?: Event) {
+  e?.preventDefault()
+  sideDrawerOpen.value = false
+  if (typeof window === 'undefined') return
+  const el = document.getElementById('connect')
+  if (!el) return
+  const rect = el.getBoundingClientRect()
+  const sectionTop = rect.top + window.scrollY
+  const extraScroll = Math.max(0, el.offsetHeight - window.innerHeight)
+  const targetY = extraScroll > 40 ? sectionTop + extraScroll : sectionTop
+  window.scrollTo({ top: targetY, behavior: 'smooth' })
 }
 
 function openEssay(id: string) {
@@ -562,7 +577,7 @@ function runMetricsCountUp() {
    ============================================================ */
 function updateMoodAndSection() {
   if (typeof window === 'undefined') return
-  const sectionIds = ['top', 'manifesto', 'pillars', 'works', 'essays', 'about', 'connect']
+  const sectionIds = ['top', 'manifesto', 'pillars', 'works', 'essays', 'about', 'connect', 'footer']
   const offsets = sectionIds
     .map((id) => {
       const el = document.getElementById(id)
@@ -572,10 +587,10 @@ function updateMoodAndSection() {
 
   const current = offsets.filter((x) => x.top <= 160).pop()
   if (current) {
-    activeSection.value = current.id
+    activeSection.value = current.id === 'footer' ? 'connect' : current.id
     if (current.id === 'manifesto') {
       activeMood.value = 'terracotta'
-    } else if (current.id === 'works' || current.id === 'connect') {
+    } else if (current.id === 'works' || current.id === 'footer') {
       activeMood.value = 'obsidian'
     } else {
       activeMood.value = 'paper'
@@ -1492,12 +1507,21 @@ onUnmounted(() => {
           </div>
         </section>
       </div>
+
+      <!-- ========================================================
+           压轴互动幕：微信二维码散开拼成 3D 方块小人联系区（独立 sticky 舞台）
+           ======================================================== -->
+      <WechatVoxelContact
+        id="connect"
+        :is-night="isNight"
+        :qr-src="brandMeta.wechatQrUrl"
+      />
     </main>
 
     <!-- ========================================================
          第五幕：弧形过渡深炭黑电影感页脚 + 160px 磁吸赤陶大圆按钮
          ======================================================== -->
-    <footer id="connect" ref="footerRef" class="curved-dark-footer">
+    <footer id="footer" ref="footerRef" class="curved-dark-footer">
       <div class="footer-arc-wrap" aria-hidden="true">
         <svg class="footer-arc-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
           <path :d="footerArcCurve" fill="#121316" />
@@ -1506,22 +1530,21 @@ onUnmounted(() => {
 
       <div class="footer-body">
         <div class="container">
-          <p class="mono-label footer-kicker">ACT 05 · LET'S BUILD COMPOUNDING THINGS</p>
+          <p class="mono-label footer-kicker">ACT 06 · LET'S BUILD COMPOUNDING THINGS</p>
 
           <div class="footer-hero-row">
             <h2 class="footer-giant-title" data-cursor="giant">
               一起做<br />有<em>复利</em>的事。
             </h2>
 
-            <!-- 160px 物理磁吸赤陶大圆按钮 -->
+            <!-- 160px 物理磁吸赤陶大圆按钮：点击滚回 3D 小人与微信二维码同框位置 -->
             <div class="footer-cta-orb">
               <MagneticCircle
-                tag="a"
-                :href="`mailto:${brandMeta.email}`"
+                tag="button"
                 :size="160"
                 variant="footer"
-                aria-label="发送邮件给 Junday"
-                @click.prevent="copyEmail"
+                aria-label="滚动至微信二维码 3D 联系区"
+                @click="scrollToConnectMorph"
               >
                 <span class="mc-en">GET IN TOUCH</span>
                 <span class="mc-cn">一起聊聊 ↗</span>
@@ -1532,8 +1555,17 @@ onUnmounted(() => {
           <div class="footer-divider"></div>
 
           <div class="footer-capsules-row">
-            <button type="button" class="footer-pill-btn is-primary" @click="copyEmail">
+            <button
+              type="button"
+              class="footer-pill-btn is-primary"
+              @click="scrollToConnectMorph"
+            >
               <span class="pill-dot"></span>
+              <span>微信扫码联系</span>
+              <span class="pill-hint">3D 联系区 ↑</span>
+            </button>
+
+            <button type="button" class="footer-pill-btn" @click="copyEmail">
               <span>{{ brandMeta.email }}</span>
               <span class="pill-hint">点击复制</span>
             </button>
@@ -3654,7 +3686,7 @@ onUnmounted(() => {
 .footer-arc-wrap {
   width: 100%;
   height: clamp(56px, 8vw, 118px);
-  background: var(--paper-soft);
+  background: var(--paper);
   overflow: hidden;
   line-height: 0;
 }

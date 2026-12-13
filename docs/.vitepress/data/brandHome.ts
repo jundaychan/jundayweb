@@ -20,6 +20,7 @@ export interface BrandMeta {
   /** 如需在联系区展示微信二维码，可将 showWechatQr 设为 true 并设置微信号/图片路径 */
   showWechatQr: boolean
   wechatId: string
+  wechatQrUrl: string
   wechatQrSrc: string
   copyright: string
 }
@@ -131,9 +132,10 @@ export const brandMeta: BrandMeta = {
   githubUrl: 'https://github.com/jundaychan',
   githubHandle: 'github.com/jundaychan',
   email: 'hi@junday.net',
-  showWechatQr: false,
+  showWechatQr: true,
   wechatId: '',
-  wechatQrSrc: '/images/wechat-qr.png',
+  wechatQrUrl: '/wechat-qr.png',
+  wechatQrSrc: '/wechat-qr.png',
   copyright: '© 2026 Junday · junday.net',
 }
 
