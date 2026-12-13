@@ -409,8 +409,8 @@
   transition-timing-function: ease;
 }
 
-/* 排除不该有过渡的元素 */
-code, pre, pre *, img, svg, video, canvas {
+/* 排除不该有过渡的元素（仅限文档页，不干预品牌首页的 SVG 动效） */
+.vp-doc code, .vp-doc pre, .vp-doc pre *, .vp-doc img, .vp-doc svg, .vp-doc video, .vp-doc canvas {
   transition: none !important;
 }
 
@@ -430,4 +430,8 @@ code, pre, pre *, img, svg, video, canvas {
 
 .junday-brand-page .VPPage {
   padding: 0 !important;
+}
+
+.junday-brand-page .Layout {
+  overflow-x: clip;
 }

@@ -39,11 +39,15 @@ export interface PillarItem {
   keywords: string[]
 }
 
+export type WorkVisualId = 'guide' | 'mpm' | 'workflow' | 'brand'
+
 export interface WorkItem {
   index: string
   title: string
   category: string
   status: string
+  year: string
+  visualId: WorkVisualId
   summary: string
   tags: string[]
   /** 站内或外部链接；为空时点击展示项目说明抽屉 */
@@ -51,6 +55,22 @@ export interface WorkItem {
   external?: boolean
   ctaText: string
   detailParagraphs?: string[]
+}
+
+export interface StatMetricItem {
+  code: string
+  value?: number
+  suffix?: string
+  symbol?: string
+  label: string
+  note: string
+}
+
+export interface ToolStackGroup {
+  code: string
+  title: string
+  subtitle: string
+  items: { name: string; role: string }[]
 }
 
 export interface EssaySection {
@@ -152,12 +172,93 @@ export const editorialPillars: PillarItem[] = [
   },
 ]
 
+export const preloaderGreetings: string[] = [
+  '你好',
+  'Hello',
+  'AI × Brand',
+  'Junday',
+]
+
+export const scrambleRoles: string[] = [
+  '内容营销体系',
+  'AI Agent 实战',
+  '长期主义品牌',
+  '独立产品实验',
+]
+
+export const marqueeText = 'Junday — Content Marketing · Applied AI · Brand —'
+
+export const statMetrics: StatMetricItem[] = [
+  {
+    code: 'METRIC 01',
+    value: 3,
+    suffix: '',
+    label: '大核心聚焦领域',
+    note: '内容营销 · Applied AI · 品牌复利',
+  },
+  {
+    code: 'METRIC 02',
+    value: 200,
+    suffix: '+',
+    label: '《AI 商业指南》核心概念',
+    note: '覆盖路线、Skills、MCP 与企业落地',
+  },
+  {
+    code: 'METRIC 03',
+    value: 2,
+    suffix: '',
+    label: '个已上线公开专题',
+    note: '独立文档站 + 交互盈利模型计算器',
+  },
+  {
+    code: 'METRIC 04',
+    symbol: '∞',
+    label: '长期主义复利实践',
+    note: '持续沉淀可验证的公开数字资产',
+  },
+]
+
+export const toolStackGroups: ToolStackGroup[] = [
+  {
+    code: 'STACK 01',
+    title: '模型与 Agent 编排',
+    subtitle: '将个人判断封装为多角色协作工作流',
+    items: [
+      { name: 'Claude / GPT / Gemini', role: '深度推理与多视角交叉验证' },
+      { name: 'Agent Skills & MCP', role: '方法论规则化与外部上下文连接' },
+      { name: 'Coding Agents', role: '快速原型、交互专题与站点自动化' },
+    ],
+  },
+  {
+    code: 'STACK 02',
+    title: '内容与知识工程',
+    subtitle: '让每一次调研、写作与复盘沉淀为复利资产',
+    items: [
+      { name: 'VitePress + Markdown', role: '结构化商业知识库与双主题出版' },
+      { name: '信息雷达工作流', role: '信源聚合、摘要提炼与趋势跟踪' },
+      { name: '多形态衍生管线', role: '长文拆解、图表视觉与矩阵分发' },
+    ],
+  },
+  {
+    code: 'STACK 03',
+    title: '设计表达与独立门户',
+    subtitle: '以克制的编辑部审美建立差异化信任感',
+    items: [
+      { name: 'Canvas 2D & SVG 动效', role: '原生 60fps 物理阻尼与轻量交互' },
+      { name: 'Cloudflare Pages', role: '独立域名全球边缘高速分发' },
+      { name: '最小盈利模型工具', role: '高 ROI 单点测算与帕累托复盘' },
+    ],
+  },
+]
+
 export const selectedWorks: WorkItem[] = [
   {
     index: '01',
     title: '《AI 商业指南》',
     category: '知识库文档站',
     status: '持续更新',
+    year: '2026',
+    visualId: 'guide',
     summary:
       '面向企业创始人与业务操盘手的 AI 概念普及与落地实践指南。覆盖学习路线、200+ 核心概念、工具实测、Agent Skills、MCP 与电商 AI 实战。',
     tags: ['VitePress 知识库', '200+ 概念', '企业落地'],
@@ -170,6 +271,8 @@ export const selectedWorks: WorkItem[] = [
     title: '《企业最小盈利模型分析》交互学习页',
     category: '商业方法论工具',
     status: '在线交互',
+    year: '2026',
+    visualId: 'mpm',
     summary:
       '拆解点线面战略、经营毛利 S/A/B/C 帕累托分级计算器与 5 大底层商业原理，帮助创始人在扩张前算清高 ROI 增长原点。',
     tags: ['交互计算器', '帕累托分级', '商业建模'],
@@ -182,6 +285,8 @@ export const selectedWorks: WorkItem[] = [
     title: 'AI × 内容营销工程化实践',
     category: '方法论与工作流',
     status: '体系沉淀',
+    year: '2025—26',
+    visualId: 'workflow',
     summary:
       '探索用 AI 重塑选题研究、多模态内容生产、矩阵分发与转化复盘的完整闭环，将个人审美标准封装为可复用的工作流系统。',
     tags: ['选题研究', '多模态生产', '分发复盘'],
@@ -197,6 +302,8 @@ export const selectedWorks: WorkItem[] = [
     title: '一人公司与独立品牌实验',
     category: '持续构建中',
     status: '长期实验',
+    year: 'ONGOING',
+    visualId: 'brand',
     summary:
       '围绕“高 ROI 单点突破 + 标准化复制”，持续孵化轻量化 AI 工具、交互式商业学习资产与面向创始人的深度内容专栏。',
     tags: ['超级个体', '轻量化产品', '复利资产'],
