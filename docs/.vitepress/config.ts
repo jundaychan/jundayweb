@@ -9,14 +9,28 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
     ['meta', { name: 'author', content: 'Junday' }],
     ['meta', { name: 'keywords', content: 'Junday, 个人品牌, 内容营销, AI商业指南, 人工智能, 企业AI, 品牌增长, 大语言模型, AI转型' }],
+    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
+    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
+    [
+      'link',
+      {
+        rel: 'stylesheet',
+        href: 'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap',
+      },
+    ],
+    [
+      'script',
+      {},
+      `(function(){try{var k='junday-theme',v=localStorage.getItem(k);if(v!=='night'&&v!=='day'){var vp=localStorage.getItem('vitepress-theme-appearance');if(vp==='dark'){v='night'}else if(vp==='light'){v='day'}else{var legacy=localStorage.getItem('junday_editorial_theme_v3')||localStorage.getItem('junday_ps_theme_v1')||localStorage.getItem('mpm_theme');v=(legacy==='night'||legacy==='dark')?'night':'day'}}var isNight=v==='night';localStorage.setItem(k,v);localStorage.setItem('vitepress-theme-appearance',isNight?'dark':'light');var d=document.documentElement;d.classList.toggle('dark',isNight);d.setAttribute('data-theme',isNight?'dark':'light')}catch(e){}})();`,
+    ],
   ],
 
   themeConfig: {
-    logo: '/logo.svg',
+    siteTitle: 'Junday / 商业指南',
 
-    // 导航栏：按学习曲线排列
-    // 对话 → 用现成能力 → 写Skill → Agent → 系统构建
+    // 导航栏：跨站品牌统一入口 + 学习曲线
     nav: [
+      { text: '首页', link: '/' },
       { text: '指南首页', link: '/guide/' },
       { text: '学习路线', link: '/roadmap' },
       {
@@ -166,22 +180,24 @@ export default defineConfig({
           {
             text: '商业方法论专题',
             items: [
-              { text: '消费品选品量化体检（互动页）', link: '/product-selection.html', target: '_blank' },
-              { text: '企业最小盈利模型分析（互动页）', link: '/min-profit-model.html', target: '_blank' },
+              { text: '选品量化体检', link: '/product-selection', target: '_self' },
+              { text: '最小盈利模型', link: '/min-profit-model', target: '_self' },
             ],
           },
         ],
       },
-      { text: '常见问题', link: '/faq' },
       {
-        text: 'AI 资讯',
+        text: '商业专题',
         items: [
+          { text: '选品量化体检', link: '/product-selection', target: '_self' },
+          { text: '最小盈利模型', link: '/min-profit-model', target: '_self' },
           { text: 'AI 日报', link: '/digest/' },
           { text: '信息源推荐', link: '/sources' },
+          { text: '常见问题', link: '/faq' },
+          { text: '付费咨询', link: '/consulting' },
+          { text: '关于 Junday', link: '/about' },
         ],
       },
-      { text: '付费咨询', link: '/consulting' },
-      { text: '关于', link: '/about' },
     ],
 
     // 侧边栏：按学习阶段分组
@@ -603,14 +619,14 @@ export default defineConfig({
     },
 
     footer: {
-      message: '微信交流：592146145',
-      copyright: 'Copyright © 2024-present Junday',
+      message: 'Junday Journal Design System · 微信交流：592146145',
+      copyright: '© 2026 Junday · junday.net',
     },
 
     returnToTopLabel: '回到顶部',
     sidebarMenuLabel: '菜单',
-    darkModeSwitchLabel: '主题',
-    lightModeSwitchTitle: '切换到浅色模式',
-    darkModeSwitchTitle: '切换到深色模式',
+    darkModeSwitchLabel: '日刊 / 夜刊',
+    lightModeSwitchTitle: '切换为日刊暖纸模式',
+    darkModeSwitchTitle: '切换为夜刊深黑模式',
   },
 })

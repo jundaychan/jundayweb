@@ -6,93 +6,129 @@
   <title>企业最小盈利模型分析 · 点线面战略 × 底层商业方法论 | Junday 商业指南</title>
   <meta name="description" content="系统拆解企业最小盈利模型、点线面战略、产品×流量×转化三要素、经营毛利 S/A/B/C 分级计算器与五大经典商业底层方法论。" />
   <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap"
+  />
+  <script>
+    (function () {
+      try {
+        var k = 'junday-theme', v = localStorage.getItem(k);
+        if (v !== 'night' && v !== 'day') {
+          var vp = localStorage.getItem('vitepress-theme-appearance');
+          if (vp === 'dark') v = 'night';
+          else if (vp === 'light') v = 'day';
+          else {
+            var legacy = localStorage.getItem('mpm_theme') || localStorage.getItem('junday_editorial_theme_v3') || localStorage.getItem('junday_ps_theme_v1');
+            v = (legacy === 'night' || legacy === 'dark') ? 'night' : 'day';
+          }
+        }
+        var isNight = v === 'night';
+        localStorage.setItem(k, v);
+        localStorage.setItem('vitepress-theme-appearance', isNight ? 'dark' : 'light');
+        document.documentElement.classList.toggle('dark', isNight);
+        document.documentElement.setAttribute('data-theme', isNight ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
   <style>
     /* ============================================================
-       设计系统：暖羊皮纸现代商业研报 × Junday 站点原生基因
-       零外部字体/CDN依赖，中国区毫秒级首屏渲染
+       Junday Journal Design System（与 junday.net 全站 100% 统一）
+       日刊暖米纸 #F9F7F2 × 赤陶红 #B84A39 | 夜刊黑胶杂志 #0E0F11 × 炽热赤陶 #D9624F
        ============================================================ */
     :root {
-      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-      --font-mono: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-      --bg-page: #f5f4ed;
-      --bg-surface: #faf9f5;
-      --bg-subtle: #f0eee6;
-      --bg-muted: #e8e6dc;
-      --bg-hover: #eceae0;
+      --bg-page: #F9F7F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EFE8;
+      --bg-muted: #EAE5DA;
+      --bg-hover: #ECE7DC;
 
-      --text-primary: #141413;
-      --text-secondary: #4a4945;
-      --text-muted: #78766f;
-      --text-faint: #9c9a92;
+      --text-primary: #171614;
+      --text-secondary: #5E5A53;
+      --text-muted: #8A847A;
+      --text-faint: #A7A096;
 
-      --border-soft: #e6e3d8;
-      --border-strong: #d4d0c3;
-      --ring-card: 0 0 0 1px rgba(20, 20, 19, 0.06), 0 6px 24px -10px rgba(20, 20, 19, 0.08);
-      --ring-elevated: 0 0 0 1px rgba(20, 20, 19, 0.08), 0 14px 36px -14px rgba(20, 20, 19, 0.12);
+      --border-soft: rgba(23, 22, 20, 0.10);
+      --border-strong: rgba(23, 22, 20, 0.20);
+      --ring-card: 0 0 0 1px rgba(23, 22, 20, 0.10), 0 8px 26px -14px rgba(23, 22, 20, 0.08);
+      --ring-elevated: 0 0 0 1px rgba(23, 22, 20, 0.12), 0 16px 38px -16px rgba(23, 22, 20, 0.14);
 
-      --brand: #c96442;
-      --brand-hover: #b45636;
-      --brand-light: #d97757;
-      --brand-soft: rgba(201, 100, 66, 0.1);
-      --brand-softer: rgba(201, 100, 66, 0.05);
+      --brand: #B84A39;
+      --brand-hover: #9E3C2D;
+      --brand-light: #D9624F;
+      --brand-soft: rgba(184, 74, 57, 0.10);
+      --brand-softer: rgba(184, 74, 57, 0.05);
 
-      --grade-s: #c96442;
-      --grade-s-bg: rgba(201, 100, 66, 0.12);
-      --grade-a: #2a7b5f;
-      --grade-a-bg: rgba(42, 123, 95, 0.12);
-      --grade-b: #b37818;
-      --grade-b-bg: rgba(179, 120, 24, 0.13);
-      --grade-c: #a83c3c;
-      --grade-c-bg: rgba(168, 60, 60, 0.11);
+      --grade-s: #B84A39;
+      --grade-s-bg: rgba(184, 74, 57, 0.11);
+      --grade-a: #2D6A4F;
+      --grade-a-bg: rgba(45, 106, 79, 0.11);
+      --grade-b: #B87A1E;
+      --grade-b-bg: rgba(184, 122, 30, 0.12);
+      --grade-c: #C44530;
+      --grade-c-bg: rgba(196, 69, 48, 0.10);
 
-      --danger: #b53333;
-      --danger-bg: rgba(181, 51, 51, 0.08);
-      --success: #2a7b5f;
-      --success-bg: rgba(42, 123, 95, 0.09);
+      --danger: #C44530;
+      --danger-bg: rgba(196, 69, 48, 0.09);
+      --success: #2D6A4F;
+      --success-bg: rgba(45, 106, 79, 0.09);
+
+      --pill-bg: rgba(249, 247, 242, 0.84);
+      --pill-border: rgba(23, 22, 20, 0.12);
+      --pill-shadow: 0 12px 34px rgba(23, 22, 20, 0.09);
 
       --radius-sm: 8px;
       --radius-md: 14px;
       --radius-lg: 20px;
-      --nav-height: 60px;
+      --nav-height: 76px;
     }
 
     [data-theme="dark"] {
-      --bg-page: #141413;
-      --bg-surface: #1d1d1b;
-      --bg-subtle: #252522;
-      --bg-muted: #2f2f2b;
-      --bg-hover: #353530;
+      --bg-page: #0E0F11;
+      --bg-surface: #1C1D20;
+      --bg-subtle: #17181B;
+      --bg-muted: #24262B;
+      --bg-hover: #2A2D33;
 
-      --text-primary: #faf9f5;
-      --text-secondary: #c5c3ba;
-      --text-muted: #929088;
-      --text-faint: #6c6b64;
+      --text-primary: #F3EFE6;
+      --text-secondary: #A49E94;
+      --text-muted: #7C776E;
+      --text-faint: #5D5952;
 
-      --border-soft: #2e2e2a;
-      --border-strong: #3f3e39;
-      --ring-card: 0 0 0 1px rgba(255, 255, 255, 0.07), 0 8px 28px -10px rgba(0, 0, 0, 0.45);
-      --ring-elevated: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 16px 40px -12px rgba(0, 0, 0, 0.6);
+      --border-soft: rgba(249, 247, 242, 0.10);
+      --border-strong: rgba(249, 247, 242, 0.20);
+      --ring-card: 0 0 0 1px rgba(249, 247, 242, 0.10), 0 10px 30px -12px rgba(0, 0, 0, 0.50);
+      --ring-elevated: 0 0 0 1px rgba(249, 247, 242, 0.14), 0 18px 42px -14px rgba(0, 0, 0, 0.65);
 
-      --brand: #de7c5c;
-      --brand-hover: #eb8c6d;
-      --brand-light: #f09b7e;
-      --brand-soft: rgba(222, 124, 92, 0.16);
-      --brand-softer: rgba(222, 124, 92, 0.08);
+      --brand: #D9624F;
+      --brand-hover: #C9523F;
+      --brand-light: #EA806E;
+      --brand-soft: rgba(217, 98, 79, 0.16);
+      --brand-softer: rgba(217, 98, 79, 0.08);
 
-      --grade-s: #e58262;
-      --grade-s-bg: rgba(229, 130, 98, 0.18);
-      --grade-a: #4cb58d;
-      --grade-a-bg: rgba(76, 181, 141, 0.18);
-      --grade-b: #e2a93b;
-      --grade-b-bg: rgba(226, 169, 59, 0.18);
-      --grade-c: #e06363;
-      --grade-c-bg: rgba(224, 99, 99, 0.18);
+      --grade-s: #D9624F;
+      --grade-s-bg: rgba(217, 98, 79, 0.18);
+      --grade-a: #48A87E;
+      --grade-a-bg: rgba(72, 168, 126, 0.17);
+      --grade-b: #E5A93C;
+      --grade-b-bg: rgba(229, 169, 60, 0.17);
+      --grade-c: #E8634B;
+      --grade-c-bg: rgba(232, 99, 75, 0.17);
 
-      --danger: #e06363;
-      --danger-bg: rgba(224, 99, 99, 0.14);
-      --success: #4cb58d;
-      --success-bg: rgba(76, 181, 141, 0.14);
+      --danger: #E8634B;
+      --danger-bg: rgba(232, 99, 75, 0.14);
+      --success: #48A87E;
+      --success-bg: rgba(72, 168, 126, 0.14);
+
+      --pill-bg: rgba(23, 24, 27, 0.84);
+      --pill-border: rgba(249, 247, 242, 0.13);
+      --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
     }
 
     * {
@@ -122,125 +158,288 @@
     }
 
     /* ============================================================
-       顶部粘性导航栏
+       全局胶片微噪点层 + 居中悬浮磨砂玻璃药丸顶栏（Floating Glass Pill Nav）
        ============================================================ */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      height: var(--nav-height);
-      background: color-mix(in srgb, var(--bg-page) 86%, transparent);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-soft);
+    .film-grain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      pointer-events: none;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
-    .topbar-inner {
-      max-width: 1180px;
-      height: 100%;
-      margin: 0 auto;
-      padding: 0 24px;
+    [data-theme="dark"] .film-grain-overlay {
+      opacity: 0.04;
+    }
+
+    .floating-pill-header {
+      position: fixed;
+      top: 16px;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      display: flex;
+      justify-content: center;
+      padding: 0 16px;
+      pointer-events: none;
+    }
+
+    .glass-pill-nav {
+      pointer-events: all;
+      width: 100%;
+      max-width: 900px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
+      padding: 7px 10px 7px 12px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      box-shadow: var(--pill-shadow);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
     }
 
-    .brand-link {
+    .pill-logo {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       text-decoration: none;
       color: var(--text-primary);
-      font-weight: 700;
-      font-size: 14px;
-      white-space: nowrap;
+      padding: 4px 8px 4px 4px;
+      border-radius: 999px;
       flex-shrink: 0;
     }
 
-    .brand-dot {
-      width: 26px;
-      height: 26px;
-      border-radius: 7px;
-      background: var(--brand);
-      color: #faf9f5;
+    .logo-orb {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--text-primary);
+      color: var(--bg-page);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
+      transition: transform 0.25s ease, background-color 0.25s ease;
     }
 
-    .brand-sep {
-      color: var(--border-strong);
-      font-weight: 400;
+    [data-theme="dark"] .logo-orb {
+      background: var(--brand);
+      color: #FFFFFF;
     }
 
-    .brand-sub {
-      color: var(--text-muted);
-      font-weight: 500;
-      font-size: 13px;
+    .pill-logo:hover .logo-orb {
+      transform: rotate(-10deg) scale(1.06);
+      background: var(--brand);
+      color: #FFFFFF;
     }
 
-    .nav-links {
+    .logo-text {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+
+    .pill-links {
       display: flex;
       align-items: center;
       gap: 4px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
-      padding: 4px 0;
     }
 
-    .nav-links::-webkit-scrollbar {
+    .pill-link {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 7px 13px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .pill-link:hover {
+      color: var(--text-primary);
+      background: rgba(23, 22, 20, 0.06);
+    }
+
+    [data-theme="dark"] .pill-link:hover {
+      color: #FFFFFF;
+      background: rgba(249, 247, 242, 0.08);
+    }
+
+    .pill-link.is-active {
+      color: var(--brand);
+      background: var(--brand-soft);
+      border: 1px solid rgba(184, 74, 57, 0.24);
+      font-weight: 600;
+    }
+
+    [data-theme="dark"] .pill-link.is-active {
+      border-color: rgba(217, 98, 79, 0.36);
+      color: #FFD0C6;
+    }
+
+    .pill-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .theme-switch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-switch-btn:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    .pill-mobile-menu {
       display: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--text-primary);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .pill-mobile-menu span {
+      display: block;
+      width: 14px;
+      height: 1.5px;
+      background: currentColor;
+      border-radius: 2px;
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      position: fixed;
+      top: 72px;
+      left: 16px;
+      right: 16px;
+      z-index: 119;
+      padding: 12px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--ring-elevated);
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-nav-drawer.is-open {
+      display: flex;
+    }
+
+    .mobile-nav-drawer a {
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .mobile-nav-drawer a.is-active {
+      color: var(--brand);
+      background: var(--brand-soft);
+    }
+
+    .hero-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-soft);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      letter-spacing: 0.08em;
+    }
+
+    .back-home-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: var(--text-secondary);
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+
+    .back-home-pill:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    .page-toc-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
     }
 
     .nav-link {
       text-decoration: none;
       color: var(--text-secondary);
-      font-size: 13px;
-      font-weight: 500;
-      padding: 6px 11px;
-      border-radius: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
       white-space: nowrap;
       transition: all 0.2s ease;
     }
 
     .nav-link:hover {
-      color: var(--text-primary);
-      background: var(--bg-subtle);
+      border-color: var(--brand);
+      color: var(--brand);
     }
 
     .nav-link.active {
       color: var(--brand);
       background: var(--brand-soft);
-      font-weight: 600;
-    }
-
-    .theme-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      height: 34px;
-      padding: 0 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border-soft);
-      background: var(--bg-surface);
-      color: var(--text-secondary);
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: all 0.2s ease;
-    }
-
-    .theme-btn:hover {
-      border-color: var(--border-strong);
-      color: var(--text-primary);
+      border-color: rgba(184, 74, 57, 0.30);
     }
 
     /* ============================================================
@@ -290,9 +489,10 @@
     }
 
     .sec-title {
-      font-size: clamp(24px, 3vw, 32px);
-      font-weight: 800;
-      line-height: 1.3;
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 700;
+      line-height: 1.24;
       letter-spacing: -0.02em;
       color: var(--text-primary);
       margin-bottom: 12px;
@@ -343,8 +543,11 @@
        板块 1：Hero 总览 & 金句 & 加法 vs 乘法对比
        ============================================================ */
     .hero {
-      padding: 58px 0 64px;
+      padding: 106px 0 64px;
       position: relative;
+      background:
+        radial-gradient(ellipse 68% 50% at 82% 8%, var(--brand-soft), transparent 62%),
+        var(--bg-page);
     }
 
     .hero-badge {
@@ -353,10 +556,11 @@
       gap: 8px;
       padding: 5px 14px;
       border-radius: 999px;
-      background: var(--bg-surface);
-      box-shadow: var(--ring-card);
-      font-size: 12px;
-      font-weight: 600;
+      background: var(--brand-soft);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
       color: var(--brand);
       margin-bottom: 20px;
     }
@@ -369,9 +573,10 @@
     }
 
     .hero h1 {
-      font-size: clamp(28px, 4.4vw, 46px);
-      font-weight: 850;
-      line-height: 1.2;
+      font-family: var(--font-serif);
+      font-size: clamp(30px, 4.5vw, 48px);
+      font-weight: 700;
+      line-height: 1.16;
       letter-spacing: -0.025em;
       color: var(--text-primary);
       max-width: 880px;
@@ -1782,37 +1987,142 @@
     }
 
     /* ============================================================
-       页脚 & Toast 提示
+       统一精简版 SVG 弧形深炭黑页脚（Signature Dark Footer · #1C1D20）
        ============================================================ */
-    footer {
-      padding: 40px 0 56px;
-      border-top: 1px solid var(--border-soft);
-      color: var(--text-muted);
-      font-size: 13px;
+    footer.signature-dark-footer {
+      position: relative;
+      background: #1C1D20;
+      color: #F3EFE6;
+      margin-top: -1px;
     }
 
-    .footer-inner {
+    .footer-arc-wrap {
+      width: 100%;
+      height: clamp(44px, 6vw, 84px);
+      background: var(--bg-page);
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .footer-arc-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .footer-body {
+      padding: 40px 0 48px;
+    }
+
+    .footer-top-row {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
+      align-items: flex-end;
       justify-content: space-between;
-      gap: 16px;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(249, 247, 242, 0.10);
     }
 
-    .footer-links {
+    .footer-brand-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #D9624F;
+    }
+
+    .footer-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 700;
+      line-height: 1.18;
+      color: #F3EFE6;
+    }
+
+    .footer-heading em {
+      font-style: italic;
+      color: #D9624F;
+    }
+
+    .footer-capsules {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 10px;
+      margin-top: 24px;
     }
 
-    .footer-links a {
-      color: var(--text-secondary);
+    .footer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      height: 40px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 247, 242, 0.16);
+      background: rgba(249, 247, 242, 0.04);
+      color: #F3EFE6;
+      font-size: 13.5px;
+      font-weight: 500;
       text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .footer-pill:hover {
+      border-color: #D9624F;
+      background: rgba(217, 98, 79, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .footer-pill.is-primary {
+      background: #F3EFE6;
+      color: #171614;
+      border-color: #F3EFE6;
       font-weight: 600;
     }
 
-    .footer-links a:hover {
-      color: var(--brand);
+    .footer-pill.is-primary:hover {
+      background: #D9624F;
+      border-color: #D9624F;
+      color: #FFFFFF;
+    }
+
+    .footer-meta-row {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(249, 247, 242, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #A49E94;
+    }
+
+    .footer-top-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 247, 242, 0.18);
+      color: #F3EFE6;
+      text-decoration: none;
+      font-size: 11.5px;
+      transition: all 0.2s ease;
+    }
+
+    .footer-top-btn:hover {
+      border-color: #D9624F;
+      color: #D9624F;
     }
 
     .toast {
@@ -1873,15 +2183,30 @@
       }
     }
 
+    @media (max-width: 767px) {
+      .pill-links {
+        display: none;
+      }
+      .pill-mobile-menu {
+        display: inline-flex;
+      }
+      .theme-label {
+        display: none;
+      }
+      .theme-switch-btn {
+        padding: 0 9px;
+      }
+    }
+
     @media (max-width: 720px) {
       section {
         padding: 46px 0;
       }
-      .container, .topbar-inner {
-        padding: 0 16px;
+      .hero {
+        padding: 92px 0 48px;
       }
-      .brand-sep, .brand-sub {
-        display: none;
+      .container {
+        padding: 0 16px;
       }
       .compare-grid,
       .cases-grid,
@@ -1916,30 +2241,47 @@
   </style>
 </head>
 <body>
+  <div class="film-grain-overlay" aria-hidden="true"></div>
 
-  <!-- 顶部导航栏 -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand-link" href="/" title="返回 Junday AI 商业指南首页">
-        <span class="brand-dot">J</span>
-        <span>junday.net</span>
-        <span class="brand-sep">/</span>
-        <span class="brand-sub">最小盈利模型研报</span>
+  <!-- 全站统一居中悬浮磨砂玻璃药丸顶栏（Floating Glass Pill Nav） -->
+  <header class="floating-pill-header">
+    <nav class="glass-pill-nav" aria-label="全站主导航">
+      <a class="pill-logo" href="/" aria-label="返回 Junday 首页">
+        <span class="logo-orb">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+            <path d="M14.5 5v9.2c0 2.5-1.6 4.3-4.3 4.3-1.6 0-2.9-.7-3.7-1.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <circle cx="14.5" cy="5" r="1.4" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="logo-text">Junday</span>
       </a>
-      <nav class="nav-links" aria-label="章节导航">
-        <a class="nav-link active" href="#hero">总览</a>
-        <a class="nav-link" href="#strategy">点线面战略</a>
-        <a class="nav-link" href="#workshop-model">自测工作坊</a>
-        <a class="nav-link" href="#workshop-sabc">SABC计算器</a>
-        <a class="nav-link" href="#theories">底层方法论</a>
-        <a class="nav-link" href="#boundaries">老板职责与边界</a>
-      </nav>
-      <button class="theme-btn" id="themeToggle" type="button" aria-label="切换浅色或深色主题">
-        <span id="themeIcon">◐</span>
-        <span id="themeText">深色</span>
-      </button>
-    </div>
+
+      <div class="pill-links">
+        <a href="/" class="pill-link">首页</a>
+        <a href="/guide/" class="pill-link">AI 商业指南</a>
+        <a href="/product-selection" class="pill-link">选品体检</a>
+        <a href="/min-profit-model" class="pill-link is-active" aria-current="page">最小盈利模型</a>
+      </div>
+
+      <div class="pill-actions">
+        <button class="theme-switch-btn" id="themeToggle" type="button" aria-label="切换日刊或夜刊主题">
+          <span id="themeIcon" style="display:inline-flex;align-items:center;"></span>
+          <span id="themeText" class="theme-label">日刊</span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="pill-mobile-menu" aria-label="展开全站导航" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
   </header>
+
+  <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
+    <a href="/">首页 · Junday</a>
+    <a href="/guide/">AI 商业指南</a>
+    <a href="/product-selection">选品体检</a>
+    <a href="/min-profit-model" class="is-active">最小盈利模型</a>
+  </nav>
 
   <main>
     <!-- ============================================================
@@ -1947,6 +2289,19 @@
          ============================================================ -->
     <section id="hero" class="hero">
       <div class="container">
+        <div class="hero-meta-bar">
+          <span>JUNDAY.NET · COMMERCIAL METHODOLOGY SERIES NO. 01</span>
+          <a href="/" class="back-home-pill">← 返回 junday.net 首页</a>
+        </div>
+
+        <nav class="page-toc-bar" aria-label="页面章节索引">
+          <a class="nav-link active" href="#hero">01 总览</a>
+          <a class="nav-link" href="#strategy">02 点线面战略</a>
+          <a class="nav-link" href="#workshop-model">03 自测工作坊</a>
+          <a class="nav-link" href="#workshop-sabc">04 SABC 计算器</a>
+          <a class="nav-link" href="#theories">05 底层方法论</a>
+          <a class="nav-link" href="#boundaries">06 老板职责与边界</a>
+        </nav>
         <div class="hero-badge">
           <span class="hero-badge-dot"></span>
           <span>互动商业研报 · 经营决策实战工坊</span>
@@ -2659,17 +3014,37 @@
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <strong>企业最小盈利模型分析 · 点线面战略 × 底层商业方法论</strong><br />
-        <span>基于一线商业经营纪要与第一性原理管理学整理 · Junday 商业指南</span>
-      </div>
-      <div class="footer-links">
-        <a href="#hero">回到顶部 ↑</a>
-        <a href="/ecommerce/index">电商 AI 实战</a>
-        <a href="/ai-landing/index">企业落地 AI</a>
-        <a href="/">返回 junday.net 首页</a>
+  <!-- 全站统一精简版 SVG 弧形深炭黑页脚 -->
+  <footer class="signature-dark-footer">
+    <div class="footer-arc-wrap" aria-hidden="true">
+      <svg class="footer-arc-svg" viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,90 L0,64 Q720,0 1440,64 L1440,90 Z" fill="#1C1D20" />
+      </svg>
+    </div>
+    <div class="footer-body">
+      <div class="container">
+        <div class="footer-top-row">
+          <div class="footer-brand-block">
+            <span class="footer-kicker">JUNDAY JOURNAL · MINIMUM PROFITABLE MODEL</span>
+            <h2 class="footer-heading">先算清高 ROI 增长原点，再做有<em>复利</em>的扩张。</h2>
+          </div>
+          <svg viewBox="0 0 220 56" width="150" height="38" aria-label="Junday 手写体签名">
+            <path d="M28 12 C28 32, 24 46, 13 47 C6 47, 5 40, 12 36 C22 31, 36 28, 44 25 C43 34, 48 39, 55 34 C60 30, 63 23, 66 23 C65 32, 69 37, 75 33 C80 29, 84 22, 88 23 C87 32, 92 36, 98 32 C104 28, 108 21, 114 23 C111 33, 117 37, 124 31 C131 25, 136 10, 140 8 C136 22, 133 36, 141 35 C148 34, 154 24, 160 23 C156 32, 162 37, 169 31 C175 26, 180 21, 184 23 C181 34, 178 46, 168 49 C161 51, 162 43, 175 38 C189 33, 202 31, 212 30" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18 14 C30 11, 44 10, 56 12" fill="none" stroke="#D9624F" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="footer-capsules">
+          <a href="/" class="footer-pill is-primary">返回首页 · junday.net</a>
+          <a href="/guide/" class="footer-pill">AI 商业指南 ↗</a>
+          <a href="/product-selection" class="footer-pill">选品量化体检 ↗</a>
+          <a href="/ecommerce/index" class="footer-pill">电商 AI 实战 ↗</a>
+        </div>
+
+        <div class="footer-meta-row">
+          <span>© 2026 Junday · junday.net · Minimum Profitable Model</span>
+          <a href="#hero" class="footer-top-btn">回到顶部 ↑</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -2704,28 +3079,68 @@
       }
 
       /* ============================================================
-         浅色 / 深色主题切换
+         全站统一日刊 / 夜刊主题切换（junday-theme + vitepress-theme-appearance）
          ============================================================ */
+      const THEME_KEY = 'junday-theme';
+      const VP_THEME_KEY = 'vitepress-theme-appearance';
+      const SUN_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="3.8" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M15.5 4.5l-1.1 1.1M5.6 14.4l-1.1 1.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
+      const MOON_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><path d="M15.6 12.2A6.2 6.2 0 0 1 7.8 4.4a6.4 6.4 0 1 0 7.8 7.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+
       const themeToggle = $('#themeToggle');
       const themeText = $('#themeText');
-      const savedTheme = localStorage.getItem('mpm_theme');
-      if (savedTheme === 'dark') {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        themeText.textContent = '浅色';
+      const themeIcon = $('#themeIcon');
+
+      function readUnifiedTheme() {
+        try {
+          const v = localStorage.getItem(THEME_KEY);
+          if (v === 'night' || v === 'day') return v;
+          const vp = localStorage.getItem(VP_THEME_KEY);
+          if (vp === 'dark') return 'night';
+          if (vp === 'light') return 'day';
+        } catch (e) {}
+        return 'day';
       }
+
+      function applyTheme(dark, persist = true) {
+        document.documentElement.classList.toggle('dark', dark);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        themeText.textContent = dark ? '夜刊' : '日刊';
+        themeIcon.innerHTML = dark ? SUN_SVG : MOON_SVG;
+        if (persist) {
+          try {
+            localStorage.setItem(THEME_KEY, dark ? 'night' : 'day');
+            localStorage.setItem(VP_THEME_KEY, dark ? 'dark' : 'light');
+          } catch (e) {}
+        }
+      }
+
+      applyTheme(readUnifiedTheme() === 'night', true);
 
       themeToggle.addEventListener('click', () => {
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-        if (isDark) {
-          document.documentElement.removeAttribute('data-theme');
-          localStorage.setItem('mpm_theme', 'light');
-          themeText.textContent = '深色';
-        } else {
-          document.documentElement.setAttribute('data-theme', 'dark');
-          localStorage.setItem('mpm_theme', 'dark');
-          themeText.textContent = '浅色';
+        applyTheme(!isDark, true);
+      });
+
+      window.addEventListener('storage', (e) => {
+        if (e.key === THEME_KEY || e.key === VP_THEME_KEY) {
+          applyTheme(readUnifiedTheme() === 'night', false);
         }
       });
+
+      const mobileMenuBtn = $('#mobileMenuBtn');
+      const mobileNavDrawer = $('#mobileNavDrawer');
+      if (mobileMenuBtn && mobileNavDrawer) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const open = mobileNavDrawer.classList.toggle('is-open');
+          mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        });
+        document.addEventListener('click', (e) => {
+          if (!mobileNavDrawer.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+            mobileNavDrawer.classList.remove('is-open');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
 
       /* ============================================================
          顶部导航滚动高亮

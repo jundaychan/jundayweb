@@ -6,87 +6,122 @@
   <title>消费品选品量化体检系统 · Product Selection OS | Junday</title>
   <meta name="description" content="23 维消费品商业基本面图谱、V2.0 双轨精确数学方程与生命线一票否决机制：0ms 实时测算单单真净利、冷启动 30 万资金水位与市占率红线。" />
   <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap"
+  />
+  <script>
+    (function () {
+      try {
+        var k = 'junday-theme', v = localStorage.getItem(k);
+        if (v !== 'night' && v !== 'day') {
+          var vp = localStorage.getItem('vitepress-theme-appearance');
+          if (vp === 'dark') v = 'night';
+          else if (vp === 'light') v = 'day';
+          else {
+            var legacy = localStorage.getItem('junday_ps_theme_v1') || localStorage.getItem('junday_editorial_theme_v3') || localStorage.getItem('mpm_theme');
+            v = (legacy === 'night' || legacy === 'dark') ? 'night' : 'day';
+          }
+        }
+        var isNight = v === 'night';
+        localStorage.setItem(k, v);
+        localStorage.setItem('vitepress-theme-appearance', isNight ? 'dark' : 'light');
+        document.documentElement.classList.toggle('dark', isNight);
+        document.documentElement.setAttribute('data-theme', isNight ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
   <style>
     /* ============================================================
-       设计系统：暖米纸编辑部研报 × 深曜石暗黑仪表盘 · 与 junday.net 同源
-       零外部字体/CDN 依赖，首屏毫秒级渲染，支持日刊 / 夜刊一键切换
+       Junday Journal Design System（与 junday.net 全站 100% 统一）
+       日刊暖米纸 #F9F7F2 × 赤陶红 #B84A39 | 夜刊黑胶杂志 #0E0F11 × 炽热赤陶 #D9624F
        ============================================================ */
     :root {
-      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-      --font-serif: "Songti SC", "Noto Serif SC", Georgia, "Times New Roman", serif;
-      --font-mono: "SFMono-Regular", ui-monospace, Menlo, Monaco, Consolas, monospace;
+      --font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
       --bg-page: #F9F7F2;
-      --bg-surface: #FDFBF7;
-      --bg-subtle: #F2EEE5;
-      --bg-muted: #E7E1D5;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F2EFE8;
+      --bg-muted: #EAE5DA;
       --bg-dark: #111214;
-      --bg-dark-card: #181A1E;
-      --bg-dark-subtle: #21242B;
+      --bg-dark-card: #17181B;
+      --bg-dark-subtle: #1C1D20;
 
       --ink: #171614;
-      --ink-secondary: #4D4841;
-      --ink-muted: #7C756C;
-      --ink-faint: #A39B90;
+      --ink-secondary: #5E5A53;
+      --ink-muted: #8A847A;
+      --ink-faint: #A7A096;
 
-      --border-soft: rgba(23, 22, 20, 0.11);
-      --border-strong: rgba(23, 22, 20, 0.22);
+      --border-soft: rgba(23, 22, 20, 0.10);
+      --border-strong: rgba(23, 22, 20, 0.20);
 
       --accent: #B84A39;
-      --accent-hover: #9C3A2B;
-      --accent-light: #D66754;
+      --accent-hover: #9E3C2D;
+      --accent-light: #D9624F;
       --accent-soft: rgba(184, 74, 57, 0.10);
       --accent-softer: rgba(184, 74, 57, 0.05);
 
-      --green: #22795A;
-      --green-bg: rgba(34, 121, 90, 0.11);
-      --amber: #B57512;
-      --amber-bg: rgba(181, 117, 18, 0.12);
-      --red: #B83232;
-      --red-bg: rgba(184, 50, 50, 0.10);
-      --blue: #2F5C8F;
-      --blue-bg: rgba(47, 92, 143, 0.11);
+      --green: #2D6A4F;
+      --green-bg: rgba(45, 106, 79, 0.11);
+      --amber: #B87A1E;
+      --amber-bg: rgba(184, 122, 30, 0.12);
+      --red: #C44530;
+      --red-bg: rgba(196, 69, 48, 0.10);
+      --blue: #5E5A53;
+      --blue-bg: rgba(94, 90, 83, 0.10);
 
-      --shadow-card: 0 1px 2px rgba(23, 22, 20, 0.04), 0 10px 30px -14px rgba(23, 22, 20, 0.10);
-      --shadow-elevated: 0 18px 46px -18px rgba(23, 22, 20, 0.18);
+      --pill-bg: rgba(249, 247, 242, 0.84);
+      --pill-border: rgba(23, 22, 20, 0.12);
+      --pill-shadow: 0 12px 34px rgba(23, 22, 20, 0.09);
+
+      --shadow-card: 0 1px 2px rgba(23, 22, 20, 0.04), 0 10px 30px -14px rgba(23, 22, 20, 0.09);
+      --shadow-elevated: 0 18px 46px -18px rgba(23, 22, 20, 0.16);
 
       --radius-sm: 8px;
       --radius-md: 14px;
       --radius-lg: 20px;
-      --nav-height: 60px;
+      --nav-height: 76px;
     }
 
     [data-theme="dark"] {
-      --bg-page: #111214;
-      --bg-surface: #181A1E;
-      --bg-subtle: #202329;
-      --bg-muted: #2B2F37;
+      --bg-page: #0E0F11;
+      --bg-surface: #1C1D20;
+      --bg-subtle: #17181B;
+      --bg-muted: #24262B;
       --bg-dark: #0A0B0D;
-      --bg-dark-card: #15171B;
-      --bg-dark-subtle: #1F2229;
+      --bg-dark-card: #15171A;
+      --bg-dark-subtle: #1E2025;
 
-      --ink: #F5F2EB;
-      --ink-secondary: #C7C1B7;
-      --ink-muted: #8E887F;
-      --ink-faint: #67625B;
+      --ink: #F3EFE6;
+      --ink-secondary: #A49E94;
+      --ink-muted: #7C776E;
+      --ink-faint: #5D5952;
 
-      --border-soft: rgba(245, 242, 235, 0.10);
-      --border-strong: rgba(245, 242, 235, 0.22);
+      --border-soft: rgba(249, 247, 242, 0.10);
+      --border-strong: rgba(249, 247, 242, 0.20);
 
-      --accent: #E07058;
-      --accent-hover: #ED846D;
-      --accent-light: #F39B87;
-      --accent-soft: rgba(224, 112, 88, 0.16);
-      --accent-softer: rgba(224, 112, 88, 0.08);
+      --accent: #D9624F;
+      --accent-hover: #C9523F;
+      --accent-light: #EA806E;
+      --accent-soft: rgba(217, 98, 79, 0.16);
+      --accent-softer: rgba(217, 98, 79, 0.08);
 
-      --green: #46B88D;
-      --green-bg: rgba(70, 184, 141, 0.15);
-      --amber: #E8AE42;
-      --amber-bg: rgba(232, 174, 66, 0.16);
-      --red: #EB6565;
-      --red-bg: rgba(235, 101, 101, 0.15);
-      --blue: #6EA5E5;
-      --blue-bg: rgba(110, 165, 229, 0.16);
+      --green: #48A87E;
+      --green-bg: rgba(72, 168, 126, 0.15);
+      --amber: #E5A93C;
+      --amber-bg: rgba(229, 169, 60, 0.16);
+      --red: #E8634B;
+      --red-bg: rgba(232, 99, 75, 0.15);
+      --blue: #A49E94;
+      --blue-bg: rgba(249, 247, 242, 0.08);
+
+      --pill-bg: rgba(23, 24, 27, 0.84);
+      --pill-border: rgba(249, 247, 242, 0.13);
+      --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
 
       --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px -12px rgba(0, 0, 0, 0.55);
       --shadow-elevated: 0 22px 54px -16px rgba(0, 0, 0, 0.72);
@@ -126,131 +161,246 @@
     }
 
     /* ============================================================
-       顶部粘性导航栏
+       全局胶片微噪点层 + 居中悬浮磨砂玻璃药丸顶栏（Floating Glass Pill Nav）
        ============================================================ */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 120;
-      height: var(--nav-height);
-      background: color-mix(in srgb, var(--bg-page) 86%, transparent);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border-soft);
+    .film-grain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      pointer-events: none;
+      opacity: 0.03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     }
 
-    .topbar-inner {
-      max-width: 1180px;
-      height: 100%;
-      margin: 0 auto;
-      padding: 0 24px;
+    [data-theme="dark"] .film-grain-overlay {
+      opacity: 0.04;
+    }
+
+    .floating-pill-header {
+      position: fixed;
+      top: 16px;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      display: flex;
+      justify-content: center;
+      padding: 0 16px;
+      pointer-events: none;
+    }
+
+    .glass-pill-nav {
+      pointer-events: all;
+      width: 100%;
+      max-width: 900px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
+      padding: 7px 10px 7px 12px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--pill-border);
+      box-shadow: var(--pill-shadow);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
     }
 
-    .brand-group {
-      display: flex;
+    .pill-logo {
+      display: inline-flex;
       align-items: center;
-      gap: 10px;
-      min-width: 0;
+      gap: 9px;
+      text-decoration: none;
+      color: var(--ink);
+      padding: 4px 8px 4px 4px;
+      border-radius: 999px;
       flex-shrink: 0;
     }
 
-    .brand-home {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 14px;
-      color: var(--ink);
-    }
-
-    .brand-mark {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: var(--accent);
-      color: #F9F7F2;
+    .logo-orb {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--bg-page);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: -0.04em;
+      transition: transform 0.25s ease, background-color 0.25s ease;
     }
 
-    .brand-divider { color: var(--border-strong); font-weight: 300; }
-
-    .brand-title {
-      font-size: 13px;
-      color: var(--ink-muted);
-      font-weight: 600;
-      white-space: nowrap;
+    [data-theme="dark"] .logo-orb {
+      background: var(--accent);
+      color: #FFFFFF;
     }
 
-    .nav-links {
+    .pill-logo:hover .logo-orb {
+      transform: rotate(-10deg) scale(1.06);
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .logo-text {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1;
+    }
+
+    .pill-links {
       display: flex;
       align-items: center;
       gap: 4px;
-      overflow-x: auto;
-      scrollbar-width: none;
     }
-    .nav-links::-webkit-scrollbar { display: none; }
 
-    .nav-link {
+    .pill-link {
       text-decoration: none;
-      font-size: 13px;
-      font-weight: 500;
       color: var(--ink-secondary);
-      padding: 6px 11px;
-      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 7px 13px;
+      border-radius: 999px;
       white-space: nowrap;
-      transition: all 0.18s ease;
+      transition: color 0.2s ease, background-color 0.2s ease;
     }
 
-    .nav-link:hover { color: var(--ink); background: var(--bg-subtle); }
-    .nav-link.active { color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+    .pill-link:hover {
+      color: var(--ink);
+      background: rgba(23, 22, 20, 0.06);
+    }
 
-    .topbar-actions {
+    [data-theme="dark"] .pill-link:hover {
+      color: #FFFFFF;
+      background: rgba(249, 247, 242, 0.08);
+    }
+
+    .pill-link.is-active {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(184, 74, 57, 0.24);
+      font-weight: 600;
+    }
+
+    [data-theme="dark"] .pill-link.is-active {
+      border-color: rgba(217, 98, 79, 0.36);
+      color: #FFD0C6;
+    }
+
+    .pill-actions {
       display: flex;
       align-items: center;
       gap: 8px;
       flex-shrink: 0;
     }
 
-    .theme-btn, .nav-workbench-btn {
+    .theme-switch-btn {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
       gap: 6px;
-      height: 34px;
+      height: 32px;
       padding: 0 12px;
-      border-radius: 8px;
-      font-size: 12.5px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-switch-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .pill-mobile-menu {
+      display: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: transparent;
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .pill-mobile-menu span {
+      display: block;
+      width: 14px;
+      height: 1.5px;
+      background: currentColor;
+      border-radius: 2px;
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      position: fixed;
+      top: 72px;
+      left: 16px;
+      right: 16px;
+      z-index: 119;
+      padding: 12px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-elevated);
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-nav-drawer.is-open {
+      display: flex;
+    }
+
+    .mobile-nav-drawer a {
       text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .mobile-nav-drawer a.is-active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* 页内章节速跳目录条 */
+    .page-toc-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
       white-space: nowrap;
       transition: all 0.18s ease;
     }
 
-    .theme-btn {
-      border: 1px solid var(--border-soft);
-      background: var(--bg-surface);
-      color: var(--ink-secondary);
-    }
-    .theme-btn:hover { border-color: var(--border-strong); color: var(--ink); }
-
-    .nav-workbench-btn {
-      background: var(--accent);
-      border: 1px solid var(--accent);
-      color: #FDFBF7;
-    }
-    .nav-workbench-btn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .nav-link:hover { border-color: var(--accent); color: var(--accent); }
+    .nav-link.active { color: var(--accent); background: var(--accent-soft); border-color: rgba(184, 74, 57, 0.30); }
 
     /* ============================================================
        通用 Section 标题与节奏
@@ -282,10 +432,11 @@
     }
 
     .section-title {
+      font-family: var(--font-serif);
       font-size: clamp(26px, 3.6vw, 38px);
-      font-weight: 800;
+      font-weight: 700;
       letter-spacing: -0.025em;
-      line-height: 1.22;
+      line-height: 1.2;
       color: var(--ink);
       margin-bottom: 12px;
     }
@@ -301,7 +452,7 @@
        Hero 封面 & 第一性原理
        ============================================================ */
     .hero-section {
-      padding: 64px 0 72px;
+      padding: 106px 0 72px;
       border-bottom: 1px solid var(--border-soft);
       position: relative;
       background:
@@ -372,8 +523,9 @@
     }
 
     .hero-title {
+      font-family: var(--font-serif);
       font-size: clamp(32px, 4.6vw, 52px);
-      font-weight: 800;
+      font-weight: 700;
       line-height: 1.14;
       letter-spacing: -0.03em;
       color: var(--ink);
@@ -381,7 +533,7 @@
     }
 
     .hero-title em {
-      font-style: normal;
+      font-style: italic;
       color: var(--accent);
     }
 
@@ -1558,22 +1710,144 @@
     .cross-card p { font-size: 13px; color: var(--ink-secondary); }
     .cross-arrow { font-size: 22px; color: var(--accent); font-weight: 700; flex-shrink: 0; }
 
-    footer.site-footer {
-      border-top: 1px solid var(--border-soft);
-      padding: 26px 0 36px;
-      font-size: 12.5px;
-      color: var(--ink-muted);
+    /* ============================================================
+       统一精简版 SVG 弧形深炭黑页脚（Signature Dark Footer · #1C1D20）
+       ============================================================ */
+    footer.signature-dark-footer {
+      position: relative;
+      background: #1C1D20;
+      color: #F3EFE6;
+      margin-top: -1px;
     }
-    .footer-inner {
+
+    .footer-arc-wrap {
+      width: 100%;
+      height: clamp(44px, 6vw, 84px);
+      background: var(--bg-page);
+      overflow: hidden;
+      line-height: 0;
+    }
+
+    .footer-arc-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .footer-body {
+      padding: 40px 0 48px;
+    }
+
+    .footer-top-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(249, 247, 242, 0.10);
+    }
+
+    .footer-brand-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #D9624F;
+    }
+
+    .footer-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 700;
+      line-height: 1.18;
+      color: #F3EFE6;
+    }
+
+    .footer-heading em {
+      font-style: italic;
+      color: #D9624F;
+    }
+
+    .footer-capsules {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .footer-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      height: 40px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 247, 242, 0.16);
+      background: rgba(249, 247, 242, 0.04);
+      color: #F3EFE6;
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .footer-pill:hover {
+      border-color: #D9624F;
+      background: rgba(217, 98, 79, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .footer-pill.is-primary {
+      background: #F3EFE6;
+      color: #171614;
+      border-color: #F3EFE6;
+      font-weight: 600;
+    }
+
+    .footer-pill.is-primary:hover {
+      background: #D9624F;
+      border-color: #D9624F;
+      color: #FFFFFF;
+    }
+
+    .footer-meta-row {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(249, 247, 242, 0.08);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
       flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #A49E94;
     }
-    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
-    .footer-links a { text-decoration: none; color: var(--ink-secondary); font-weight: 600; }
-    .footer-links a:hover { color: var(--accent); }
+
+    .footer-top-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(249, 247, 242, 0.18);
+      color: #F3EFE6;
+      text-decoration: none;
+      font-size: 11.5px;
+      transition: all 0.2s ease;
+    }
+
+    .footer-top-btn:hover {
+      border-color: #D9624F;
+      color: #D9624F;
+    }
 
     /* Toast */
     .toast {
@@ -1614,11 +1888,17 @@
       }
     }
 
+    @media (max-width: 767px) {
+      .pill-links { display: none; }
+      .pill-mobile-menu { display: inline-flex; }
+      .theme-label { display: none; }
+      .theme-switch-btn { padding: 0 9px; }
+    }
+
     @media (max-width: 640px) {
-      .container, .topbar-inner { padding: 0 16px; }
-      .brand-title, .brand-divider, .nav-links { display: none; }
+      .container { padding: 0 16px; }
       section.page-section { padding: 48px 0; }
-      .hero-section { padding: 36px 0 48px; }
+      .hero-section { padding: 92px 0 48px; }
       .aphorism-grid,
       .presets-bar,
       .factors-grid,
@@ -1643,37 +1923,47 @@
   </style>
 </head>
 <body>
-  <!-- 顶部粘性导航 -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand-group">
-        <a href="/" class="brand-home">
-          <span class="brand-mark">JD</span>
-          <span>Junday</span>
-        </a>
-        <span class="brand-divider">/</span>
-        <span class="brand-title">Product Selection OS</span>
+  <div class="film-grain-overlay" aria-hidden="true"></div>
+
+  <!-- 全站统一居中悬浮磨砂玻璃药丸顶栏（Floating Glass Pill Nav） -->
+  <header class="floating-pill-header">
+    <nav class="glass-pill-nav" aria-label="全站主导航">
+      <a href="/" class="pill-logo" aria-label="返回 Junday 首页">
+        <span class="logo-orb">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+            <path d="M14.5 5v9.2c0 2.5-1.6 4.3-4.3 4.3-1.6 0-2.9-.7-3.7-1.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <circle cx="14.5" cy="5" r="1.4" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="logo-text">Junday</span>
+      </a>
+
+      <div class="pill-links">
+        <a href="/" class="pill-link">首页</a>
+        <a href="/guide/" class="pill-link">AI 商业指南</a>
+        <a href="/product-selection" class="pill-link is-active" aria-current="page">选品体检</a>
+        <a href="/min-profit-model" class="pill-link">最小盈利模型</a>
       </div>
 
-      <nav class="nav-links" aria-label="页面章节导航">
-        <a href="#foundations" class="nav-link active">底层基石</a>
-        <a href="#calculator" class="nav-link">30 秒体检计算器</a>
-        <a href="#matrix" class="nav-link">23 要素全景图谱</a>
-        <a href="#engines" class="nav-link">两代评分引擎</a>
-        <a href="#workbench" class="nav-link">完整工作台</a>
-      </nav>
-
-      <div class="topbar-actions">
-        <button type="button" id="themeToggle" class="theme-btn" aria-label="切换日刊或夜刊主题">
-          <span id="themeIcon">◐</span>
-          <span id="themeLabel">日刊</span>
+      <div class="pill-actions">
+        <button type="button" id="themeToggle" class="theme-switch-btn" aria-label="切换日刊或夜刊主题">
+          <span id="themeIcon" style="display:inline-flex;align-items:center;"></span>
+          <span id="themeLabel" class="theme-label">日刊</span>
         </button>
-        <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="nav-workbench-btn">
-          完整工作台 ↗
-        </a>
+        <button type="button" id="mobileMenuBtn" class="pill-mobile-menu" aria-label="展开全站导航" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
       </div>
-    </div>
+    </nav>
   </header>
+
+  <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
+    <a href="/">首页 · Junday</a>
+    <a href="/guide/">AI 商业指南</a>
+    <a href="/product-selection" class="is-active">选品体检 · Product Selection OS</a>
+    <a href="/min-profit-model">最小盈利模型</a>
+  </nav>
 
   <main>
     <!-- ============================================================
@@ -1685,6 +1975,14 @@
           <span>JUNDAY.NET · COMMERCIAL METHODOLOGY SERIES NO. 02</span>
           <a href="/" class="back-home-pill">← 返回 junday.net 首页</a>
         </div>
+
+        <nav class="page-toc-bar" aria-label="页面章节索引">
+          <a href="#foundations" class="nav-link active">01 底层基石</a>
+          <a href="#calculator" class="nav-link">02 30 秒体检计算器</a>
+          <a href="#matrix" class="nav-link">03 23 要素全景图谱</a>
+          <a href="#engines" class="nav-link">04 两代评分引擎</a>
+          <a href="#workbench" class="nav-link">05 完整工作台</a>
+        </nav>
 
         <div class="hero-grid">
           <div>
@@ -2249,14 +2547,37 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>© 2026 Junday · Product Selection OS · 消费品选品量化体检系统</span>
-      <div class="footer-links">
-        <a href="/">junday.net 首页</a>
-        <a href="/min-profit-model">最小盈利模型</a>
-        <a href="/guide/">AI 商业指南</a>
-        <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer">完整工作台 ↗</a>
+  <!-- 全站统一精简版 SVG 弧形深炭黑页脚 -->
+  <footer class="signature-dark-footer">
+    <div class="footer-arc-wrap" aria-hidden="true">
+      <svg class="footer-arc-svg" viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path d="M0,90 L0,64 Q720,0 1440,64 L1440,90 Z" fill="#1C1D20" />
+      </svg>
+    </div>
+    <div class="footer-body">
+      <div class="container">
+        <div class="footer-top-row">
+          <div class="footer-brand-block">
+            <span class="footer-kicker">JUNDAY JOURNAL · PRODUCT SELECTION OS</span>
+            <h2 class="footer-heading">用算法替代拍脑袋，做有<em>复利</em>的消费品决策。</h2>
+          </div>
+          <svg viewBox="0 0 220 56" width="150" height="38" aria-label="Junday 手写体签名">
+            <path d="M28 12 C28 32, 24 46, 13 47 C6 47, 5 40, 12 36 C22 31, 36 28, 44 25 C43 34, 48 39, 55 34 C60 30, 63 23, 66 23 C65 32, 69 37, 75 33 C80 29, 84 22, 88 23 C87 32, 92 36, 98 32 C104 28, 108 21, 114 23 C111 33, 117 37, 124 31 C131 25, 136 10, 140 8 C136 22, 133 36, 141 35 C148 34, 154 24, 160 23 C156 32, 162 37, 169 31 C175 26, 180 21, 184 23 C181 34, 178 46, 168 49 C161 51, 162 43, 175 38 C189 33, 202 31, 212 30" fill="none" stroke="#F3EFE6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18 14 C30 11, 44 10, 56 12" fill="none" stroke="#D9624F" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="footer-capsules">
+          <a href="/" class="footer-pill is-primary">返回首页 · junday.net</a>
+          <a href="/guide/" class="footer-pill">AI 商业指南 ↗</a>
+          <a href="/min-profit-model" class="footer-pill">最小盈利模型 ↗</a>
+          <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="footer-pill">完整 AI 工作台 ↗</a>
+        </div>
+
+        <div class="footer-meta-row">
+          <span>© 2026 Junday · junday.net · Product Selection OS</span>
+          <a href="#foundations" class="footer-top-btn">回到顶部 ↑</a>
+        </div>
       </div>
     </div>
   </footer>
@@ -2549,23 +2870,62 @@
       window.__toastTimer = setTimeout(() => el.classList.remove("is-shown"), 2200);
     }
 
-    // 主题切换（日刊暖米纸 / 夜刊深曜石）
-    const THEME_KEY = "junday_ps_theme_v1";
-    function applyTheme(dark) {
+    // 全站统一主题切换与同步（junday-theme + vitepress-theme-appearance + html.dark + data-theme）
+    const THEME_KEY = "junday-theme";
+    const VP_THEME_KEY = "vitepress-theme-appearance";
+    const SUN_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="3.8" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M15.5 4.5l-1.1 1.1M5.6 14.4l-1.1 1.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
+    const MOON_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><path d="M15.6 12.2A6.2 6.2 0 0 1 7.8 4.4a6.4 6.4 0 1 0 7.8 7.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+
+    function readUnifiedTheme() {
+      try {
+        const v = localStorage.getItem(THEME_KEY);
+        if (v === "night" || v === "day") return v;
+        const vp = localStorage.getItem(VP_THEME_KEY);
+        if (vp === "dark") return "night";
+        if (vp === "light") return "day";
+      } catch {}
+      return "day";
+    }
+
+    function applyTheme(dark, persist = true) {
+      document.documentElement.classList.toggle("dark", dark);
       document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
       $("themeLabel").textContent = dark ? "夜刊" : "日刊";
-      $("themeIcon").textContent = dark ? "☾" : "☀";
-      try { localStorage.setItem(THEME_KEY, dark ? "dark" : "light"); } catch {}
+      $("themeIcon").innerHTML = dark ? SUN_SVG : MOON_SVG;
+      if (persist) {
+        try {
+          localStorage.setItem(THEME_KEY, dark ? "night" : "day");
+          localStorage.setItem(VP_THEME_KEY, dark ? "dark" : "light");
+        } catch {}
+      }
     }
 
     function initTheme() {
-      let saved = null;
-      try { saved = localStorage.getItem(THEME_KEY); } catch {}
-      applyTheme(saved === "dark");
+      applyTheme(readUnifiedTheme() === "night", true);
       $("themeToggle").addEventListener("click", () => {
         const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-        applyTheme(!isDark);
+        applyTheme(!isDark, true);
       });
+      window.addEventListener("storage", (e) => {
+        if (e.key === THEME_KEY || e.key === VP_THEME_KEY) {
+          applyTheme(readUnifiedTheme() === "night", false);
+        }
+      });
+
+      const menuBtn = $("mobileMenuBtn");
+      const drawer = $("mobileNavDrawer");
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener("click", () => {
+          const open = drawer.classList.toggle("is-open");
+          menuBtn.setAttribute("aria-expanded", String(open));
+        });
+        document.addEventListener("click", (e) => {
+          if (!drawer.contains(e.target) && !menuBtn.contains(e.target)) {
+            drawer.classList.remove("is-open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          }
+        });
+      }
     }
 
     // 渲染 4 个预置样本按钮

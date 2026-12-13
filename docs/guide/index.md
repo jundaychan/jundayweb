@@ -4,289 +4,473 @@ layout: home
 hero:
   name: "Junday 的 AI 商业指南"
   text: "让 AI 帮你赚钱，而不是帮你焦虑"
-  tagline: 我是俊达，一个用 AI 做业务的创业者。这个网站是我让 AI 写的 AI 实战指南 —— 200+概念、真实案例、踩坑经验，全部免费。
+  tagline: 我是俊达，一个用 AI 做业务的创业者。这个网站是我让 AI 写的 AI 实战指南 —— 200+ 概念、真实案例、踩坑经验，全部免费。
   actions:
     - theme: brand
-      text: 开始学习路线
+      text: 开始学习路线 →
       link: /roadmap
     - theme: alt
-      text: 企业落地AI实战
-      link: /ai-landing/index
+      text: 选品量化体检 ↗
+      link: /product-selection
     - theme: alt
-      text: 电商AI实战
-      link: /ecommerce/index
+      text: 最小盈利模型 ↗
+      link: /min-profit-model
+    - theme: alt
+      text: 返回个人首页
+      link: /
 
 features:
-  - title: "4个阶段，从入门到重构业务"
-    details: "对话 → 工具 → 能力 → 体系。40+篇实战内容，每个阶段都有明确产出。不管你在哪个阶段，都能找到下一步。"
+  - title: "4 个阶段，从入门到重构业务"
+    details: "对话 → 工具 → 能力 → 体系。40+ 篇实战内容，每个阶段都有明确产出。不管你在哪个阶段，都能找到下一步。"
     link: /roadmap
     linkText: 看学习路线
-  - title: "你的竞品已经在用AI了"
-    details: "Klarna用AI砍掉40%人力，收入翻倍。电商商家用AI出图成本从万元降到3毛。你还在观望？"
+  - title: "你的竞品已经在用 AI 了"
+    details: "Klarna 用 AI 砍掉 40% 人力，收入翻倍。电商商家用 AI 出图成本从万元降到 3 毛。你还在观望？"
     link: /ai-landing/cases
     linkText: 看真实案例
-  - title: "哪个AI工具好用？实测告诉你"
+  - title: "哪个 AI 工具好用？实测告诉你"
     details: "豆包、通义千问、Kimi、即梦、可灵……真实价格、中国能不能用、适合什么场景，一张表看清。"
     link: /tools/index
     linkText: 看工具对比
-  - title: "电商老板的AI提效全攻略"
-    details: "出图成本降99%、5秒出片、一品多链接裂变。基于实战课程的全链路方法论。"
+  - title: "电商老板的 AI 提效全攻略"
+    details: "出图成本降 99%、5 秒出片、一品多链接裂变。基于实战课程的全链路方法论。"
     link: /ecommerce/index
     linkText: 看电商实战
   - title: "提示词直接抄作业"
-    details: "来自GitHub 143K Star的顶级开源项目，翻译成中文。商业角色、万能模板、工程技巧，复制粘贴就能用。"
+    details: "来自 GitHub 143K Star 的顶级开源项目，翻译成中文。商业角色、万能模板、工程技巧，复制粘贴就能用。"
     link: /prompts/index
     linkText: 拿提示词模板
-  - title: "95%的AI项目没回报，为什么？"
-    details: "MIT 2025研究数据。不是AI没用，是用法不对。看看成功的企业做对了什么，失败的踩了哪些坑。"
+  - title: "95% 的 AI 项目没回报，为什么？"
+    details: "MIT 2025 研究数据。不是 AI 没用，是用法不对。看看成功的企业做对了什么，失败的踩了哪些坑。"
     link: /ai-landing/pitfalls
     linkText: 避开大坑
 ---
 
 <style>
-.pain-section {
-  max-width: 960px;
+.journal-guide-body {
+  max-width: 1020px;
   margin: 0 auto;
-  padding: 56px 24px;
+  padding: 56px 24px 72px;
 }
-.pain-section h2 {
+
+.journal-sec-head {
   text-align: center;
-  font-size: 26px;
+  margin: 56px 0 32px;
+}
+
+.journal-sec-head:first-child {
+  margin-top: 8px;
+}
+
+.journal-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--jd-font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vp-c-brand-1);
+  margin-bottom: 10px;
+}
+
+.journal-eyebrow::before {
+  content: "";
+  width: 16px;
+  height: 1.5px;
+  background: var(--vp-c-brand-1);
+}
+
+.journal-guide-body h2 {
+  text-align: center;
+  font-family: var(--jd-font-serif);
+  font-size: clamp(26px, 3vw, 34px);
   font-weight: 700;
   color: var(--vp-c-text-1);
-  margin-bottom: 8px;
-  letter-spacing: -0.01em;
+  margin: 0 0 8px 0;
+  padding: 0;
+  border: none;
+  letter-spacing: -0.02em;
 }
-.pain-section .subtitle {
+
+.journal-guide-body .subtitle {
   text-align: center;
-  color: var(--vp-c-text-3);
-  margin-bottom: 40px;
+  color: var(--vp-c-text-2);
+  margin: 0;
   font-size: 15px;
 }
+
 .pain-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
-  margin-bottom: 56px;
 }
+
 @media (max-width: 640px) {
   .pain-grid { grid-template-columns: 1fr; }
 }
+
 .pain-card {
   border: 1px solid var(--vp-c-border);
-  border-radius: 10px;
+  border-radius: 14px;
   padding: 24px;
   background: var(--vp-c-bg-elv);
-  transition: border-color 0.25s ease, transform 0.25s ease;
+  transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
 }
+
 .pain-card:hover {
-  border-color: var(--vp-c-brand-2);
+  border-color: var(--vp-c-brand-1);
   transform: translateY(-2px);
+  box-shadow: 0 12px 28px -14px rgba(23, 22, 20, 0.14);
 }
+
+.pain-card .pain-idx {
+  display: inline-block;
+  font-family: var(--jd-font-mono);
+  font-size: 11px;
+  color: var(--vp-c-brand-1);
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+
 .pain-card h3 {
   margin: 0 0 8px 0;
-  font-size: 16px;
-  font-weight: 650;
+  font-family: var(--jd-font-serif);
+  font-size: 18px;
+  font-weight: 700;
   color: var(--vp-c-text-1);
 }
+
 .pain-card p {
   margin: 0;
   color: var(--vp-c-text-2);
   font-size: 14px;
-  line-height: 1.7;
+  line-height: 1.75;
 }
+
 .data-bar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 48px;
-  padding: 40px 24px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding: 36px 28px;
   background: var(--vp-c-bg-elv);
   border: 1px solid var(--vp-c-border);
-  border-radius: 12px;
-  margin-bottom: 56px;
+  border-radius: 16px;
 }
-.data-item { text-align: center; }
+
+@media (max-width: 768px) {
+  .data-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 480px) {
+  .data-bar { grid-template-columns: 1fr; }
+}
+
+.data-item {
+  text-align: center;
+}
+
 .data-item .number {
-  font-size: 40px;
-  font-weight: 800;
+  font-family: var(--jd-font-mono);
+  font-size: 36px;
+  font-weight: 700;
   color: var(--vp-c-brand-1);
   display: block;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
 }
+
 .data-item .label {
-  font-size: 13px;
-  color: var(--vp-c-text-3);
-  margin-top: 6px;
+  font-size: 13.5px;
+  color: var(--vp-c-text-1);
+  font-weight: 500;
+  margin-top: 8px;
+  display: block;
   line-height: 1.5;
 }
+
 .data-item .label small {
   display: block;
-  margin-top: 2px;
+  margin-top: 3px;
+  font-family: var(--jd-font-mono);
   font-size: 11px;
   color: var(--vp-c-text-3);
 }
-.about-me {
-  padding: 36px 32px;
-  background: var(--vp-c-bg-elv);
-  border: 1px solid var(--vp-c-border);
-  border-radius: 12px;
-  margin-bottom: 56px;
-  display: flex;
-  gap: 32px;
-  align-items: center;
-}
-@media (max-width: 640px) {
-  .about-me { flex-direction: column; text-align: center; padding: 28px 20px; }
-}
-.about-me .qr-wrap {
-  flex-shrink: 0;
-}
-.about-me .qr-wrap img {
-  width: 160px;
-  height: 160px;
-  border-radius: 10px;
-  object-fit: cover;
-  border: 1px solid var(--vp-c-divider);
-}
-.about-me .info h3 {
-  margin: 0 0 12px 0;
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--vp-c-text-1);
-}
-.about-me .info p {
-  margin: 0 0 8px 0;
-  color: var(--vp-c-text-2);
-  font-size: 14px;
-  line-height: 1.75;
-}
-.about-me .wechat-id {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 8px 20px;
-  background: var(--vp-c-brand-1);
-  color: white;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 600;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
-.about-me .wechat-id:hover {
-  background: var(--vp-button-brand-hover-bg);
-  transform: translateY(-1px);
-}
+
 .roadmap {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
-  margin-bottom: 56px;
-}
-.roadmap .step {
-  display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+}
+
+.roadmap .step {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   padding: 10px 18px;
   border: 1px solid var(--vp-c-border);
-  border-radius: 8px;
+  border-radius: 999px;
   background: var(--vp-c-bg-elv);
   font-size: 14px;
-  font-weight: 500;
-  transition: border-color 0.2s ease;
+  font-weight: 600;
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
+
 .roadmap .step:hover {
-  border-color: var(--vp-c-brand-2);
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-1px);
 }
+
 .roadmap .step .num {
   width: 22px;
   height: 22px;
   border-radius: 50%;
   background: var(--vp-c-brand-1);
-  color: white;
+  color: #F9F7F2;
   display: flex;
   align-items: center;
   justify-content: center;
+  font-family: var(--jd-font-mono);
   font-size: 11px;
   font-weight: 700;
   flex-shrink: 0;
 }
+
 .roadmap .step a {
   color: var(--vp-c-text-1);
   text-decoration: none;
+  border: none;
 }
+
 .roadmap .arrow {
   color: var(--vp-c-text-3);
-  font-size: 18px;
+  font-family: var(--jd-font-mono);
+  font-size: 14px;
   user-select: none;
+}
+
+.tools-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .tools-matrix { grid-template-columns: 1fr; }
+}
+
+.tool-portal-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 26px;
+  border-radius: 16px;
+  border: 1px solid var(--vp-c-border);
+  background: var(--vp-c-bg-elv);
+  text-decoration: none !important;
+  transition: border-color 0.22s ease, transform 0.22s ease;
+}
+
+.tool-portal-card:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+}
+
+.tool-portal-kicker {
+  font-family: var(--jd-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vp-c-brand-1);
+}
+
+.tool-portal-card h3 {
+  margin: 6px 0 8px;
+  font-family: var(--jd-font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.tool-portal-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.72;
+  color: var(--vp-c-text-2);
+}
+
+.tool-portal-cta {
+  font-family: var(--jd-font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+}
+
+.about-me {
+  padding: 36px 32px;
+  background: var(--vp-c-bg-elv);
+  border: 1px solid var(--vp-c-border);
+  border-radius: 16px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .about-me { flex-direction: column; text-align: center; padding: 28px 20px; }
+}
+
+.about-me .qr-wrap {
+  flex-shrink: 0;
+}
+
+.about-me .qr-wrap img {
+  width: 156px;
+  height: 156px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid var(--vp-c-border);
+}
+
+.about-me .info h3 {
+  margin: 0 0 10px 0;
+  font-family: var(--jd-font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.about-me .info p {
+  margin: 0 0 8px 0;
+  color: var(--vp-c-text-2);
+  font-size: 14.5px;
+  line-height: 1.78;
+}
+
+.about-me .wechat-id {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 20px;
+  background: var(--vp-c-brand-1);
+  color: #F9F7F2;
+  border-radius: 999px;
+  font-family: var(--jd-font-mono);
+  font-size: 13px;
+  font-weight: 600;
 }
 </style>
 
-<div class="pain-section">
+<div class="journal-guide-body">
 
-## 你是不是也有这些焦虑？
-
-<p class="subtitle">如果你中了3个以上，这个网站就是为你做的</p>
+<div class="journal-sec-head">
+  <span class="journal-eyebrow">SECTION 01 · DIAGNOSTIC</span>
+  <h2>你是不是也有这些焦虑？</h2>
+  <p class="subtitle">如果你中了 3 个以上，这本开源商业指南就是为你写的</p>
+</div>
 
 <div class="pain-grid">
   <div class="pain-card">
-    <h3>AI到底能不能帮我赚钱？</h3>
-    <p>朋友圈天天刷AI，但你不知道从何下手，怕花了钱打水漂。</p>
+    <span class="pain-idx">01 / ROI</span>
+    <h3>AI 到底能不能帮我赚钱？</h3>
+    <p>朋友圈天天刷 AI，但你不知道从何下手，怕花了钱和时间打水漂。</p>
   </div>
   <div class="pain-card">
-    <h3>GPT、Claude、Gemini选哪个？</h3>
-    <p>模型太多，每个都说自己最好，你根本分不清区别。</p>
+    <span class="pain-idx">02 / MODEL</span>
+    <h3>GPT、Claude、Gemini 选哪个？</h3>
+    <p>模型太多，每个都说自己最好，你根本分不清各自适用什么业务场景。</p>
   </div>
   <div class="pain-card">
-    <h3>竞品用AI降本了，我还在烧钱</h3>
-    <p>别人出图5秒花3毛，你拍一次花1万等14天。差距在拉大。</p>
+    <span class="pain-idx">03 / COST</span>
+    <h3>竞品用 AI 降本了，我还在烧钱</h3>
+    <p>别人出图 5 秒花 3 毛，你拍一次花 1 万等 14 天，成本差距在拉大。</p>
   </div>
   <div class="pain-card">
-    <h3>买了AI工具，团队不会用</h3>
-    <p>开通了账号没人用、用了也不知道怎么用好。93%的预算花在工具上，7%花在培训上。</p>
+    <span class="pain-idx">04 / TEAM</span>
+    <h3>买了 AI 工具，团队不会用</h3>
+    <p>开通了账号没人用、用了也不知道怎么用好。93% 预算花在工具，7% 花在培训。</p>
   </div>
 </div>
 
-## 几个关键数据
+<div class="journal-sec-head">
+  <span class="journal-eyebrow">SECTION 02 · KEY METRICS</span>
+  <h2>几个关键数据</h2>
+  <p class="subtitle">用公开一线实证，取代情绪化的 AI 焦虑</p>
+</div>
 
 <div class="data-bar">
   <div class="data-item">
     <span class="number">95%</span>
-    <span class="label">AI项目没有财务回报<br/><small>MIT 2025研究</small></span>
+    <span class="label">AI 项目没有财务回报<small>MIT 2025 研究</small></span>
   </div>
   <div class="data-item">
     <span class="number">80%</span>
-    <span class="label">单任务平均提效<br/><small>Anthropic 10万次对话数据</small></span>
+    <span class="label">单任务平均提效<small>Anthropic 10 万次对话</small></span>
   </div>
   <div class="data-item">
     <span class="number">40%</span>
-    <span class="label">Klarna裁员比例<br/><small>但收入反而翻倍</small></span>
+    <span class="label">Klarna 裁员比例<small>但收入反而翻倍</small></span>
   </div>
   <div class="data-item">
     <span class="number">0.03元</span>
-    <span class="label">AI出图单张成本<br/><small>传统拍摄万元级</small></span>
+    <span class="label">AI 出图单张成本<small>传统拍摄万元级</small></span>
   </div>
 </div>
 
-## 学习路线
-
-<div class="roadmap">
-  <div class="step"><span class="num">1</span> <a href="/roadmap#学会对话">对话</a></div>
-  <span class="arrow">→</span>
-  <div class="step"><span class="num">2</span> <a href="/roadmap#用现成能力">用现成能力</a></div>
-  <span class="arrow">→</span>
-  <div class="step"><span class="num">3</span> <a href="/roadmap#写自己的-skill">写Skill</a></div>
-  <span class="arrow">→</span>
-  <div class="step"><span class="num">4</span> <a href="/roadmap#接-mcp">接MCP</a></div>
-  <span class="arrow">→</span>
-  <div class="step"><span class="num">5</span> <a href="/roadmap#搭-agent">搭Agent</a></div>
-  <span class="arrow">→</span>
-  <div class="step"><span class="num">6</span> <a href="/roadmap#系统构建">系统构建</a></div>
+<div class="journal-sec-head">
+  <span class="journal-eyebrow">SECTION 03 · LEARNING PATH</span>
+  <h2>六步学习路线</h2>
+  <p class="subtitle">从第一次对话到构建企业级 AI 业务体系</p>
 </div>
 
-<p style="text-align:center;margin-top:12px;"><a href="/roadmap" style="color:var(--vp-c-brand-1);font-weight:600;font-size:14px;">查看完整学习路线 →</a></p>
+<div class="roadmap">
+  <div class="step"><span class="num">01</span> <a href="/roadmap#学会对话">对话</a></div>
+  <span class="arrow">→</span>
+  <div class="step"><span class="num">02</span> <a href="/roadmap#用现成能力">用现成能力</a></div>
+  <span class="arrow">→</span>
+  <div class="step"><span class="num">03</span> <a href="/roadmap#写自己的-skill">写 Skill</a></div>
+  <span class="arrow">→</span>
+  <div class="step"><span class="num">04</span> <a href="/roadmap#接-mcp">接 MCP</a></div>
+  <span class="arrow">→</span>
+  <div class="step"><span class="num">05</span> <a href="/roadmap#搭-agent">搭 Agent</a></div>
+  <span class="arrow">→</span>
+  <div class="step"><span class="num">06</span> <a href="/roadmap#系统构建">系统构建</a></div>
+</div>
 
-## 关于我
+<p style="text-align:center;margin-top:18px;"><a href="/roadmap" style="color:var(--vp-c-brand-1);font-weight:600;font-size:14px;text-decoration:none;border-bottom:1px solid var(--vp-c-brand-1);padding-bottom:2px;">查看完整学习路线 →</a></p>
+
+<div class="journal-sec-head">
+  <span class="journal-eyebrow">SECTION 04 · INTERACTIVE OS</span>
+  <h2>商业方法论交互专题</h2>
+  <p class="subtitle">与本指南同源的量化经营计算工具，全站日/夜刊自动同步</p>
+</div>
+
+<div class="tools-matrix">
+  <a href="/product-selection" class="tool-portal-card">
+    <div>
+      <span class="tool-portal-kicker">METHODOLOGY 01 · PRODUCT SELECTION OS</span>
+      <h3>消费品选品量化体检系统</h3>
+      <p>23 维消费品商业基本面图谱 × V2.0 双轨精确方程：0ms 实时测算单单真净利、冷启动 30 万资金水位与生命线一票否决红线。</p>
+    </div>
+    <span class="tool-portal-cta">进入选品体检系统 ↗</span>
+  </a>
+  <a href="/min-profit-model" class="tool-portal-card">
+    <div>
+      <span class="tool-portal-kicker">METHODOLOGY 02 · MINIMUM PROFITABLE MODEL</span>
+      <h3>企业最小盈利模型分析</h3>
+      <p>点线面战略拆解、一句话最小盈利模型自测工坊与经营毛利 S/A/B/C 帕累托分级计算器，先算清高 ROI 增长原点再扩张。</p>
+    </div>
+    <span class="tool-portal-cta">进入最小盈利模型 ↗</span>
+  </a>
+</div>
+
+<div class="journal-sec-head">
+  <span class="journal-eyebrow">SECTION 05 · EDITOR</span>
+  <h2>关于我</h2>
+</div>
 
 <div class="about-me">
   <div class="qr-wrap">
@@ -296,7 +480,7 @@ features:
     <h3>俊达 Junday</h3>
     <p>创业者，AI 实践者。这个网站的所有内容都是我用 AI 写的——没错，包括你正在看的这句话。</p>
     <p>如果你正在琢磨怎么把 AI 用到自己的生意里，加我聊聊。我可以根据你的业务情况，帮你梳理最适合的 AI 切入点，少走弯路。</p>
-    <span class="wechat-id">微信号：592146145</span>
+    <span class="wechat-id">WECHAT · 592146145</span>
   </div>
 </div>
 

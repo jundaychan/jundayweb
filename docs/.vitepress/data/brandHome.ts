@@ -301,7 +301,7 @@ export const selectedWorks: WorkItem[] = [
     tags: ['23 要素图谱', 'V2.0 数学引擎', '30 万冷启动测算'],
     href: '/product-selection',
     external: false,
-    openInNewTab: true,
+    openInNewTab: false,
     ctaText: '打开专题页',
     secondaryHref: 'https://xuanpin.junday.net',
     secondaryCtaText: '完整工作台',
@@ -318,7 +318,7 @@ export const selectedWorks: WorkItem[] = [
     tags: ['交互计算器', '帕累托分级', '商业建模'],
     href: '/min-profit-model',
     external: false,
-    openInNewTab: true,
+    openInNewTab: false,
     ctaText: '打开专题页',
   },
   {

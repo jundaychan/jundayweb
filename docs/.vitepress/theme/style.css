@@ -1,379 +1,856 @@
 /*
- * 设计系统：Anthropic / Claude 官方风格
- * 来源：VoltAgent/awesome-design-md — Claude DESIGN.md
+ * Junday Journal Design System — 全站统一独立商业杂志先锋设计系统
+ * Single Source of Truth（与首页 V3、/product-selection、/min-profit-model 100% 同源）
  *
- * 设计原则：
- * 1. 羊皮纸底色（#f5f4ed）— 温暖、像纸不像屏幕
- * 2. 赤陶品牌色（#c96442）— 土质感，刻意远离科技冷感
- * 3. 全暖色调灰阶 — 每个灰色都带黄棕底调，零冷灰
- * 4. Ring shadow（0px 0px 0px 1px）— 用阴影模拟边框，比真边框更柔
- * 5. 中文系统字体 — 零外部请求，中国访问零延迟
+ * 日刊暖米纸：#F9F7F2 画布 · #F2EFE8 / #FFFFFF 纸卡 · #171614 主墨 · #5E5A53 暖灰 · #B84A39 赤陶红
+ * 夜刊黑胶杂志：#0E0F11 画布 · #17181B / #1C1D20 纸卡 · #F3EFE6 主文 · #A49E94 次文 · #D9624F 炽热赤陶
  */
 
 /* ============================================================
-   色彩系统
+   1. 全站核心设计 Token（日刊默认）
    ============================================================ */
-
 :root {
-  /* --- 字体：中文系统字体 + Georgia 做英文衬线 --- */
-  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "PingFang SC",
-    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  --vp-font-family-mono: "JetBrains Mono", "Fira Code", Menlo, Monaco,
-    Consolas, "Courier New", monospace;
+  /* --- 三字体层级 --- */
+  --jd-font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+  --jd-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --jd-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* --- 品牌色：赤陶色（Anthropic Terracotta）--- */
-  --vp-c-brand-1: #c96442;
-  --vp-c-brand-2: #d97757;
-  --vp-c-brand-3: #e8845c;
-  --vp-c-brand-soft: rgba(201, 100, 66, 0.08);
+  --vp-font-family-base: var(--jd-font-sans);
+  --vp-font-family-mono: var(--jd-font-mono);
 
-  /* --- 背景色：羊皮纸（Parchment）--- */
-  --vp-c-bg: #f5f4ed;
-  --vp-c-bg-alt: #f0eee6;
-  --vp-c-bg-soft: #e8e6dc;
-  --vp-c-bg-mute: #e0ded4;
-  --vp-c-bg-elv: #faf9f5;
+  /* --- 色彩 Token（日刊暖米纸） --- */
+  --jd-bg: #F9F7F2;
+  --jd-surface: #FFFFFF;
+  --jd-surface-soft: #F2EFE8;
+  --jd-ink: #171614;
+  --jd-ink-secondary: #5E5A53;
+  --jd-ink-muted: #8A847A;
+  --jd-accent: #B84A39;
+  --jd-accent-hover: #9E3C2D;
+  --jd-accent-soft: rgba(184, 74, 57, 0.10);
+  --jd-border: rgba(23, 22, 20, 0.10);
+  --jd-border-strong: rgba(23, 22, 20, 0.20);
+  --jd-green: #2D6A4F;
+  --jd-amber: #B87A1E;
+  --jd-danger: #C44530;
 
-  /* --- 文字色：暖色调灰阶 --- */
-  --vp-c-text-1: #141413;
-  --vp-c-text-2: #5e5d59;
-  --vp-c-text-3: #87867f;
+  /* --- 彻底覆写 VitePress 品牌色与默认蓝/紫色系（零科技蓝紫残留） --- */
+  --vp-c-brand-1: #B84A39;
+  --vp-c-brand-2: #9E3C2D;
+  --vp-c-brand-3: #C95B49;
+  --vp-c-brand-soft: rgba(184, 74, 57, 0.10);
 
-  /* --- 边框：暖奶油色 --- */
-  --vp-c-divider: #f0eee6;
-  --vp-c-border: #e8e6dc;
-  --vp-c-gutter: #f0eee6;
+  --vp-c-indigo-1: #B84A39;
+  --vp-c-indigo-2: #9E3C2D;
+  --vp-c-indigo-3: #C95B49;
+  --vp-c-indigo-soft: rgba(184, 74, 57, 0.10);
 
-  /* --- 功能色 --- */
-  --vp-c-tip-1: #c96442;
-  --vp-c-tip-2: rgba(201, 100, 66, 0.14);
-  --vp-c-tip-3: rgba(201, 100, 66, 0.06);
-  --vp-c-warning-1: #b8860b;
-  --vp-c-warning-2: rgba(184, 134, 11, 0.14);
-  --vp-c-warning-3: rgba(184, 134, 11, 0.06);
-  --vp-c-danger-1: #b53333;
-  --vp-c-danger-2: rgba(181, 51, 51, 0.14);
-  --vp-c-danger-3: rgba(181, 51, 51, 0.06);
+  --vp-c-purple-1: #9E3C2D;
+  --vp-c-purple-2: #B84A39;
+  --vp-c-purple-3: #C95B49;
+  --vp-c-purple-soft: rgba(184, 74, 57, 0.10);
+
+  --vp-c-green-1: #2D6A4F;
+  --vp-c-green-2: #245740;
+  --vp-c-green-3: #377D5E;
+  --vp-c-green-soft: rgba(45, 106, 79, 0.10);
+
+  --vp-c-yellow-1: #B87A1E;
+  --vp-c-yellow-2: #996416;
+  --vp-c-yellow-3: #CE8E2E;
+  --vp-c-yellow-soft: rgba(184, 122, 30, 0.11);
+
+  --vp-c-red-1: #C44530;
+  --vp-c-red-2: #A63623;
+  --vp-c-red-3: #D65B46;
+  --vp-c-red-soft: rgba(196, 69, 48, 0.10);
+
+  /* --- 画布与表面 --- */
+  --vp-c-bg: #F9F7F2;
+  --vp-c-bg-alt: #F2EFE8;
+  --vp-c-bg-soft: #F2EFE8;
+  --vp-c-bg-mute: #EAE5DA;
+  --vp-c-bg-elv: #FFFFFF;
+  --vp-c-default-soft: rgba(23, 22, 20, 0.06);
+
+  /* --- 文字 --- */
+  --vp-c-text-1: #171614;
+  --vp-c-text-2: #5E5A53;
+  --vp-c-text-3: #8A847A;
+
+  /* --- 发丝边框 --- */
+  --vp-c-divider: rgba(23, 22, 20, 0.10);
+  --vp-c-border: rgba(23, 22, 20, 0.10);
+  --vp-c-gutter: rgba(23, 22, 20, 0.08);
+
+  /* --- 语义容器色（零蓝紫） --- */
+  --vp-c-tip-1: #B84A39;
+  --vp-c-tip-2: rgba(184, 74, 57, 0.14);
+  --vp-c-tip-3: rgba(184, 74, 57, 0.06);
+  --vp-c-tip-soft: rgba(184, 74, 57, 0.08);
+
+  --vp-c-note-1: #5E5A53;
+  --vp-c-note-soft: rgba(23, 22, 20, 0.05);
+
+  --vp-c-important-1: #9E3C2D;
+  --vp-c-important-soft: rgba(184, 74, 57, 0.09);
+
+  --vp-c-warning-1: #B87A1E;
+  --vp-c-warning-2: rgba(184, 122, 30, 0.16);
+  --vp-c-warning-3: rgba(184, 122, 30, 0.07);
+  --vp-c-warning-soft: rgba(184, 122, 30, 0.09);
+
+  --vp-c-danger-1: #C44530;
+  --vp-c-danger-2: rgba(196, 69, 48, 0.16);
+  --vp-c-danger-3: rgba(196, 69, 48, 0.07);
+  --vp-c-danger-soft: rgba(196, 69, 48, 0.09);
+
+  --vp-c-caution-1: #C44530;
+  --vp-c-caution-soft: rgba(196, 69, 48, 0.09);
+
+  /* --- 代码块 --- */
+  --vp-code-block-bg: #F2EFE8;
+  --vp-code-tab-bg: #EAE5DA;
+  --vp-code-copy-code-bg: #FFFFFF;
+  --vp-code-copy-code-hover-bg: #F9F7F2;
+  --vp-code-copy-code-border-color: rgba(23, 22, 20, 0.10);
+  --vp-code-line-highlight-color: rgba(184, 74, 57, 0.08);
 
   /* --- Hero 渐变 --- */
   --vp-home-hero-name-color: transparent;
   --vp-home-hero-name-background: linear-gradient(
     135deg,
-    #141413 0%,
-    #c96442 60%,
-    #d97757 100%
+    #171614 0%,
+    #B84A39 62%,
+    #9E3C2D 100%
   );
   --vp-home-hero-image-background-image: linear-gradient(
     -45deg,
-    #c96442 50%,
-    #d97757 50%
+    #B84A39 50%,
+    #D9624F 50%
   );
-  --vp-home-hero-image-filter: blur(44px);
+  --vp-home-hero-image-filter: blur(48px);
 
   /* --- 按钮 --- */
   --vp-button-brand-border: transparent;
-  --vp-button-brand-text: #faf9f5;
-  --vp-button-brand-bg: #c96442;
+  --vp-button-brand-text: #F9F7F2;
+  --vp-button-brand-bg: #B84A39;
   --vp-button-brand-hover-border: transparent;
-  --vp-button-brand-hover-text: #faf9f5;
-  --vp-button-brand-hover-bg: #b85a3a;
+  --vp-button-brand-hover-text: #FFFFFF;
+  --vp-button-brand-hover-bg: #9E3C2D;
   --vp-button-brand-active-border: transparent;
-  --vp-button-brand-active-text: #faf9f5;
-  --vp-button-brand-active-bg: #a55033;
+  --vp-button-brand-active-text: #FFFFFF;
+  --vp-button-brand-active-bg: #873225;
 
-  --vp-button-alt-border: #e8e6dc;
-  --vp-button-alt-text: #4d4c48;
-  --vp-button-alt-bg: #e8e6dc;
-  --vp-button-alt-hover-border: #d1cfc5;
-  --vp-button-alt-hover-text: #4d4c48;
-  --vp-button-alt-hover-bg: #e0ded4;
-}
+  --vp-button-alt-border: rgba(23, 22, 20, 0.14);
+  --vp-button-alt-text: #171614;
+  --vp-button-alt-bg: #FFFFFF;
+  --vp-button-alt-hover-border: #B84A39;
+  --vp-button-alt-hover-text: #B84A39;
+  --vp-button-alt-hover-bg: #F2EFE8;
 
-/* --- Dark Mode --- */
-.dark {
-  --vp-c-brand-1: #d97757;
-  --vp-c-brand-2: #e8845c;
-  --vp-c-brand-3: #c96442;
-  --vp-c-brand-soft: rgba(217, 119, 87, 0.1);
+  /* --- 本地搜索弹窗 --- */
+  --vp-local-search-bg: #F9F7F2;
+  --vp-local-search-result-bg: #FFFFFF;
+  --vp-local-search-result-border: rgba(23, 22, 20, 0.10);
+  --vp-local-search-result-selected-bg: #F2EFE8;
+  --vp-local-search-result-selected-border: #B84A39;
+  --vp-local-search-highlight-bg: rgba(184, 74, 57, 0.16);
+  --vp-local-search-highlight-text: #9E3C2D;
 
-  --vp-c-bg: #141413;
-  --vp-c-bg-alt: #1a1a19;
-  --vp-c-bg-soft: #252523;
-  --vp-c-bg-mute: #30302e;
-  --vp-c-bg-elv: #1e1e1c;
-
-  --vp-c-text-1: #faf9f5;
-  --vp-c-text-2: #b0aea5;
-  --vp-c-text-3: #87867f;
-
-  --vp-c-divider: #30302e;
-  --vp-c-border: #30302e;
-  --vp-c-gutter: rgba(255, 255, 255, 0.04);
-
-  --vp-c-tip-1: #d97757;
-  --vp-c-warning-1: #e6b422;
-  --vp-c-danger-1: #e05555;
-
-  --vp-button-brand-bg: #c96442;
-  --vp-button-brand-hover-bg: #d97757;
-  --vp-button-brand-active-bg: #e8845c;
-  --vp-button-alt-bg: #30302e;
-  --vp-button-alt-border: #30302e;
-  --vp-button-alt-text: #faf9f5;
-  --vp-button-alt-hover-bg: #3d3d3a;
-}
-
-@media (min-width: 640px) {
-  :root {
-    --vp-home-hero-image-filter: blur(56px);
-  }
-}
-
-@media (min-width: 960px) {
-  :root {
-    --vp-home-hero-image-filter: blur(68px);
-  }
+  /* --- 侧边栏背景 --- */
+  --vp-sidebar-bg-color: #F2EFE8;
+  --vp-nav-bg-color: rgba(249, 247, 242, 0.84);
 }
 
 /* ============================================================
-   排版增强
+   2. 夜刊模式（深曜石黑胶杂志）
    ============================================================ */
+.dark {
+  --jd-bg: #0E0F11;
+  --jd-surface: #1C1D20;
+  --jd-surface-soft: #17181B;
+  --jd-ink: #F3EFE6;
+  --jd-ink-secondary: #A49E94;
+  --jd-ink-muted: #767168;
+  --jd-accent: #D9624F;
+  --jd-accent-hover: #E57461;
+  --jd-accent-soft: rgba(217, 98, 79, 0.16);
+  --jd-border: rgba(249, 247, 242, 0.10);
+  --jd-border-strong: rgba(249, 247, 242, 0.20);
+  --jd-green: #48A87E;
+  --jd-amber: #E5A93C;
+  --jd-danger: #E8634B;
 
-/* 正文：宽松行高，编辑式阅读体验 */
-.vp-doc {
-  line-height: 1.75;
-  letter-spacing: 0.01em;
+  --vp-c-brand-1: #D9624F;
+  --vp-c-brand-2: #E57461;
+  --vp-c-brand-3: #C9523F;
+  --vp-c-brand-soft: rgba(217, 98, 79, 0.16);
+
+  --vp-c-indigo-1: #D9624F;
+  --vp-c-indigo-2: #E57461;
+  --vp-c-indigo-3: #C9523F;
+  --vp-c-indigo-soft: rgba(217, 98, 79, 0.16);
+
+  --vp-c-purple-1: #E57461;
+  --vp-c-purple-2: #D9624F;
+  --vp-c-purple-3: #C9523F;
+  --vp-c-purple-soft: rgba(217, 98, 79, 0.16);
+
+  --vp-c-green-1: #48A87E;
+  --vp-c-green-2: #5CC094;
+  --vp-c-green-3: #368E68;
+  --vp-c-green-soft: rgba(72, 168, 126, 0.15);
+
+  --vp-c-yellow-1: #E5A93C;
+  --vp-c-yellow-2: #F0BC58;
+  --vp-c-yellow-3: #C98E24;
+  --vp-c-yellow-soft: rgba(229, 169, 60, 0.15);
+
+  --vp-c-red-1: #E8634B;
+  --vp-c-red-2: #F27963;
+  --vp-c-red-3: #D14C36;
+  --vp-c-red-soft: rgba(232, 99, 75, 0.16);
+
+  --vp-c-bg: #0E0F11;
+  --vp-c-bg-alt: #151619;
+  --vp-c-bg-soft: #17181B;
+  --vp-c-bg-mute: #222429;
+  --vp-c-bg-elv: #1C1D20;
+  --vp-c-default-soft: rgba(249, 247, 242, 0.07);
+
+  --vp-c-text-1: #F3EFE6;
+  --vp-c-text-2: #A49E94;
+  --vp-c-text-3: #767168;
+
+  --vp-c-divider: rgba(249, 247, 242, 0.10);
+  --vp-c-border: rgba(249, 247, 242, 0.10);
+  --vp-c-gutter: rgba(249, 247, 242, 0.07);
+
+  --vp-c-tip-1: #D9624F;
+  --vp-c-tip-soft: rgba(217, 98, 79, 0.14);
+  --vp-c-note-1: #A49E94;
+  --vp-c-note-soft: rgba(249, 247, 242, 0.06);
+  --vp-c-important-1: #E57461;
+  --vp-c-important-soft: rgba(217, 98, 79, 0.15);
+  --vp-c-warning-1: #E5A93C;
+  --vp-c-warning-soft: rgba(229, 169, 60, 0.14);
+  --vp-c-danger-1: #E8634B;
+  --vp-c-danger-soft: rgba(232, 99, 75, 0.14);
+
+  --vp-code-block-bg: #151619;
+  --vp-code-tab-bg: #1C1D20;
+  --vp-code-copy-code-bg: #1C1D20;
+  --vp-code-copy-code-hover-bg: #25272C;
+  --vp-code-copy-code-border-color: rgba(249, 247, 242, 0.12);
+  --vp-code-line-highlight-color: rgba(217, 98, 79, 0.14);
+
+  --vp-home-hero-name-background: linear-gradient(
+    135deg,
+    #F3EFE6 0%,
+    #D9624F 65%,
+    #F08976 100%
+  );
+
+  --vp-button-brand-bg: #D9624F;
+  --vp-button-brand-text: #FFFFFF;
+  --vp-button-brand-hover-bg: #C9523F;
+  --vp-button-brand-active-bg: #B84A39;
+
+  --vp-button-alt-bg: #1C1D20;
+  --vp-button-alt-border: rgba(249, 247, 242, 0.14);
+  --vp-button-alt-text: #F3EFE6;
+  --vp-button-alt-hover-bg: #25272C;
+  --vp-button-alt-hover-border: #D9624F;
+  --vp-button-alt-hover-text: #F3EFE6;
+
+  --vp-local-search-bg: #151619;
+  --vp-local-search-result-bg: #1C1D20;
+  --vp-local-search-result-border: rgba(249, 247, 242, 0.10);
+  --vp-local-search-result-selected-bg: #23252A;
+  --vp-local-search-result-selected-border: #D9624F;
+  --vp-local-search-highlight-bg: rgba(217, 98, 79, 0.24);
+  --vp-local-search-highlight-text: #FFB8AB;
+
+  --vp-sidebar-bg-color: #151619;
+  --vp-nav-bg-color: rgba(14, 15, 17, 0.84);
 }
 
-/* 标题：暖黑，层次分明 */
-.vp-doc h1 {
-  font-weight: 700;
-  letter-spacing: -0.02em;
+/* ============================================================
+   3. 全局胶片纸张噪点层（赋予印刷杂志统一触感）
+   ============================================================ */
+.jd-film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.dark .jd-film-grain {
+  opacity: 0.04;
+}
+
+/* ============================================================
+   4. 顶部导航栏：玻璃杂志顶栏 + [J] 圆形单字标 + 日/夜刊胶囊
+   ============================================================ */
+.VPNavBar {
+  background: var(--vp-nav-bg-color) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--vp-c-divider) !important;
+}
+
+.VPNavBar.has-sidebar .content-body,
+.VPNavBar:not(.top) .content-body {
+  background: transparent !important;
+}
+
+.VPNavBarTitle .title {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--jd-font-serif) !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em;
+  color: var(--vp-c-text-1) !important;
+  border-bottom: none !important;
+}
+
+.VPNavBarTitle .logo {
+  display: none !important;
+}
+
+.jd-nav-orb {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--jd-ink);
+  color: var(--jd-bg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.dark .jd-nav-orb {
+  background: var(--jd-accent);
+  color: #FFFFFF;
+}
+
+.VPNavBarTitle .title:hover .jd-nav-orb {
+  transform: rotate(-10deg) scale(1.06);
+  background: var(--jd-accent);
+  color: #FFFFFF;
+}
+
+/* 桌面端隐藏 VitePress 默认小滑块，改用全站统一的「日刊 / 夜刊」胶囊 */
+@media (min-width: 768px) {
+  .VPNavBarAppearance {
+    display: none !important;
+  }
+}
+
+.jd-theme-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px;
+  margin-left: 10px;
+  border-radius: 999px;
+  border: 1px solid var(--jd-border-strong);
+  background: var(--vp-c-bg-elv);
+  color: var(--vp-c-text-1);
+  font-family: var(--jd-font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.jd-theme-pill:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+}
+
+.jd-theme-pill .jd-icon-sun,
+.jd-theme-pill .jd-label-night {
+  display: none;
+}
+
+.dark .jd-theme-pill .jd-icon-moon,
+.dark .jd-theme-pill .jd-label-day {
+  display: none;
+}
+
+.dark .jd-theme-pill .jd-icon-sun,
+.dark .jd-theme-pill .jd-label-night {
+  display: inline-block;
+}
+
+@media (max-width: 767px) {
+  .jd-theme-pill {
+    height: 30px;
+    padding: 0 9px;
+    margin-left: 6px;
+    margin-right: 4px;
+  }
+  .jd-theme-pill .jd-label-day,
+  .jd-theme-pill .jd-label-night {
+    display: none !important;
+  }
+}
+
+/* 导航链接与下拉菜单 */
+.VPNavBarMenuLink {
+  font-size: 13.5px !important;
+  font-weight: 500 !important;
+  color: var(--vp-c-text-2) !important;
+  padding: 0 10px !important;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuLink.active {
+  color: var(--vp-c-brand-1) !important;
+}
+
+.VPNavBarMenuGroup .button {
+  font-size: 13.5px !important;
+  color: var(--vp-c-text-2) !important;
+  padding: 0 10px !important;
+}
+
+.VPNavBarMenuGroup .button:hover,
+.VPNavBarMenuGroup.active .button {
+  color: var(--vp-c-brand-1) !important;
+}
+
+.VPMenu {
+  background: var(--vp-c-bg-elv) !important;
+  border: 1px solid var(--vp-c-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 16px 40px rgba(23, 22, 20, 0.12) !important;
+}
+
+.dark .VPMenu {
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.52) !important;
+}
+
+/* 搜索按钮：暖纸胶囊化 */
+.DocSearch-Button {
+  border-radius: 999px !important;
+  border: 1px solid var(--vp-c-border) !important;
+  background: var(--vp-c-bg-elv) !important;
+  height: 34px !important;
+  padding: 0 12px !important;
+}
+
+.DocSearch-Button:hover {
+  border-color: var(--vp-c-brand-1) !important;
+}
+
+.DocSearch-Button .DocSearch-Search-Icon {
+  color: var(--vp-c-text-2) !important;
+}
+
+.DocSearch-Button-Key {
+  border-color: var(--vp-c-border) !important;
+  color: var(--vp-c-text-3) !important;
+  font-family: var(--jd-font-mono) !important;
+}
+
+/* ============================================================
+   5. 侧边栏 & 页面大纲（Outline）
+   ============================================================ */
+.VPSidebar {
+  background: var(--vp-sidebar-bg-color) !important;
+  border-right: 1px solid var(--vp-c-divider) !important;
+}
+
+.VPSidebar .group + .group {
+  border-top: 1px solid var(--vp-c-divider);
+  padding-top: 12px;
+}
+
+.VPSidebarItem.level-0 > .item > .text {
+  font-family: var(--jd-font-mono);
+  font-size: 11.5px !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vp-c-text-3) !important;
+}
+
+.VPSidebarItem.is-active > .item .link > .text {
+  color: var(--vp-c-brand-1) !important;
+  font-weight: 600 !important;
+}
+
+.VPSidebarItem.is-active > .item {
+  position: relative;
+}
+
+.VPSidebarItem.is-active > .item::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 7px;
+  bottom: 7px;
+  width: 2.5px;
+  border-radius: 99px;
+  background: var(--vp-c-brand-1);
+}
+
+.VPDocAsideOutline .outline-marker {
+  background-color: var(--vp-c-brand-1) !important;
+  width: 2px !important;
+}
+
+.VPDocAsideOutline .outline-title {
+  font-family: var(--jd-font-mono);
+  font-size: 11px !important;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vp-c-text-3) !important;
+}
+
+.VPDocAsideOutline .outline-link.active {
+  color: var(--vp-c-brand-1) !important;
+  font-weight: 600;
+}
+
+/* ============================================================
+   6. 杂志级文档排版（.vp-doc）
+   ============================================================ */
+.vp-doc {
+  font-size: 15.5px;
+  line-height: 1.82;
+  letter-spacing: 0.008em;
   color: var(--vp-c-text-1);
 }
 
+.vp-doc h1 {
+  font-family: var(--jd-font-serif);
+  font-size: clamp(30px, 3.6vw, 40px);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: var(--vp-c-text-1);
+  margin-bottom: 18px;
+}
+
 .vp-doc h2 {
-  font-weight: 650;
-  letter-spacing: -0.01em;
-  margin-top: 48px;
-  padding-top: 24px;
+  font-family: var(--jd-font-serif);
+  font-size: clamp(22px, 2.4vw, 27px);
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  color: var(--vp-c-text-1);
+  margin-top: 52px;
+  padding-top: 26px;
   border-top: 1px solid var(--vp-c-divider);
 }
 
 .vp-doc h3 {
-  font-weight: 600;
-  margin-top: 32px;
+  font-weight: 700;
+  font-size: 18.5px;
+  margin-top: 34px;
+  color: var(--vp-c-text-1);
 }
 
-/* 段落间距 */
 .vp-doc p {
   margin: 16px 0;
+  color: var(--vp-c-text-1);
 }
 
-/* 链接：赤陶色，hover 下划线 */
+.vp-doc strong {
+  color: var(--vp-c-text-1);
+  font-weight: 700;
+}
+
+/* 链接：赤陶红 + 细腻下划线 */
 .vp-doc a {
   color: var(--vp-c-brand-1);
   text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.2s ease;
+  border-bottom: 1px solid rgba(184, 74, 57, 0.28);
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
 .vp-doc a:hover {
+  color: var(--vp-c-brand-2);
   border-bottom-color: var(--vp-c-brand-1);
 }
 
-/* ============================================================
-   表格
-   ============================================================ */
+/* 引用块：赤陶红左边框 + 暖纸衬线引言 */
+.vp-doc blockquote {
+  margin: 24px 0;
+  padding: 16px 22px;
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+  border-radius: 0 12px 12px 0;
+  color: var(--vp-c-text-2);
+}
 
+.vp-doc blockquote > p {
+  margin: 0;
+  color: var(--vp-c-text-1);
+  font-family: var(--jd-font-serif);
+  font-size: 16.5px;
+  line-height: 1.75;
+}
+
+/* 表格 */
 .vp-doc table {
+  display: table;
   border-collapse: separate;
   border-spacing: 0;
   border: 1px solid var(--vp-c-border);
-  border-radius: 8px;
+  border-radius: 12px;
   overflow: hidden;
   width: 100%;
+  background: var(--vp-c-bg-elv);
+}
+
+.vp-doc tr {
+  background: transparent !important;
+  border-top: none !important;
 }
 
 .vp-doc table th {
   background: var(--vp-c-bg-soft);
+  font-family: var(--jd-font-mono);
   font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: 0.03em;
   color: var(--vp-c-text-1);
+  border: none;
   border-bottom: 1px solid var(--vp-c-border);
-  padding: 10px 14px;
+  padding: 12px 15px;
   text-align: left;
-  font-size: 0.9em;
 }
 
 .vp-doc table td {
-  padding: 10px 14px;
+  padding: 11px 15px;
+  border: none;
   border-bottom: 1px solid var(--vp-c-divider);
-  font-size: 0.9em;
+  font-size: 14px;
+  color: var(--vp-c-text-2);
 }
 
 .vp-doc table tr:last-child td {
   border-bottom: none;
 }
 
-.vp-doc table tr:hover td {
+.vp-doc table tbody tr:hover td {
   background: var(--vp-c-bg-soft);
 }
 
-/* ============================================================
-   代码块
-   ============================================================ */
-
+/* 代码块 & 行内代码 */
 .vp-doc div[class*="language-"] {
   border: 1px solid var(--vp-c-border);
-  border-radius: 8px;
+  border-radius: 12px;
+  background-color: var(--vp-code-block-bg) !important;
+}
+
+.vp-doc [class*="language-"] > span.lang {
+  font-family: var(--jd-font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--vp-c-text-3);
 }
 
 .vp-doc :not(pre) > code {
+  font-family: var(--jd-font-mono);
   background: var(--vp-c-bg-soft);
   border: 1px solid var(--vp-c-divider);
-  border-radius: 4px;
+  border-radius: 5px;
   padding: 2px 6px;
-  font-size: 0.88em;
+  font-size: 0.86em;
   color: var(--vp-c-brand-1);
 }
 
-/* ============================================================
-   自定义容器
-   ============================================================ */
-
+/* 自定义提示框（Tip / Info / Warning / Danger / Important） */
 .vp-doc .custom-block {
-  border-radius: 8px;
+  border-radius: 12px;
   border: 1px solid var(--vp-c-border);
+  border-left-width: 3px;
   padding: 16px 20px;
+  margin: 22px 0;
 }
 
-.vp-doc .custom-block.tip {
-  border-color: rgba(201, 100, 66, 0.2);
-  background: rgba(201, 100, 66, 0.04);
+.vp-doc .custom-block-title {
+  font-family: var(--jd-font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.vp-doc .custom-block.tip,
+.vp-doc .custom-block.important {
+  border-color: rgba(184, 74, 57, 0.22);
+  border-left-color: var(--vp-c-brand-1);
+  background: var(--vp-c-tip-soft);
+}
+
+.vp-doc .custom-block.tip .custom-block-title,
+.vp-doc .custom-block.important .custom-block-title {
+  color: var(--vp-c-brand-1);
 }
 
 .vp-doc .custom-block.warning {
-  border-color: rgba(184, 134, 11, 0.2);
-  background: rgba(184, 134, 11, 0.04);
+  border-color: rgba(184, 122, 30, 0.24);
+  border-left-color: var(--vp-c-warning-1);
+  background: var(--vp-c-warning-soft);
 }
 
-.vp-doc .custom-block.danger {
-  border-color: rgba(181, 51, 51, 0.2);
-  background: rgba(181, 51, 51, 0.04);
+.vp-doc .custom-block.warning .custom-block-title {
+  color: var(--vp-c-warning-1);
 }
 
-.vp-doc .custom-block.info {
+.vp-doc .custom-block.danger,
+.vp-doc .custom-block.caution {
+  border-color: rgba(196, 69, 48, 0.25);
+  border-left-color: var(--vp-c-danger-1);
+  background: var(--vp-c-danger-soft);
+}
+
+.vp-doc .custom-block.danger .custom-block-title,
+.vp-doc .custom-block.caution .custom-block-title {
+  color: var(--vp-c-danger-1);
+}
+
+.vp-doc .custom-block.info,
+.vp-doc .custom-block.note {
   border-color: var(--vp-c-border);
+  border-left-color: var(--vp-c-text-2);
   background: var(--vp-c-bg-soft);
 }
 
-/* ============================================================
-   导航栏：毛玻璃 + 羊皮纸
-   ============================================================ */
-
-.VPNavBar {
-  background: rgba(245, 244, 237, 0.85) !important;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--vp-c-divider) !important;
+/* 上一篇 / 下一篇分页卡片 */
+.VPDocFooter .pager-link {
+  border-radius: 12px !important;
+  border: 1px solid var(--vp-c-border) !important;
+  background: var(--vp-c-bg-elv) !important;
+  transition: border-color 0.2s ease, transform 0.2s ease !important;
 }
 
-.dark .VPNavBar {
-  background: rgba(20, 20, 19, 0.85) !important;
+.VPDocFooter .pager-link:hover {
+  border-color: var(--vp-c-brand-1) !important;
+  transform: translateY(-1px);
 }
 
-/* ============================================================
-   侧边栏
-   ============================================================ */
-
-.VPSidebar .group + .group {
-  border-top: 1px solid var(--vp-c-divider);
-  padding-top: 10px;
-}
-
-/* 当前页面高亮 */
-.VPSidebarItem.is-active > .item .link > .text {
-  color: var(--vp-c-brand-1);
+.VPDocFooter .pager-link .title {
+  color: var(--vp-c-brand-1) !important;
   font-weight: 600;
 }
 
 /* ============================================================
-   Feature 卡片（首页）
+   7. /guide/ 封面页（Hero + Feature 卡片）杂志升级
    ============================================================ */
-
-.VPFeatures .VPFeature {
-  border: 1px solid var(--vp-c-border) !important;
-  background: var(--vp-c-bg-elv) !important;
-  border-radius: 12px !important;
-  transition: box-shadow 0.25s ease, transform 0.25s ease;
+.VPHero {
+  padding-top: calc(var(--vp-nav-height) + 48px) !important;
+  padding-bottom: 44px !important;
 }
-
-.VPFeatures .VPFeature:hover {
-  box-shadow: 0 0 0 1px #d1cfc5, rgba(0, 0, 0, 0.05) 0px 4px 24px;
-  transform: translateY(-2px);
-}
-
-.VPFeature .title {
-  color: var(--vp-c-text-1) !important;
-  font-weight: 650 !important;
-}
-
-.VPFeature .details {
-  color: var(--vp-c-text-2) !important;
-  line-height: 1.7 !important;
-}
-
-.VPFeature .link-text {
-  color: var(--vp-c-brand-1) !important;
-}
-
-/* ============================================================
-   Hero 区域
-   ============================================================ */
 
 .VPHero .name {
-  font-weight: 800 !important;
-  letter-spacing: -0.02em;
+  font-family: var(--jd-font-serif) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.025em;
+  line-height: 1.15 !important;
 }
 
 .VPHero .text {
+  font-family: var(--jd-font-serif) !important;
   color: var(--vp-c-text-1) !important;
-  font-weight: 600 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
 }
 
 .VPHero .tagline {
   color: var(--vp-c-text-2) !important;
   line-height: 1.8 !important;
+  font-size: 17px !important;
 }
 
-/* ============================================================
-   按钮增强
-   ============================================================ */
+.VPFeatures .VPFeature {
+  border: 1px solid var(--vp-c-border) !important;
+  background: var(--vp-c-bg-elv) !important;
+  border-radius: 16px !important;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
 
-.VPButton {
-  border-radius: 8px !important;
+.VPFeatures .VPFeature:hover {
+  border-color: var(--vp-c-brand-1) !important;
+  box-shadow: 0 12px 32px -14px rgba(23, 22, 20, 0.14);
+  transform: translateY(-2px);
+}
+
+.dark .VPFeatures .VPFeature:hover {
+  box-shadow: 0 14px 36px -14px rgba(0, 0, 0, 0.65);
+}
+
+.VPFeature .title {
+  font-family: var(--jd-font-serif) !important;
+  font-size: 18px !important;
+  color: var(--vp-c-text-1) !important;
+  font-weight: 700 !important;
+}
+
+.VPFeature .details {
+  color: var(--vp-c-text-2) !important;
+  line-height: 1.72 !important;
+}
+
+.VPFeature .link-text {
+  color: var(--vp-c-brand-1) !important;
   font-weight: 600 !important;
+}
+
+/* 按钮杂志胶囊风格 */
+.VPButton {
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+  padding: 0 22px !important;
   transition: all 0.2s ease !important;
 }
 
 .VPButton.brand:hover {
   transform: translateY(-1px);
-  box-shadow: 0 0 0 1px #c96442, rgba(201, 100, 66, 0.2) 0px 4px 16px;
+  box-shadow: 0 10px 24px -8px rgba(184, 74, 57, 0.42);
 }
 
 /* ============================================================
-   Footer
+   8. 文档站深炭黑品牌页脚（与全站弧形深黑页脚呼应）
    ============================================================ */
-
 .VPFooter {
-  border-top: 1px solid var(--vp-c-divider) !important;
-  background: var(--vp-c-bg-alt) !important;
+  border-top: 1px solid rgba(249, 247, 242, 0.10) !important;
+  background: #1C1D20 !important;
+  color: rgba(243, 239, 230, 0.72) !important;
+}
+
+.VPFooter .message,
+.VPFooter .copyright {
+  color: rgba(243, 239, 230, 0.72) !important;
+  font-family: var(--jd-font-mono);
+  font-size: 12px !important;
+  letter-spacing: 0.04em;
+}
+
+.VPFooter a {
+  color: #D9624F !important;
 }
 
 /* ============================================================
-   滚动条（WebKit）
+   9. 滚动条与平滑主题切换
    ============================================================ */
-
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -392,10 +869,6 @@
   background: var(--vp-c-text-2);
 }
 
-/* ============================================================
-   全局过渡动画（仅内容区域，不碰 VitePress 导航/侧边栏组件）
-   ============================================================ */
-
 .vp-doc,
 .vp-doc *,
 .VPHero,
@@ -405,17 +878,22 @@
 .VPFooter,
 .VPFooter * {
   transition-property: color, background-color, border-color, box-shadow;
-  transition-duration: 0.15s;
+  transition-duration: 0.18s;
   transition-timing-function: ease;
 }
 
-/* 排除不该有过渡的元素（仅限文档页，不干预品牌首页的 SVG 动效） */
-.vp-doc code, .vp-doc pre, .vp-doc pre *, .vp-doc img, .vp-doc svg, .vp-doc video, .vp-doc canvas {
+.vp-doc code,
+.vp-doc pre,
+.vp-doc pre *,
+.vp-doc img,
+.vp-doc svg,
+.vp-doc video,
+.vp-doc canvas {
   transition: none !important;
 }
 
 /* ============================================================
-   个人品牌杂志首页（/）：彻底隔离 VitePress 文档壳层
+   10. 个人品牌杂志首页（/）：彻底隔离 VitePress 文档壳层
    ============================================================ */
 .junday-brand-page .VPNav,
 .junday-brand-page .VPLocalNav,

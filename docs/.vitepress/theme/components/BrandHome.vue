@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
+import { useData } from 'vitepress'
 import {
   brandMeta,
   nowFocus,
@@ -15,6 +16,13 @@ import {
   type EssayItem,
   type WorkItem,
 } from '../../data/brandHome'
+import {
+  applyThemeToDom,
+  JUNDAY_THEME_KEY,
+  persistTheme,
+  readStoredTheme,
+  VP_APPEARANCE_KEY,
+} from '../themeSync'
 import PreloaderCurtain from './PreloaderCurtain.vue'
 import DotWaveCanvas from './DotWaveCanvas.vue'
 import AmbientBranchCanvas from './AmbientBranchCanvas.vue'
@@ -25,9 +33,9 @@ import SpotlightCursor from './SpotlightCursor.vue'
 import PhysicsPillsPlayground from './PhysicsPillsPlayground.vue'
 
 /* ============================================================
-   基础状态：双主题（日刊高对比暖白 / 夜刊深曜石黑）、幕布情绪、抽屉
+   基础状态：双主题（日刊暖米纸 / 夜刊深曜石黑，全站统一 junday-theme 同步）
    ============================================================ */
-const THEME_KEY = 'junday_editorial_theme_v3'
+const { isDark } = useData()
 const isNight = ref(false)
 const preloaderRef = ref<InstanceType<typeof PreloaderCurtain> | null>(null)
 const readerPanelRef = ref<HTMLElement | null>(null)
@@ -57,12 +65,19 @@ function showToast(msg: string) {
 }
 
 function toggleTheme() {
-  isNight.value = !isNight.value
-  try {
-    window.localStorage.setItem(THEME_KEY, isNight.value ? 'night' : 'day')
-  } catch {
-    // 忽略存储限制
-  }
+  const nextNight = !isNight.value
+  isNight.value = nextNight
+  isDark.value = nextNight
+  persistTheme(nextNight ? 'night' : 'day')
+}
+
+function handleThemeStorageSync(e: StorageEvent) {
+  if (e.key !== JUNDAY_THEME_KEY && e.key !== VP_APPEARANCE_KEY) return
+  const mode = readStoredTheme()
+  const nextNight = mode === 'night'
+  isNight.value = nextNight
+  isDark.value = nextNight
+  applyThemeToDom(mode)
 }
 
 function handlePreloaderReveal() {
@@ -618,21 +633,20 @@ onMounted(() => {
   if (typeof window === 'undefined') return
   reducedMotion.value = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-  try {
-    const saved = window.localStorage.getItem(THEME_KEY)
-    if (saved === 'night') isNight.value = true
-  } catch {
-    // 忽略
-  }
+  const storedMode = readStoredTheme()
+  isNight.value = storedMode === 'night'
+  isDark.value = isNight.value
+  persistTheme(storedMode)
+  window.addEventListener('storage', handleThemeStorageSync)
 
-  // 异步注入杂志衬线字体
+  // 异步注入杂志衬线字体（若 head 中尚未加载则补齐）
   const fontId = 'junday-editorial-fonts'
   if (typeof document !== 'undefined' && !document.getElementById(fontId)) {
     const link = document.createElement('link')
     link.id = fontId
     link.rel = 'stylesheet'
     link.href =
-      'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap'
+      'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap'
     document.head.appendChild(link)
   }
 
@@ -687,6 +701,7 @@ onUnmounted(() => {
   if (typeof window !== 'undefined') {
     window.removeEventListener('scroll', handleScroll)
     window.removeEventListener('resize', updateDeviceCapabilities)
+    window.removeEventListener('storage', handleThemeStorageSync)
   }
 })
 </script>
@@ -924,17 +939,13 @@ onUnmounted(() => {
                   </a>
                   <a
                     href="/product-selection"
-                    target="_blank"
-                    rel="noopener noreferrer"
                     class="btn-ghost"
                   >
-                    <span>选品量化体检</span>
+                    <span>选品体检</span>
                     <span aria-hidden="true">↗</span>
                   </a>
                   <a
                     href="/min-profit-model"
-                    target="_blank"
-                    rel="noopener noreferrer"
                     class="btn-ghost"
                   >
                     <span>最小盈利模型</span>
@@ -1358,8 +1369,6 @@ onUnmounted(() => {
                 ，并打造了用 23 维双轨方程做消费品决策的
                 <a
                   href="/product-selection"
-                  target="_blank"
-                  rel="noopener noreferrer"
                   class="inline-badge"
                 >
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
@@ -1386,8 +1395,6 @@ onUnmounted(() => {
                 ），以及帮助创业者先算清高 ROI 原点的交互工具
                 <a
                   href="/min-profit-model"
-                  target="_blank"
-                  rel="noopener noreferrer"
                   class="inline-badge"
                 >
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
@@ -1548,18 +1555,14 @@ onUnmounted(() => {
 
             <a
               href="/product-selection"
-              target="_blank"
-              rel="noopener noreferrer"
               class="footer-pill-btn"
             >
-              <span>选品量化体检</span>
+              <span>选品体检</span>
               <span aria-hidden="true">↗</span>
             </a>
 
             <a
               href="/min-profit-model"
-              target="_blank"
-              rel="noopener noreferrer"
               class="footer-pill-btn"
             >
               <span>最小盈利模型</span>
@@ -1716,16 +1719,12 @@ onUnmounted(() => {
                 <a href="/guide/" class="side-asset-chip">《AI 商业指南》文档站 ↗</a>
                 <a
                   href="/product-selection"
-                  target="_blank"
-                  rel="noopener noreferrer"
                   class="side-asset-chip"
                 >
                   消费品选品量化体检 ↗
                 </a>
                 <a
                   href="/min-profit-model"
-                  target="_blank"
-                  rel="noopener noreferrer"
                   class="side-asset-chip"
                 >
                   企业最小盈利模型 ↗
@@ -1896,29 +1895,29 @@ onUnmounted(() => {
 
 <style scoped>
 /* ============================================================
-   V3 先锋视觉冲击版设计令牌（高对比暖白纸刊 + 夜刊深曜石黑）
+   Junday Journal Design System（与全站 Single Source of Truth 精确对齐）
    ============================================================ */
 .editorial-root {
-  --paper: #f7f4ec;
-  --paper-soft: #efeae0;
-  --paper-elevated: #fffdf8;
-  --ink: #121210;
-  --ink-secondary: #4e4a44;
-  --ink-muted: #787269;
-  --accent: #c44530;
-  --accent-deep: #9c311f;
-  --accent-soft: rgba(196, 69, 48, 0.11);
-  --rule: rgba(18, 18, 16, 0.12);
-  --rule-strong: rgba(18, 18, 16, 0.24);
-  --pill-bg: rgba(247, 244, 236, 0.8);
-  --pill-border: rgba(18, 18, 16, 0.13);
-  --pill-shadow: 0 12px 34px rgba(18, 18, 16, 0.09);
-  --badge-bg: rgba(18, 18, 16, 0.055);
-  --badge-border: rgba(18, 18, 16, 0.14);
-  --marquee-color: rgba(18, 18, 16, 0.12);
-  --font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', Georgia, serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --paper: #F9F7F2;
+  --paper-soft: #F2EFE8;
+  --paper-elevated: #FFFFFF;
+  --ink: #171614;
+  --ink-secondary: #5E5A53;
+  --ink-muted: #8A847A;
+  --accent: #B84A39;
+  --accent-deep: #9E3C2D;
+  --accent-soft: rgba(184, 74, 57, 0.10);
+  --rule: rgba(23, 22, 20, 0.10);
+  --rule-strong: rgba(23, 22, 20, 0.22);
+  --pill-bg: rgba(249, 247, 242, 0.84);
+  --pill-border: rgba(23, 22, 20, 0.12);
+  --pill-shadow: 0 12px 34px rgba(23, 22, 20, 0.09);
+  --badge-bg: rgba(23, 22, 20, 0.055);
+  --badge-border: rgba(23, 22, 20, 0.12);
+  --marquee-color: rgba(23, 22, 20, 0.12);
+  --font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   position: relative;
   min-height: 100vh;
@@ -1931,23 +1930,23 @@ onUnmounted(() => {
 }
 
 .editorial-root.is-night {
-  --paper: #0e0f11;
-  --paper-soft: #15171a;
-  --paper-elevated: #1a1c20;
-  --ink: #f5f2ea;
-  --ink-secondary: #b9b3a7;
-  --ink-muted: #8b857b;
-  --accent: #e06145;
-  --accent-deep: #f27c61;
-  --accent-soft: rgba(224, 97, 69, 0.18);
-  --rule: rgba(245, 242, 234, 0.12);
-  --rule-strong: rgba(245, 242, 234, 0.24);
-  --pill-bg: rgba(18, 19, 22, 0.8);
-  --pill-border: rgba(245, 242, 234, 0.14);
+  --paper: #0E0F11;
+  --paper-soft: #17181B;
+  --paper-elevated: #1C1D20;
+  --ink: #F3EFE6;
+  --ink-secondary: #A49E94;
+  --ink-muted: #78736A;
+  --accent: #D9624F;
+  --accent-deep: #C9523F;
+  --accent-soft: rgba(217, 98, 79, 0.16);
+  --rule: rgba(249, 247, 242, 0.10);
+  --rule-strong: rgba(249, 247, 242, 0.22);
+  --pill-bg: rgba(23, 24, 27, 0.82);
+  --pill-border: rgba(249, 247, 242, 0.13);
   --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
-  --badge-bg: rgba(245, 242, 234, 0.08);
-  --badge-border: rgba(245, 242, 234, 0.16);
-  --marquee-color: rgba(245, 242, 234, 0.11);
+  --badge-bg: rgba(249, 247, 242, 0.08);
+  --badge-border: rgba(249, 247, 242, 0.14);
+  --marquee-color: rgba(249, 247, 242, 0.11);
 }
 
 .editorial-root * {
