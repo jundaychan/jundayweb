@@ -3055,9 +3055,12 @@ onUnmounted(() => {
 .now-compact-detail {
   display: block;
   font-size: 11.5px;
-  line-height: 1.42;
+  line-height: 1.4;
   color: var(--ink-secondary);
   margin-top: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .now-compact-arrow {
@@ -3672,7 +3675,7 @@ onUnmounted(() => {
 
 .gallery-row:hover .gallery-link-wrap,
 .gallery-row.is-hovered .gallery-link-wrap {
-  transform: translate3d(18px, 0, 0);
+  transform: translate3d(10px, 0, 0);
 }
 
 .gallery-index-col {
