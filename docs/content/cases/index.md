@@ -1,6 +1,11 @@
+---
+title: 类目实战总览与跨类目要素借鉴
+description: 把 14 要素拆解体系落到定制歌曲、定制冰箱贴、医美医院 IP 与礼物投放复盘四大实战战场，附礼品 × 美妆 5 大跨类目复用手法与五不抄红线。
+---
+
 # 类目实战总览 & 跨类目要素借鉴
 
-> 把 [14 要素拆解体系](/content/) 落到真实商业战场上：本模块覆盖 **定制歌曲**、**定制冰箱贴**、**医美医院 IP** 三大高差异化类目（客资私信型 × 电商直接下单型 × 强监管高信任 IP 型），叠加 **礼品 & 美妆自然爆款跨类目借鉴** 与 **礼物赛道聚光投放数据复盘**，每一篇都给到可直接开拍、可直接上线的要素作战卡与成品脚本。
+> **15 秒速读**：本模块把 [14 要素拆解体系](/content/) 落到三大高差异化商业战场——**客资私信型**（定制歌曲）、**电商挂车型**（定制冰箱贴）与**强监管高信任 IP 型**（医美医院 IP），并叠加 **礼品 × 美妆跨类目借鉴** 与 **161 条聚光真实花费复盘**，每篇都附可直接开拍的要素总卡与脚本骨架。
 
 ---
 
@@ -27,89 +32,88 @@
 做内容最怕「只在自己小圈子里互相抄」——定制歌曲同行全在抄「所有歌都在唱别人，只有这一首在唱你们」，结果四家同质化。**往外看两个类目**：
 
 - **看礼品类**：和我们抢的是**同一个送礼人、同一次「送什么」的决定**，教我们如何接住「想到头秃」的送礼决策。
-- **看美妆类**：小红书最卷的品类，和我们面临**同一种难题（看不见的好处怎么让眼睛看见）**，表达手法领先行业一个身位。
+- **看美妆类**：小红书最卷的品类，和我们面临<strong>同一种难题（看不见的好处怎么让眼睛看见）</strong>，表达手法领先行业一个身位。
 
-<div style="margin: 24px 0; overflow-x: auto;">
-  <svg viewBox="0 0 880 390" width="100%" style="min-width:680px; border-radius:16px; background:#F9F7F2; border:1px solid rgba(23,22,20,0.12); font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;" role="img" aria-label="跨类目要素复用矩阵">
+<div style="margin:24px 0;padding:18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);overflow-x:auto;">
+  <svg viewBox="0 0 880 390" style="width:100%;min-width:680px;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;" role="img" aria-label="跨类目要素复用矩阵">
     <!-- 标题栏 -->
-    <rect x="0" y="0" width="880" height="54" rx="16" fill="#171614" />
-    <rect x="0" y="38" width="880" height="16" fill="#171614" />
-    <text x="24" y="33" fill="#F9F7F2" font-size="16" font-weight="700">跨类目要素复用矩阵：把礼品（348 条）× 美妆（290 条）成熟打法迁回实战类目</text>
-    <text x="856" y="33" fill="#D9624F" font-size="12" font-weight="700" text-anchor="end">CROSS-CATEGORY TRANSFER</text>
+    <rect x="0" y="0" width="880" height="52" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
+    <text x="20" y="31" fill="var(--vp-c-text-1)" font-size="15" font-weight="700">跨类目要素复用矩阵：把礼品（348 条）× 美妆（290 条）成熟打法迁回实战类目</text>
+    <text x="860" y="31" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace" text-anchor="end">CROSS-CATEGORY TRANSFER</text>
     <!-- 表头 -->
-    <rect x="20" y="70" width="170" height="36" rx="8" fill="#EAE5DA" />
-    <rect x="198" y="70" width="214" height="36" rx="8" fill="#F2E2DE" />
-    <rect x="420" y="70" width="214" height="36" rx="8" fill="#E3EDE8" />
-    <rect x="642" y="70" width="218" height="36" rx="8" fill="#F3EBD8" />
-    <text x="105" y="93" fill="#171614" font-size="13" font-weight="700" text-anchor="middle">五招跨类目母体手法</text>
-    <text x="305" y="93" fill="#B84A39" font-size="13" font-weight="700" text-anchor="middle">礼品 / 美妆高赞原版</text>
-    <text x="527" y="93" fill="#2D6A4F" font-size="13" font-weight="700" text-anchor="middle">迁移 → 定制歌曲</text>
-    <text x="751" y="93" fill="#9A6414" font-size="13" font-weight="700" text-anchor="middle">迁移 → 定制冰箱贴</text>
+    <rect x="12" y="66" width="174" height="36" rx="8" fill="var(--vp-c-bg-soft)" />
+    <rect x="194" y="66" width="218" height="36" rx="8" fill="var(--jd-accent-soft)" />
+    <rect x="420" y="66" width="218" height="36" rx="8" fill="var(--vp-c-green-soft)" />
+    <rect x="646" y="66" width="222" height="36" rx="8" fill="var(--vp-c-yellow-soft)" />
+    <text x="99" y="89" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700" text-anchor="middle">五招跨类目母体手法</text>
+    <text x="303" y="89" fill="var(--jd-accent)" font-size="12.5" font-weight="700" text-anchor="middle">礼品 / 美妆高赞原版</text>
+    <text x="529" y="89" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700" text-anchor="middle">迁移 → 定制歌曲</text>
+    <text x="757" y="89" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700" text-anchor="middle">迁移 → 定制冰箱贴</text>
     <!-- Row 1 -->
-    <rect x="20" y="114" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="32" y="134" fill="#B84A39" font-size="11" font-weight="700">01 · 特征 / E04</text>
-    <text x="32" y="151" fill="#171614" font-size="13" font-weight="700">用「藏」字造发现感</text>
-    <rect x="198" y="114" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="210" y="135" fill="#171614" font-size="12" font-weight="600">把名字藏在项链里（10.5万赞）</text>
-    <text x="210" y="151" fill="#5E5A53" font-size="11">让收礼人从「收到」变「找到」</text>
-    <rect x="420" y="114" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="432" y="135" fill="#171614" font-size="12" font-weight="600">把 7 件小事藏在歌词里</text>
-    <text x="432" y="151" fill="#5E5A53" font-size="11">封面用「藏」，正文落成「暗号」</text>
-    <rect x="642" y="114" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="654" y="135" fill="#171614" font-size="12" font-weight="600">把婚纱照藏在礼盒最底层</text>
-    <text x="654" y="151" fill="#5E5A53" font-size="11">翻到最后一层才认出是自己</text>
+    <rect x="12" y="110" width="174" height="48" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
+    <text x="24" y="130" fill="var(--jd-accent)" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · 特征 / E04</text>
+    <text x="24" y="148" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">用「藏」字造发现感</text>
+    <rect x="194" y="110" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="206" y="131" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">把名字藏在项链里（10.5万赞）</text>
+    <text x="206" y="148" fill="var(--vp-c-text-2)" font-size="10.5">让收礼人从「收到」变「找到」</text>
+    <rect x="420" y="110" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="432" y="131" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">把 7 件小事藏在歌词里</text>
+    <text x="432" y="148" fill="var(--vp-c-text-2)" font-size="10.5">封面用「藏」，正文落成「暗号」</text>
+    <rect x="646" y="110" width="222" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="658" y="131" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">把婚纱照藏在礼盒最底层</text>
+    <text x="658" y="148" fill="var(--vp-c-text-2)" font-size="10.5">翻到最后一层才认出是自己</text>
     <!-- Row 2 -->
-    <rect x="20" y="168" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="32" y="188" fill="#B84A39" font-size="11" font-weight="700">02 · 类型 / E03</text>
-    <text x="32" y="205" fill="#171614" font-size="13" font-weight="700">按预算分档攻略</text>
-    <rect x="198" y="168" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="210" y="189" fill="#171614" font-size="12" font-weight="600">不同预算送礼建议（3.6万藏）</text>
-    <text x="210" y="205" fill="#5E5A53" font-size="11">收藏几乎等于点赞，按脑子顺序答</text>
-    <rect x="420" y="168" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="432" y="189" fill="#171614" font-size="12" font-weight="600">300内 / 500出头 / 预算充足</text>
-    <text x="432" y="205" fill="#5E5A53" font-size="11">天然映射 299 / 520 / 2980 三档</text>
-    <rect x="642" y="168" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="654" y="189" fill="#171614" font-size="12" font-weight="600">混进「百元内新婚礼物清单」</text>
-    <text x="654" y="205" fill="#5E5A53" font-size="11">不单独叫卖，做清单里最特别那件</text>
+    <rect x="12" y="166" width="174" height="48" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
+    <text x="24" y="186" fill="var(--jd-accent)" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">02 · 类型 / E03</text>
+    <text x="24" y="204" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">按预算分档攻略</text>
+    <rect x="194" y="166" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="206" y="187" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">不同预算送礼建议（3.6万藏）</text>
+    <text x="206" y="204" fill="var(--vp-c-text-2)" font-size="10.5">收藏几乎等于点赞，按脑子顺序答</text>
+    <rect x="420" y="166" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="432" y="187" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">300内 / 500出头 / 预算充足</text>
+    <text x="432" y="204" fill="var(--vp-c-text-2)" font-size="10.5">天然映射 299 / 520 / 2980 三档</text>
+    <rect x="646" y="166" width="222" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="658" y="187" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">混进「百元内新婚礼物清单」</text>
+    <text x="658" y="204" fill="var(--vp-c-text-2)" font-size="10.5">不单独叫卖，做清单里最特别那件</text>
     <!-- Row 3 -->
-    <rect x="20" y="222" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="32" y="242" fill="#2D6A4F" font-size="11" font-weight="700">03 · 实验 / E12 ★空位</text>
-    <text x="32" y="259" fill="#171614" font-size="13" font-weight="700">单变量左右对比</text>
-    <rect x="198" y="222" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="210" y="243" fill="#171614" font-size="12" font-weight="600">眼影从后往前 vs 从前往后扫</text>
-    <text x="210" y="259" fill="#5E5A53" font-size="11">30.9万赞 · 20.8万藏，一镜到底</text>
-    <rect x="420" y="222" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="432" y="243" fill="#171614" font-size="12" font-weight="600">通用情歌 vs 藏 3 暗号盲听</text>
-    <text x="432" y="259" fill="#5E5A53" font-size="11">只换歌词不换旋律，同行零竞品</text>
-    <rect x="642" y="222" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="654" y="243" fill="#171614" font-size="12" font-weight="600">平面亚克力 vs 浮雕侧面拿尺量</text>
-    <text x="654" y="259" fill="#5E5A53" font-size="11">同一张婚纱照，不打光完整对比</text>
+    <rect x="12" y="222" width="174" height="48" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
+    <text x="24" y="242" fill="var(--vp-c-green-1)" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">03 · 实验 / E12 ★空位</text>
+    <text x="24" y="260" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">单变量左右对比</text>
+    <rect x="194" y="222" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="206" y="243" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">眼影从后往前 vs 从前往后扫</text>
+    <text x="206" y="260" fill="var(--vp-c-text-2)" font-size="10.5">30.9万赞 · 20.8万藏，一镜到底</text>
+    <rect x="420" y="222" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="432" y="243" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">通用情歌 vs 藏 3 暗号盲听</text>
+    <text x="432" y="260" fill="var(--vp-c-text-2)" font-size="10.5">只换歌词不换旋律，同行零竞品</text>
+    <rect x="646" y="222" width="222" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="658" y="243" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">平面亚克力 vs 浮雕侧面拿尺量</text>
+    <text x="658" y="260" fill="var(--vp-c-text-2)" font-size="10.5">同一张婚纱照，不打光完整对比</text>
     <!-- Row 4 -->
-    <rect x="20" y="276" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="32" y="296" fill="#B84A39" font-size="11" font-weight="700">04 · 权威 / E09</text>
-    <text x="32" y="313" fill="#171614" font-size="13" font-weight="700">行内人身份讲细节</text>
-    <rect x="198" y="276" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="210" y="297" fill="#171614" font-size="12" font-weight="600">前迪奥产品经理 / 5年时尚编辑</text>
-    <text x="210" y="313" fill="#5E5A53" font-size="11">用户信「懂行」，已反感小博主铺量</text>
-    <rect x="420" y="276" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="432" y="297" fill="#171614" font-size="12" font-weight="600">词作者讲「怎么藏暗号不土」</text>
-    <text x="432" y="313" fill="#5E5A53" font-size="11">只讲写词专业度，严禁碰制作方式</text>
-    <rect x="642" y="276" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="654" y="297" fill="#171614" font-size="12" font-weight="600">画师讲「哪种照片做出来最像」</text>
-    <text x="654" y="313" fill="#5E5A53" font-size="11">坦诚「痣做不出但发夹能做」反加分</text>
+    <rect x="12" y="278" width="174" height="48" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
+    <text x="24" y="298" fill="var(--jd-accent)" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">04 · 权威 / E09</text>
+    <text x="24" y="316" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">行内人身份讲细节</text>
+    <rect x="194" y="278" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="206" y="299" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">前迪奥产品经理 / 5年时尚编辑</text>
+    <text x="206" y="316" fill="var(--vp-c-text-2)" font-size="10.5">用户信「懂行」，已反感小博主铺量</text>
+    <rect x="420" y="278" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="432" y="299" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">词作者讲「怎么藏暗号不土」</text>
+    <text x="432" y="316" fill="var(--vp-c-text-2)" font-size="10.5">只讲写词专业度，严禁碰制作方式</text>
+    <rect x="646" y="278" width="222" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="658" y="299" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">画师讲「哪种照片做出来最像」</text>
+    <text x="658" y="316" fill="var(--vp-c-text-2)" font-size="10.5">坦诚「痣做不出但发夹能做」反加分</text>
     <!-- Row 5 -->
-    <rect x="20" y="330" width="170" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="32" y="350" fill="#B84A39" font-size="11" font-weight="700">05 · 情绪 / E14</text>
-    <text x="32" y="367" fill="#171614" font-size="13" font-weight="700">观点在前，产品在后</text>
-    <rect x="198" y="330" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="210" y="351" fill="#171614" font-size="12" font-weight="600">原来变好是可以不惨烈的（3.2万赞）</text>
-    <text x="210" y="367" fill="#5E5A53" font-size="11">前面观点本身值钱，广告也不拉进度条</text>
-    <rect x="420" y="330" width="214" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="432" y="351" fill="#171614" font-size="12" font-weight="600">先聊「嘴笨的人怎么说爱」</text>
-    <text x="432" y="367" fill="#5E5A53" font-size="11">尾段自然落到「所以我写进了歌里」</text>
-    <rect x="642" y="330" width="218" height="46" rx="8" fill="#FFFFFF" stroke="rgba(23,22,20,0.08)" />
-    <text x="654" y="351" fill="#171614" font-size="12" font-weight="600">先聊「几千张合照为何不再看」</text>
-    <text x="654" y="367" fill="#5E5A53" font-size="11">落到「放去每天开冰箱都会看的地方」</text>
+    <rect x="12" y="334" width="174" height="48" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
+    <text x="24" y="354" fill="var(--jd-accent)" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">05 · 情绪 / E14</text>
+    <text x="24" y="372" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">观点在前，产品在后</text>
+    <rect x="194" y="334" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="206" y="355" fill="var(--vp-c-text-1)" font-size="11.2" font-weight="600">原来变好是可以不惨烈的（3.2万赞）</text>
+    <text x="206" y="372" fill="var(--vp-c-text-2)" font-size="10.5">前面观点本身值钱，广告也不拉进度条</text>
+    <rect x="420" y="334" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="432" y="355" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">先聊「嘴笨的人怎么说爱」</text>
+    <text x="432" y="372" fill="var(--vp-c-text-2)" font-size="10.5">尾段自然落到「所以我写进了歌里」</text>
+    <rect x="646" y="334" width="222" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="658" y="355" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="600">先聊「几千张合照为何不再看」</text>
+    <text x="658" y="372" fill="var(--vp-c-text-2)" font-size="10.5">落到「放去每天开冰箱都会看的地方」</text>
   </svg>
 </div>
 
@@ -192,4 +196,7 @@
 - 深入阅读电商挂车型高颜值实物全案：[实战 02 · 定制冰箱贴全链路](/content/cases/custom-magnet)
 - 深入阅读强监管高信任获客 IP 全案：[实战 03 · 医美医院 IP（含红线与 18 条脚本框架）](/content/cases/medical-aesthetics)
 - 深入阅读真金白银跑量数据复盘：[礼物赛道投放爆款 6 大招数拆解](/content/cases/gift-teardown)
-- 返回交互式总控实验室：[内容营销科学总控页 →](/content-science)
+
+---
+
+**阅读导航** — [← 上一篇：90 天学习与表格模板](/content/playbook/roadmap-templates) · [下一篇：实战 01 · 定制歌曲全链路 →](/content/cases/custom-song) · [返回交互总控台](/content-science)

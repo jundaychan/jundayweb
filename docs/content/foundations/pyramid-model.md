@@ -5,7 +5,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 
 # 要素金字塔 2.0
 
-> 三大核心模型的第一个。[什么是要素](/content/foundations/what-is-element) 讲了要素是什么，[专项思维](/content/foundations/specialized-thinking) 讲了怎么批量拿到，这一篇回答：**这么多要素，彼此是什么上下游依赖关系？**
+> **15 秒速读**：三大核心模型的第一个。纵切一条内容的上下游依赖——回答<strong>这么多要素，彼此是什么上下游依赖关系？</strong>上层定整片设定，中层过十道心理关，底层收拢成可复用的最小内核。
 
 ## 一、三层金字塔与塔外特征全景
 
@@ -15,23 +15,23 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
   <svg viewBox="0 0 820 384" role="img" aria-label="要素金字塔 2.0 三层架构与塔外特征图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ELEMENT PYRAMID 2.0 · 上层定设定 → 中层过关口 → 底层最小内核</text>
     <!-- 顶层：整片设定 -->
-    <polygon points="410,36 226,126 594,126" fill="rgba(184,74,57,0.12)" stroke="#B84A39" stroke-width="1.5" stroke-linejoin="round" />
-    <text x="410" y="72" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">TOP · 全局 4（整条片的设定）</text>
+    <polygon points="410,36 226,126 594,126" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.5" stroke-linejoin="round" />
+    <text x="410" y="72" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">TOP · 全局 4（整条片的设定）</text>
     <text x="410" y="96" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">需求 × 人群 × 类型 × 特征</text>
     <text x="410" y="116" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">打给谁 · 为什么买 · 怎么拍 · 整体长什么样</text>
     <!-- 箭头 1 -->
     <text x="410" y="144" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5">▼ 决定了下面能用什么、该用什么（上层错，全盘归零）</text>
     <!-- 中层：片段说服 -->
-    <polygon points="200,154 620,154 708,248 112,248" fill="rgba(217,160,62,0.13)" stroke="var(--vp-c-yellow-1)" stroke-width="1.5" stroke-linejoin="round" />
+    <polygon points="200,154 620,154 708,248 112,248" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-width="1.5" stroke-linejoin="round" />
     <text x="410" y="176" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">MIDDLE · 片段里的说服（每段回答用户心里一道关）</text>
     <!-- 脚本 5+ 左框 -->
     <rect x="158" y="186" width="242" height="52" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.45" />
-    <text x="279" y="206" text-anchor="middle" fill="#B84A39" font-size="12.5" font-weight="700">脚本 5+ · 讲道理</text>
-    <text x="279" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12">痛点 · 场景 · 品类PK · USP · 权威</text>
+    <text x="279" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="12.5" font-weight="700">脚本 5+ · 讲道理</text>
+    <text x="279" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5">痛点 · 场景 · 品类PK · USP · 权威</text>
     <!-- 视觉 5+ 右框 -->
     <rect x="420" y="186" width="242" height="52" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
     <text x="541" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">视觉 5+ · 给证据、给感觉</text>
-    <text x="541" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12">同框 · 超级效果 · 实验 · 符号动作 · 情绪</text>
+    <text x="541" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5">同框 · 超级效果 · 实验 · 符号动作 · 情绪</text>
     <!-- 箭头 2 -->
     <text x="410" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5">▼ 收拢到最能促成下单的那一个高复用片段</text>
     <!-- 底层：最小内核 -->
@@ -40,7 +40,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
     <text x="410" y="317" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">最值得沉淀入库的成品核心资产 · 配套公式：内容 GMV = 要素₁ × 要素₂ × … × 要素ₙ</text>
     <!-- 塔外框 -->
     <rect x="70" y="338" width="680" height="34" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-text-3)" stroke-dasharray="5,4" />
-    <text x="410" y="359" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12"><tspan font-weight="700" fill="var(--vp-c-text-1)">塔外特征：</tspan>塔内装不下的显性风格（短句、快切、大字报字幕、特殊 BGM…）统一归进「特征」；塔内约 14–15 类，塔外可达上千个</text>
+    <text x="410" y="359" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5"><tspan font-weight="700" fill="var(--vp-c-text-1)">塔外特征：</tspan>塔内装不下的显性风格（短句、快切、大字报字幕、特殊 BGM…）统一归进「特征」；塔内约 14–15 类，塔外可达上千个</text>
   </svg>
 </div>
 
@@ -67,13 +67,13 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
   <svg viewBox="0 0 820 376" role="img" aria-label="48 秒教育信息流素材装入要素金字塔完整映射图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">CASE MAPPING · 48 秒 AI 教育样片（DEMO-001）装入金字塔</text>
     <!-- 上层 -->
-    <rect x="16" y="38" width="788" height="92" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="32" y="60" fill="#B84A39" font-size="12" font-weight="700">上层 · 全局四要素（整片设定）</text>
+    <rect x="16" y="38" width="788" height="92" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="32" y="60" fill="var(--jd-accent)" font-size="12" font-weight="700">上层 · 全局四要素（整片设定）</text>
     <text x="32" y="82" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E01 需求：</tspan>孩子成绩太差，想尽快提上来　　<tspan font-weight="700">E02 人群：</tspan>补课无效的初中生家长（出镜：普通中年妈妈）</text>
     <text x="32" y="102" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E03 类型：</tspan>素人家长自述 + App 录屏混剪；外壳类型为「黑板大字报 + 极端成绩数字」</text>
     <text x="32" y="121" fill="var(--vp-c-text-2)" font-size="12"><tspan font-weight="700" fill="var(--vp-c-text-1)">E04 特征：</tspan>黑板大字报 + 分屏秒表；全片 6 处把抽象形容词换成具体数字或名词（5 处数字化、1 处名词化）</text>
     <!-- 中层左：脚本 -->
-    <rect x="16" y="142" width="386" height="146" rx="12" fill="rgba(217,160,62,0.13)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
+    <rect x="16" y="142" width="386" height="146" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="32" y="166" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700">中层 · 脚本五要素（讲道理）</text>
     <text x="32" y="190" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E05 痛点：</tspan>不是不努力，是不知道这道题在考什么</text>
     <text x="32" y="211" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E06 场景：</tspan>暑假每天半小时，开学见效（收尾促单）</text>
@@ -84,13 +84,13 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
     <rect x="416" y="142" width="388" height="146" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="432" y="166" fill="var(--vp-c-green-1)" font-size="12" font-weight="700">中层 · 视觉五要素（给证据、给感觉）</text>
     <text x="432" y="190" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E10 同框：</tspan>素色针织衫妈妈 + 黑板 + 画满红叉的试卷</text>
-    <text x="432" y="211" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E11 超级效果：</tspan>48 秒出完整思路<tspan fill="#B84A39">（短板：只达普通效果）</tspan></text>
+    <text x="432" y="211" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E11 超级效果：</tspan>48 秒出完整思路<tspan fill="var(--jd-accent)">（短板：只达普通效果）</tspan></text>
     <text x="432" y="232" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E12 实验：</tspan>左右分屏秒表：自己做 18 分钟 vs App 48 秒</text>
-    <text x="432" y="253" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E13 符号动作：</tspan><tspan fill="#B84A39">缺失（短板：可补「红笔画圈连线」）</tspan></text>
+    <text x="432" y="253" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E13 符号动作：</tspan><tspan fill="var(--jd-accent)">缺失（短板：可补「红笔画圈连线」）</tspan></text>
     <text x="432" y="274" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E14 情绪：</tspan>前期无奈 → 中段笃定 → 收尾含泪笑</text>
     <!-- 底层：最小内核 -->
-    <rect x="16" y="300" width="788" height="62" rx="12" fill="var(--vp-c-bg-soft)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="32" y="324" fill="#B84A39" font-size="12.5" font-weight="700">底层 · 最小内核（20–28 秒分屏对比片段）</text>
+    <rect x="16" y="300" width="788" height="62" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="32" y="324" fill="var(--jd-accent)" font-size="12.5" font-weight="700">底层 · 最小内核（20–28 秒分屏对比片段）</text>
     <text x="32" y="346" fill="var(--vp-c-text-1)" font-size="12">「自己做 18 分钟没头绪 vs 问一句 48 秒全出来」——短促、一眼看懂、直接证效，换任意开头和出镜家长都能整段搬走复用。</text>
   </svg>
 </div>
@@ -108,12 +108,12 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 
 | 层级 | 要素 | 在这条脚本里的落地实例 |
 | --- | --- | --- |
-| **上层** | 需求 / 人群 / 类型 / 特征 | 卷翘不晕妆 / 要约会的年轻女生 / 真人试用口播 / **形容词名词化（太阳花·苍蝇腿·熊猫眼）** |
+| **上层** | 需求 / 人群 / 类型 / 特征 | 卷翘不晕妆 / 要约会的年轻女生 / 真人试用口播 / <strong>形容词名词化（太阳花·苍蝇腿·熊猫眼）</strong> |
 | **中层·脚本** | 品类 PK / 场景 / USP / 痛点 | 把假睫毛换成这个 / 夏天一整天、约会 / 羽感纤维、防水防汗 / 结块、晕成熊猫眼 |
 | **中层·视觉** | 符号动作 / 超级效果 | 沿睫毛根部随手刷几下 / 根根分明的「太阳花」 |
 | **底层** | 最小内核 | 「随手刷几下 → 根根分明太阳花」这一动作 + 这一镜头 + 这句话 |
 
-教育和美妆两个毫不相干的品类，放进金字塔后的骨架完全同构——这就是模型的威力：**跨品类的内容可以用同一套坐标来拆解、对比和复用。**
+教育和美妆两个毫不相干的品类，放进金字塔后的骨架完全同构——这就是模型的威力：<strong>跨品类的内容可以用同一套坐标来拆解、对比和复用。</strong>
 
 ---
 
@@ -136,7 +136,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 ### 3. 三条实操修正（避开僵化教条）
 - **场景放最后不是浪费**：放开头拿时间关联、放中间拿使用代入、放收尾给「现在下单」的理由，位置取决于任务；
 - **最小内核是片段，不只是文案**：入库时必须把画面镜头、动作与台词打包存储；
-- **情绪是「双波动」**：画面里的人有波动、看视频的人也跟着波动，只有前者只是在表演。
+- <strong>情绪是「双波动」</strong>：画面里的人有波动、看视频的人也跟着波动，只有前者只是在表演。
 
 ---
 
@@ -165,7 +165,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
       <tr>
         <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">美妆个护</td>
         <td>—</td>
-        <td style="background:rgba(184,74,57,0.14);color:#B84A39;font-weight:700;border-radius:6px;">弱</td>
+        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
         <td>—</td><td>—</td><td>—</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
@@ -183,7 +183,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
       <tr>
         <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">食品饮料</td>
         <td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
-        <td style="background:rgba(184,74,57,0.14);color:#B84A39;font-weight:700;border-radius:6px;">弱</td>
+        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
         <td>—</td><td>—</td>
       </tr>
@@ -192,7 +192,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
         <td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td style="background:rgba(184,74,57,0.14);color:#B84A39;font-weight:700;border-radius:6px;">弱</td>
+        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
         <td>—</td>
       </tr>
@@ -204,9 +204,9 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
         <td>—</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
         <td>—</td>
-        <td style="background:rgba(184,74,57,0.14);color:#B84A39;font-weight:700;border-radius:6px;">弱</td>
-        <td style="background:rgba(184,74,57,0.14);color:#B84A39;font-weight:700;border-radius:6px;">弱</td>
-        <td style="background:rgba(184,74,57,0.14);color:#B84A39;font-weight:700;border-radius:6px;">弱</td>
+        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
+        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
+        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
       </tr>
       <tr>
@@ -228,20 +228,18 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 
 | 发展阶段 | 核心目标 | 优先攻克的要素 |
 | --- | --- | --- |
-| **新品期（0→1）** | 验证方向与成交 | 需求、人群、场景、USP，优先跑通最小内核 |
-| **增长期（1→10）** | 单点放量 | 外壳专项批量换壳 + 内核逐帧打磨 |
-| **稳定期（10→100）** | 多点开花 | 外壳细分叠壳、新类型、塔外特征、明星/权威背书 |
+| <strong>新品期（0→1）</strong> | 验证方向与成交 | 需求、人群、场景、USP，优先跑通最小内核 |
+| <strong>增长期（1→10）</strong> | 单点放量 | 外壳专项批量换壳 + 内核逐帧打磨 |
+| <strong>稳定期（10→100）</strong> | 多点开花 | 外壳细分叠壳、新类型、塔外特征、明星/权威背书 |
 | **衰退期** | 寻找第二曲线 | 全塔重检，挖掘新人群或开发全新 USP |
 
 ---
 
 ## 六、拆解实操与 AI 数据结构意义
 
-- **从上往下拆、从上往下查错**：内容跑不动时，先查上层设定对不对，再查中层十道关哪道掉人，最后查最小内核是否够硬。**上层错位，下层修不好。**
+- **从上往下拆、从上往下查错**：内容跑不动时，先查上层设定对不对，再查中层十道关哪道掉人，最后查最小内核是否够硬。<strong>上层错位，下层修不好。</strong>
 - **要素库的天然 Schema**：在搭建 AI 内容中台时，上层 4 要素就是每条素材的检索索引标签，中层 10 要素是结构化字段，最小内核是可直接调用的高转化成片模块，塔外特征则是开放扩展字段。
 - **适用边界**：本模型原生面向以「成交下单」为终点的短视频；若做品牌心智、知识号或纯种草，需把底层「最小内核」的目标替换为收藏、关注或品牌记忆点。
-
-> 下一篇：[外壳内核模型](/content/foundations/shell-core-model) — 纵切看清了层级，接下来按**时间轴横切**，解决「时间有限先做哪一段」的产能密码。
 
 ---
 
@@ -251,3 +249,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 - [串起 14 要素拆一条片](/content/workflow/case-walkthrough)
 - [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)
 - [全局四要素总览](/content/elements/global-summary)
+
+---
+
+**阅读导航** — [← 上一篇：专项思维](/content/foundations/specialized-thinking) · [下一篇：外壳内核模型 →](/content/foundations/shell-core-model) · [返回交互总控台](/content-science)

@@ -90,35 +90,35 @@ description: 14要素终极收官指南。一文打通拆解逻辑四层次、14
     <!-- 行 5: 05 痛点 -->
     <line x1="16" y1="210" x2="816" y2="210" stroke="var(--jd-border)" />
     <text x="24" y="200" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">05 痛点（脚本）</text>
-    <rect x="176" y="186" width="250" height="18" rx="9" fill="var(--jd-amber, #B87A1E)" />
+    <rect x="176" y="186" width="250" height="18" rx="9" fill="#B87A1E" />
     <text x="301" y="199" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">1–10s 共鸣钩子</text>
-    <rect x="444" y="188" width="110" height="14" rx="7" fill="rgba(217, 160, 62, 0.45)" />
-    <text x="499" y="199" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">10–20s 痛点原理</text>
+    <rect x="444" y="186" width="118" height="18" rx="9" fill="rgba(217, 160, 62, 0.36)" />
+    <text x="503" y="199" text-anchor="middle" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">10–20s 痛点原理</text>
     <!-- 行 6: 06 场景 -->
     <line x1="16" y1="240" x2="816" y2="240" stroke="var(--jd-border)" />
     <text x="24" y="230" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">06 场景（脚本）</text>
-    <rect x="176" y="216" width="166" height="18" rx="9" fill="var(--jd-amber, #B87A1E)" />
+    <rect x="176" y="216" width="166" height="18" rx="9" fill="#B87A1E" />
     <text x="259" y="229" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">0–5s 时节钩子</text>
-    <rect x="444" y="216" width="176" height="18" rx="9" fill="var(--jd-green, #2D6A4F)" />
+    <rect x="444" y="216" width="176" height="18" rx="9" fill="#2D6A4F" />
     <text x="532" y="229" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">10–30s 使用代入演示</text>
-    <rect x="688" y="218" width="84" height="14" rx="7" fill="rgba(217, 160, 62, 0.35)" />
-    <text x="730" y="229" text-anchor="middle" font-size="9.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">节点促单</text>
+    <rect x="684" y="216" width="90" height="18" rx="9" fill="rgba(217, 160, 62, 0.35)" />
+    <text x="729" y="229" text-anchor="middle" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">节点促单</text>
     <!-- 行 7: 07 品类PK -->
     <line x1="16" y1="270" x2="816" y2="270" stroke="var(--jd-border)" />
     <text x="24" y="260" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">07 品类PK（脚本）</text>
-    <rect x="366" y="246" width="176" height="18" rx="9" fill="var(--jd-amber, #B87A1E)" />
+    <rect x="366" y="246" width="176" height="18" rx="9" fill="#B87A1E" />
     <text x="454" y="259" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">8–20s 接口转折 → 内核前段</text>
     <!-- 行 8: 08 USP -->
     <line x1="16" y1="300" x2="816" y2="300" stroke="var(--jd-border)" />
     <text x="24" y="290" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">08 USP（脚本）</text>
-    <rect x="480" y="276" width="218" height="18" rx="9" fill="var(--jd-green, #2D6A4F)" />
+    <rect x="480" y="276" width="218" height="18" rx="9" fill="#2D6A4F" />
     <text x="589" y="289" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">15–40s 内核核心骨架 (1+3+N)</text>
     <!-- 行 9: 09 权威 -->
     <line x1="16" y1="330" x2="816" y2="330" stroke="var(--jd-border)" />
     <text x="24" y="320" font-size="11.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">09 权威（跨层）</text>
-    <rect x="176" y="306" width="166" height="18" rx="9" fill="var(--jd-amber, #B87A1E)" />
+    <rect x="176" y="306" width="166" height="18" rx="9" fill="#B87A1E" />
     <text x="259" y="319" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">0–5s 凭什么听你</text>
-    <rect x="520" y="306" width="184" height="18" rx="9" fill="var(--jd-green, #2D6A4F)" />
+    <rect x="520" y="306" width="184" height="18" rx="9" fill="#2D6A4F" />
     <text x="612" y="319" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">20–40s 凭什么信卖点</text>
     <!-- 行 10: 10 同框 -->
     <line x1="16" y1="360" x2="816" y2="360" stroke="var(--jd-border)" />
@@ -128,28 +128,28 @@ description: 14要素终极收官指南。一文打通拆解逻辑四层次、14
     <!-- 行 11: 11 超级效果 -->
     <line x1="16" y1="390" x2="816" y2="390" stroke="var(--jd-border)" />
     <text x="24" y="380" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">11 超级效果（视觉）</text>
-    <rect x="176" y="366" width="132" height="18" rx="9" fill="var(--jd-accent, #B84A39)" />
+    <rect x="176" y="366" width="132" height="18" rx="9" fill="#B84A39" />
     <text x="242" y="379" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">1–3s 外壳闪现</text>
-    <rect x="520" y="366" width="146" height="18" rx="9" fill="var(--jd-accent, #B84A39)" />
+    <rect x="520" y="366" width="146" height="18" rx="9" fill="#B84A39" />
     <text x="593" y="379" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">20–35s 内核主峰</text>
-    <rect x="758" y="368" width="50" height="14" rx="7" fill="rgba(184, 74, 57, 0.35)" />
-    <text x="783" y="379" text-anchor="middle" font-size="9" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">回放</text>
+    <rect x="754" y="366" width="56" height="18" rx="9" fill="rgba(184, 74, 57, 0.35)" />
+    <text x="782" y="379" text-anchor="middle" font-size="10" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">回放</text>
     <!-- 行 12: 12 实验 -->
     <line x1="16" y1="420" x2="816" y2="420" stroke="var(--jd-border)" />
     <text x="24" y="410" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">12 实验（视觉）</text>
-    <rect x="444" y="396" width="222" height="18" rx="9" fill="var(--jd-green, #2D6A4F)" />
+    <rect x="444" y="396" width="222" height="18" rx="9" fill="#2D6A4F" />
     <text x="555" y="409" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">10–35s 证据段（过滤视觉 + 强化内核）</text>
     <!-- 行 13: 13 符号动作 -->
     <line x1="16" y1="450" x2="816" y2="450" stroke="var(--jd-border)" />
     <text x="24" y="440" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">13 符号动作（视觉）</text>
-    <rect x="176" y="426" width="132" height="18" rx="9" fill="var(--jd-accent, #B84A39)" />
+    <rect x="176" y="426" width="132" height="18" rx="9" fill="#B84A39" />
     <text x="242" y="439" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">1–3s 钩住停留</text>
-    <rect x="496" y="426" width="142" height="18" rx="9" fill="rgba(184, 74, 57, 0.72)" />
+    <rect x="496" y="426" width="142" height="18" rx="9" fill="rgba(184, 74, 57, 0.80)" />
     <text x="567" y="439" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">效果段完整复现</text>
     <!-- 行 14: 14 情绪 -->
     <line x1="16" y1="480" x2="816" y2="480" stroke="var(--jd-border)" />
     <text x="24" y="470" font-size="11.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">14 情绪（视觉）</text>
-    <rect x="176" y="456" width="166" height="18" rx="9" fill="var(--jd-accent, #B84A39)" />
+    <rect x="176" y="456" width="166" height="18" rx="9" fill="#B84A39" />
     <text x="259" y="469" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF" font-family="var(--jd-font-sans)">0–5s 情绪外壳</text>
     <rect x="348" y="458" width="462" height="14" rx="7" fill="rgba(184, 74, 57, 0.25)" />
     <text x="579" y="469" text-anchor="middle" font-size="10" font-weight="600" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">全片起伏曲线 × 放大乘数（收尾落温柔/笃定峰值）</text>
@@ -187,18 +187,18 @@ description: 14要素终极收官指南。一文打通拆解逻辑四层次、14
     <text x="36" y="122" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：「明星权威」对该品类是 S 权重</text>
     <text x="272" y="80" text-anchor="middle" font-size="18" font-weight="700" fill="var(--jd-accent, #B84A39)">×</text>
     <rect x="284" y="16" width="234" height="118" rx="11" fill="rgba(184, 74, 57, 0.13)" stroke="var(--jd-accent, #B84A39)" stroke-width="1.5" />
-    <text x="302" y="42" font-size="15" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">② 分数 Score</text>
-    <text x="302" y="64" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：「这一个」具体执行够不够顶？</text>
-    <text x="302" y="86" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• S / A / B / C 灰度分级（非 0 即 1）</text>
-    <text x="302" y="104" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 靠拆微细节拉出差距（99 → 101）</text>
-    <text x="302" y="122" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：具体请的这位明星执行只到 B 分</text>
+    <text x="298" y="42" font-size="15" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-serif)">② 分数 Score</text>
+    <text x="298" y="64" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：「这一个」具体执行够不够顶？</text>
+    <text x="298" y="86" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• S / A / B / C 灰度分级（非 0 即 1）</text>
+    <text x="298" y="104" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 靠拆微细节拉出差距（99 → 101）</text>
+    <text x="298" y="122" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：具体请的这位明星执行只到 B 分</text>
     <text x="530" y="80" text-anchor="middle" font-size="18" font-weight="700" fill="var(--jd-accent, #B84A39)">×</text>
     <rect x="542" y="16" width="240" height="118" rx="11" fill="rgba(45, 106, 79, 0.13)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.5" />
-    <text x="560" y="42" font-size="15" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">③ 组合 Combination</text>
-    <text x="560" y="64" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：跟它相乘的搭档够不够顶？</text>
-    <text x="560" y="86" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 组合数量多不多？搭档是不是 S 级？</text>
-    <text x="560" y="104" font-size="11.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• S 级配 B/C 级搭档，整条被直接拉平</text>
-    <text x="560" y="122" font-size="11" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：1.01 × 1.01 = 1.02 · 0.9 × 0.9 = 0.81</text>
+    <text x="556" y="42" font-size="15" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-serif)">③ 组合 Combination</text>
+    <text x="556" y="64" font-size="12" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">问：跟它相乘的搭档够不够顶？</text>
+    <text x="556" y="86" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• 组合数量多不多？搭档是不是 S 级？</text>
+    <text x="556" y="104" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">• S 级配 B/C 级搭档，整条被直接拉平</text>
+    <text x="556" y="122" font-size="10.5" fill="var(--jd-ink-muted)" font-family="var(--jd-font-mono)">例：1.01² = 1.02 · 0.9² = 0.81</text>
     <!-- 底部：64分状态警告对比条 -->
     <rect x="18" y="150" width="764" height="86" rx="11" fill="var(--jd-surface-soft)" stroke="var(--jd-border-strong)" />
     <text x="36" y="174" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">乘法模型的残酷真相：「64 分状态」 vs 「S 级复利」</text>
@@ -337,6 +337,17 @@ description: 14要素终极收官指南。一文打通拆解逻辑四层次、14
 | **对标选错对象** | 想做金句专项，却对标了一个靠视觉爆量、文案很弱的品牌 | **要素化对标**：谁的这个要素最强就对标谁，主动跨行 |
 | **拆完不测 / 单点搬运** | 拆出结论就结束；或只抄句式漏了原片的权威与情绪 | 先数清原爆款有几个要素再动手，4–5 条起控制单变量测新 |
 
----
+::: tip 全体系 · 14 要素实战决策总口诀
+- **诊断四步**：不爆先排非内容，再按 **数量 → 权重 → 分数 → 组合** 依次定病因，**绝不在 64 分状态里盲目加预算**。
+- **专项四律**：高权重前端先开专项；公式初评配人工复核；一次只动单变量、4–5 条起测新裁决；**外延跨行借打法，内延深挖建壁垒**。
+:::
 
-**下一步实战入口**：掌握全部 14 要素、跨层二维矩阵与评级逻辑后，直接进入实战工作流——查看 [串起 14 要素拆一条片](/content/workflow/case-walkthrough) 与 [14 条要素拆解提示词](/content/prompts/14-elements-prompts)，立刻把这套科学体系跑进团队的日常生产。
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/elements/cross-layer-matrix" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一篇：跨层性与二维矩阵</a>
+    <a href="/content/workflow/case-walkthrough" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">实战工作流：串起 14 要素拆一条片 →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/global-summary" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">回到全局四要素</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content/prompts/14-elements-prompts" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 条要素拆解提示词</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

@@ -1,17 +1,115 @@
 ---
-title: 要素 10 · 同框：45° 仰角与第 1 帧纵向信息密度
+title: 10 同框：45° 仰角与第 1 帧纵向信息密度
 description: 同框决定这货看起来给谁用、值多少钱。深度精讲同时对比视觉错觉、45度仰角原则、纵向叠层、过度归因法、三类目实战与消费者行为学底层原理。
 ---
 
-# 要素 10 · 同框
+# 10 同框：45° 仰角与第 1 帧纵向信息密度
 
-> **视觉层第 1 关 · 回答眼睛最先确认的问题：「这是给谁用的？大概值多少钱？」**
+> **一句话定义**：同框就是**和货一起出现在画面里的人、场、物，还有声音**。观众会不假思索地把同一个画框里的东西看成「一类」，所以同框决定了这货看起来像不像给我用的、配不配这个价。**货还是那个货，同框的人变了、场变了，货在观众眼里的感觉就彻底变了。**
+>
+> 同框是 14 个要素中仅有的两个纯视觉要素之一（另一个是 [符号动作](/content/elements/e13-signature-action)）。只要有画面就有同框——你不能「不做同框」，只能「做好」或「做差」。
 
-## 一句话定义
+---
 
-同框就是**和货一起出现在画面里的人、场、物，还有声音**。观众会不假思索地把同一个画框里的东西看成「一类」，所以同框决定了这货看起来像不像给我用的、配不配这个价。**货还是那个货，同框的人变了、场变了，货在观众眼里的感觉就彻底变了。**
+## 落地卡：拿到产品就能用
 
-同框是 14 个要素中仅有的两个纯视觉要素之一（另一个是 [符号动作](/content/elements/e13-signature-action)）。它从第 1 帧起贯穿全片——只要有画面就有同框，你不能「不做同框」，只能「做好」或「做差」。
+> 这一节给一线执行直接开工用；后面各节讲底层图解、案例拆解与行为学原理，卡住了再往下翻。
+
+**它管什么**：管住画面里除了货以外的人、场、物、声音，让用户一眼判断「这是给谁用的、大概值多少钱」。
+
+**主战位置**：**第 1 帧起贯穿全片**（纯视觉要素；最生死攸关的是 **0–3 秒开头那一帧**的纵向 3–5 层叠满）。
+
+### 拿到产品的 4 步实操
+
+| 步骤 | 做什么 | 产出物 | 建议耗时 |
+|---|---|---|---|
+| **1. 定** | 用一句话写目标人群，再写三行：① 本人长什么样（年龄、穿着、家里什么样）；② 高半个身位长什么样（同一类人里更精致、更有办法一点）；③ 过高红线在哪（出现什么会觉得「跟我不是一类人」） | 一张《仰角卡》（本人 / 高半个身位 / 过高红线各一行） | 20 分钟 |
+| **2. 列** | 按「人、场、物、声音」四格，每格列 3–5 个候选；每个候选写清「它借给货什么属性」（像我 / 显贵 / 专业 / 有氛围）。先过度归因多列，牵强的也写上 | 15–20 个候选元素的同框池 | 30 分钟 |
+| **3. 搭** | 挑出开头第 1 帧，叠 3–5 层：一个人或一双手 + 一个场 + 一两样关键物 + 一种声音。每样对照《仰角卡》判过低/恰好/过高，借错方向的直接删掉 | 开头帧同框单 + 1 张试拍截帧 | 1 小时（含试拍） |
+| **4. 测** | 挑 1 个最拿不准的元素，其余全部不动，只替换这 1 个变量，发 2–3 个控制变量版本 | 追踪 3 秒完播率与评论区「这是给谁的」反馈；回写「确定 / 存疑」 | 3–7 天 |
+
+::: tip 最快的三个起手式
+1. **截帧数层法**：把同行跑量 Top 20 的开头第 1 帧全部截下来，数一数每帧里除了货还有哪几样东西、各自借了什么属性。
+2. **向上提半格**：去小红书或朋友圈看目标用户自己发的真实居家图，在此基础上把光线、整洁度、穿搭往上提半格。
+3. **2 秒三词测试**：拿你的试拍截帧给一位目标用户看 2 秒，问「你觉得这是给谁用的？大概多少钱？第一印象哪三个词？」——答不上来或跑偏，立刻重搭。
+:::
+
+### 可直接套用的 8 套同框镜头模板
+
+- **借身份（人）**：「【和目标用户同龄同身份的人】，穿【比平时精致一点的日常服】，在【他家里也会有的空间】」
+- **借归属（场）**：「货放在【目标用户家里真实高频的位置：冰箱门 / 书桌 / 床头】，旁边带一件【真实生活痕迹】」
+- **借身价（物）**：「货 + 【礼盒 / 亚麻桌布 / 自然侧光 / 木托盘】，旁边补一件【日常小物把距离拉回来】」
+- **借专业（场+物）**：「【白大褂 / 黑板 / 解剖头模 / 实验台】入画，货放旁边，【人或手】正在用它讲解」
+- **借场合（隆重时刻）**：「挂在【普通人一年也够得着的一次隆重：七夕 / 婚礼 / 生日 / 纪念日】上，带【蛋糕蜡烛 / 请柬 / 手捧花】」
+- **前后对比同框**：「同一张桌、同一束光，左边【旧方案或原照片】，右边【产品成品】」
+- **开头第 1 帧叠层**：「人【＿＿】 + 场【＿＿】 + 物【＿＿】 + 大字【＿＿】 + 声音【＿＿】」
+- **声音同框**：「用【同期声 / 地方口音 / 真实环境音】，拒绝【和人群气质割裂的罐头音乐】」
+
+### S / A / B / C 打分标准
+
+| 等级 | 判定标准 | 典型示例 |
+|---|---|---|
+| **S 级** | 开头第 1 帧叠 3 层以上且不杂乱；人、场都在「高半个身位」；每样元素借的属性都精准服务于货；关键元素单独测过，知道哪样起作用 | 教育 DEMO-001 开头：素色针织衫妈妈 + 黑板「数学 29」+ 红叉试卷 + 手指点着 + 带口音同期声 |
+| **A 级** | 仰角对、借的属性也对，但开头第 1 帧只有 1–2 层显得偏薄；或者所有元素都没单独测过，分不清谁在起作用 | 定制冰箱贴摆在亚麻桌布上，自然光好看，但画面里只有它单摆着 |
+| **B 级** | 有同框但极其随手，说不出借了什么属性：纯白底、纯产品特写，或者出镜人「换谁来都行」 | 白底棚拍，衣服平铺 |
+| **C 级** | 仰角严重错位（豪宅全妆像广告，或桌面杂乱显廉价）；借的属性与货拆台；或直接撞品类合规红线 | 大码女装用偏瘦平模穿大一号、背后夹子收腰；医美画面出现患者脸或价目表 |
+
+### 三个典型类目填表示范
+
+| 类目 | 目标人群 & 高半个身位 | 开头第 1 帧同框（人 + 场 + 物 + 声） | 借什么属性 | 绝对红线 |
+|---|---|---|---|---|
+| **定制歌曲** | 恋爱 1–3 年的普通上班族；高半个身位是小两居暖光客厅里的 25–30 岁情侣 | 不露脸也能拍：两只牵着的手 + 蛋糕与蜡烛 + 系丝带的相框 + 背景响起副歌第 1 句 | 亲密感、恰到好处的仪式感 | 不用豪宅豪车；「真人歌手演唱」相关画面（唱片机/MV 投影）仅限高客单珍藏档，平价档不出现话筒、录音棚、歌手，不暗示制作方式 |
+| **定制冰箱贴** | 给闺蜜挑结婚礼物的伴娘；高半个身位是精致一点的婚礼现场布置 | 打印出的原照片与浮雕成品并排 + 婚礼请柬与手捧花一角 + 香槟色缎带礼盒 + 侧窗自然光 | 婚礼氛围、礼品身价（告别地摊感） | 不放进景区文创杂货堆；照片须获授权；特写只拍发夹、耳环这一级工艺可达的细节 |
+| **医美注射** | 25–45 岁、有顾虑还没下决心打针的女性；高半个身位是专业但不像网红的医生 | 白大褂、素净妆的医生 + 诊室桌上的面诊单与红笔 + 解剖头模 + 未拆封合规玻尿酸（品牌打码）+ 诊室环境音 | 专业度、「先讲风险的人」的安心感 | 患者不出镜；不出现价目表、促销海报、术前术后对比；特定管制针剂产品与包装不入镜；涉及具体合规门诊投放前须先取广审证明 |
+
+### 常见翻车与修正路线图
+
+<div style="margin:20px 0;padding:16px 14px 12px;border-radius:14px;border:1px solid var(--jd-border);background:var(--jd-surface);">
+  <svg viewBox="0 0 760 228" width="100%" style="max-width:760px;height:auto;display:block;margin:0 auto;" role="img" aria-label="同框要素常见翻车与修正对照图">
+    <defs>
+      <marker id="cf-fix" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--jd-green, #2D6A4F)" />
+      </marker>
+    </defs>
+    <!-- 表头 -->
+    <text x="168" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">常见翻车症状</text>
+    <text x="562" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">标准修正处方</text>
+    <!-- Row 1 -->
+    <rect x="20" y="34" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
+    <text x="34" y="57" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">越贵越好：</tspan>豪宅全妆，评论说「有钱人用的」</text>
+    <line x1="326" y1="53" x2="386" y2="53" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
+    <rect x="394" y="34" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
+    <text x="408" y="57" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">退回半个身位：换成用户家里也会有的场景与人</text>
+    <!-- Row 2 -->
+    <rect x="20" y="82" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
+    <text x="34" y="105" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">画面只有货：</tspan>截帧里数不出两样陪衬元素</text>
+    <line x1="326" y1="101" x2="386" y2="101" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
+    <rect x="394" y="82" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
+    <text x="408" y="105" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">补一双手 / 一个场景物 / 一种声音，开头叠满 3 层</text>
+    <!-- Row 3 -->
+    <rect x="20" y="130" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
+    <text x="34" y="153" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">背景随手乱：</tspan>外卖盒、电线乱入，拆台显廉价</text>
+    <line x1="326" y1="149" x2="386" y2="149" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
+    <rect x="394" y="130" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
+    <text x="408" y="153" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">先清场再布景：留下的每一样都要说得出借什么</text>
+    <!-- Row 4 -->
+    <rect x="20" y="178" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
+    <text x="34" y="201" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">把猜测当结论：</tspan>默认某元素有效，从没单测过</text>
+    <line x1="326" y1="197" x2="386" y2="197" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
+    <rect x="394" y="178" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
+    <text x="408" y="201" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">标「存疑」排进控制变量测试，一次只换它一个</text>
+  </svg>
+  <p style="margin:8px 0 0;text-align:center;font-size:12.5px;color:var(--jd-ink-muted);">图 4：同框四大高频翻车点与直接可执行的修正处方。</p>
+</div>
+
+### 发布前 6 问清单
+
+- [ ] 开头第 1 帧除了货，能清楚数出 3 样东西吗？每样借的属性说得出来吗？
+- [ ] 出镜人和场景是否比目标用户高半个身位，没有高到「跟我不是一类人」？
+- [ ] 借的属性是否是这件货真正需要的？有没有哪样杂物在暗中拆台？
+- [ ] 是否清掉了无关杂物、别家品牌或违规红线元素？
+- [ ] 声音（同期声、口音、环境音、配乐）是刻意选过的，还是随便套的？
+- [ ] 拿不准有没有用的元素标了「存疑」、排进下一轮单变量测试了吗？
 
 ---
 
@@ -118,13 +216,13 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
     <text x="414" y="44" font-size="14.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">纵向：同一帧内叠 4 层（同框杠杆）</text>
     <text x="414" y="64" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">第 1 帧瞬间交付身份、场域、证据与真实感</text>
     <rect x="414" y="76" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
-    <text x="426" y="92" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 1 · 人：40 岁妈妈 · 素色针织衫（借同路人身份）</text>
+    <text x="424" y="92" font-size="11" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 1 · 人：40 岁妈妈 · 素色针织衫（借同路人身份）</text>
     <rect x="414" y="104" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
-    <text x="426" y="120" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 2 · 场：家用小黑板 · 黄底黑字「数学 29」（借教学感）</text>
+    <text x="424" y="120" font-size="11" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 2 · 场：家用小黑板 · 黄字「数学 29」（借教学感）</text>
     <rect x="414" y="132" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
-    <text x="426" y="148" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 3 · 物：满是红叉的试卷 · 手指点着（借亲历真实感）</text>
+    <text x="424" y="148" font-size="11" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 3 · 物：满是红叉的试卷 · 手指点着（借亲历真实感）</text>
     <rect x="414" y="160" width="328" height="24" rx="6" fill="var(--jd-surface)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1" />
-    <text x="426" y="176" font-size="11.5" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 4 · 声：带地方口音的同期声（借「不是演员」感）</text>
+    <text x="424" y="176" font-size="11" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">层 4 · 声：带地方口音的同期声（借「不是演员」感）</text>
     <text x="578" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-sans)">一帧叠 4–5 个信息元素 · 0 秒时间成本</text>
   </svg>
   <p style="margin:8px 0 0;text-align:center;font-size:12.5px;color:var(--jd-ink-muted);">图 3：纵向信息密度是前 3 秒完播率的隐藏杠杆——信息量大反而不容易划走。</p>
@@ -132,107 +230,9 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 
 ---
 
-## 二、落地卡：拿到产品就能用
+## 二、深度精讲：第一性原理与三大跨类目实战
 
-**它管什么**：画面里除了货以外的人、场、物、声音，让用户一眼判断「这是给谁用的、值多少钱」。最关键的是 **0–3 秒开头那一帧**。
-
-### 拿到产品的 4 步实操
-
-| 步骤 | 做什么 | 产出物 | 建议耗时 |
-|---|---|---|---|
-| **1. 定** | 用一句话写目标人群，再写三行：① 本人长什么样（年龄、穿着、家里什么样）；② 高半个身位长什么样（同一类人里更精致、更有办法一点）；③ 过高红线在哪（出现什么会觉得「跟我不是一类人」） | 一张《仰角卡》（本人 / 高半个身位 / 过高红线各一行） | 20 分钟 |
-| **2. 列** | 按「人、场、物、声音」四格，每格列 3–5 个候选；每个候选写清「它借给货什么属性」（像我 / 显贵 / 专业 / 有氛围）。先过度归因多列，牵强的也写上 | 15–20 个候选元素的同框池 | 30 分钟 |
-| **3. 搭** | 挑出开头第 1 帧，叠 3–5 层：一个人或一双手 + 一个场 + 一两样关键物 + 一种声音。每样对照《仰角卡》判过低/恰好/过高，借错方向的直接删掉 | 开头帧同框单 + 1 张试拍截帧 | 1 小时（含试拍） |
-| **4. 测** | 挑 1 个最拿不准的元素，其余全部不动，只替换这 1 个变量，发 2–3 个控制变量版本 | 追踪 3 秒完播率与评论区「这是给谁的」反馈；回写「确定 / 存疑」 | 3–7 天 |
-
-::: tip 最快的三个起手式
-1. **截帧数层法**：把同行跑量 Top 20 的开头第 1 帧全部截下来，数一数每帧里除了货还有哪几样东西、各自借了什么属性。
-2. **向上提半格**：去小红书或朋友圈看目标用户自己发的真实居家图，在此基础上把光线、整洁度、穿搭往上提半格。
-3. **2 秒三词测试**：拿你的试拍截帧给一位目标用户看 2 秒，问「你觉得这是给谁用的？大概多少钱？第一印象哪三个词？」——答不上来或跑偏，立刻重搭。
-:::
-
-### 可直接套用的 8 套同框镜头模板
-
-- **借身份（人）**：「【和目标用户同龄同身份的人】，穿【比平时精致一点的日常服】，在【他家里也会有的空间】」
-- **借归属（场）**：「货放在【目标用户家里真实高频的位置：冰箱门 / 书桌 / 床头】，旁边带一件【真实生活痕迹】」
-- **借身价（物）**：「货 + 【礼盒 / 亚麻桌布 / 自然侧光 / 木托盘】，旁边补一件【日常小物把距离拉回来】」
-- **借专业（场+物）**：「【白大褂 / 黑板 / 解剖头模 / 实验台】入画，货放旁边，【人或手】正在用它讲解」
-- **借场合（隆重时刻）**：「挂在【普通人一年也够得着的一次隆重：七夕 / 婚礼 / 生日 / 纪念日】上，带【蛋糕蜡烛 / 请柬 / 手捧花】」
-- **前后对比同框**：「同一张桌、同一束光，左边【旧方案或原照片】，右边【产品成品】」
-- **开头第 1 帧叠层**：「人【＿＿】 + 场【＿＿】 + 物【＿＿】 + 大字【＿＿】 + 声音【＿＿】」
-- **声音同框**：「用【同期声 / 地方口音 / 真实环境音】，拒绝【和人群气质割裂的罐头音乐】」
-
-### S / A / B / C 打分标准
-
-| 等级 | 判定标准 | 典型示例 |
-|---|---|---|
-| **S 级** | 开头第 1 帧叠 3 层以上且不杂乱；人、场都在「高半个身位」；每样元素借的属性都精准服务于货；关键元素单独测过，知道哪样起作用 | 教育 DEMO-001 开头：素色针织衫妈妈 + 黑板「数学 29」+ 红叉试卷 + 手指点着 + 带口音同期声 |
-| **A 级** | 仰角对、借的属性也对，但开头第 1 帧只有 1–2 层显得偏薄；或者所有元素都没单独测过，分不清谁在起作用 | 定制冰箱贴摆在亚麻桌布上，自然光好看，但画面里只有它单摆着 |
-| **B 级** | 有同框但极其随手，说不出借了什么属性：纯白底、纯产品特写，或者出镜人「换谁来都行」 | 白底棚拍，衣服平铺 |
-| **C 级** | 仰角严重错位（豪宅全妆像广告，或桌面杂乱显廉价）；借的属性与货拆台；或直接撞品类合规红线 | 大码女装用偏瘦平模穿大一号、背后夹子收腰；医美画面出现患者脸或价目表 |
-
-### 三个典型类目填表示范
-
-| 类目 | 目标人群 & 高半个身位 | 开头第 1 帧同框（人 + 场 + 物 + 声） | 借什么属性 | 绝对红线 |
-|---|---|---|---|---|
-| **定制歌曲** | 恋爱 1–3 年的普通上班族；高半个身位是小两居暖光客厅里的 25–30 岁情侣 | 不露脸也能拍：两只牵着的手 + 蛋糕与蜡烛 + 系丝带的相框 + 背景响起副歌第 1 句 | 亲密感、恰到好处的仪式感 | 不用豪宅豪车；「真人歌手演唱」相关画面（唱片机/MV 投影）仅限高客单珍藏档，平价档不出现话筒、录音棚、歌手，不暗示制作方式 |
-| **定制冰箱贴** | 给闺蜜挑结婚礼物的伴娘；高半个身位是精致一点的婚礼现场布置 | 打印出的原照片与浮雕成品并排 + 婚礼请柬与手捧花一角 + 香槟色缎带礼盒 + 侧窗自然光 | 婚礼氛围、礼品身价（告别地摊感） | 不放进景区文创杂货堆；照片须获授权；特写只拍发夹、耳环这一级工艺可达的细节 |
-| **医美注射** | 25–45 岁、有顾虑还没下决心打针的女性；高半个身位是专业但不像网红的医生 | 白大褂、素净妆的医生 + 诊室桌上的面诊单与红笔 + 解剖头模 + 未拆封合规玻尿酸（品牌打码）+ 诊室环境音 | 专业度、「先讲风险的人」的安心感 | 患者不出镜；不出现价目表、促销海报、术前术后对比；特定管制针剂产品与包装不入镜；涉及具体合规门诊投放前须先取广审证明 |
-
-### 常见翻车与修正路线图
-
-<div style="margin:20px 0;padding:16px 14px 12px;border-radius:14px;border:1px solid var(--jd-border);background:var(--jd-surface);">
-  <svg viewBox="0 0 760 228" width="100%" style="max-width:760px;height:auto;display:block;margin:0 auto;" role="img" aria-label="同框要素常见翻车与修正对照图">
-    <defs>
-      <marker id="cf-fix" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 1 2 L 8 5 L 1 8 z" fill="var(--jd-green, #2D6A4F)" />
-      </marker>
-    </defs>
-    <!-- 表头 -->
-    <text x="168" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-accent, #B84A39)" font-family="var(--jd-font-mono)">常见翻车症状</text>
-    <text x="562" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--jd-green, #2D6A4F)" font-family="var(--jd-font-mono)">标准修正处方</text>
-    <!-- Row 1 -->
-    <rect x="20" y="34" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
-    <text x="34" y="57" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">越贵越好：</tspan>豪宅全妆，评论说「有钱人用的」</text>
-    <line x1="326" y1="53" x2="386" y2="53" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
-    <rect x="394" y="34" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
-    <text x="408" y="57" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">退回半个身位：换成用户家里也会有的场景与人</text>
-    <!-- Row 2 -->
-    <rect x="20" y="82" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
-    <text x="34" y="105" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">画面只有货：</tspan>截帧里数不出两样陪衬元素</text>
-    <line x1="326" y1="101" x2="386" y2="101" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
-    <rect x="394" y="82" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
-    <text x="408" y="105" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">补一双手 / 一个场景物 / 一种声音，开头叠满 3 层</text>
-    <!-- Row 3 -->
-    <rect x="20" y="130" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
-    <text x="34" y="153" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">背景随手乱：</tspan>外卖盒、电线乱入，拆台显廉价</text>
-    <line x1="326" y1="149" x2="386" y2="149" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
-    <rect x="394" y="130" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
-    <text x="408" y="153" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">先清场再布景：留下的每一样都要说得出借什么</text>
-    <!-- Row 4 -->
-    <rect x="20" y="178" width="300" height="38" rx="8" fill="rgba(184, 74, 57, 0.11)" stroke="var(--jd-accent, #B84A39)" stroke-width="1" />
-    <text x="34" y="201" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)"><tspan font-weight="700">把猜测当结论：</tspan>默认某元素有效，从没单测过</text>
-    <line x1="326" y1="197" x2="386" y2="197" stroke="var(--jd-green, #2D6A4F)" stroke-width="1.6" marker-end="url(#cf-fix)" />
-    <rect x="394" y="178" width="346" height="38" rx="8" fill="rgba(45, 106, 79, 0.11)" stroke="var(--jd-green, #2D6A4F)" stroke-width="1" />
-    <text x="408" y="201" font-size="12.5" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">标「存疑」排进控制变量测试，一次只换它一个</text>
-  </svg>
-  <p style="margin:8px 0 0;text-align:center;font-size:12.5px;color:var(--jd-ink-muted);">图 4：同框四大高频翻车点与直接可执行的修正处方。</p>
-</div>
-
-### 发布前 6 问清单
-
-- [ ] 开头第 1 帧除了货，能清楚数出 3 样东西吗？每样借的属性说得出来吗？
-- [ ] 出镜人和场景是否比目标用户高半个身位，没有高到「跟我不是一类人」？
-- [ ] 借的属性是否是这件货真正需要的？有没有哪样杂物在暗中拆台？
-- [ ] 是否清掉了无关杂物、别家品牌或违规红线元素？
-- [ ] 声音（同期声、口音、环境音、配乐）是刻意选过的，还是随便套的？
-- [ ] 拿不准有没有用的元素标了「存疑」、排进下一轮单变量测试了吗？
-
----
-
-## 三、深度精讲：第一性原理与三大跨类目实战
-
-### 3.1 第一性原理：大脑省力的「近朱者赤」机制
+### 2.1 第一性原理：大脑省力的「近朱者赤」机制
 
 面对一条陌生短视频里的瓶子，用户不可能停下来读成分表。大脑最省力的捷径就是**看它和谁待在一起**：旁边是奢侈品门头，它「应该」很贵；旁边是跟自己差不多的妈妈，它「应该」适合我家。
 
@@ -242,7 +242,7 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 3. **纵向叠层换时间**：前三秒最缺秒数，纵向叠层是零时间成本的信息增量。
 4. **拆到原子级才能测**：不能只写「室内一个女生」，必须拆到年龄、穿搭、道具、字样、口音，才具备单变量替换的条件。
 
-### 3.2 实战拆解：三个经典案例
+### 2.2 实战拆解：三个经典案例
 
 #### 案例一：教育信息流（DEMO-001）—— 恰到好处的 45° 仰角
 
@@ -272,9 +272,9 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 
 ---
 
-## 四、拆解方法：过度归因法与要素边界
+## 三、拆解方法：过度归因法与要素边界
 
-### 4.1 过度归因法（生成假设）+ 控制变量（证伪）
+### 3.1 过度归因法（生成假设）+ 控制变量（证伪）
 
 拆爆款开头画面时，绝不要凭直觉只挑一两个点：
 1. **过度归因**：把这一帧里你能想到的一切可能起作用的元素全列出来（哪怕看似牵强，如衣服领口、灯光色温、黑板字颜色、口音）。
@@ -283,7 +283,7 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 
 > **最值得先做的子专项——桌拍同框专项**：对于瓶瓶罐罐或高频机制类产品，桌布材质、产品阵列、陪衬小物与侧光方向构成了极高性价比的「桌拍同框专项」（高价值、中成本、高胜率）。
 
-### 4.2 与相邻要素的清晰边界
+### 3.2 与相邻要素的清晰边界
 
 | 容易混淆 | 边界怎么划 | 一句话实例 |
 |---|---|---|
@@ -295,7 +295,7 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 
 ---
 
-## 五、进阶理论深化：消费者行为学怎么解释同框？
+## 四、进阶理论深化：消费者行为学怎么解释同框？
 
 1. **意义转移模型（Meaning Transfer）**：文化意义原本附着在人、场、物上（白大褂 = 专业，请柬 = 一辈子）。放进同一帧，意义先从文化符号搬到货上；用户购买使用后，再从货搬到自己身上。因此「借什么」不是团队开会拍板，而是**目标人群的生活经验说了算**。
 2. **联想网络与启动效应（Priming）**：开头第 1 帧点亮哪片认知网络，后面的价格和卖点就会被那片网重新翻译。79 元冰箱贴放在婚礼请柬旁被读成「高心意」，放在景区杂货堆里就被读成「真贵」。一帧内的多层元素必须点亮同一个方向，不能互相拆台。
@@ -311,7 +311,7 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 
 ---
 
-## 六、复述自检题
+## 复述自检题
 
 1. **概念题**：同框包含哪四类东西？它回答用户哪两个没说出口的问题？为什么说它没有固定位置，只有好坏？
 2. **落地题**：软膜 Live 案例中，同框借给货的是什么？为什么豪华酒店在这个案例里不算「仰角过高」？
@@ -325,6 +325,12 @@ description: 同框决定这货看起来给谁用、值多少钱。深度精讲�
 4. **理论应用题要点**：请柬与手捧花把「婚礼与一辈子」的文化意义搬到货上，同时启动「仪式感/心意」联想网，使 79 元被翻译成划算的心意；杂货堆则启动「地摊廉价」联想网。若实物做工粗糙撑不住借来的光环，收货后会遭遇更猛烈反噬；且符号意义随圈层与时间迁移，需定期用三词测试复核。
 :::
 
----
-
-**下一篇**：[要素 11 · 超级效果](/content/elements/e11-super-effect) — 同框回答了「谁在用、值多少」，下一篇回答眼睛最想看的那件事：「用了之后到底什么样」。
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/elements/e09-authority" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一要素：09 权威</a>
+    <a href="/content/elements/e11-super-effect" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">下一要素：11 超级效果 →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/visual-summary" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">视觉五要素总览</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content/elements/rating-and-weights" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 要素总表与评级地图</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

@@ -5,9 +5,22 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
 
 # 新品专项顺序与卡关诊断
 
-> 搞清了 14 个要素分别是什么之后，所有团队拿到新品时都会卡在同一个问题上：**人手和时间都不够，这 14 个专项到底先做哪一个？每一步做到什么程度就可以往下走？**
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px;">
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-accent);margin-bottom:4px;">本篇执行目标</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">用 6 步推进顺序 + 过关红黄绿线，在预算与人手有限时低成本跑通新品 0→100。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-amber);margin-bottom:4px;">适用角色</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">新品项目负责人、操盘手、一人创业团队、电商内容主管。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-green);margin-bottom:4px;">预计耗时</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">通读 10 分钟 · 对照排出新品前 4 周专项排期表 30 分钟。</div>
+  </div>
+</div>
 
-核心答案只有一句话：**先定坐标（需求、人群、场景 + 大/小类型），再搭一个最小内核，用最便宜的方式硬广测出「到底有没有人买」；测通了再做外壳与打磨，测不通立刻退回换需求。** 每一步都有清晰的过关门槛，过关才花下一笔钱。
+> **一句话总原则**：先定坐标（需求、人群、场景 + 大/小类型），再搭最小内核，用最便宜的硬广测出「到底有没有人买」；测通了再换外壳放大，测不通立刻退回换需求。每一步都有过关门槛，过关才花下一笔钱。
 
 ---
 
@@ -110,6 +123,16 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
 | **3. 硬广测策略** | 锁定阶段 1 的类型，**只换需求** | 3 个需求 × 2–3 条，共 6–9 条 | 有人下单或主动问价/预约（按客单价定门槛） | 1–2 周 |
 | **4. 单点放大** | 外壳类型、特征、符号动作、超级效果打磨、场景年历 | 同一验证过的内核套 3–5 个外壳 | 前 3 秒留存显著拉升，后段转化不掉 | 2–4 周 |
 | **5. 多点开花** | 同框、权威升级、情绪精修、细分人群、建词库、叠壳 | 系列化、矩阵化产能 | 单条跑量后能持续批量出新 | 持续 |
+
+### 阶段过关红黄绿线（放行还是退回，照表拍板）
+
+| 阶段关口 | 🟢 绿线（立即放行进入下一步） | 🟡 黄线（原地补齐，暂不加码） | 🔴 红线（强制拦截 / 退回重做） |
+| --- | --- | --- | --- |
+| **阶段 0 事实卡** | 价格、规格、交付、禁用词全员背熟，合规无漏洞 | 部分卖点边界含糊，待法务/产品确认 | 没写事实卡直接开写脚本或违规承诺 |
+| **阶段 1 定坐标** | 1 主需求 + 2 备选全为用户原话，搜索/评论有据 | 需求偏书面语或类型拍起来超出团队产能 | 无数据自嗨需求、标榜「全家适用」 |
+| **阶段 2 搭内核** | 说服链五关齐备 + ≥1 个可直拍的可见证据 | 仅有口头卖点，缺实验/超效等视觉实证 | 跳过内核直接砸钱拍剧情或找达人 |
+| **阶段 3 硬广测** | 稳定出单（1–5 单）或高客单稳定问价/留资 | 有人点击/互动但零问价，需换 PK/USP 路径 | 3 轮换需求仍零成交 → 退回重审产品与定价 |
+| **阶段 4 单点放大** | 新外壳使 3s 完播提升且后段转化率不掉 | 完播拉高但转化折半（外壳与内核脱节） | 测通后继续拍同水平硬广，不锁内核换外壳 |
 
 ### 最快的三条铁律
 1. **还没人买过，就绝不碰外壳。**
@@ -239,8 +262,9 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
 
 ---
 
-## 延伸阅读
+## 顺滑阅读导航
 
-- 上一篇：[串起 14 要素拆一条 48 秒片](/content/workflow/case-walkthrough)
-- 下一篇：[内容制作流程 SOP](/content/workflow/production-sop)（进入单一专项后，如何按十阶段标准流程稳定出爆款）
-- 相关实战：[测新与控制变量](/content/workflow/testing-and-attribution) ｜ [90 天落地路线图与模板](/content/playbook/roadmap-templates)
+- **上一篇**：[串起 14 要素拆一条 48 秒片](/content/workflow/case-walkthrough)
+- **下一篇**：[内容制作流程 SOP](/content/workflow/production-sop)（进入单一专项后的十阶段标准作业飞轮）
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **相关实战**：[测新与控制变量](/content/workflow/testing-and-attribution) ｜ [90 天落地路线图与模板](/content/playbook/roadmap-templates)

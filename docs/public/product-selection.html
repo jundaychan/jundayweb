@@ -334,6 +334,94 @@
       gap: 4px;
     }
 
+    /* 板块 02 双旗舰切换胶囊 + 战略能力锚点 */
+    .pillar-switcher-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-card);
+    }
+
+    .pillar-origin {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .pillar-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .capability-chips {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+
+    .capability-chips span {
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .pillar-tabs {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      flex-shrink: 0;
+    }
+
+    .pillar-tab {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .pillar-tab:hover { color: var(--ink); }
+
+    .pillar-tab.is-current {
+      background: var(--ink);
+      color: var(--bg-page);
+      box-shadow: 0 2px 8px rgba(23, 22, 20, 0.14);
+    }
+
     .pill-link {
       text-decoration: none;
       color: var(--ink-secondary);
@@ -961,6 +1049,40 @@
       flex-shrink: 0;
     }
 
+    .slider-hint {
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .slider-hint b {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--ink-secondary);
+    }
+
+    .reset-sample-btn {
+      height: 26px;
+      padding: 0 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      color: var(--ink-secondary);
+      font-family: var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .reset-sample-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
     input[type="range"] {
       -webkit-appearance: none;
       appearance: none;
@@ -1136,6 +1258,77 @@
       gap: 8px;
     }
 
+    /* 5 条生命线熔断雷达灯条 */
+    .lifeline-radar {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.12);
+    }
+
+    .lifeline-radar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      color: rgba(245, 242, 235, 0.62);
+    }
+
+    .lifeline-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .lf-node {
+      border-radius: 9px;
+      padding: 7px 8px;
+      background: rgba(70, 184, 141, 0.12);
+      border: 1px solid rgba(70, 184, 141, 0.30);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .lf-node.is-warn {
+      background: rgba(232, 174, 66, 0.14);
+      border-color: rgba(232, 174, 66, 0.38);
+    }
+
+    .lf-node.is-trip {
+      background: rgba(235, 101, 101, 0.18);
+      border-color: rgba(235, 101, 101, 0.48);
+    }
+
+    .lf-code {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      color: rgba(245, 242, 235, 0.68);
+    }
+
+    .lf-name {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #FAF7F0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lf-state {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 800;
+      color: #6CE0B5;
+    }
+    .lf-node.is-warn .lf-state { color: #F5C768; }
+    .lf-node.is-trip .lf-state { color: #FF8787; }
+
     .alert-pill {
       border-radius: 10px;
       padding: 10px 12px;
@@ -1211,7 +1404,7 @@
 
     .wf-row {
       display: grid;
-      grid-template-columns: 128px 1fr 78px;
+      grid-template-columns: 144px 1fr 104px;
       align-items: center;
       gap: 10px;
       font-size: 12.5px;
@@ -1243,6 +1436,13 @@
       font-family: var(--font-mono);
       font-weight: 700;
       color: var(--ink);
+      white-space: nowrap;
+    }
+    .wf-num small {
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-left: 3px;
     }
     .wf-num.is-neg { color: var(--red); }
     .wf-num.is-pos { color: var(--green); }
@@ -1515,14 +1715,20 @@
 
     .fc-title-row {
       display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
+      flex-direction: column;
+      gap: 2px;
+      margin-bottom: 8px;
     }
 
-    .fc-name { font-size: 16.5px; font-weight: 800; color: var(--ink); }
-    .fc-en { font-family: var(--font-mono); font-size: 11px; color: var(--ink-muted); }
+    .fc-name { font-size: 16.5px; font-weight: 800; color: var(--ink); line-height: 1.3; }
+    .fc-en {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
 
     .fc-essence-preview {
       font-size: 13px;
@@ -1532,15 +1738,17 @@
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
+      min-height: 41.6px;
     }
     .factor-card.is-expanded .fc-essence-preview {
       -webkit-line-clamp: unset;
       display: block;
+      min-height: auto;
     }
 
     .fc-expand-hint {
-      margin-top: 12px;
-      padding-top: 10px;
+      margin-top: auto;
+      padding-top: 12px;
       border-top: 1px dashed var(--border-soft);
       display: flex;
       align-items: center;
@@ -1767,9 +1975,33 @@
 
     .cross-links-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
     }
+
+    .calc-profit-bridge {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 11px;
+      background: var(--accent-softer);
+      border: 1px solid var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .calc-profit-bridge strong { color: var(--ink); }
+    .calc-profit-bridge a {
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .calc-profit-bridge a:hover { text-decoration: underline; }
 
     .cross-card {
       text-decoration: none;
@@ -1993,7 +2225,14 @@
       .key8-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .wf-row { grid-template-columns: 102px 1fr 64px; gap: 6px; font-size: 11.5px; }
+      .lifeline-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .pillar-switcher-bar { padding: 10px 12px; }
+      .pillar-tabs { width: 100%; justify-content: space-between; }
+      .pillar-tab { flex: 1; text-align: center; padding: 6px 8px; }
+      .wf-row { grid-template-columns: 104px 1fr 84px; gap: 6px; font-size: 11.5px; }
+      .wf-num small { display: none; }
       .ue-ltv-footer { grid-template-columns: 1fr; }
       .p4-strip { grid-template-columns: 1fr; }
       .cta-hero-box { padding: 26px 20px; }
@@ -2048,11 +2287,11 @@
   </header>
 
   <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
-    <a href="/">首页 · Junday</a>
-    <a href="/guide/">01 AI 培训 · AI 商业指南</a>
-    <a href="/product-selection" class="is-active">02 选品与爆品 · 选品量化体检</a>
-    <a href="/min-profit-model">02 选品与爆品 · 企业最小盈利模型</a>
-    <a href="/content-science">03 内容科学 · 14 要素拆解体系</a>
+    <a href="/">首页</a>
+    <a href="/guide/">AI 培训</a>
+    <a href="/product-selection" class="is-active">选品与爆品 · 选品量化体检</a>
+    <a href="/min-profit-model">↳ 选品与爆品 · 企业最小盈利模型</a>
+    <a href="/content-science">内容科学</a>
   </nav>
 
   <main>
@@ -2062,7 +2301,7 @@
     <section id="foundations" class="hero-section">
       <div class="container">
         <div class="hero-meta-bar">
-          <span>JUNDAY.NET · 02 选品与爆品 · 消费品选品量化体检系统</span>
+          <span>板块 02 · 选品与爆品 ｜ JUNDAY · AI 驱动的消费品创新公司</span>
           <div style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <button type="button" id="gateLockBtn" class="back-home-pill" style="cursor:pointer;" aria-label="锁定并退出私享访问">
               <svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true">
@@ -2071,7 +2310,22 @@
               </svg>
               <span>锁定退出</span>
             </button>
-            <a href="/" class="back-home-pill">← 返回 junday.net 首页</a>
+            <a href="/" class="back-home-pill">← 返回首页</a>
+          </div>
+        </div>
+
+        <div class="pillar-switcher-bar" aria-label="板块 02 战略能力与双旗舰页面切换">
+          <div class="pillar-origin">
+            <span class="pillar-tag">板块 02 · 选品与爆品</span>
+            <div class="capability-chips">
+              <span>能力 01 · 更早发现需求</span>
+              <span>能力 02 · 更深理解消费者</span>
+              <span>能力 05 · 更快算清盈利与复盘</span>
+            </div>
+          </div>
+          <div class="pillar-tabs" role="navigation" aria-label="选品与爆品双旗舰页切换">
+            <a href="/product-selection" class="pillar-tab is-current" aria-current="page">选品量化体检</a>
+            <a href="/min-profit-model" class="pillar-tab">企业最小盈利模型 →</a>
           </div>
         </div>
 
@@ -2080,14 +2334,14 @@
           <a href="#calculator" class="nav-link">02 30 秒体检计算器</a>
           <a href="#matrix" class="nav-link">03 23 要素全景图谱</a>
           <a href="#engines" class="nav-link">04 两代评分引擎</a>
-          <a href="#workbench" class="nav-link">05 完整工作台</a>
+          <a href="#workbench" class="nav-link">05 完整工作台与闭环</a>
         </nav>
 
         <div class="hero-grid">
           <div>
             <div class="hero-kicker">
               <span class="live-pulse"></span>
-              <span>23 FACTORS × V2.0 DUAL-TRACK MATH ENGINE</span>
+              <span>板块 02 · 选品与爆品 ｜ 23 FACTORS × V2.0 MATH ENGINE</span>
             </div>
 
             <h1 class="hero-title">
@@ -2096,15 +2350,15 @@
             </h1>
 
             <p class="hero-subtitle">
-              23 维商业基本面图谱 · V2.0 双轨精确数学方程 · 生命线一票否决机制。把一线消费品实战经验从“玄学赌爆款”重构为可计算、可反推、0ms 实时验证的量化体检模型。
+              立项前 30 秒算清生死账：23 维消费品基本面图谱 × V2.0 双轨财务方程 × 生命线一票熔断。把“赌爆品”变成可量化、可反推、零侥幸的选品拍板引擎。
             </p>
 
             <div class="hero-ctas">
               <a href="#calculator" class="btn-primary">30 秒实时试算 ↓</a>
               <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                打开完整 AI 体检工作台 ↗
+                全量 23 要素 + AI 深度体检工作台 ↗
               </a>
-              <a href="/" class="btn-ghost">返回 Junday 首页</a>
+              <a href="/min-profit-model" class="btn-ghost">选品先算盈利底座 → 最小盈利模型</a>
             </div>
           </div>
 
@@ -2168,28 +2422,28 @@
             <div class="aph-num">PRINCIPLE 01</div>
             <h2 class="aph-title">不做虚空爆品算命</h2>
             <p class="aph-body">
-              每一次货品展示本质上都是条件概率匹配。单次展示 SKU 越少（如直播间 1:1 推品），容错率越低，必须用结构化维度系统拉高成交概率。
+              货品曝光本质是条件概率匹配。单次推品越聚焦（如直播间 1:1 过品），容错越低，唯有结构化基本面能系统拉高胜率。
             </p>
           </article>
           <article class="aphorism-card">
             <div class="aph-num">PRINCIPLE 02</div>
-            <h2 class="aph-title">乘法木桶而非求平均</h2>
+            <h2 class="aph-title">乘法木桶，拒绝求平均</h2>
             <p class="aph-body">
-              坚决不做 23 项简单求平均。用加权几何平均与生命线一票否决，任何一条合规、排异、定价错配或财务红线踩雷即刻封顶拦截。
+              用加权几何平均与生命线一票否决替代算术平均。合规、排异、定价错配或财务死穴任踩一条，直接封顶拦截。
             </p>
           </article>
           <article class="aphorism-card">
             <div class="aph-num">PRINCIPLE 03</div>
-            <h2 class="aph-title">先算单单净利与 30 万冷启动</h2>
+            <h2 class="aph-title">先算单单净利与 30 万起盘</h2>
             <p class="aph-body">
-              强制内嵌 8% 刚性税费/拍摄/基础运营摊销与退货逆向损耗，先算每单兜里真剩几块钱、月赚 10 万需占几成大盘、30 万能否起盘。
+              强制计入 8% 刚性税费/运营摊销与退货逆向损，先算每单真剩几块钱、月赚 10 万占几成大盘、30 万能否安全冷启动。
             </p>
           </article>
           <article class="aphorism-card">
             <div class="aph-num">PRINCIPLE 04</div>
-            <h2 class="aph-title">需求思维倒推先找 3 条致命伤</h2>
+            <h2 class="aph-title">先找 3 条致命伤再掏钱打样</h2>
             <p class="aph-body">
-              拒绝“工厂有这套模具怎么卖掉”的供给自嗨。先问陌生人凭什么 30 秒内放下老牌子买你，用 23 要素提前排雷再掏钱打样。
+              告别“工厂有公模怎么卖”的供给自嗨。先问陌生人凭什么 30 秒放下老牌子买你，用 23 要素提前排雷再立项。
             </p>
           </article>
         </div>
@@ -2215,7 +2469,10 @@
           <div class="calc-inputs-card">
             <div class="input-card-head">
               <div class="input-card-title">核心商业参数输入</div>
-              <span class="realtime-badge">0ms 实时联动</span>
+              <div style="display:inline-flex;align-items:center;gap:8px;">
+                <button type="button" id="resetPresetBtn" class="reset-sample-btn" title="恢复当前样本初始参数">重置样本</button>
+                <span class="realtime-badge">0ms 实时联动</span>
+              </div>
             </div>
 
             <div class="control-group">
@@ -2230,6 +2487,7 @@
                   <span class="slider-val" id="valPrice">¥128</span>
                 </div>
                 <input type="range" id="inPrice" min="15" max="500" step="1" value="128" />
+                <div class="slider-hint"><span>轻决策甜点带：<b>¥69–¥260</b></span><span>&lt;¥60 触发低价惩罚</span></div>
               </div>
 
               <div class="slider-item">
@@ -2238,6 +2496,7 @@
                   <span class="slider-val" id="valMfg">¥22</span>
                 </div>
                 <input type="range" id="inMfg" min="2" max="180" step="1" value="22" />
+                <div class="slider-hint"><span>建议产品毛利率 <b>≥ 70%</b></span><span>低于 55% 抗投流极弱</span></div>
               </div>
 
               <div class="slider-item">
@@ -2246,6 +2505,7 @@
                   <span class="slider-val" id="valReturn">5%</span>
                 </div>
                 <input type="range" id="inReturn" min="0" max="45" step="1" value="5" />
+                <div class="slider-hint"><span>标品安全线：<b>≤ 8%</b></span><span>&gt;15% 逆向损耗暴增</span></div>
               </div>
 
               <div class="slider-item">
@@ -2254,6 +2514,7 @@
                   <span class="slider-val" id="valAd">30%</span>
                 </div>
                 <input type="range" id="inAd" min="5" max="55" step="1" value="30" />
+                <div class="slider-hint"><span>健康投放区间：<b>18%–32%</b></span><span>等价 ROI 3.1–5.5</span></div>
               </div>
             </div>
 
@@ -2269,6 +2530,7 @@
                   <span class="slider-val" id="valRepeat">42%</span>
                 </div>
                 <input type="range" id="inRepeat" min="0" max="70" step="1" value="42" />
+                <div class="slider-hint"><span>高复利标杆：<b>≥ 35%</b></span><span>复购分 &lt;45 触发 V6 熔断</span></div>
               </div>
 
               <div class="slider-item">
@@ -2277,14 +2539,16 @@
                   <span class="slider-val" id="valCycle">60 天</span>
                 </div>
                 <input type="range" id="inCycle" min="15" max="730" step="5" value="60" />
+                <div class="slider-hint"><span>高频快消：<b>30–90 天</b></span><span>&gt;180 天偏低频耐用</span></div>
               </div>
 
               <div class="slider-item">
                 <div class="slider-row-top">
-                  <label class="slider-name" for="inStartup">冷启动备货 + 开模 + 60 天测投预算</label>
+                  <label class="slider-name" for="inStartup">首批备货 + 开模 + 60 天测投直接投入</label>
                   <span class="slider-val" id="valStartup">¥17.4 万</span>
                 </div>
                 <input type="range" id="inStartup" min="4" max="45" step="0.5" value="17.4" />
+                <div class="slider-hint"><span>叠加周转垫资总计须 <b>≤ ¥30 万</b></span><span>超限立即红牌封顶</span></div>
               </div>
             </div>
 
@@ -2300,6 +2564,7 @@
                   <span class="slider-val" id="valCatOrders">180,000 单/月</span>
                 </div>
                 <input type="range" id="inCatOrders" min="2000" max="300000" step="2000" value="180000" />
+                <div class="slider-hint"><span>月净利 10 万所需市占须 <b>≤ 15%</b></span><span>池子太小直接熔断</span></div>
               </div>
 
               <div class="slider-item">
@@ -2308,6 +2573,7 @@
                   <span class="slider-val" id="valCr3">16%</span>
                 </div>
                 <input type="range" id="inCr3" min="5" max="98" step="1" value="16" />
+                <div class="slider-hint"><span>蓝海可切入：<b>≤ 35%</b></span><span>&gt;65% 易触垄断熔断</span></div>
               </div>
 
               <div class="two-col-controls">
@@ -2384,6 +2650,14 @@
                 </div>
               </div>
 
+              <div class="lifeline-radar" aria-label="5 条核心生命线熔断监测">
+                <div class="lifeline-radar-head">
+                  <span>FIVE LIFELINES · 5 条生死生命线实时灯带</span>
+                  <span id="lifelineCountTag">5 / 5 绿灯通关</span>
+                </div>
+                <div class="lifeline-strip" id="lifelineStrip"></div>
+              </div>
+
               <div class="alerts-box" id="alertsBox"></div>
             </div>
 
@@ -2457,8 +2731,12 @@
                   <span>复制当前测算摘要（Markdown）</span>
                 </button>
                 <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="full-lab-link">
-                  需要全量 23 项参数编辑与 AI 深度诊断？进入完整工作台 ↗
+                  全量 23 要素 + AI 深度体检工作台 ↗
                 </a>
+              </div>
+              <div class="calc-profit-bridge">
+                <span><strong>选品先算盈利底座：</strong>单品过关后，用经营毛利 S/A/B/C 分级表校验全盘盈利模型。</span>
+                <a href="/min-profit-model">打开企业最小盈利模型 →</a>
               </div>
             </div>
           </div>
@@ -2585,16 +2863,16 @@
         <div class="cta-hero-box">
           <div>
             <span class="engine-badge b-v2">PRODUCTION WORKBENCH · XUANPIN.JUNDAY.NET</span>
-            <h2>打开完整 AI 消费品选品体检工作台</h2>
+            <h2>进入全量 23 要素 + AI 深度体检工作台</h2>
             <p>
-              本页提供 30 秒核心方程试算与 23 要素知识图谱；如需对真实立项产品进行全维度深度体检，立即进入公网生产工作台，一键载入完整参数、运行 AI 诊断与导出决策体检报告。
+              本页提供 30 秒核心方程试算与 23 要素知识图谱；真实新品立项时，直接进入公网生产工作台，编辑全量 40+ 客观变量、运行 AI 致命伤诊断并导出立项决策报告。
             </p>
             <div style="display:flex;flex-wrap:wrap;gap:12px;">
               <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="btn-primary">
-                立即进入 xuanpin.junday.net ↗
+                进入 xuanpin.junday.net 完整工作台 ↗
               </a>
-              <a href="#calculator" class="btn-ghost" style="background:rgba(255,255,255,0.08);color:#FAF7F0;border-color:rgba(255,255,255,0.22);">
-                回到 30 秒计算器 ↑
+              <a href="/min-profit-model" class="btn-ghost" style="background:rgba(255,255,255,0.08);color:#FAF7F0;border-color:rgba(255,255,255,0.22);">
+                打开企业最小盈利模型 →
               </a>
             </div>
           </div>
@@ -2624,20 +2902,29 @@
         </div>
 
         <div class="cross-links-grid">
-          <a href="https://junday.net/" class="cross-card">
+          <a href="/min-profit-model" class="cross-card">
             <div>
-              <small>PERSONAL BRAND · JUNDAY.NET</small>
-              <h3>返回 Junday 个人品牌主页</h3>
-              <p>探索内容营销、AI Agent 工程实战、深度专栏与全部公开数字资产。</p>
+              <small>板块 02 闭环 · 盈利底座</small>
+              <h3>选品先算盈利底座 → 企业最小盈利模型</h3>
+              <p>拆解点线面战略、一句话盈利模型自测器与经营毛利 S/A/B/C 帕累托动态计算器。</p>
             </div>
-            <span class="cross-arrow" aria-hidden="true">↗</span>
+            <span class="cross-arrow" aria-hidden="true">→</span>
           </a>
 
-          <a href="https://junday.net/min-profit-model" class="cross-card">
+          <a href="/content-science" class="cross-card">
             <div>
-              <small>COMMERCIAL SERIES NO. 01</small>
-              <h3>联动阅读：《企业最小盈利模型分析》</h3>
-              <p>拆解点线面战略、经营毛利 S/A/B/C 帕累托分级计算器与 5 大底层商业原理。</p>
+              <small>板块 03 衔接 · 放量打穿</small>
+              <h3>好品如何科学打穿 → 去内容科学</h3>
+              <p>用 14 要素拆解体系、60 秒 ABCD 交互时间轴与 EV 决策器，把好产品变成稳定爆款内容。</p>
+            </div>
+            <span class="cross-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="/" class="cross-card">
+            <div>
+              <small>BRAND HUB · JUNDAY.NET</small>
+              <h3>返回 Junday 首页全景</h3>
+              <p>查看 AI 培训、选品与爆品、内容科学三大战略板块与全站实战数字资产。</p>
             </div>
             <span class="cross-arrow" aria-hidden="true">↗</span>
           </a>
@@ -2657,7 +2944,7 @@
       <div class="container">
         <div class="footer-top-row">
           <div class="footer-brand-block">
-            <span class="footer-kicker">JUNDAY JOURNAL · PRODUCT SELECTION OS</span>
+            <span class="footer-kicker">板块 02 · 选品与爆品 ｜ PRODUCT SELECTION OS</span>
             <h2 class="footer-heading">用算法替代拍脑袋，做有<em>复利</em>的消费品决策。</h2>
           </div>
           <svg viewBox="0 0 220 56" width="150" height="38" aria-label="Junday 手写体签名">
@@ -2668,10 +2955,11 @@
 
         <div class="footer-capsules">
           <a href="/" class="footer-pill is-primary">返回首页 · junday.net</a>
+          <a href="/guide/" class="footer-pill">AI 培训 ↗</a>
+          <a href="/min-profit-model" class="footer-pill">企业最小盈利模型 ↗</a>
+          <a href="/content-science" class="footer-pill">内容科学 ↗</a>
+          <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="footer-pill">完整 AI 体检工作台 ↗</a>
           <a href="/#connect" class="footer-pill">微信联系 ↗</a>
-          <a href="/guide/" class="footer-pill">AI 商业指南 ↗</a>
-          <a href="/min-profit-model" class="footer-pill">最小盈利模型 ↗</a>
-          <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="footer-pill">完整 AI 工作台 ↗</a>
         </div>
 
         <div class="footer-meta-row">
@@ -3088,6 +3376,9 @@
         const x = currentInputs;
         x.price = Number($("inPrice").value);
         x.mfgCost = Math.min(Number($("inMfg").value), x.price);
+        if (Number($("inMfg").value) !== x.mfgCost) {
+          $("inMfg").value = x.mfgCost;
+        }
         x.returnRate = Number($("inReturn").value) / 100;
         x.adRateFirstOrder = Number($("inAd").value) / 100;
         x.naturalRepeatRate = Number($("inRepeat").value) / 100;
@@ -3124,6 +3415,87 @@
       ["inLicense", "inCompliance", "inHeavyCustom", "inEfficacy", "inMeta"].forEach((id) => {
         $(id).addEventListener("change", () => updateFromSliders(id));
       });
+      const resetBtn = $("resetPresetBtn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          currentInputs = structuredClone(PRESETS[activePresetIdx].inputs);
+          syncControlsFromInputs();
+          recalcAndRender();
+          showToast("已恢复当前样本初始参数");
+        });
+      }
+    }
+
+    function buildBossVerdict(res) {
+      const ue1 = (res.ue.ueFirst >= 0 ? "¥" : "−¥") + Math.abs(res.ue.ueFirst).toFixed(1);
+      const ltv = (res.ue.ueLtv12m >= 0 ? "¥" : "−¥") + Math.abs(res.ue.ueLtv12m).toFixed(1);
+      const capWan = res.startup.totalWan.toFixed(1);
+      const hardAlerts = res.gateAlerts.filter((a) => a.level === "hard");
+
+      if (hardAlerts.length > 0) {
+        return "【老板 30 秒拍板】直接否决或推倒重来！触发 " + hardAlerts.length + " 项硬熔断（首当其冲：" + hardAlerts[0].title + "），当前首单净利 " + ue1 + "、冷启动需 ¥" + capWan + " 万，继续硬推大概率把启动资金烧干。";
+      }
+      if (res.grade === "S" || res.grade === "A") {
+        return "【老板 30 秒拍板】可以立项打样！首单真净利 " + ue1 + "、12 个月 LTV 达 " + ltv + "，冷启动 ¥" + capWan + " 万稳压 30 万红线，月净利 10 万仅需占大盘 " + res.ue.requiredSharePct.toFixed(1) + "%，建议立刻小步快测并切入内容放量。";
+      }
+      if (res.grade === "B+") {
+        return "【老板 30 秒拍板】主骨架可行，但先补短板再重仓。当前首单净利 " + ue1 + "、12 个月 LTV " + ltv + "，建议先优化转化/复购或压低推广费率，跑通小批量 ROI 后再放大备货。";
+      }
+      return "【老板 30 秒拍板】暂缓立项，先改模型再掏钱。当前首单净利 " + ue1 + "、启动资金 ¥" + capWan + " 万，边际安全垫偏薄，强行投流极易陷入“赚流水不赚钱”。";
+    }
+
+    function renderLifelineRadar(x, res) {
+      const strip = $("lifelineStrip");
+      const countTag = $("lifelineCountTag");
+      if (!strip || !countTag) return;
+
+      const nodes = [
+        {
+          code: "L1 财务生死",
+          name: "UE / 市占率",
+          state: (!res.ue.isFinanciallyViable || (res.ue.requiredSharePct !== null && res.ue.requiredSharePct > 15))
+            ? "trip"
+            : (res.ue.ueFirst < 0 || (res.ue.requiredSharePct !== null && res.ue.requiredSharePct > 10)) ? "warn" : "ok",
+          text: !res.ue.isFinanciallyViable ? "单单倒亏" : (res.ue.requiredSharePct > 15 ? "池子过小" : (res.ue.ueFirst < 0 ? "首单亏损" : "绿灯"))
+        },
+        {
+          code: "L2 资金红线",
+          name: "≤ ¥30万起盘",
+          state: res.startup.isOverCap ? "trip" : res.startup.totalWan >= 24 ? "warn" : "ok",
+          text: res.startup.isOverCap ? "超限熔断" : (res.startup.totalWan >= 24 ? "贴近红线" : "安全")
+        },
+        {
+          code: "L3 复购/格局",
+          name: "V6复购 × CR3",
+          state: (res.scores["02"] < 45 || res.scores["14"] < 25) ? "trip" : (x.catYoYGrowth <= 0.02 || res.scores["02"] < 60) ? "warn" : "ok",
+          text: res.scores["02"] < 45 ? "V6熔断" : (res.scores["14"] < 25 ? "CR3垄断" : (x.catYoYGrowth <= 0.02 ? "增长停滞" : "健康"))
+        },
+        {
+          code: "L4 制度合规",
+          name: "V4 证照广告",
+          state: (res.scores["18"] < 30 || x.isEfficacyOrConceptAdd || x.isMetaphysics || x.isHeavy1v1Custom) ? "trip" : x.legalCompliance === "gray_risk" ? "warn" : "ok",
+          text: (x.isEfficacyOrConceptAdd || x.isMetaphysics || x.isHeavy1v1Custom) ? "硬排斥雷" : (res.scores["18"] < 30 ? "V4死刑" : (x.legalCompliance === "gray_risk" ? "擦边预警" : "合规"))
+        },
+        {
+          code: "L5 差异定价",
+          name: "V5 同质×定价",
+          state: Math.min(res.scores["20"], res.scores["23"]) < 30 ? "trip" : Math.min(res.scores["20"], res.scores["23"]) < 55 ? "warn" : "ok",
+          text: Math.min(res.scores["20"], res.scores["23"]) < 30 ? "V5熔断" : (Math.min(res.scores["20"], res.scores["23"]) < 55 ? "溢价偏弱" : "稳健")
+        }
+      ];
+
+      const passCnt = nodes.filter((n) => n.state === "ok").length;
+      const tripCnt = nodes.filter((n) => n.state === "trip").length;
+      countTag.textContent = tripCnt > 0 ? (tripCnt + " 条硬熔断 · " + passCnt + "/5 绿灯") : (passCnt + " / 5 绿灯通关");
+      countTag.style.color = tripCnt > 0 ? "#FF8787" : passCnt === 5 ? "#6CE0B5" : "#F5C768";
+
+      strip.innerHTML = nodes.map((n) => `
+        <div class="lf-node ${n.state === "trip" ? "is-trip" : n.state === "warn" ? "is-warn" : ""}">
+          <span class="lf-code">${n.code}</span>
+          <span class="lf-name">${n.name}</span>
+          <span class="lf-state">${n.state === "trip" ? "● " : n.state === "warn" ? "▲ " : "✓ "}${n.text}</span>
+        </div>
+      `).join("");
     }
 
     function recalcAndRender() {
@@ -3150,7 +3522,7 @@
       $("outScore").textContent = res.finalScore.toFixed(1) + "分";
       $("outProductName").textContent = res.name;
       $("outGradeTitle").textContent = res.gradeMeta.title;
-      $("outVerdictSummary").textContent = res.gradeMeta.summary;
+      $("outVerdictSummary").textContent = buildBossVerdict(res);
 
       $("outGeoScore").textContent = res.geoScore.toFixed(1);
       $("outVisualBonus").textContent = "+" + res.visualBonus.toFixed(1);
@@ -3158,6 +3530,8 @@
       capEl.textContent = res.cap < 100 ? "≤ " + res.cap : "无封顶";
       capEl.className = res.cap < 100 ? "is-red" : "is-green";
       $("outGrossMargin").textContent = res.grossMarginPct.toFixed(1) + "%";
+
+      renderLifelineRadar(x, res);
 
       // 警报列表
       const alertsBox = $("alertsBox");
@@ -3206,15 +3580,17 @@
           widthPct = clamp((r.delta / p) * 100, 1.5, 100 - leftPct);
           running = next;
         }
-        const numCls = idx === rows.length - 1 ? (r.val >= 0 ? "is-pos" : "is-neg") : (r.val < 0 ? "" : "");
+        const numCls = idx === rows.length - 1 ? (r.val >= 0 ? "is-pos" : "is-neg") : "";
         const prefix = r.val > 0 && idx > 0 ? "+" : (r.val < 0 ? "−" : "");
+        const sharePct = (Math.abs(r.val) / p) * 100;
+        const pctTag = idx === 0 ? "100%" : (sharePct.toFixed(0) + "%");
         return `
           <div class="wf-row">
             <span class="wf-label">${r.label}</span>
             <div class="wf-bar-wrap">
               <div class="wf-bar is-${r.type}" style="left:${leftPct.toFixed(1)}%;width:${widthPct.toFixed(1)}%"></div>
             </div>
-            <span class="wf-num ${numCls}">${prefix}¥${Math.abs(r.val).toFixed(1)}</span>
+            <span class="wf-num ${numCls}">${prefix}¥${Math.abs(r.val).toFixed(1)}<small>${pctTag}</small></span>
           </div>
         `;
       }).join("");
@@ -3303,14 +3679,15 @@
           "### 消费品选品量化体检摘要（Product Selection OS · V2.0）",
           "- **评估标的**：" + r.name,
           "- **综合评级**：**" + r.grade + " 级（" + r.finalScore + " / 100）** — " + r.gradeMeta.title,
-          "- **数学拆解**：加权几何分 " + r.geoScore + " + 视觉弹性加分 +" + r.visualBonus + "（封顶上限 " + r.cap + "）",
-          "- **单单真净利**：首单 ¥" + r.ue.ueFirst + "（净利率 " + r.ue.firstNetMarginPct + "%）｜12 个月 LTV 净利 ¥" + r.ue.ueLtv12m,
+          "- **老板拍板**：" + buildBossVerdict(r),
+          "- **数学拆解**：加权几何分 " + r.geoScore + " + 视觉弹性加分 +" + r.visualBonus + "（封顶上限 " + (r.cap < 100 ? "≤ " + r.cap : "无封顶") + "）｜产品毛利率 " + r.grossMarginPct + "%",
+          "- **单单真净利**：首单 " + (r.ue.ueFirst >= 0 ? "¥" : "−¥") + Math.abs(r.ue.ueFirst).toFixed(1) + "（净利率 " + r.ue.firstNetMarginPct + "%）｜12 个月 LTV 净利 " + (r.ue.ueLtv12m >= 0 ? "¥" : "−¥") + Math.abs(r.ue.ueLtv12m).toFixed(1),
           "- **冷启动资金水位**：¥" + r.startup.totalWan + " 万 / 30 万上限",
           "- **月净利 10 万反推**：" + (r.ue.isFinanciallyViable ? (r.ue.needMonthlyOrders + " 单/月，需占大盘 " + r.ue.requiredSharePct + "%") : "单单倒亏，财务不可行"),
           "- **门控与生命线警报**：",
           alertsMd,
           "",
-          "> 由 junday.net/product-selection 实时测算 · 完整工作台：https://xuanpin.junday.net"
+          "> 由 https://junday.net/product-selection 实时测算 · 盈利底座：https://junday.net/min-profit-model · 完整工作台：https://xuanpin.junday.net"
         ].join("\n");
 
         try {

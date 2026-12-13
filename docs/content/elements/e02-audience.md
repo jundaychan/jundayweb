@@ -11,7 +11,9 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
 
 ## 落地卡：拿到产品就能用
 
-**它管什么**：用户刷到前 1–5 秒，让**掏钱的那个人**认出「这是在叫我」。文案喊一遍，画面再站一个像他的人。**一条片只主喊一群人。**
+**它管什么**：让**掏钱的那个人**隔着屏幕认出「这是在叫我」——文案喊一遍，画面再站一个像他的人。**一条片只主喊一群人。**
+
+**主战位置**：**1–5 秒外壳定标**（文案人群词 + 首帧同框人物双轨锁定）。
 
 ### 拿到产品 4 步流程图
 
@@ -19,19 +21,19 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
   <svg viewBox="0 0 820 190" width="100%" role="img" aria-label="人群要素拿到产品四步流程图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="e02-step-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
     </defs>
     <!-- Step 1 -->
-    <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
+    <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-brand-1)" stroke-width="1.3"/>
     <rect x="24" y="28" width="58" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
-    <text x="53" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">1 小时</text>
+    <text x="53" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-brand-1)">1 小时</text>
     <text x="24" y="72" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">1. 列</text>
     <text x="24" y="95" font-size="11.5" fill="var(--vp-c-text-2)">按「大标签:小标签」列</text>
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">关系/身份/经历/身材等</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">至少 6 大类，标谁掏钱</text>
-    <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：人群遍历表</text>
-    <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-step-arr)"/>
+    <text x="24" y="156" font-size="11" font-weight="600" fill="var(--vp-c-brand-1)">产出：人群遍历表</text>
+    <line x1="194" y1="94" x2="214" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-step-arr)"/>
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="68" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -41,7 +43,7 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">前 5 秒，打「人群×需求」</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">标签，数每个格子频次</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：红海与空白格</text>
-    <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-step-arr)"/>
+    <line x1="400" y1="94" x2="420" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-step-arr)"/>
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="84" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -51,16 +53,16 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">喊、场合喊、画面喊；</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">文案与出镜人必须对齐</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：3 开头 + 出镜单</text>
-    <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-step-arr)"/>
+    <line x1="606" y1="94" x2="626" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-step-arr)"/>
     <!-- Step 4 -->
-    <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
+    <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="var(--vp-c-brand-1)" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
-    <text x="674" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">3–7 天</text>
+    <text x="674" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-brand-1)">3–7 天</text>
     <text x="642" y="72" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">4. 测</text>
     <text x="642" y="95" font-size="11.5" fill="var(--vp-c-text-2)">只换开头人群词或出镜</text>
     <text x="642" y="113" font-size="11.5" fill="var(--vp-c-text-2)">人发 3 版，看评论区有</text>
     <text x="642" y="131" font-size="11.5" fill="var(--vp-c-text-2)">没有「说的就是我」</text>
-    <text x="642" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：赢家入人群库</text>
+    <text x="642" y="156" font-size="11" font-weight="600" fill="var(--vp-c-brand-1)">产出：赢家入人群库</text>
   </svg>
 </div>
 
@@ -108,33 +110,33 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
   <svg viewBox="0 0 820 248" width="100%" role="img" aria-label="人群要素常见翻车与修正对照图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="e02-fix-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
     </defs>
-    <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
+    <text x="16" y="22" font-size="12" font-weight="700" fill="var(--vp-c-brand-1)">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-    <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">喊的是工具人群</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">「精致妈妈」「高净值女性」等后台词</text>
-    <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
+    <line x1="376" y1="56" x2="438" y2="56" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">换成只有这群人经历过的时刻或自称词</text>
-    <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">掏钱的人没被叫到</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">送礼/教育全程对收礼人或孩子说话</text>
-    <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
+    <line x1="376" y1="110" x2="438" y2="110" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">文案说给掏钱的人听，画面拍用的人的反应</text>
-    <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">文案和画面两张皮</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">嘴上喊普通宝妈，镜头里是 20 岁网红模特</text>
-    <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
+    <line x1="376" y1="164" x2="438" y2="164" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">换出镜人：找比目标人群「高半个身位」的人</text>
-    <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">一条喊好几群人 / 用贬低词细分</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">既喊学生又喊宝妈，或用「脸垮了」踩焦虑线</text>
-    <line x1="376" y1="218" x2="438" y2="218" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
+    <line x1="376" y1="218" x2="438" y2="218" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-fix-arr)"/>
     <rect x="446" y="196" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="222" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">拆成多条一主一群；贬低词改用场合和身份喊</text>
   </svg>
@@ -152,7 +154,7 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
   <svg viewBox="0 0 820 278" width="100%" role="img" aria-label="工具人群到品类人群再到内容人群三层递进图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="e02-down-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
     </defs>
     <!-- 层 1: 工具人群 -->
@@ -161,17 +163,17 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
     <rect x="612" y="24" width="160" height="24" rx="12" fill="rgba(23, 22, 20, 0.08)"/>
     <text x="692" y="40" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-text-3)">用户反应：毫无感觉</text>
     <text x="50" y="64" font-size="12" fill="var(--vp-c-text-3)">平台投放后台的通用大类，卖粉底液能用、卖钓竿也能用，内容里完全说不出口</text>
-    <line x1="410" y1="80" x2="410" y2="100" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-down-arr)"/>
+    <line x1="410" y1="80" x2="410" y2="100" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-down-arr)"/>
     <!-- 层 2: 品类人群 -->
     <rect x="95" y="104" width="630" height="66" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="115" y="129" font-size="14" font-weight="700" fill="var(--vp-c-text-1)">第二层 · 品类人群：买粉底液的妈妈</text>
     <rect x="525" y="114" width="182" height="24" rx="12" fill="var(--vp-c-bg-elv)"/>
     <text x="616" y="130" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-yellow-1)">用户反应：好像有点关系</text>
     <text x="115" y="154" font-size="12" fill="var(--vp-c-text-2)">已经落回本品类，但覆盖面仍太大，像广播而不是跟她一对一说话</text>
-    <line x1="410" y1="170" x2="410" y2="190" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e02-down-arr)"/>
+    <line x1="410" y1="170" x2="410" y2="190" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e02-down-arr)"/>
     <!-- 层 3: 内容人群 -->
-    <rect x="160" y="194" width="500" height="72" rx="10" fill="rgba(184, 74, 57, 0.14)" stroke="#B84A39" stroke-width="1.6"/>
-    <text x="180" y="220" font-size="15" font-weight="700" fill="#B84A39">第三层 · 内容人群：方圆脸的宝妈</text>
+    <rect x="160" y="194" width="500" height="72" rx="10" fill="rgba(184, 74, 57, 0.14)" stroke="var(--vp-c-brand-1)" stroke-width="1.6"/>
+    <text x="180" y="220" font-size="15" font-weight="700" fill="var(--vp-c-brand-1)">第三层 · 内容人群：方圆脸的宝妈</text>
     <rect x="462" y="204" width="180" height="24" rx="12" fill="#B84A39"/>
     <text x="552" y="220" text-anchor="middle" font-size="11.5" font-weight="700" fill="#F9F7F2">用户反应：这说的就是我！</text>
     <text x="180" y="247" font-size="12" fill="var(--vp-c-text-1)">三大条件缺一不可：① 针对本品类　② 用户语言　③ 个性化标签</text>
@@ -195,8 +197,8 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
     <!-- 行 1: 敏感肌女生 -->
     <rect x="16" y="58" width="182" height="42" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="107" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">敏感肌女生</text>
-    <rect x="210" y="58" width="190" height="42" rx="8" fill="rgba(184, 74, 57, 0.16)" stroke="#B84A39"/>
-    <text x="305" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#B84A39">同行扎堆（红海）</text>
+    <rect x="210" y="58" width="190" height="42" rx="8" fill="rgba(184, 74, 57, 0.16)" stroke="var(--vp-c-brand-1)"/>
+    <text x="305" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--vp-c-brand-1)">同行扎堆（红海）</text>
     <rect x="412" y="58" width="190" height="42" rx="8" fill="rgba(217, 160, 62, 0.12)" stroke="var(--vp-c-divider)"/>
     <text x="507" y="84" text-anchor="middle" font-size="12.5" fill="var(--vp-c-text-2)">一般</text>
     <rect x="614" y="58" width="190" height="42" rx="8" fill="rgba(217, 160, 62, 0.12)" stroke="var(--vp-c-divider)"/>
@@ -206,10 +208,10 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
     <text x="107" y="134" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">通勤上班族</text>
     <rect x="210" y="108" width="190" height="42" rx="8" fill="rgba(217, 160, 62, 0.12)" stroke="var(--vp-c-divider)"/>
     <text x="305" y="134" text-anchor="middle" font-size="12.5" fill="var(--vp-c-text-2)">一般</text>
-    <rect x="412" y="108" width="190" height="42" rx="8" fill="rgba(184, 74, 57, 0.16)" stroke="#B84A39"/>
-    <text x="507" y="134" text-anchor="middle" font-size="12.5" font-weight="700" fill="#B84A39">同行扎堆（红海）</text>
-    <rect x="614" y="108" width="190" height="42" rx="8" fill="rgba(184, 74, 57, 0.16)" stroke="#B84A39"/>
-    <text x="709" y="134" text-anchor="middle" font-size="12.5" font-weight="700" fill="#B84A39">同行扎堆（红海）</text>
+    <rect x="412" y="108" width="190" height="42" rx="8" fill="rgba(184, 74, 57, 0.16)" stroke="var(--vp-c-brand-1)"/>
+    <text x="507" y="134" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--vp-c-brand-1)">同行扎堆（红海）</text>
+    <rect x="614" y="108" width="190" height="42" rx="8" fill="rgba(184, 74, 57, 0.16)" stroke="var(--vp-c-brand-1)"/>
+    <text x="709" y="134" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--vp-c-brand-1)">同行扎堆（红海）</text>
     <!-- 行 3: 140 斤以上微胖 -->
     <rect x="16" y="158" width="182" height="42" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="107" y="184" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">140 斤以上微胖</text>
@@ -333,6 +335,12 @@ description: 全局四要素之二：区分工具人群与内容人群，掌握�
 最容易漏掉「影响者」（群里其他要 AA 的伴娘）。刷到笔记的发起者需要拿这条内容回群里说服别人，因此内容本身必须自带「对比图 + 算账」的转发说服材料。
 :::
 
----
-
-**下一篇**：[03 类型：按生产方式划分的落地桥梁 →](/content/elements/e03-type)
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/elements/e01-demand" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一要素：01 需求</a>
+    <a href="/content/elements/e03-type" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">下一要素：03 类型 →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/rating-and-weights" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 要素总表与评级地图</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

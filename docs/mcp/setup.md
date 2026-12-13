@@ -1,40 +1,18 @@
-# MCP 快速上手
+# MCP 快速上手：10 分钟接通第一个外部系统
 
-> **2026 年 12 月更新**：10 分钟配置完成，让 Claude Desktop、Claude Code、Codex、Google Antigravity、Cursor、Dify 或腾讯 WorkBuddy 直接读写你电脑上的文件、查 GitHub、连数据库与企业内部 ERP。
+> **一句话核心价值**：无需自己写服务端代码，只要改一份 JSON 配置或在可视化后台填一个地址，10 分钟就能让 **Claude Desktop / Claude Code / Codex / Cursor / Dify / 阿里云百炼** 直接读写本地文件、抓取网页或查询数据库。
 
-## 先搞清楚三个角色
+## 适用场景与前置条件
 
-| 角色 | 是什么 | 类比 |
-|------|--------|------|
-| **MCP Host（宿主）** | 你用的 AI 应用 | 你的电脑 |
-| **MCP Client（客户端）** | Host 内部负责连接的组件 | 电脑的 USB 接口 |
-| **MCP Server（服务器）** | 提供具体能力的程序 | U 盘、打印机、键盘 |
-
-**你要做的事**：在 Host（Claude Desktop 或 Cursor）里配置好要连接哪些 Server。
-
-来源：[MCP 架构文档](https://modelcontextprotocol.io/docs/learn/architecture)
+- **三个核心角色**：**MCP Host**（你用的 AI 软件，如 Claude/Cursor/Dify）通过内置 **MCP Client**（USB 插口）去连接 **MCP Server**（提供具体能力的 U 盘/打印机，如文件系统、数据库、飞书）。
+- **前置条件**：本地接入模式需先安装 **Node.js（LTS 版）**；云端团队模式直接用 Dify 或阿里云百炼网页后台即可。
 
 ---
 
-## 方案一：Claude Desktop（最简单）
+## 一、四类主流宿主配置速查
 
-### 前提条件
-
-- 安装 [Claude Desktop](https://claude.ai/download)
-- 安装 [Node.js](https://nodejs.org)（LTS 版本即可）
-
-### 第一步：找到配置文件
-
-| 系统 | 配置文件位置 |
-|------|------------|
-| **Mac** | `~/Library/Application Support/Claude/claude_desktop_config.json` |
-| **Windows** | `%APPDATA%\Claude\claude_desktop_config.json` |
-
-**快捷方式**：Claude Desktop → 设置 → 开发者 → 编辑配置
-
-### 第二步：添加 MCP 服务器
-
-打开配置文件，写入以下内容：
+### 1. Claude Desktop / Claude Code / Codex（本地配置）
+在 Claude Desktop 中进入「设置 → 开发者 → 编辑配置」（Mac 位于 `~/Library/Application Support/Claude/claude_desktop_config.json`，Windows 位于 `%APPDATA%\Claude\claude_desktop_config.json`），填入以下配置后**彻底退出并重启应用**：
 
 ```json
 {
@@ -44,45 +22,8 @@
       "args": [
         "-y",
         "@modelcontextprotocol/server-filesystem",
-        "/Users/你的用户名/Desktop",
-        "/Users/你的用户名/Documents"
+        "/Users/你的用户名/workspace-demo"
       ]
-    }
-  }
-}
-```
-
-这个配置让 Claude 能读写你桌面和文档文件夹里的文件。
-
-::: warning 注意路径
-- Mac 用户把 `你的用户名` 换成真实用户名
-- Windows 用户用 `C:\\Users\\你的用户名\\Desktop` 格式（双反斜杠）
-- **只授权你希望 AI 访问的目录**，不要授权整个硬盘
-:::
-
-### 第三步：重启 Claude Desktop
-
-关闭并重新打开 Claude Desktop。如果配置正确，你会在聊天框看到一个 **锤子图标**，点击可以看到可用的工具列表。
-
-### 第四步：试试看
-
-在 Claude 中说：
-```
-帮我看看桌面上有哪些文件
-```
-
-Claude 会调用文件系统 MCP 服务器，列出你桌面的文件。
-
-### 添加更多服务器
-
-同一个配置文件可以添加多个服务器：
-
-```json
-{
-  "mcpServers": {
-    "filesystem": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/Users/你的用户名/Desktop"]
     },
     "fetch": {
       "command": "npx",
@@ -96,127 +37,45 @@ Claude 会调用文件系统 MCP 服务器，列出你桌面的文件。
 }
 ```
 
-| 服务器 | 能力 |
-|--------|------|
-| `filesystem` | 读写本地文件 |
-| `fetch` | 抓取网页内容 |
-| `memory` | AI 长期记忆（知识图谱） |
-| `git` | 操作 Git 仓库 |
-| `sequential-thinking` | 复杂问题分步推理 |
+- **验证方式**：重启后输入框出现工具/锤子图标，发一句「列出 `workspace-demo` 里有哪些文件」即可看到工具调用授权弹窗。
+- **官方高频三件套**：`filesystem`（读写授权目录）、`fetch`（抓取竞品网页）、`memory`（跨对话长期记忆）。
 
-来源：[Claude Desktop MCP 配置指南](https://modelcontextprotocol.io/docs/develop/connect-local-servers)
+### 2. Cursor（开发者全局或项目级配置）
+在全局 `~/.cursor/mcp.json` 或当前仓库 `.cursor/mcp.json` 中使用完全一致的 `mcpServers` JSON 结构；涉及鉴权（如 GitHub）通过 `env` 传入环境变量，再用 `Cmd/Ctrl + Shift + P` 搜索 `MCP` 检查连接状态。
 
----
+### 3. Dify（国内企业私有化首选 · 双向支持）
+Dify 原生支持 **双向 MCP**：
+- **作为消费者（用 MCP）**：后台「工具 → 添加工具 → MCP」填入远程 MCP 地址，自动发现并挂载给 Agent；
+- **作为提供者（当 MCP）**：把你在 Dify 搭好的客服/选品工作流一键暴露成标准 MCP Server，供 Claude Code、Codex 或 WorkBuddy 调用。
 
-## 方案二：Cursor（开发者首选）
-
-### 配置方式
-
-Cursor 支持两种 MCP 配置：
-
-| 范围 | 配置文件 | 适合 |
-|------|---------|------|
-| **全局** | `~/.cursor/mcp.json` | 所有项目通用的工具 |
-| **项目级** | `项目根目录/.cursor/mcp.json` | 只在当前项目用的工具 |
-
-### 配置示例
-
-```json
-{
-  "mcpServers": {
-    "filesystem": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/project"]
-    },
-    "github": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-github"],
-      "env": {
-        "GITHUB_TOKEN": "你的GitHub Token"
-      }
-    }
-  }
-}
-```
-
-### 验证
-
-`Cmd/Ctrl + Shift + P` → 搜索 "MCP" → 查看已连接的服务器和工具列表。
-
-来源：[Cursor MCP 文档](https://cursor.com/docs/context/mcp)
+### 4. 阿里云百炼（国内零运维 5 分钟上线）
+登录 [阿里云百炼](https://bailian.console.aliyun.com/)，直接在 MCP 市场勾选现成服务并一键绑定到智能体，平台自带沙箱与免运维托管，适合不想折腾本地环境的业务团队。
 
 ---
 
-## 方案三：Dify（国内团队推荐）
+## 二、传输模式选型：stdio vs Streamable HTTP
 
-Dify 从 v1.6.0 开始原生支持 MCP，而且是 **双向支持**：
-
-| 方向 | 说明 |
-|------|------|
-| **用 MCP** | 在 Dify 中连接外部 MCP 服务器，给 Agent 加能力 |
-| **当 MCP** | 把 Dify 的 Agent/工作流暴露为 MCP 服务器，给其他 AI 用 |
-
-### 在 Dify 中使用 MCP 服务器
-
-1. 进入 Dify 后台 → 工具 → 添加工具
-2. 选择 MCP 类型
-3. 输入 MCP 服务器地址
-4. Dify 自动发现服务器提供的工具
-5. 在 Agent 中启用这些工具
-
-来源：[Dify v1.6.0 MCP 支持](https://dify.ai/blog/v1-6-0-built-in-two-way-mcp-support)
+| 维度 | `stdio`（本地进程） | `Streamable HTTP`（远程服务） |
+| --- | --- | --- |
+| **运行位置** | 随本机 AI 客户端启停 | 独立部署在公司服务器或云端 |
+| **响应速度** | 极快，零网络延迟 | 取决于内网/公网延迟 |
+| **安全与鉴权** | 数据不出本机，默认较安全 | 必须配置 OAuth 2.1 / API Key 鉴权 |
+| **最适合** | 个人处理本地文档与代码 | 消费品团队共享订单/库存/飞书数据源 |
 
 ---
 
-## 方案四：阿里云百炼（5 分钟搭建）
+## 三、排错与避坑清单
 
-如果你不想折腾本地环境，阿里云百炼提供全托管的 MCP 服务：
-
-1. 登录 [阿里云百炼](https://bailian.console.aliyun.com/)
-2. 从 MCP 服务器市场选择你需要的工具
-3. 一键接入到你的 Agent
-4. 平台自动处理运维和安全
-
-**优点**：零运维、5 分钟搞定、有沙箱环境
-**缺点**：依赖阿里云、数据经过云端
+| 常见故障 | 排查动作 |
+| --- | --- |
+| **配置后看不到工具图标** | 1. 终端跑 `node -v` 确认已装 Node.js；2. 校验 JSON 无多余逗号；3. **彻底退出进程**后重启，不要只点最小化 |
+| **Windows 路径报错** | 路径必须用双反斜杠，例如 `C:\\Users\\Name\\workspace-demo` |
+| **权限越界隐患** | **严禁**把 `/` 或 `C:\\` 整盘目录传给 `filesystem`，只开放当前专用工作文件夹 |
 
 ---
 
-## MCP 的两种连接方式
+## 下一步去哪
 
-| | **stdio（本地）** | **Streamable HTTP（远程）** |
-|--|-----------------|--------------------------|
-| 原理 | AI 在本地启动一个程序 | 连接远程服务器 |
-| 速度 | 极快（本地通信） | 取决于网络 |
-| 适合 | 个人使用、本地文件操作 | 团队共享、生产部署 |
-| 安全 | 天然安全（不出本机） | 需要认证（OAuth 2.1） |
-| 扩展性 | 单人用 | 多人用、可负载均衡 |
-
-**建议**：个人先用 stdio 本地模式入门，团队和生产环境用 Streamable HTTP。
-
-来源：[MCP 传输协议规范](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports)
-
----
-
-## 常见问题
-
-### 配置了但看不到锤子图标？
-
-1. 确认 Node.js 已安装（终端输入 `node -v` 检查）
-2. 检查 JSON 格式是否正确（用 [jsonlint.com](https://jsonlint.com) 验证）
-3. 完全退出 Claude Desktop 再重新打开（不是最小化）
-4. 检查终端是否有错误信息
-
-### MCP 服务器会读我所有文件吗？
-
-不会。你在配置中指定了哪些目录，MCP 只能访问那些目录。而且 Claude 每次调用工具前会请求你确认。
-
-### 需要一直开着电脑吗？
-
-本地 MCP 服务器只在你用 AI 时运行，关掉 AI 应用就自动关闭。远程 MCP 服务器独立运行，不依赖你的电脑。
-
-## 一句话总结
-
-> **Claude Desktop 配一个 JSON 文件就能用，Dify 和百炼更适合团队。先从文件系统 MCP 开始试，感受到便利后再加更多服务器。**
-
-下一篇：[MCP 生态](/mcp/ecosystem) — 有哪些现成的 MCP 服务器可以直接用？
+- 挑现成能用的消费品与办公 MCP：[MCP 生态精选](/mcp/ecosystem)
+- 把公司内部 ERP 封装成 MCP：[搭建自己的 MCP 服务器](/mcp/build)
+- 生产环境必读红线：[MCP 安全须知](/mcp/security)

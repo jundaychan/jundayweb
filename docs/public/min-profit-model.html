@@ -156,6 +156,7 @@
     html {
       scroll-behavior: smooth;
       scroll-padding-top: calc(var(--nav-height) + 20px);
+      overflow-x: hidden;
     }
 
     body {
@@ -487,6 +488,94 @@
     .back-home-pill:hover {
       border-color: var(--brand);
       color: var(--brand);
+    }
+
+    /* 板块 02 双旗舰切换胶囊 + 战略能力锚点 */
+    .pillar-switcher-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--ring-card);
+    }
+
+    .pillar-origin {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .pillar-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+
+    .capability-chips {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .capability-chips span {
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .pillar-tabs {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-soft);
+      flex-shrink: 0;
+    }
+
+    .pillar-tab {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .pillar-tab:hover { color: var(--text-primary); }
+
+    .pillar-tab.is-current {
+      background: var(--text-primary);
+      color: var(--bg-page);
+      box-shadow: 0 2px 8px rgba(23, 22, 20, 0.14);
     }
 
     .page-toc-bar {
@@ -1138,9 +1227,15 @@
        ============================================================ */
     .workshop-grid {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
       gap: 24px;
       align-items: start;
+    }
+
+    .workshop-grid > *,
+    .pareto-section > *,
+    .formula-banner > * {
+      min-width: 0;
     }
 
     .preset-bar {
@@ -1174,6 +1269,12 @@
       border-color: var(--brand);
       color: var(--brand);
       background: var(--brand-softer);
+    }
+
+    .chip-btn.is-active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #FAF9F5;
     }
 
     .form-grid {
@@ -1397,8 +1498,60 @@
     .preview-actions {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 10px;
     }
+
+    .inline-bridge-link {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--brand);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .inline-bridge-link:hover { text-decoration: underline; }
+
+    /* 老板 30 秒盈利拍板结论条 */
+    .boss-verdict-banner {
+      margin-bottom: 20px;
+      padding: 15px 18px;
+      border-radius: var(--radius-md);
+      background: #17181B;
+      color: #F3EFE6;
+      border: 1px solid rgba(217, 98, 79, 0.32);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      box-shadow: var(--ring-elevated);
+    }
+
+    .boss-verdict-left {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+      line-height: 1.6;
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .boss-verdict-pill {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(217, 98, 79, 0.22);
+      color: #F7A391;
+      white-space: nowrap;
+    }
+
+    .boss-verdict-left strong { color: #FFFFFF; }
 
     /* ============================================================
        板块 4：战略财务分析 & S/A/B/C 帕累托计算器
@@ -1670,7 +1823,7 @@
     /* 帕累托图 + 行动建议 */
     .pareto-section {
       display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
       gap: 20px;
       align-items: stretch;
     }
@@ -1876,10 +2029,21 @@
       margin-top: -6px;
     }
 
+    .theory-thesis {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      padding: 8px 11px;
+      border-radius: 8px;
+      background: var(--brand-softer);
+      border: 1px solid color-mix(in srgb, var(--brand) 22%, transparent);
+      line-height: 1.5;
+    }
+
     .theory-body {
       font-size: 13.5px;
       color: var(--text-secondary);
-      line-height: 1.72;
+      line-height: 1.68;
     }
 
     .theory-bridge {
@@ -2064,6 +2228,90 @@
       color: var(--text-primary);
       margin-bottom: 4px;
       font-size: 14px;
+    }
+
+    /* 板块 02 强闭环联动卡片 */
+    .loop-bridge-wrap {
+      margin-top: 28px;
+      padding-top: 28px;
+      border-top: 1px dashed var(--border-strong);
+    }
+
+    .loop-bridge-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .loop-bridge-head h3 {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .loop-bridge-head span {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .cross-links-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .cross-card {
+      text-decoration: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--ring-card);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .cross-card:hover {
+      border-color: var(--brand);
+      transform: translateY(-2px);
+    }
+
+    .cross-card small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--brand);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .cross-card h4 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin: 5px 0 6px;
+      line-height: 1.35;
+    }
+
+    .cross-card p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .cross-arrow {
+      font-size: 20px;
+      color: var(--brand);
+      font-weight: 700;
+      flex-shrink: 0;
     }
 
     /* ============================================================
@@ -2294,9 +2542,15 @@
       .boundary-grid,
       .split-cols,
       .form-row-2,
-      .theory-grid {
+      .theory-grid,
+      .cross-links-grid {
         grid-template-columns: 1fr;
       }
+      .pillar-switcher-bar { padding: 10px 12px; }
+      .pillar-tabs { width: 100%; justify-content: space-between; }
+      .pillar-tab { flex: 1; text-align: center; padding: 6px 8px; }
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .btn { width: 100%; }
       .kpi-grid {
         grid-template-columns: 1fr 1fr;
       }
@@ -2366,11 +2620,11 @@
   </header>
 
   <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
-    <a href="/">首页 · Junday</a>
-    <a href="/guide/">01 AI 培训 · AI 商业指南</a>
-    <a href="/product-selection">02 选品与爆品 · 选品量化体检</a>
-    <a href="/min-profit-model" class="is-active">02 选品与爆品 · 企业最小盈利模型</a>
-    <a href="/content-science">03 内容科学 · 14 要素拆解体系</a>
+    <a href="/">首页</a>
+    <a href="/guide/">AI 培训</a>
+    <a href="/product-selection">选品与爆品 · 选品量化体检</a>
+    <a href="/min-profit-model" class="is-active">↳ 选品与爆品 · 企业最小盈利模型</a>
+    <a href="/content-science">内容科学</a>
   </nav>
 
   <main>
@@ -2380,8 +2634,23 @@
     <section id="hero" class="hero">
       <div class="container">
         <div class="hero-meta-bar">
-          <span>JUNDAY.NET · 02 选品与爆品 · 算账底座 · 企业最小盈利模型</span>
-          <a href="/" class="back-home-pill">← 返回 junday.net 首页</a>
+          <span>板块 02 · 选品与爆品 ｜ JUNDAY · AI 驱动的消费品创新公司</span>
+          <a href="/" class="back-home-pill">← 返回首页</a>
+        </div>
+
+        <div class="pillar-switcher-bar" aria-label="板块 02 战略能力与双旗舰页面切换">
+          <div class="pillar-origin">
+            <span class="pillar-tag">板块 02 · 选品与爆品</span>
+            <div class="capability-chips">
+              <span>能力 01 · 更早发现需求</span>
+              <span>能力 02 · 更深理解消费者</span>
+              <span>能力 05 · 更快算清盈利与复盘</span>
+            </div>
+          </div>
+          <div class="pillar-tabs" role="navigation" aria-label="选品与爆品双旗舰页切换">
+            <a href="/product-selection" class="pillar-tab">← 选品量化体检</a>
+            <a href="/min-profit-model" class="pillar-tab is-current" aria-current="page">企业最小盈利模型</a>
+          </div>
         </div>
 
         <nav class="page-toc-bar" aria-label="页面章节索引">
@@ -2390,25 +2659,26 @@
           <a class="nav-link" href="#workshop-model">03 自测工作坊</a>
           <a class="nav-link" href="#workshop-sabc">04 SABC 计算器</a>
           <a class="nav-link" href="#theories">05 底层方法论</a>
-          <a class="nav-link" href="#boundaries">06 老板职责与边界</a>
+          <a class="nav-link" href="#boundaries">06 老板职责与闭环</a>
         </nav>
         <div class="hero-badge">
           <span class="hero-badge-dot"></span>
-          <span>互动商业研报 · 经营决策实战工坊</span>
+          <span>板块 02 · 选品与爆品 ｜ 盈利底座与经营决策工坊</span>
         </div>
 
         <h1>
           企业最小盈利模型分析<br />
-          <span class="accent">点线面战略</span> × 底层商业方法论
+          <span class="accent">点线面战略</span> × 经营毛利 S/A/B/C 分级
         </h1>
 
         <p class="hero-lead">
-          为什么大多数企业越忙越不赚钱，而少数企业能用极小团队滚出数亿利润？本页将一线电商与连锁实战纪要，还原为可交互、可算账、可直接落地的经营操作系统。
+          为什么大多数消费品团队越忙越不赚钱，少数团队却能用极小编制滚出高复利？把流水幻觉剥掉，先锁定一个高 ROI 盈利原点，再用 S/A/B/C 帕累托算清谁该重仓裂变、谁该立刻砍掉。
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#workshop-sabc">立即试用 S/A/B/C 毛利计算器 →</a>
-          <a class="btn btn-secondary" href="#workshop-model">生成我的一句话盈利模型</a>
+          <a class="btn btn-primary" href="#workshop-sabc">立即试用 S/A/B/C 毛利计算器 ↓</a>
+          <a class="btn btn-secondary" href="#workshop-model">生成一句话最小盈利模型</a>
+          <a class="btn btn-ghost" href="/product-selection">先用 23 要素体检品类基本面 →</a>
         </div>
 
         <!-- 3条核心金句 -->
@@ -2669,9 +2939,9 @@
         </div>
 
         <div class="preset-bar">
-          <span class="preset-label">快速载入范例：</span>
+          <span class="preset-label">一键载入实战范例：</span>
+          <button class="chip-btn is-active" type="button" data-preset="ecom">消费品爆品（个护/服饰）</button>
           <button class="chip-btn" type="button" data-preset="maoke">知识付费（猫课范例）</button>
-          <button class="chip-btn" type="button" data-preset="ecom">电商爆品（服饰/家居）</button>
           <button class="chip-btn" type="button" data-preset="chain">轻连锁餐饮（小店模型）</button>
           <button class="chip-btn" type="button" data-preset="clear">清空自填</button>
         </div>
@@ -2771,7 +3041,8 @@
             </div>
 
             <div class="preview-actions">
-              <button class="btn btn-primary btn-sm" id="copyModelMd" type="button">一键复制 Markdown 笔记</button>
+              <button class="btn btn-primary btn-sm" id="copyModelMd" type="button">一键导出 Markdown 模型卡</button>
+              <a class="inline-bridge-link" href="/product-selection">用 23 要素体检该品基本面 →</a>
             </div>
           </div>
         </div>
@@ -2844,16 +3115,25 @@
           </div>
         </div>
 
+        <!-- 老板 30 秒盈利拍板结论条 -->
+        <div class="boss-verdict-banner" id="sabcBossVerdict">
+          <div class="boss-verdict-left">
+            <span class="boss-verdict-pill">老板 30 秒拍板</span>
+            <span id="sabcVerdictText">正在核算当前 S/A/B/C 经营毛利结构…</span>
+          </div>
+          <button class="btn btn-primary btn-sm" id="exportSabcMdBtn" type="button">导出 S/A/B/C 诊断简报</button>
+        </div>
+
         <!-- 交互式表格 -->
         <div class="calc-panel">
           <div class="calc-toolbar">
             <div class="calc-toolbar-left">
               <h3>业务单元经营毛利明细表</h3>
-              <span class="calc-hint">单位：万元 · 直接点击单元格修改，系统自动按毛利额倒序计算分级</span>
+              <span class="calc-hint">单位：万元 · 直接改数实时联动（按经营毛利额倒序归类 S/A/B/C）</span>
             </div>
             <div class="calc-toolbar-right">
               <button class="btn btn-primary btn-sm" id="addRowBtn" type="button">+ 新增业务行</button>
-              <button class="btn btn-ghost btn-sm" id="sortRowsBtn" type="button">按毛利额重排表格</button>
+              <button class="btn btn-ghost btn-sm" id="sortRowsBtn" type="button">按毛利倒序重排</button>
               <button class="btn btn-ghost btn-sm" id="resetDataBtn" type="button">重置示例数据</button>
             </div>
           </div>
@@ -2952,11 +3232,12 @@
             </div>
             <h3>单位经济模型</h3>
             <div class="theory-en">Unit Economics</div>
+            <div class="theory-thesis">单单元 LTV &lt; CAC 时，扩张越快死得越快。</div>
             <p class="theory-body">
-              任何庞大的商业帝国，都由最基础的“最小交易单元”（单店、单客、单条短视频、单个 SKU）堆叠而成。如果单个单元的生命周期价值无法覆盖获客与履约成本（LTV &lt; CAC），规模扩张只会加速失血。
+              任何商业体都由“单店、单客、单条视频或单个 SKU”堆叠而成。只有单个交易单元稳定产生正净利，规模放大才带来复利而非加速失血。
             </p>
             <div class="theory-bridge">
-              <strong>第一性启发：</strong>先在显微镜下把“1 个单元”算到稳定正盈利，再谈融资、扩招与全国复制。
+              <strong>拍板准绳：</strong>先在显微镜下把“1 个单元”算盈利，再谈扩招与矩阵复制。
             </div>
           </article>
 
@@ -2966,12 +3247,13 @@
               <span class="theory-map">→ 经营毛利率</span>
             </div>
             <h3>管理会计 · 边际贡献法</h3>
-            <div class="theory-en">Contribution Margin / 阿米巴经营</div>
+            <div class="theory-en">Contribution Margin / 阿米巴核算</div>
+            <div class="theory-thesis">剔除房租与固定薪资扯皮，直算业务真造血。</div>
             <p class="theory-body">
-              区分变动成本（随销量增减）与固定成本（房租、总部固定薪资）。边际贡献法（亦呼应稻盛和夫阿米巴核算）绕开冗长的固定费用分摊争议，直指“每多做一笔业务，究竟给公司净赚多少钱”。
+              剥离变动成本与固定成本，绕开冗长的总部费用分摊争议，按天/按周看清“每多卖一笔货，到底给公司净赚多少钱”。
             </p>
             <div class="theory-bridge">
-              <strong>第一性启发：</strong>财务报表用于合规报税，经营毛利表用于老板每天踩油门或踩刹车。
+              <strong>拍板准绳：</strong>财报用来合规报税，经营毛利表用来每天踩油门或踩刹车。
             </div>
           </article>
 
@@ -2982,11 +3264,12 @@
             </div>
             <h3>帕累托法则 + ABC 分类法</h3>
             <div class="theory-en">Pareto Principle &amp; ABC Analysis</div>
+            <div class="theory-thesis">20% 核心引擎扛 80% 利润，尾部 50% 专偷精力。</div>
             <p class="theory-body">
-              商业利润天然呈幂律分布而非平均分布：往往 20% 的核心产品/渠道贡献了 80% 以上的毛利，而尾部 50% 的琐碎业务消耗了大量组织注意力，却只带来微薄利润甚至隐性亏损。
+              商业利润天然呈幂律分布。真正拖垮团队的往往不是大亏项目，而是大量占用美工、客服与资金的 B/C 级鸡肋 SKU。
             </p>
             <div class="theory-bridge">
-              <strong>第一性启发：</strong>管理最值钱的能力不是“多做什么”，而是有勇气按数据把 B/C 级业务砍干净。
+              <strong>拍板准绳：</strong>经营最值钱的动作不是“多做”，而是按数据把 B/C 级砍干净。
             </div>
           </article>
 
@@ -2997,11 +3280,12 @@
             </div>
             <h3>组织熵增与标准化复制</h3>
             <div class="theory-en">Diseconomies of Scale vs. SOP Replication</div>
+            <div class="theory-thesis">多线做加法让协作成本按 N(N-1)/2 爆炸，极简 SOP 才能摆脱超级员工依赖。</div>
             <p class="theory-body">
-              盲目做加法（多品类、多渠道、多项目）会让团队协作路径按 N(N-1)/2 指数级膨胀，引发严重的“规模不经济”与组织熵增。相反，将高 ROI 动作抽象成极简流水线 SOP（如喜姐炸串去厨师化、百个素人 IP 矩阵），就能摆脱对少数“超级员工”的赌博，让普通人稳定产出高人效。
+              盲目多品类、多平台并行会引发严重规模不经济；相反，把高 ROI 动作抽成可复制流水线（如喜姐去厨师化、百号素人 IP 矩阵），就能让普通员工稳定拿到 80 分结果。
             </p>
             <div class="theory-bridge">
-              <strong>第一性启发：</strong>把能力建在可复制的流程上，而不是建在某几个“天才销冠”的个人情绪上。
+              <strong>拍板准绳：</strong>把赚钱能力建在低门槛流程上，别赌在几个“天才销冠”的心情上。
             </div>
           </article>
 
@@ -3012,11 +3296,12 @@
             </div>
             <h3>兰彻斯特弱者战略</h3>
             <div class="theory-en">Lanchester's Law · Single-Point Breakthrough</div>
+            <div class="theory-thesis">宽战场必被巨头平方级碾压，唯一胜机是主动收窄战场打局部碾压。</div>
             <p class="theory-body">
-              兰彻斯特平方律揭示：在宽战场全面对抗中，资源弱势方会被巨头以平方级优势碾压。中小企业的唯一胜机是主动收窄战场——集中 80% 以上精锐兵力，在极细分的单一渠道、单一人群或单一品类打出局部压倒性 ROI，建立稳固根据地后再逐步外溢。
+              中小企业把 80%+ 精锐压进单一细分人群、单一主力渠道与单一爆品切口，先打出局部压倒性 ROI 根据地，再沿着“点 → 线 → 面”向外溢出。
             </p>
             <div class="theory-bridge">
-              <strong>第一性启发：</strong>十根手指分散戳人毫无痛感，攥成一个拳头才能在细分切口打穿对手防线。
+              <strong>拍板准绳：</strong>十根手指分散戳人毫无痛感，攥成一个拳头才能打穿防线。
             </div>
           </article>
         </div>
@@ -3100,6 +3385,42 @@
             </div>
           </div>
         </div>
+
+        <!-- 板块 02 选品与爆品 · 强闭环联动区 -->
+        <div class="loop-bridge-wrap">
+          <div class="loop-bridge-head">
+            <h3>板块 02 · 选品与爆品实战闭环</h3>
+            <span>盈利底座 × 23 要素量化体检 × 内容科学放量</span>
+          </div>
+          <div class="cross-links-grid">
+            <a href="/product-selection" class="cross-card">
+              <div>
+                <small>板块 02 双旗舰 · 品类基本面</small>
+                <h4>先用 23 要素体检品类基本面 → 消费品选品量化体检</h4>
+                <p>30 秒试算单单 UE 真净利、30 万冷启动资金水位与 5 条生命线一票熔断。</p>
+              </div>
+              <span class="cross-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="cross-card">
+              <div>
+                <small>PRODUCTION WORKBENCH · AI 诊断</small>
+                <h4>完整选品生产工作台 → xuanpin.junday.net</h4>
+                <p>载入全量 23 要素 40+ 客观变量，运行 AI 致命伤诊断并导出独立立项报告。</p>
+              </div>
+              <span class="cross-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a href="/content-science" class="cross-card">
+              <div>
+                <small>板块 03 衔接 · 科学放量</small>
+                <h4>盈利模型跑通后如何打穿 → 前往内容科学</h4>
+                <p>用 14 要素拆解体系、60 秒 ABCD 交互时间轴与 EV 决策器，系统化放大流量原点。</p>
+              </div>
+              <span class="cross-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -3115,7 +3436,7 @@
       <div class="container">
         <div class="footer-top-row">
           <div class="footer-brand-block">
-            <span class="footer-kicker">JUNDAY JOURNAL · MINIMUM PROFITABLE MODEL</span>
+            <span class="footer-kicker">板块 02 · 选品与爆品 ｜ MINIMUM PROFITABLE MODEL</span>
             <h2 class="footer-heading">先算清高 ROI 增长原点，再做有<em>复利</em>的扩张。</h2>
           </div>
           <svg viewBox="0 0 220 56" width="150" height="38" aria-label="Junday 手写体签名">
@@ -3126,10 +3447,11 @@
 
         <div class="footer-capsules">
           <a href="/" class="footer-pill is-primary">返回首页 · junday.net</a>
+          <a href="/guide/" class="footer-pill">AI 培训 ↗</a>
+          <a href="/product-selection" class="footer-pill">消费品选品量化体检 ↗</a>
+          <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" class="footer-pill">完整选品工作台 ↗</a>
+          <a href="/content-science" class="footer-pill">内容科学 ↗</a>
           <a href="/#connect" class="footer-pill">微信联系 ↗</a>
-          <a href="/guide/" class="footer-pill">AI 商业指南 ↗</a>
-          <a href="/product-selection" class="footer-pill">选品量化体检 ↗</a>
-          <a href="/ecommerce/index" class="footer-pill">电商 AI 实战 ↗</a>
         </div>
 
         <div class="footer-meta-row">
@@ -3309,6 +3631,9 @@
         Object.keys(mFields).forEach(k => {
           mFields[k].value = data[k] || '';
         });
+        $$('[data-preset]').forEach(btn => {
+          btn.classList.toggle('is-active', btn.getAttribute('data-preset') === key);
+        });
         renderModelCard();
       }
 
@@ -3357,9 +3682,15 @@
 
       $('#copyModelMd').addEventListener('click', () => {
         const checks = $$('.model-check');
+        const passed = checks.filter(c => c.checked).length;
         const checkMd = checks.map(c => `- [${c.checked ? 'x' : ' '}] ${c.dataset.label}`).join('\n');
+        const verdictLine = passed === 4
+          ? '可复制绿灯：已具备点→线→面复制前提，建议立刻沉淀 SOP 做同心裂变放大。'
+          : passed >= 2
+            ? '需补短板黄灯：先补齐未勾选短板，再大规模加人加预算。'
+            : '暂缓扩张红灯：当前原点尚不稳固，先回单点打通高经营毛利与单渠道转化闭环。';
         const md = [
-          '## 我的企业最小盈利模型卡',
+          '## 企业最小盈利模型诊断卡（Junday · 板块 02）',
           '',
           `> **一句话定义**：面向【${mFields.audience.value.trim() || '待填'}】，通过【${mFields.traffic.value.trim() || '待填'}】精准获客，经由【${mFields.convert.value.trim() || '待填'}】高效成交，交付【${mFields.product.value.trim() || '待填'}】。`,
           '',
@@ -3368,16 +3699,17 @@
           `- **流量微创新**：${mFields.innoTraffic.value.trim() || '待补充'}`,
           `- **转化微创新**：${mFields.innoConvert.value.trim() || '待补充'}`,
           '',
-          '### 复制可行性自检清单',
+          `### 复制可行性体检（${passed} / ${checks.length} 项达标）`,
           checkMd,
           '',
-          '---',
-          '来源：junday.net/min-profit-model.html'
+          `- **老板拍板结论**：${verdictLine}`,
+          '',
+          '> 来源：https://junday.net/min-profit-model · 选品基本面体检：https://junday.net/product-selection'
         ].join('\n');
 
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(md)
-            .then(() => showToast('已复制 Markdown 笔记到剪贴板'))
+            .then(() => showToast('已复制 Markdown 模型卡到剪贴板'))
             .catch(() => fallbackCopy(md));
         } else {
           fallbackCopy(md);
@@ -3393,15 +3725,15 @@
         ta.select();
         try {
           document.execCommand('copy');
-          showToast('已复制 Markdown 笔记到剪贴板');
+          showToast('已复制 Markdown 报告到剪贴板');
         } catch (e) {
           showToast('复制失败，请手动选中复制');
         }
         document.body.removeChild(ta);
       }
 
-      // 初始化默认填入猫课范例
-      applyModelPreset('maoke');
+      // 初始化默认填入消费品爆品范例（与板块 02 选品与爆品高度呼应）
+      applyModelPreset('ecom');
 
       /* ============================================================
          互动工作坊②：战略财务分析 & S/A/B/C 分级计算器
@@ -3560,6 +3892,20 @@
         $('#kpiTailCount').textContent = `${bcItems.length} 项`;
         $('#kpiLossNote').textContent = `其中亏损/零毛利项：${lossItems.length} 项`;
 
+        // 更新老板 30 秒盈利拍板结论条
+        const lossSum = lossItems.reduce((s, x) => s + x.profit, 0);
+        const sTopName = sItems[0] ? (sItems[0].name.trim() || '未命名核心项') : '暂无 S 级引擎';
+        const verdictEl = $('#sabcVerdictText');
+        if (verdictEl) {
+          if (totalPositiveProfit <= 0) {
+            verdictEl.innerHTML = `<strong>全盘零盈利警报：</strong>当前无正向经营毛利业务，禁止任何扩张或加投，立刻回到单点重算毛利与获客成本。`;
+          } else if (lossItems.length > 0) {
+            verdictEl.innerHTML = `<strong>${sItems.length + aItems.length} 项 S+A 扛起 ${topShare.toFixed(1)}% 利润</strong>（头号引擎：${escapeHtml(sTopName)}），但尾部 ${lossItems.length} 项正在失血 <strong>${lossSum.toFixed(1)} 万</strong>——建议立刻止血砍掉亏损项，把 ≥80% 精力压向 S 级同心裂变。`;
+          } else {
+            verdictEl.innerHTML = `<strong>整体经营毛利率 ${overallMargin.toFixed(1)}%</strong>，${sItems.length + aItems.length} 项 S+A 贡献 <strong>${topShare.toFixed(1)}%</strong> 利润；建议持续收缩 ${bcItems.length} 项 B/C 长尾，把精锐预算集中到 S 级引擎（${escapeHtml(sTopName)}）。`;
+          }
+        }
+
         // 更新行动建议列表
         renderAdviceGroup('advS', sItems);
         renderAdviceGroup('advA', aItems);
@@ -3634,22 +3980,24 @@
         }).join('');
 
         // 柱状图与 X 轴标签
+        const maxLabelChars = n > 8 ? 4 : n > 6 ? 5 : 7;
+        const xFontSize = n > 8 ? 9.5 : 11;
         const bars = sorted.map((item, idx) => {
           const cx = pad.left + step * idx + step / 2;
           const x = cx - barW / 2;
           const yVal = yForProfit(item.profit);
           const y = item.profit >= 0 ? yVal : yZero;
           const h = Math.max(3, Math.abs(yZero - yVal));
-          const shortLabel = (item.name.trim() || `业务${idx + 1}`).replace(/·.*/, '').slice(0, 7);
-          const labelY = item.profit >= 0 ? y - 7 : yZero - 7;
+          const shortLabel = (item.name.trim() || `业务${idx + 1}`).replace(/·.*/, '').slice(0, maxLabelChars);
+          const labelY = item.profit >= 0 ? Math.max(pad.top + 10, y - 7) : Math.min(H - pad.bottom + 11, y + h + 12);
           const labelFill = item.profit >= 0 ? 'var(--text-primary)' : 'var(--danger)';
 
           return `
             <g class="pareto-bar" data-idx="${idx}" style="cursor:pointer;">
               <rect x="${x}" y="${y}" width="${barW}" height="${h}" rx="5" fill="${gradeColor[item.grade]}" opacity="0.88" />
               <text x="${cx}" y="${labelY}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${labelFill}" font-family="var(--font-mono)">${item.profit.toFixed(0)}</text>
-              <text x="${cx}" y="${H - pad.bottom + 24}" text-anchor="middle" font-size="11" fill="var(--text-secondary)">${escapeHtml(shortLabel)}</text>
-              <text x="${cx}" y="${H - pad.bottom + 42}" text-anchor="middle" font-size="10.5" font-weight="800" fill="${gradeColor[item.grade]}" font-family="var(--font-mono)">${item.grade}级</text>
+              <text x="${cx}" y="${H - pad.bottom + 26}" text-anchor="middle" font-size="${xFontSize}" fill="var(--text-secondary)">${escapeHtml(shortLabel)}</text>
+              <text x="${cx}" y="${H - pad.bottom + 44}" text-anchor="middle" font-size="10.5" font-weight="800" fill="${gradeColor[item.grade]}" font-family="var(--font-mono)">${item.grade}级</text>
             </g>
           `;
         }).join('');
@@ -3731,6 +4079,51 @@
         renderTableAndAll();
         showToast('已恢复默认 6 条实战示例数据');
       });
+
+      const exportSabcBtn = $('#exportSabcMdBtn');
+      if (exportSabcBtn) {
+        exportSabcBtn.addEventListener('click', () => {
+          const { sorted, totalPositiveProfit } = computeSABC(rows);
+          const totalRev = sorted.reduce((s, x) => s + x.rev, 0);
+          const totalProfit = sorted.reduce((s, x) => s + x.profit, 0);
+          const overallMargin = totalRev > 0 ? (totalProfit / totalRev) * 100 : 0;
+          const sItems = sorted.filter(x => x.grade === 'S');
+          const aItems = sorted.filter(x => x.grade === 'A');
+          const bcItems = sorted.filter(x => x.grade === 'B' || x.grade === 'C');
+          const topProfit = [...sItems, ...aItems].reduce((s, x) => s + Math.max(0, x.profit), 0);
+          const topShare = totalPositiveProfit > 0 ? (topProfit / totalPositiveProfit) * 100 : 0;
+
+          const tableRows = sorted.map(x =>
+            `| ${x.name.replace(/\|/g, '/')} | ${x.rev.toFixed(1)} | ${x.profit.toFixed(1)} | ${x.margin.toFixed(1)}% | ${x.isLoss ? '亏损' : x.cumShare.toFixed(1) + '%'} | **${x.grade}** |`
+          ).join('\n');
+
+          const md = [
+            '## 经营毛利 S/A/B/C 帕累托诊断简报（单位：万元）',
+            '',
+            `- **总净收入**：¥${totalRev.toFixed(1)} 万 ｜ **总经营毛利额**：¥${totalProfit.toFixed(1)} 万（整体经营毛利率 **${overallMargin.toFixed(1)}%**）`,
+            `- **利润集中度**：S+A 共 ${sItems.length + aItems.length} 项贡献 **${topShare.toFixed(1)}%** 正向经营毛利；B/C 待收缩砍掉项共 **${bcItems.length}** 项`,
+            '',
+            '| 业务单元 / 渠道 / SKU | 净收入 | 经营毛利额 | 毛利率 | 累计占比 | 分级 |',
+            '| --- | ---: | ---: | ---: | ---: | :---: |',
+            tableRows,
+            '',
+            '### 老板行动单',
+            `- **S 级重仓裂变**：${sItems.map(x => x.name).join('、') || '暂无'}`,
+            `- **A 级提效加注**：${aItems.map(x => x.name).join('、') || '暂无'}`,
+            `- **B/C 级收缩止血**：${bcItems.map(x => x.name + (x.profit <= 0 ? '（亏损）' : '')).join('、') || '暂无'}`,
+            '',
+            '> 由 https://junday.net/min-profit-model 实时测算 · 品类 23 要素体检：https://junday.net/product-selection'
+          ].join('\n');
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(md)
+              .then(() => showToast('已复制 S/A/B/C 诊断简报（Markdown）'))
+              .catch(() => fallbackCopy(md));
+          } else {
+            fallbackCopy(md);
+          }
+        });
+      }
 
       renderTableAndAll();
     })();

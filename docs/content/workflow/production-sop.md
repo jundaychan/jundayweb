@@ -5,9 +5,23 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
 
 # 内容制作流程 SOP
 
-> **要素，是内容的最小单元；专项，是获得要素的主要方式；流程，是针对要素的发现、测试与放大。**
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px;">
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-accent);margin-bottom:4px;">本篇执行目标</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">建立团队周度可落盘的十阶段内容生产飞轮，配套阶段 Checklist 与红黄绿指标阈值。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-amber);margin-bottom:4px;">适用角色</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">内容主管、编导团队、剪辑师、投放配合人员（团队立规必备）。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-green);margin-bottom:4px;">预计耗时</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">速读 12 分钟 · 完整跑通首轮单要素专项 7–14 天。</div>
+  </div>
+</div>
 
-更往上一层看：**要素是流程的前置，流程是组织的前置。** 顺序绝不能颠倒——团队必须先拥有同一套要素共识语言，才谈得上跑通标准化流程，之后才谈得上拆解岗位职责与绩效考核。
+> **要素，是内容的最小单元；专项，是获得要素的主要方式；流程，是针对要素的发现、测试与放大。**
+> **铁律顺序**：要素共识 → 标准化流程 → 组织岗位与绩效（顺序绝不可倒置）。
 
 ---
 
@@ -127,7 +141,35 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
 
 ---
 
-## 二、十阶段可执行操作细则
+## 二、十阶段执行 Checklist 总表（新人照表即可开工）
+
+| 阶段 | 核心动作 | 唯一负责人 | 必交产出品 | 过关硬门槛（全部打钩才进下一阶段） |
+| --- | --- | --- | --- | --- |
+| **0 · 前置准备** | 懂产品 + 懂需求 + 拆近 30 天自家爆款 | 操盘手 + 全员 | 《共识语言表》 | 任意 2 人看同条爆款叫出的要素名完全一致 |
+| **1 · 决策 Decide** | 按 EV 公式选定本轮唯一专项 | 操盘手 | 《专项立项单》 | 专项名细到不可再分（如「外壳金句专项」） |
+| **2 · 对标 Benchmark** | 按要素化跨品类找最强 5 家+ 品牌 | 专项负责人 | 100+ 样本链接池 | ≥5 个品牌 × 消耗 Top 20 = ≥100 条素材 |
+| **3 · 专拆 Deconstruct** | 只盯目标要素逐条填表，留原句与秒数 | 专项负责人 / AI | 《专项拆解表》+ 词表 | 100% 留逐字原句/画面与秒数，缺失标「无」 |
+| **4 · 统计再决策** | 按 `f / P / b / c` 算权重分并人工复核 | 操盘手 | 《S/A/B/C 清单》 | 列出全部中间值，严禁模型或个人拍脑袋评级 |
+| **5 · 提炼改写** | 分子拆原子（句式+词/7 步），换本地词 | 编导 | 《本地化改写稿》 | 替换进去的词/镜头均经过验证，未抄丢搭档 |
+| **6 · 制作 Produce** | 按 ABCD 装配，锁死 B/C/D 旧接口 | 编导 + 剪辑 | 4–5 条测新 + 1 对照 | 每条新变量严格 `= 1`，通过 [出街前检查清单](/content/playbook/roadmap-templates#表-12-出街前最后检查清单建议打印贴在剪辑位旁) |
+| **7 · 测新 Test** | 新要素放 A 段上线同预算/同时段对测 | 投放 + 编导 | 《测新数据回填表》 | 跑满有效消耗门槛，带 T0 对照组基准线 |
+| **8 · 复盘归因** | 剥离外部干扰 → 还原过程 → 四分法定位 | 操盘手 + 编导 | 《四分法诊断单》 | 每条指出数量/权重/分数/组合 + 镜头级下轮动作 |
+| **9 · 打磨裂变** | 对胜出 S 级要素做乘法 / 归纳演绎 / 叠壳 | 全团队 | 新要素入库 + 裂变批次 | 裂变排期优先级严格高于继续盲目测新 |
+
+### 全流程关键指标红黄绿线表
+
+| 监控指标 | 🟢 绿线（健康 · 加速推进） | 🟡 黄线（预警 · 立即纠偏） | 🔴 红线（止损 · 强制打回） |
+| --- | --- | --- | --- |
+| **对标样本量** | ≥ 5 家品牌 × 20 条 = 100+ 条 | 3–4 家品牌 / 50–80 条（仅作探索） | < 30 条就下结论（统计失真，打回重拉） |
+| **要素立项频次** | Top 10 中出现 ≥ 6 条，或 `W ≥ 0.75` | 出现 4–5 条，或 `0.55 ≤ W < 0.75` | 出现 ≤ 2 条纯偶发，严禁投入大专项 |
+| **单轮测新条数** | 4–5 条候选 + 1 条 T0 对照组 | 3 条候选 + 1 条 T0（高客单轻测） | 仅测 1–2 条或无 T0 对照组（结论作废） |
+| **A 段 3s 完播率** | 高于对照组 T0 ≥ 15% | 与 T0 持平（±10% 内），调分数细节 | 低于 T0 ≥ 20% → 停耗，换外壳或查人群 |
+| **后段转化 / 问价率** | 达标且与 T0 持平或更高 | 有消耗但转化低于 T0 30%（查接口衔接） | 高消耗零转化 → 立刻停投，修 C/D 内核 |
+| **要素时效衰减** | 近 30 天频次占 90 天均值 ≥ 70% | 占比降至 50%–70%（升级搭档或准备叠壳） | 占比 < 50% → 标记「衰退中」，停追单壳 |
+
+---
+
+## 三、十阶段关键细则与 EV 排期标尺
 
 ### 阶段 0 · 前置准备（不做这一步，后面全是瞎做）
 
@@ -242,7 +284,7 @@ AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合�
 
 ---
 
-## 三、流程体检清单：最容易断链的 11 个环节
+## 四、流程体检清单：最容易断链的 11 个环节
 
 每次专项效果不及预期，直接对照以下 11 项逐一打钩排查：
 
@@ -260,8 +302,9 @@ AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合�
 
 ---
 
-## 延伸阅读
+## 顺滑阅读导航
 
-- 上一篇：[新品专项顺序与卡关诊断](/content/workflow/new-product-order)
-- 下一篇：[测新与控制变量](/content/workflow/testing-and-attribution)（把阶段 6–9 的 ABCD 测新、纵向/横向排列与归因决策树彻底讲透）
-- 实战配套：[90 天落地路线图与 13 张模板](/content/playbook/roadmap-templates) ｜ [AI 提示词总控指南](/content/prompts/guide)
+- **上一篇**：[新品专项顺序与卡关诊断](/content/workflow/new-product-order)
+- **下一篇**：[测新、控制变量与归因](/content/workflow/testing-and-attribution)（把阶段 6–9 的 ABCD 测新、横纵排列与归因决策表彻底落盘）
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **实战配套**：[90 天落地路线图与 13 张模板](/content/playbook/roadmap-templates) ｜ [AI 提示词总控指南](/content/prompts/guide)

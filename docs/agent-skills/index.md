@@ -1,55 +1,74 @@
 # Agent Skills 实战教程
 
-> AI Agent 光有脑子不够，还得有"手艺"。Skills 就是你教给 Agent 的具体技能——查订单、发邮件、分析数据、生成报告。没有 Skills 的 Agent 只会聊天。
+> **一句话核心价值**：大模型只是「大脑」，**Agent Skills** 才是教给 AI 的「岗位手艺」——把资深运营、产品经理与研发脑子里的默会经验写成可复用规范（`SKILL.md` 或工具接口），让能力沉淀在组织里，而不是锁在某一个聊天窗口或单一厂商里。
 
-## 一个反直觉的事
+## 适用场景与前置条件
 
-所有人都觉得学 AI 的路径是：先学对话，再学工作流编排，然后才是高级的东西。听起来很合理对吧？但你真正上手之后会发现哪里不对——就像你知道这条路走不通，但一时说不出为什么。
+- **适用场景**：团队已有明确重复 SOP（如爆款笔记拆解、新品卖点提炼、广告法违禁词审核、周报数据汇总、订单异常排查），但每次都要重新粘贴一大段提示词、不同员工产出质量参差不齐。
+- **核心前置认知**：**声明「我会什么」比编排「每一步出意外怎么办」杠杆高 10 倍。** 真正高效的进阶路线不是先啃复杂工作流，而是：
 
-后来我想明白了。
-
-**写一个 Skill，本质就是把你脑子里"知道怎么做但从没写下来"的东西写成文档。** 一个十年经验的运营，她做活动方案的时候不会想"第一步做什么第二步做什么"，她是凭手感直接就出来了。这个手感，写成 Skill，AI 就有了。
-
-**接一个 MCP，就是告诉 AI"你可以用这个工具，输入这个，输出那个"。** 边界清晰，确定性极高。
-
-但工作流编排？你要处理的是：如果这步失败了怎么办？并发了怎么办？状态丢了怎么办？这些东西没有人能事先想全——你得撞过才知道。
-
-所以真正的路径是：
-
-```
-对话 → 用现成能力 → 写自己的 Skill → 接 MCP → Agent → 系统构建
+```text
+学会对话 → 用现成工具 → 写自己的 Skill（封装手艺） → 接 MCP（连外部系统） → 编排 Agent 体系
 ```
 
-Polanyi 说过，**我们知道的永远比我们能说出来的多。** 写 Skill 就是在做这件事——把默会知识变成 AI 能用的显性知识。而工作流编排之所以难，恰恰因为它需要的那种"预判所有意外"的能力，本身就是最难言传的默会知识。
+---
 
-**一句话：声明"我会什么"比设计"该怎么做"简单。赋能比编排更有杠杆。**
+## 一、Skill × MCP × RAG 三位一体架构
 
-## 这个系列讲什么
+<div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+  <svg viewBox="0 0 820 318" role="img" aria-label="Skill、MCP 与 RAG 三位一体能力架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.4" font-family="var(--jd-font-mono),monospace">CAPABILITY ARCHITECTURE · SKILL × MCP × RAG 协同关系</text>
+    <rect x="210" y="38" width="400" height="58" rx="11" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
+    <text x="410" y="63" text-anchor="middle" fill="#B84A39" font-size="13.5" font-weight="700">AI Agent 大脑（模型与调度引擎）</text>
+    <text x="410" y="83" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">Claude Fable 5.2 · GPT-6.3 Astra · Gemini 4 · DeepSeek-V4</text>
+    <line x1="300" y1="96" x2="146" y2="132" stroke="#B84A39" stroke-opacity="0.55" stroke-width="1.5" />
+    <line x1="410" y1="96" x2="410" y2="132" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.65" stroke-width="1.5" />
+    <line x1="520" y1="96" x2="674" y2="132" stroke="var(--vp-c-green-1)" stroke-opacity="0.6" stroke-width="1.5" />
+    <rect x="16" y="132" width="256" height="114" rx="11" fill="rgba(184,74,57,0.08)" stroke="#B84A39" stroke-opacity="0.45" />
+    <text x="32" y="156" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · AGENT SKILLS（手艺）</text>
+    <text x="32" y="178" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">封装岗位 SOP 与验收标准</text>
+    <text x="32" y="200" fill="var(--vp-c-text-2)" font-size="11.5">· 标准化 SKILL.md 目录与脚本</text>
+    <text x="32" y="218" fill="var(--vp-c-text-2)" font-size="11.5">· 写文案规范 / 违禁词审核 / 选品打分</text>
+    <text x="32" y="236" fill="var(--vp-c-text-2)" font-size="11.5">· 一次沉淀，跨 Agent 零锁定复用</text>
+    <rect x="282" y="132" width="256" height="114" rx="11" fill="rgba(184,122,30,0.11)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.5" />
+    <text x="298" y="156" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">02 · MCP 协议（插口）</text>
+    <text x="298" y="178" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">连接外部业务系统的 USB-C</text>
+    <text x="298" y="200" fill="var(--vp-c-text-2)" font-size="11.5">· 读写飞书/钉钉/数据库/ERP</text>
+    <text x="298" y="218" fill="var(--vp-c-text-2)" font-size="11.5">· 查订单物流、拉投放数据、发通知</text>
+    <text x="298" y="236" fill="var(--vp-c-text-2)" font-size="11.5">· 统一权限隔离与审计日志</text>
+    <rect x="548" y="132" width="256" height="114" rx="11" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.48" />
+    <text x="564" y="156" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">03 · RAG 知识库（记忆）</text>
+    <text x="564" y="178" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">检索企业最新私有事实</text>
+    <text x="564" y="200" fill="var(--vp-c-text-2)" font-size="11.5">· 商品参数表 / 尺码库 / 售后政策</text>
+    <text x="564" y="218" fill="var(--vp-c-text-2)" font-size="11.5">· 品牌手册 / 历史爆款拆解案例</text>
+    <text x="564" y="236" fill="var(--vp-c-text-2)" font-size="11.5">· 严控幻觉，回答必带出处溯源</text>
+    <rect x="16" y="260" width="788" height="44" rx="9" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
+    <text x="410" y="287" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="600">消费品公司实战闭环：RAG 供事实 × Skill 控标准 × MCP 执行动作 ＝ 可复现的团队产能复利</text>
+  </svg>
+</div>
 
-| 篇目 | 核心问题 | 适合谁 |
-|------|---------|--------|
-| [什么是 Agent Skills](/agent-skills/what) | Skills 到底是什么？跟 Agent 是什么关系？ | 所有人 |
-| [如何设计好的 Skills](/agent-skills/design) | 5 种设计模式 + Anthropic/OpenAI 的最佳实践 | 技术负责人 |
-| [手把手搭建教程](/agent-skills/build) | 用扣子和 Dify 零代码搭建 Skills | 想动手的人 |
-| [实战案例](/agent-skills/cases) | 电商、客服、内容、财务的真实 Skills | 找灵感的人 |
-| [热门 Skills 推荐](/agent-skills/recommended) | 营销/电商/客服/数据分析，按场景抄作业 | 想直接用现成方案的人 |
+---
 
-> **2026 年 12 月升级亮点**：如今标准化 `SKILL.md` 目录规范已被 Claude Code、Codex、Google Antigravity、WorkBuddy 等主流 Agent 广泛采纳——把核心业务流程沉淀为 Skill 文档 + [MCP 数据接口](/mcp/index)，是摆脱厂商锁定、实现团队能力复利的最佳路径。
+## 二、为什么 2026 年底必须先写 Skill
 
-## 一句话理解
+- **把默会知识显性化**：十年经验的消费品运营做活动复盘、审主图卖点靠的是「手感」。把这套手感写成结构化 Skill，新人调用也能稳定产出 85 分基准线。
+- **跨平台零锁定**：2026 年底，基于文件夹 + `SKILL.md` 的标准规范已被 **Claude Code、OpenAI Codex、Google Antigravity、腾讯 WorkBuddy** 等主流执行型 Agent 广泛采纳；同一套品牌文案 Skill 今天在 Claude Code 跑，明天切到 Codex 或 Antigravity 无缝沿用。
 
-> **Agent = 大脑，Skills = 手艺。** 大脑再聪明，不教它怎么查库存、怎么算价格、怎么回复客户，它就只能在那跟你聊天。
+---
 
-## 内容来源
+## 三、系列导览与行动清单
 
-| 来源 | 内容 |
-|------|------|
-| [Anthropic Tool Use 文档](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) | Skill 定义规范 + 设计最佳实践 |
-| [Anthropic《Building Effective Agents》](https://www.anthropic.com/research/building-effective-agents) | 工具设计原则 + 防呆设计 |
-| [OpenAI Function Calling](https://developers.openai.com/api/docs/guides/function-calling) | Skill Schema 标准 + 生产实践 |
-| [Coze/扣子 2.0](https://www.coze.cn) | 零代码 Skill 创建 + Skill 商店 |
-| [Dify.ai](https://dify.ai) | 开源 Agent 平台 + 自定义工具 |
-| [Microsoft Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/) | 企业级 Skill 管理 |
-| [MCP 协议规范](https://modelcontextprotocol.io/) | Skill 互通的行业标准 |
+| 篇目 | 解决什么问题 | 建议对象 |
+| --- | --- | --- |
+| [什么是 Agent Skills](/agent-skills/what) | 3 分钟理清 Skill 的原理、4 类形态与 MCP 的区别 | 全员入门 |
+| [如何设计好的 Skills](/agent-skills/design) | 6 条防错铁律 + 5 种设计模式 + 风险审批分级 | 业务负责人 / 产品 / 研发 |
+| [手把手搭建教程](/agent-skills/build) | 跨平台 `SKILL.md`、扣子零代码、Dify 与 API 四条落地路径 | 动手实践者 |
+| [实战案例](/agent-skills/cases) | 电商客服、消费品运营、内容生产与财务审核 4 套蓝图 | 找落地模板的团队 |
+| [热门 Skills 推荐](/agent-skills/recommended) | 按营销、电商、客服、数据、自动化整理的可复用资源 | 想直接抄作业的团队 |
 
-从 [什么是 Agent Skills](/agent-skills/what) 开始。
+---
+
+## 下一步去哪
+
+- 零基础第一篇：[什么是 Agent Skills](/agent-skills/what)
+- 给 Skill 接上真实业务数据：[MCP 实战教程](/mcp/index) · [RAG 知识库教程](/rag/index)

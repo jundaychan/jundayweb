@@ -5,7 +5,7 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
 
 # 一页速查卡（工作台贴墙版）
 
-> 拆片、写脚本、开复盘会时，把这一页留在屏幕一侧。所有核心判定标准、公式与时间轴位置都在这里。
+> **15 秒速读**：拆片、写脚本、开复盘会时的工作台贴墙参考——这一页浓缩了三句真言、14 要素时间轴站位、ABCD 测新结构、EV 决策公式与四分法排障口诀。
 
 ## 一、三句真言与第一公式
 
@@ -55,7 +55,7 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ABCD CONTROL-VARIABLE TIMELINE · 测新结构时间轴</text>
     <!-- 时间刻度线 -->
     <line x1="20" y1="44" x2="800" y2="44" stroke="var(--vp-c-divider)" stroke-width="1.5" />
-    <circle cx="20" cy="44" r="3.5" fill="#B84A39" />
+    <circle cx="20" cy="44" r="3.5" fill="var(--jd-accent)" />
     <circle cx="205" cy="44" r="3.5" fill="var(--vp-c-yellow-1)" />
     <circle cx="405" cy="44" r="3.5" fill="var(--vp-c-green-1)" />
     <circle cx="635" cy="44" r="3.5" fill="var(--vp-c-text-3)" />
@@ -66,13 +66,13 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
     <text x="635" y="36" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11" font-family="var(--jd-font-mono),monospace">30s</text>
     <text x="800" y="36" text-anchor="end" fill="var(--vp-c-text-2)" font-size="11" font-family="var(--jd-font-mono),monospace">片尾</text>
     <!-- A 段 -->
-    <rect x="20" y="60" width="176" height="114" rx="10" fill="rgba(184,74,57,0.12)" stroke="#B84A39" stroke-width="1.3" stroke-opacity="0.7" />
-    <text x="34" y="84" fill="#B84A39" font-size="13" font-weight="700" font-family="var(--jd-font-mono),monospace">A 段 · 1–3s</text>
+    <rect x="20" y="60" width="176" height="114" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.3" stroke-opacity="0.7" />
+    <text x="34" y="84" fill="var(--jd-accent)" font-size="13" font-weight="700" font-family="var(--jd-font-mono),monospace">A 段 · 1–3s</text>
     <text x="34" y="106" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">唯一测新变量位</text>
     <text x="34" y="128" fill="var(--vp-c-text-2)" font-size="12">新要素必须前置放 A</text>
     <text x="34" y="148" fill="var(--vp-c-text-2)" font-size="12">每次只改 1 个变量</text>
     <!-- B 段 -->
-    <rect x="214" y="60" width="182" height="114" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3" stroke-opacity="0.7" />
+    <rect x="214" y="60" width="182" height="114" rx="10" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3" stroke-opacity="0.7" />
     <text x="228" y="84" fill="var(--vp-c-yellow-1)" font-size="13" font-weight="700" font-family="var(--jd-font-mono),monospace">B 段 · 3–10s</text>
     <text x="228" y="106" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">S 级固定对照组</text>
     <text x="228" y="128" fill="var(--vp-c-text-2)" font-size="12">用已验证 S 级片段锁死</text>
@@ -90,8 +90,8 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
     <text x="658" y="128" fill="var(--vp-c-text-2)" font-size="12">福利机制 / 行动场景</text>
     <text x="658" y="148" fill="var(--vp-c-text-2)" font-size="12">可整段复用其他爆款</text>
     <!-- 三个接口标识 -->
-    <rect x="176" y="186" width="58" height="24" rx="12" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1" />
-    <text x="205" y="202" text-anchor="middle" fill="#B84A39" font-size="11" font-weight="700">↑ 接口 1</text>
+    <rect x="176" y="186" width="58" height="24" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--jd-accent)" stroke-width="1" />
+    <text x="205" y="202" text-anchor="middle" fill="var(--jd-accent)" font-size="11" font-weight="700">↑ 接口 1</text>
     <rect x="376" y="186" width="58" height="24" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1" />
     <text x="405" y="202" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700">↑ 接口 2</text>
     <rect x="606" y="186" width="58" height="24" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1" />
@@ -110,13 +110,13 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
   <svg viewBox="0 0 820 230" role="img" aria-label="EV 专项选型公式与四分法复盘漏斗" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <!-- 左半：EV 原则 -->
     <rect x="16" y="14" width="378" height="202" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
-    <text x="34" y="40" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">SELECT · 选专项的 EV 决策公式</text>
-    <rect x="34" y="54" width="342" height="46" rx="9" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.45" />
+    <text x="34" y="40" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">SELECT · 选专项的 EV 决策公式</text>
+    <rect x="34" y="54" width="342" height="46" rx="9" fill="var(--vp-c-bg-elv)" stroke="var(--jd-accent)" stroke-opacity="0.45" />
     <text x="205" y="83" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-mono),monospace">EV  ≈  价值 ÷ 成本 × 胜率</text>
-    <rect x="34" y="114" width="106" height="54" rx="8" fill="rgba(184,74,57,0.10)" />
-    <text x="87" y="136" text-anchor="middle" fill="#B84A39" font-size="13" font-weight="700">高价值</text>
+    <rect x="34" y="114" width="106" height="54" rx="8" fill="var(--jd-accent-soft)" />
+    <text x="87" y="136" text-anchor="middle" fill="var(--jd-accent)" font-size="13" font-weight="700">高价值</text>
     <text x="87" y="155" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">越靠前越值钱</text>
-    <rect x="152" y="114" width="106" height="54" rx="8" fill="rgba(217,160,62,0.14)" />
+    <rect x="152" y="114" width="106" height="54" rx="8" fill="var(--vp-c-yellow-soft)" />
     <text x="205" y="136" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="13" font-weight="700">低成本</text>
     <text x="205" y="155" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">金句/单镜快产</text>
     <rect x="270" y="114" width="106" height="54" rx="8" fill="var(--vp-c-green-soft)" />
@@ -127,7 +127,7 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
     <rect x="414" y="14" width="390" height="202" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
     <text x="432" y="40" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">DIAGNOSE · 内容问题四分法（复盘提问顺序）</text>
     <rect x="432" y="54" width="354" height="30" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="446" y="74" fill="#B84A39" font-size="12.5" font-weight="700">1. 数量问题</text>
+    <text x="446" y="74" fill="var(--jd-accent)" font-size="12.5" font-weight="700">1. 数量问题</text>
     <text x="536" y="74" fill="var(--vp-c-text-2)" font-size="12">单条抓到的要素够不够多？（做加法）</text>
     <rect x="432" y="92" width="354" height="30" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="446" y="112" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700">2. 权重问题</text>
@@ -135,13 +135,13 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
     <rect x="432" y="130" width="354" height="30" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="446" y="150" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">3. 分数问题</text>
     <text x="536" y="150" fill="var(--vp-c-text-2)" font-size="12">单个具体执行顶不顶？（99→101 打磨）</text>
-    <rect x="432" y="168" width="354" height="30" rx="7" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.4" />
-    <text x="446" y="188" fill="#B84A39" font-size="12.5" font-weight="700">4. 复用/组合</text>
+    <rect x="432" y="168" width="354" height="30" rx="7" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.4" />
+    <text x="446" y="188" fill="var(--jd-accent)" font-size="12.5" font-weight="700">4. 复用/组合</text>
     <text x="536" y="188" fill="var(--vp-c-text-1)" font-size="12">S 级是否配了 C 级？好要素用透了吗？</text>
   </svg>
 </div>
 
-> 解决「做了，不行」的 8 字真诀：**还原过程，看看内容。** 完整 EV 速查表见 [内容制作流程 SOP](/content/workflow/production-sop)，复盘分诊详表见 [测新与控制变量](/content/workflow/testing-and-attribution)。
+> 解决「做了，不行」的 8 字真诀：<strong>还原过程，看看内容。</strong> 完整 EV 速查表见 [内容制作流程 SOP](/content/workflow/production-sop)，复盘分诊详表见 [测新与控制变量](/content/workflow/testing-and-attribution)。
 
 ---
 
@@ -180,11 +180,11 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
 > 查看全部 78 条术语原义与语境示例，请前往 [行业黑话词典](/content/playbook/glossary)。
 
 ### 五个一线反直觉判定
-1. **同一个 S 级要素，你追得越晚，就需要越高分的其他要素来配。**（时间越久，单要素红利越衰减）
-2. **权威可以是免费的，它首先是一种思维习惯。**（职业、地域、真实工作场地都能构成视觉权威）
-3. **痛点讲原理比直接讲效果更能洗量。**（链路：扎痛点 → 讲清底层原理 → 建立认同 → 顺势给方案）
-4. **需求可以直接被封装成 USP。**（当竞品都没把隐性需求说透时，率先命名它就是独特卖点）
-5. **不要在你不能决定的事情上归因。**（「品不行」不是编导能改的变量，把精力留在可改的要素上）
+1. <strong>同一个 S 级要素，你追得越晚，就需要越高分的其他要素来配。</strong>（时间越久，单要素红利越衰减）
+2. <strong>权威可以是免费的，它首先是一种思维习惯。</strong>（职业、地域、真实工作场地都能构成视觉权威）
+3. <strong>痛点讲原理比直接讲效果更能洗量。</strong>（链路：扎痛点 → 讲清底层原理 → 建立认同 → 顺势给方案）
+4. <strong>需求可以直接被封装成 USP。</strong>（当竞品都没把隐性需求说透时，率先命名它就是独特卖点）
+5. <strong>不要在你不能决定的事情上归因。</strong>（「品不行」不是编导能改的变量，把精力留在可改的要素上）
 
 ---
 
@@ -195,3 +195,7 @@ description: 打印贴墙级速查手册：浓缩三句真言、要素三条件�
 - [内容制作流程 SOP](/content/workflow/production-sop)
 - [测新与控制变量](/content/workflow/testing-and-attribution)
 - [要素评级权重与拆解逻辑](/content/elements/rating-and-weights)
+
+---
+
+**阅读导航** — [← 上一篇：知识库首页](/content/) · [下一篇：核心概述与体系全貌 →](/content/overview/system-map) · [返回交互总控台](/content-science)

@@ -5,9 +5,41 @@ description: 内容科学体系与短视频投放实战全量术语速查词典�
 
 # 78 条行业黑话与内部术语词典
 
-> 团队落地内容科学的第一道门槛，就是**共识语言**。如果老板说的「外壳」、编导理解的「前 3 秒」和投手盯的「消耗」不在同一套语义里，复盘会永远鸡同鸭讲。本词典系统整理全站与一线实战中最核心的行业黑话与体系术语，按六大主题分类，支持即翻即查。
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px;">
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-accent);margin-bottom:4px;">本篇执行目标</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">用同一套共识语言终结老板、编导与投手之间的鸡同鸭讲，支持按频次、英文缩写与模块秒查。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-amber);margin-bottom:4px;">适用角色</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">入职新人（首周通关）、编导、投手、剪辑师、跨部门协作团队。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-green);margin-bottom:4px;">预计耗时</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">新人背熟高频 Top 15 需 10 分钟 · 复盘遇生词 10 秒查清。</div>
+  </div>
+</div>
 
-### 主题速查索引
+> 团队落地内容科学的第一道门槛就是**共识语言**。本词典将 78 条核心术语 + 10 条组织流程 + 17 条一线心法 + ASR 转写纠错表按**使用频次 / 英文缩写 / 业务模块**三路索引排布，即翻即查。
+
+### 一、按使用频次 & 英文缩写分栏速查
+
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 20px;">
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--jd-accent);margin-bottom:6px;">🔥 每日高频必背（Top 12）</div>
+    <div style="font-size:13px;color:var(--jd-ink-secondary);line-height:1.65;">要素 · 专项 · 专拆 · 外壳 · 内核 · 最小内核 · 接口 · 控制变量 · 权重 vs 分数 · 测新 · 裂变 · 四分法归因</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--jd-amber);margin-bottom:6px;">⚡ 进阶实战高频（12 词）</div>
+    <div style="font-size:13px;color:var(--jd-ink-secondary);line-height:1.65;">叠壳 · 灰度 · 外延/内延要素 · 外验/内验 · 过度归因 · 宽框架 · 45° 仰角 · 合理反常 · 纵向密度 · 效果暗示 · 副歌前 3s · 调性划界</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;color:var(--jd-green);margin-bottom:6px;">🔤 英文缩写 A–Z 索引</div>
+    <div style="font-size:13px;color:var(--jd-ink-secondary);line-height:1.65;"><strong>A</strong> A4人群 · AABB · ABCD ｜ <strong>E</strong> EV ｜ <strong>G</strong> GMV · GTM ｜ <strong>L</strong> Live图 ｜ <strong>P</strong> PK ｜ <strong>R</strong> ROI ｜ <strong>S</strong> S级 ｜ <strong>U</strong> USP ｜ <strong>V</strong> VO</div>
+  </div>
+</div>
+
+### 二、按业务模块跳转索引
 
 [A. 方法论核心（25 条）](#a-方法论核心术语25-条) ｜ [B. 内容形态与生产（23 条）](#b-内容形态与生产术语23-条) ｜ [C. 投放与数据（22 条）](#c-投放与数据术语22-条) ｜ [D. 商业与产品（16 条）](#d-商业与产品术语16-条) ｜ [E. 组织与流程（10 条）](#e-组织与流程术语10-条) ｜ [F. 一线高频心法与口头禅（17 条）](#f-一线高频心法与口头禅17-条) ｜ [G. ASR 转写常见错字校对表](#g-asr-语音转写常见错字校对表)
 
@@ -123,16 +155,18 @@ description: 内容科学体系与短视频投放实战全量术语速查词典�
 
 ## E. 组织与流程术语（10 条）
 
-- **编导**：负责脚本策划、分镜设计与拍摄落地的核心执行位。
-- **操盘手**：负责项目阶段判断、EV 专项决策与预算节奏把控的策略位。
-- **带教**：资深人员用要素语言而非「感觉」培养新人的过程。
-- **内容复盘会**：定期围绕要素有效性做四分法集体归因的会议。
-- **共识要素**：经团队核验、公认对自家业务持续有效的核心要素集合。
-- **单人单专项**：要素归属到个人，杜绝大锅饭式的组织分工机制。
-- **智能集群**：按流程解耦为决策/对标/拆解/统计/生成/复盘多节点协同的 AI 架构。
-- **创意素材中台**：每日向编导定向推送高相关公域外壳与开头的生产工作台。
-- **调性划界专项**：品牌方与投放方先明确「绝对禁区」与「开放试错区」边界的专项。
-- **三库一仓**：效果词库、痛点词库、品类 PK 库 + 11 类镜头素材仓。
+| 序号 | 术语 | 精准定义 | 落地抓手 |
+| --- | --- | --- | --- |
+| E01 | **编导** | 负责脚本策划、分镜设计与拍摄落地的核心执行位 | 严守控制变量与出街前检查清单 |
+| E02 | **操盘手** | 负责项目阶段判断、EV 专项决策与预算节奏把控的策略位 | 掌握全盘阶段切换与 S 级评级拍板权 |
+| E03 | **带教** | 资深人员用要素语言而非「感觉」培养新人的过程 | 用「B 级金句配 C 级同框」替代「感觉太平」 |
+| E04 | **内容复盘会** | 定期围绕要素有效性做四分法集体归因的会议 | 20 分钟出镜头级下轮动作，禁止泛泛闲聊 |
+| E05 | **共识要素** | 经团队核验、公认对自家业务持续有效的核心要素集合 | 落盘于《表 6 · 团队共识语言表》 |
+| E06 | **单人单专项** | 要素归属到个人，杜绝大锅饭式的组织分工机制 | 落盘于《表 13 · 团队单人单专项分工表》 |
+| E07 | **智能集群** | 按流程解耦为决策/对标/拆解/统计/生成/复盘多节点协同的 AI 架构 | 关键决策节点保留人在环，AI 负责穷举与统计 |
+| E08 | **创意素材中台** | 每日向编导定向推送高相关公域外壳与开头的生产工作台 | 成熟团队（10→100）提效标配 |
+| E09 | **调性划界专项** | 品牌方与投放方先明确「绝对禁区」与「开放试错区」边界的专项 | 根治笼统拿「品牌调性」封杀测试 |
+| E10 | **三库一仓** | 效果词库、痛点词库、品类 PK 库 + 11 类镜头素材仓 | 10→100 阶段系统化建设的复利底座 |
 
 ---
 
@@ -176,8 +210,9 @@ description: 内容科学体系与短视频投放实战全量术语速查词典�
 
 ---
 
-## 延伸阅读
+## 顺滑阅读导航
 
-- 上一篇：[36 个内容方法与工具库](/content/playbook/tools-methods)
-- 下一篇：[高阶反直觉技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls)
-- 全站基石：[14 要素快速词典](/content/overview/dictionary) ｜ [一页速查卡](/content/overview/quick-card)
+- **上一篇**：[36 个内容方法与工具库](/content/playbook/tools-methods)
+- **下一篇**：[高阶反直觉技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **全站基石**：[14 要素快速词典](/content/overview/dictionary) ｜ [一页速查卡](/content/overview/quick-card)

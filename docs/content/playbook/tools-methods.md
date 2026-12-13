@@ -5,7 +5,33 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 
 # 36 个内容方法与工具库
 
-> 内容科学体系常被概括为「14 个要素 + 一套方法工具箱」。本库将隐藏在各要素框架与实战流程里的**全部 36 个核心方法与工具**完整挖出，按业务执行的五大场景分组卡片化沉淀，遇到卡点直接按阶段检索调用。
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px;">
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-accent);margin-bottom:4px;">本篇执行目标</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">一站式查阅内容科学全部 36 个实战方法与工具抓手，遇到卡点 3 秒直达对应工具编号。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-amber);margin-bottom:4px;">适用角色</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">全员案头工具书（编导、策划、剪辑、操盘手、带教主管）。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-green);margin-bottom:4px;">预计耗时</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">全景浏览 8 分钟 · 日常按卡点检索 30 秒直达。</div>
+  </div>
+</div>
+
+> 本库将分散在各要素框架与实战流程里的 **36 个核心方法与工具** 按五大作战场景卡片化沉淀。不必死记硬背，卡在哪个环节直接查表调用。
+
+### 遇到卡点？3 秒直达对应工具
+
+| 当前业务卡点 | 立刻调用的工具编号 | 一句话用法 |
+| --- | --- | --- |
+| 不知道本轮该先攻哪个方向 | **01 专项法 + 02 EV 原则** | 按「价值 ÷ 成本 × 胜率」排期，先做低成本前端高胜率项 |
+| 刷了很多片但抓不住为什么爆 | **08 专拆 + 09 过度归因法 + 10 要素化对标** | 跨品类找最强 5 家，100+ 样本只盯 1 个要素并穷举视觉细节 |
+| 文案写出来全是空话、没人信 | **14 名词化 + 15 数字化 + 16 描述可视法** | 把抽象形容词换成具象名词/数字，再配 1 个随手小实验 |
+| 卖点平铺太散，观众记不住 | **17 1+3+N + 18 AABB + 20 痛点原理法** | 只打 1 个核心 USP，用 3 条证据支撑，借隐性原理造认知落差 |
+| 测新数据跑不出规律或归不了因 | **25 控制变量 + 26 ABCD + 29 四分法** | 锁死 B/C/D 旧接口，新要素放 A 段，按数量/权重/分数/组合归因 |
+| 团队带教全靠「感觉」，越做越累 | **33 共识语言表 + 34 单人单专项 + 35 讲要素** | 拆自家爆款统一短名，要素认领到人，评审改用要素与评级对话 |
 
 ---
 
@@ -164,7 +190,7 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 | **33** | **共识语言表** | 团队落地第一件事：拆近 30 天自家爆款，给高频要素起全员秒懂的统一短名字 |
 | **34** | **单人单专项分工** | 把 14 要素明确切分认领到个人，杜绝「人人都在看片、无人对要素负责」 |
 | **35** | **讲要素代替讲感受** | 彻底改掉「感觉太平了」的带教习惯，改用「A 段 B 级金句配 C 级同框」精准纠偏 |
-| **36** | **一次做功多次受益** | 把全年 12 个月的时节爆款词与句式沉淀为[时节场景年历库](/content/playbook/roadmap-templates#表-5-时节场景年历库)，首年打透、次年直接循环调用 |
+| **36** | **一次做功多次受益** | 把全年 12 个月的时节爆款词与句式沉淀为 [时节场景年历库](/content/playbook/roadmap-templates#表-5-时节场景年历库一次做功年年复用)，首年打透、次年直接循环调用 |
 
 ---
 
@@ -179,8 +205,9 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 
 ---
 
-## 延伸阅读
+## 顺滑阅读导航
 
-- 术语速查：[78 条行业黑话与内部术语词典](/content/playbook/glossary)
-- 避坑指南：[高阶反直觉技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls)
-- 模板直取：[90 天落地路线图与 13 张可复制表格模板](/content/playbook/roadmap-templates)
+- **上一篇**：[B1–B5 批量专项提示词与实战验证](/content/prompts/batch-prompts)
+- **下一篇**：[78 条行业黑话与内部术语词典](/content/playbook/glossary)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **配套工具**：[高阶反直觉技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls) ｜ [90 天落地路线图与 13 张模板](/content/playbook/roadmap-templates)

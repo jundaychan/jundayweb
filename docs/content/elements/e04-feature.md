@@ -13,7 +13,9 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
 
 ## 落地卡：拿到产品就能用
 
-**它管什么**：把抽象的「感觉不错」翻译成剪辑和文案能照做的显性参数清单（金句、数字化、字幕样式、切镜节奏、BGM 切入点）。
+**它管什么**：把抽象的「感觉不错」翻译成剪辑和文案可直接照做的显性参数清单（金句、数字化、字幕样式、切镜节奏、BGM 切入点）。
+
+**主战位置**：**全片叠加**（兜底层：前 3 秒抢停留，中后段立辨识度，长期沉淀为账号视觉与口播资产）。
 
 ### 拿到产品 4 步流程图
 
@@ -21,19 +23,19 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
   <svg viewBox="0 0 820 190" width="100%" role="img" aria-label="特征要素拿到产品四步流程图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="e04-step-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
     </defs>
     <!-- Step 1 -->
-    <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
+    <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-brand-1)" stroke-width="1.3"/>
     <rect x="24" y="28" width="58" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
-    <text x="53" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">1 小时</text>
+    <text x="53" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-brand-1)">1 小时</text>
     <text x="24" y="72" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">1. 扒</text>
     <text x="24" y="95" font-size="11.5" fill="var(--vp-c-text-2)">拉同行 Top20 前 10 秒，</text>
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">按脚本/视觉/剪辑/声音</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">记显眼表达，标几条在用</text>
-    <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：特征稀缺度表</text>
-    <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
+    <text x="24" y="156" font-size="11" font-weight="600" fill="var(--vp-c-brand-1)">产出：特征稀缺度表</text>
+    <line x1="194" y1="94" x2="214" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -43,7 +45,7 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">全换成数字或能拍的名词；</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">金句拆成句式 + 词汇</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：无形容词脚本</text>
-    <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
+    <line x1="400" y1="94" x2="420" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="66" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -53,16 +55,16 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">至少一项同行 20 条里</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">不到 3 条在用；定固定符号</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：剪辑参数执行单</text>
-    <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
+    <line x1="606" y1="94" x2="626" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e04-step-arr)"/>
     <!-- Step 4 -->
-    <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
+    <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="var(--vp-c-brand-1)" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
-    <text x="674" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">3–7 天</text>
+    <text x="674" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-brand-1)">3–7 天</text>
     <text x="642" y="72" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">4. 测</text>
     <text x="642" y="95" font-size="11.5" fill="var(--vp-c-text-2)">内容不动只换一个特征</text>
     <text x="642" y="113" font-size="11.5" fill="var(--vp-c-text-2)">发 2–3 版对照；固定符</text>
     <text x="642" y="131" font-size="11.5" fill="var(--vp-c-text-2)">号连续用 10 条以上再看</text>
-    <text x="642" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：赢项入特征库</text>
+    <text x="642" y="156" font-size="11" font-weight="600" fill="var(--vp-c-brand-1)">产出：赢项入特征库</text>
   </svg>
 </div>
 
@@ -105,33 +107,33 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
   <svg viewBox="0 0 820 248" width="100%" role="img" aria-label="特征要素常见翻车与修正对照图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="e04-fix-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
     </defs>
-    <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
+    <text x="16" y="22" font-size="12" font-weight="700" fill="var(--vp-c-brand-1)">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-    <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">把特征当成垃圾桶</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">把实验、痛点、权威背书都往里塞</text>
-    <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
+    <line x1="376" y1="56" x2="438" y2="56" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">先用塔内 13 个要素过一遍，装不下的才收</text>
-    <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">只写感受，不写参数</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">描述成「氛围感」「节奏好」「很抓人」</text>
-    <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
+    <line x1="376" y1="110" x2="438" y2="110" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">改成参数：几秒一切、字幕颜色位置、BGM 第几秒进</text>
-    <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">数字和名词写过头</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">编造未测数据，或写「年轻 10 岁」撞红线</text>
-    <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
+    <line x1="376" y1="164" x2="438" y2="164" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">只写真的、测过的、能兑现且合规的数字</text>
-    <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">每条一个样子，毫无品牌识别</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">连发 10 条，字幕、片尾、配乐全在乱换</text>
-    <line x1="376" y1="218" x2="438" y2="218" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
+    <line x1="376" y1="218" x2="438" y2="218" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e04-fix-arr)"/>
     <rect x="446" y="196" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="222" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">定 1–2 个固定资产符号一直用，换内容不换符号</text>
   </svg>
@@ -146,8 +148,8 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
 <div style="margin: 20px 0; padding: 20px; border-radius: 14px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider);">
   <svg viewBox="0 0 820 258" width="100%" role="img" aria-label="金字塔内约15个要素与塔外上千特征归类图" style="display: block; max-width: 820px; margin: 0 auto;">
     <!-- 左侧塔内 -->
-    <rect x="16" y="16" width="236" height="226" rx="12" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1.4"/>
-    <text x="134" y="44" text-anchor="middle" font-size="14.5" font-weight="700" fill="#B84A39">塔内 · 约 15 个要素</text>
+    <rect x="16" y="16" width="236" height="226" rx="12" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1.4"/>
+    <text x="134" y="44" text-anchor="middle" font-size="14.5" font-weight="700" fill="var(--vp-c-brand-1)">塔内 · 约 15 个要素</text>
     <line x1="36" y1="58" x2="232" y2="58" stroke="rgba(184, 74, 57, 0.35)" stroke-width="1"/>
     <text x="134" y="84" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">全局：需求 · 人群 · 类型</text>
     <text x="134" y="114" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">脚本：痛点 · 场景 · 品类 PK</text>
@@ -155,7 +157,7 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="134" y="166" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">视觉：同框 · 超级效果 · 实验</text>
     <text x="134" y="188" text-anchor="middle" font-size="12" font-weight="600" fill="var(--vp-c-text-1)">符号动作 · 情绪</text>
     <rect x="36" y="204" width="196" height="24" rx="6" fill="var(--vp-c-bg-elv)"/>
-    <text x="134" y="220" text-anchor="middle" font-size="11" font-weight="600" fill="#B84A39">有固定名字 · 有位置 · 有专项</text>
+    <text x="134" y="220" text-anchor="middle" font-size="11" font-weight="600" fill="var(--vp-c-brand-1)">有固定名字 · 有位置 · 有专项</text>
     <!-- 右侧塔外 -->
     <rect x="272" y="16" width="532" height="226" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3" stroke-dasharray="5 3"/>
     <text x="292" y="42" font-size="14" font-weight="700" fill="var(--vp-c-yellow-1)">塔外 · 可能上千种手法，按 4 类载体统一归入「特征」</text>
@@ -179,7 +181,7 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <text x="560" y="163" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">VO 与 BGM 载体</text>
     <text x="560" y="183" font-size="11.5" fill="var(--vp-c-text-2)">素人同期声、保留真实口音、</text>
     <text x="560" y="201" font-size="11.5" fill="var(--vp-c-text-2)">BGM 从副歌前 3 秒切入</text>
-    <text x="538" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B84A39">铁律：能归进塔内 13 个的先归过去，归不进去的才算特征！</text>
+    <text x="538" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-brand-1)">铁律：能归进塔内 13 个的先归过去，归不进去的才算特征！</text>
   </svg>
 </div>
 
@@ -202,7 +204,7 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <rect x="14" y="14" width="376" height="84" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="30" y="37" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">单条素材内：加法逻辑（叠一项加一分）</text>
     <rect x="30" y="48" width="96" height="24" rx="5" fill="rgba(184, 74, 57, 0.18)"/>
-    <text x="78" y="64" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B84A39">短句</text>
+    <text x="78" y="64" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-brand-1)">短句</text>
     <text x="135" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="var(--vp-c-text-3)">+</text>
     <rect x="144" y="48" width="96" height="24" rx="5" fill="rgba(217, 160, 62, 0.22)"/>
     <text x="192" y="64" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--vp-c-yellow-1)">快切</text>
@@ -213,10 +215,10 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <rect x="14" y="110" width="376" height="86" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)"/>
     <text x="30" y="133" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">跨素材做系列：乘法逻辑（组合裂变）</text>
     <text x="30" y="158" font-size="12" fill="var(--vp-c-text-2)">2 个金句骨架 × 3 种视觉包装（大字报 / 分屏 / 图卡）</text>
-    <text x="30" y="180" font-size="12" font-weight="700" fill="#B84A39">＝ 6 条结构化裂变素材，高效率测新拿量</text>
+    <text x="30" y="180" font-size="12" font-weight="700" fill="var(--vp-c-brand-1)">＝ 6 条结构化裂变素材，高效率测新拿量</text>
     <!-- 右侧：早中晚期越晚用越吃亏 -->
-    <rect x="408" y="14" width="398" height="182" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.2"/>
-    <text x="426" y="38" font-size="13.5" font-weight="700" fill="#B84A39">同一个特征，越晚用越吃亏</text>
+    <rect x="408" y="14" width="398" height="182" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-brand-1)" stroke-width="1.2"/>
+    <text x="426" y="38" font-size="13.5" font-weight="700" fill="var(--vp-c-brand-1)">同一个特征，越晚用越吃亏</text>
     <text x="426" y="56" font-size="11" fill="var(--vp-c-text-3)">条形长度 ＝ 其他要素必须配到多高的分才能跑动</text>
     <text x="426" y="88" font-size="12.5" font-weight="700" fill="var(--vp-c-green-1)">早期</text>
     <rect x="470" y="73" width="314" height="22" rx="5" fill="var(--vp-c-bg-soft)"/>
@@ -226,9 +228,9 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
     <rect x="470" y="111" width="314" height="22" rx="5" fill="var(--vp-c-bg-soft)"/>
     <rect x="470" y="111" width="194" height="22" rx="5" fill="rgba(217, 160, 62, 0.58)"/>
     <text x="674" y="126" font-size="11" fill="var(--vp-c-text-2)">需配扎实卖点</text>
-    <text x="426" y="164" font-size="12.5" font-weight="700" fill="#B84A39">晚期</text>
+    <text x="426" y="164" font-size="12.5" font-weight="700" fill="var(--vp-c-brand-1)">晚期</text>
     <rect x="470" y="149" width="314" height="22" rx="5" fill="var(--vp-c-bg-soft)"/>
-    <rect x="470" y="149" width="298" height="22" rx="5" fill="#B84A39" opacity="0.82"/>
+    <rect x="470" y="149" width="298" height="22" rx="5" fill="var(--vp-c-brand-1)" opacity="0.82"/>
     <text x="482" y="164" font-size="11" font-weight="600" fill="#F9F7F2">必须配极顶的画面与内核才能突围（已成标配）</text>
   </svg>
 </div>
@@ -302,6 +304,12 @@ description: 全局四要素之四：塔内 15 个 vs 塔外千个归类图、�
 不对。应该换的是靠隔离效应吃饭的**流量特征**（热门 BGM、流行版式、泛滥句式），必须守住的是靠单纯曝光积累的**资产特征**（固定字幕样式、固定片尾标识、品牌专属配乐），做到换内容和流量特征，守住资产特征。
 :::
 
----
-
-**下一篇**：全局四要素至此完结，进入[脚本五要素说服链总览 →](/content/elements/script-summary)
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/elements/e03-type" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一要素：03 类型</a>
+    <a href="/content/elements/e05-pain-point" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">下一要素：05 痛点 →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/script-summary" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">脚本五要素总览</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content/elements/rating-and-weights" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 要素总表与评级地图</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

@@ -170,6 +170,11 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
 
 > **出街自检铁律**：一条素材要被信任，上述三条路径**至少要有一样**。如果一条片子既没有名词化/数字化，又没有视觉实验，又没有笃定的情绪，那它就是一条注定无法转化的「空话广告」。而 [权威](/content/elements/e09-authority) 属于「他证」（请第三方担保），可以叠加在任意路径之上。
 
+::: tip 视觉五要素 · 实战决策口诀
+- **五关速记**：第 1 帧借势定锚靠**同框**，2 秒跨线封神靠**超效**，嘴上怀疑演出来靠**实验**，合理反常留人靠**符号动作**，起伏曲线全场放大靠**情绪**。
+- **拆片铁律**：视觉要素**必须关掉声音逐帧拆**；同一帧允许记多个要素，但**每个要素只记它管的那一面**。
+:::
+
 ---
 
 ## 五、不同品类的视觉发力重心（不要平均用力）
@@ -191,10 +196,20 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
 
 建议按「眼睛想确认的顺序」依次精读五篇视觉要素，再进入两篇必读进阶指南完成体系收官：
 
-1. [要素 10 · 同框](/content/elements/e10-coframe)：用 45° 仰角与纵向信息密度，搞定第 1 帧的潜意识定锚
-2. [要素 11 · 超级效果](/content/elements/e11-super-effect)：跨越 99→101 感知线，用七步分镜与效果链五环打磨暴击镜头
-3. [要素 12 · 实验](/content/elements/e12-experiment)：用描述可视法把嘴上的形容词变成眼见为实的证据
-4. [要素 13 · 符号动作](/content/elements/e13-signature-action)：按「合理反常」设计停留与转化双 4 分的账号招牌动作
-5. [要素 14 · 情绪](/content/elements/e14-emotion)：画一条有起伏的共振曲线，把所有要素乘上 1.5 倍
+1. [10 同框：45° 仰角与第 1 帧纵向信息密度](/content/elements/e10-coframe)：用高半个身位与纵向叠层，搞定第 1 帧的潜意识定锚
+2. [11 超级效果：跨越 99→101 感知线与效果链五环](/content/elements/e11-super-effect)：用七步分镜与效果链五环打磨 101 分暴击镜头
+3. [12 实验：把嘴上的形容词演成眼见为实的证据](/content/elements/e12-experiment)：用描述可视法把嘴上的形容词变成眼见为实的证据
+4. [13 符号动作：合理反常与双 4 分招牌动作设计](/content/elements/e13-signature-action)：按「合理反常」设计停留与转化双 4 分的账号招牌动作
+5. [14 情绪：全片放大乘数与信任的第三条路径](/content/elements/e14-emotion)：画一条有起伏的共振曲线，把所有要素乘上 1.5 倍
 6. **必读进阶**：[要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)（修正「效果=视觉」与「权威=脚本」的结构性盲区）
 7. **体系收官**：[要素评级权重、出现位置地图与拆解逻辑精讲](/content/elements/rating-and-weights)（从拆单条到建 S 级资产库）
+
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/elements/e09-authority" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一篇：09 权威</a>
+    <a href="/content/elements/e10-coframe" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">10 同框：45° 仰角与同帧四层 →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/rating-and-weights" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 要素总表与评级地图</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

@@ -1,57 +1,98 @@
-# AI 工具实测对比（2026 年 12 月最新）
+# AI 工具实测对比（2026 年 12 月）
 
-> **最后更新：2026 年 12 月** · 不讲虚概念，只讲哪些工具 2026 年底真能用、真实价格是多少、国内能否直连、适合什么业务场景。
+> **一句话核心价值**：不讲虚概念，按 **2026 年 12 月** 现役主力工具的真实能力、国内直连情况与账单成本，帮企业与消费品创新团队直接配齐「调研 → 内容 → 视觉/视频 → 客服 → 执行型 Agent」全链路工具栈。
 
-## 一、2026.12 一句话选型总览
+## 适用场景与前置条件
 
-| 你要做什么 | 国内直连首选 | 海外旗舰首选（需科学上网） | 价格参考 |
-|-----------|------------|------------------------|----------|
-| **日常营销文案 / 语音脚本** | **豆包 2.1 Pro / Turbo** | **ChatGPT（GPT-6.3 Astra）** | 豆包免费；ChatGPT Plus $20/月 |
-| **百页财报 / 合同交叉核对** | **Kimi K3 / K3.1** | **Claude（Fable 5.2）** | Kimi 免费额度起；Claude Pro $20/月 |
-| **数学逻辑 / 代码推理 / 批量 API** | **DeepSeek-V4 Pro / V4.1-Flash** | **Gemini 4（Carbon / Neon / Hydrogen）** | DeepSeek 低谷 ¥1/M起；Google AI Pro $19.99/月 |
-| **高并发分类 / 审核省钱分流** | **DeepSeek-V4.1-Flash** | **Gemini Decision 1** | Decision 1 输入 $0.10/M，**输出 $0** |
-| **企业公文 / 表格 / 办公生态** | **通义千问（Qwen4-Max）** | **Gemini 4（Workspace 集成）** | 网页免费；Qwen4-Max API ¥10/¥30 |
-| **电商产品图 / 分层精修 / 品牌 KV** | **即梦（Seedream 5.5）** / 通义万相 | **Nano Banana 3** / **Midjourney V9** | 即梦/Gemini 有免费额度；MJ $10/月起 |
-| **商业短视频 / 广告大片** | **可灵 4.0** / **即梦（Seedance 2.0/2.5）** | **Google Veo 3.1 / Google Flow** | 可灵每日免费积分；即梦会员积分 |
-| **电商客服自动化** | **晓多 AI** / 快商通 / 腾讯企点 | Intercom Fin / Zendesk AI | 按量或按坐席付费 |
-| **动手干活 / 代码与多 Agent 编排** | **腾讯 WorkBuddy**（办公） | **Claude Code** / **Codex** / **Google Antigravity** / **Orca** / **OpenHands** | 桌面客户端 + 对应模型订阅/API |
+- **适用对象**：消费品品牌创始人、电商运营、内容营销操盘手、产品经理及一人公司研发。
+- **网络前置**：国内常规业务（小红书/抖音/淘宝/天猫/企业微信）优先使用 **国内直连主力**（DeepSeek-V4、Kimi K3、Qwen4-Max、豆包 2.1、即梦、可灵 4.0、腾讯 WorkBuddy），零合规摩擦；出海业务或复杂工程研发再叠加海外旗舰（GPT-6.3 Astra、Claude Fable 5.2、Gemini 4、Nano Banana 3、Midjourney V9）。
 
-::: warning 关于跨境使用海外工具的合规提醒
-ChatGPT、Claude、Gemini、Midjourney 等服务在中国大陆无法直接访问，使用代理访问存在账号封禁与数据出境合规风险。**2026 年底国产四大模型（DeepSeek-V4、Kimi K3、Qwen4-Max、豆包 2.1）与即梦/可灵在中文业务场景已全面达到一线商用水平**，国内常规业务优先选国产直连工具，跨境/重度研发再叠加海外旗舰。
+::: warning 跨境合规提醒
+ChatGPT、Claude、Gemini、Midjourney 等服务在中国大陆无法直连，代理访问存在封号与数据出境合规风险。**2026 年底国产模型与视觉工具在中文商业场景已全面达到一线商用水平**，常规业务无需强行翻墙。
 :::
 
 ---
 
-## 二、2026 年底的核心现实
+## 一、消费品创新公司四层 AI 工具栈全景
 
-### 1. 国产工具已进入“全面主力时代”
-- **DeepSeek-V4 Pro / V4.1-Flash**：百万级上下文 + 峰谷分时定价，低谷期 API 低至 **¥1 输入 / ¥4 输出**（缓存 ¥0.02），是企业批量自动化与推理的性价比之王；
-- **Kimi K3 / K3.1**：百页 PDF、招股书与多份合同交叉核对依然是国内最稳；
-- **通义千问 Qwen4-Max**：1M 上下文原生支持文本/图/视频，与钉钉和阿里云生态深度整合；
-- **豆包 2.1 Pro / Turbo**：中文网感、口语拟真度与短视频脚本能力在国内领跑；
-- **即梦（Seedance / Seedream）& 可灵 4.0**：直接将国产 AI 视觉与短视频推向 4K HDR、原生 30 秒长镜头与多模态参考商用级。
-
-### 2. 海外旗舰卷向“24 小时自主长链路 + 多 Agent 编排 + 零输出决策模型”
-- **GPT-6.3 Astra**（2026.12 发布）带来最长 24 小时 Persistent 自主长链路推理；
-- **Claude Fable 5.2** + **Claude Code / Agent Teams** 成为软件工程与复杂任务交付主力；
-- **Gemini 4** + **Google Antigravity** + **Gemini Decision 1**（输入 $0.10/M、输出 $0）把多 Agent 开发与高并发决策分流的单位成本压到了新低；
-- ⚠️ **避坑**：OpenAI Sora 独立 App/网页端已于 2026 年 4 月关停、API 于 9 月终止服务，视频选型请聚焦可灵 4.0、即梦 Seedance 与 Google Veo / Flow。
+<div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+  <svg viewBox="0 0 820 354" role="img" aria-label="2026.12 消费品公司四层 AI 工具栈全景架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.4" font-family="var(--jd-font-mono),monospace">AI TOOL STACK · 2026.12 消费品与品牌团队四层工具栈</text>
+    <rect x="16" y="38" width="788" height="68" rx="11" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.52" />
+    <text x="34" y="65" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">L4 · 执行与编排层</text>
+    <text x="34" y="88" fill="var(--vp-c-text-2)" font-size="12">直接读文件、写代码、跑并发任务</text>
+    <rect x="252" y="49" width="172" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.35" />
+    <text x="338" y="69" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">腾讯 WorkBuddy</text>
+    <text x="338" y="85" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">国内直连 · 办公批处理</text>
+    <rect x="436" y="49" width="176" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.35" />
+    <text x="524" y="69" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">Claude Code / Codex</text>
+    <text x="524" y="85" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">代码工程 · 长链路自主</text>
+    <rect x="624" y="49" width="166" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.35" />
+    <text x="707" y="69" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">Antigravity / Orca</text>
+    <text x="707" y="85" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">多 Agent 并发编排</text>
+    <rect x="16" y="120" width="788" height="68" rx="11" fill="rgba(184,122,30,0.11)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.52" />
+    <text x="34" y="147" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">L3 · 视觉与视频层</text>
+    <text x="34" y="170" fill="var(--vp-c-text-2)" font-size="12">主图、品牌 KV 与 4K 短视频</text>
+    <rect x="252" y="131" width="172" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.38" />
+    <text x="338" y="151" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">即梦 Seedream 5.5</text>
+    <text x="338" y="167" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">国内电商主图与海报</text>
+    <rect x="436" y="131" width="176" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.38" />
+    <text x="524" y="151" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">Nano Banana 3 / MJ V9</text>
+    <text x="524" y="167" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">分层精修 · 4K 品牌 KV</text>
+    <rect x="624" y="131" width="166" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.38" />
+    <text x="707" y="151" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">可灵 4.0 / Seedance</text>
+    <text x="707" y="167" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">30s 4K HDR · 剪映联动</text>
+    <rect x="16" y="202" width="788" height="68" rx="11" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.50" />
+    <text x="34" y="229" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">L2 · 调研与内容层</text>
+    <text x="34" y="252" fill="var(--vp-c-text-2)" font-size="12">选品分析、种草脚本、合同核对</text>
+    <rect x="252" y="213" width="172" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.36" />
+    <text x="338" y="233" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">豆包 2.1 / Kimi K3</text>
+    <text x="338" y="249" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">口语种草 · 百页财报核对</text>
+    <rect x="436" y="213" width="176" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.36" />
+    <text x="524" y="233" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">DeepSeek-V4 / Qwen4</text>
+    <text x="524" y="249" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">强推理 · 批量 SKU API</text>
+    <rect x="624" y="213" width="166" height="46" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.36" />
+    <text x="707" y="233" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">GPT-6.3 / Fable 5.2</text>
+    <text x="707" y="249" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">深度研究 · 品牌长文</text>
+    <rect x="16" y="284" width="788" height="54" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
+    <text x="34" y="316" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">L1 · 分流与转化底座</text>
+    <text x="252" y="316" fill="var(--vp-c-text-2)" font-size="12">Gemini Decision 1（输出 $0 路由/审核）· 晓多 AI / 腾讯企点（客服转化）· MCP &amp; Skills（沉淀复用）</text>
+  </svg>
+</div>
 
 ---
 
-## 三、按场景进入详细实测
+## 二、2026.12 业务场景速选表
 
-- **[文字 AI 工具实测](/tools/writing)** — DeepSeek-V4、Kimi K3、通义千问 Qwen4-Max、豆包 2.1、GPT-6.3 Astra、Claude Fable 5.2、Gemini 4
-- **[AI 作图工具实测](/tools/image)** — Nano Banana 3、Midjourney V9、即梦 Seedream 5.5、通义万相、开源工作流（附 12 套电商提示词与实拍效果）
-- **[AI 视频工具实测](/tools/video)** — 可灵 4.0、即梦 Seedance 2.0/2.5、Google Veo 3.1 / Flow、通义万相视频
-- **[AI 客服工具实测](/tools/service)** — 晓多 AI、腾讯企点、科大讯飞、快商通
-- **[执行型 Agent 与多 Agent 工具](/tools/coding-agents)** — 腾讯 WorkBuddy、Claude Code、OpenAI Codex、Google Antigravity、Orca、OpenHands
-- **[2026.12 模型价格矩阵与 4 类角色抄作业方案](/models/comparison)** — 按企业老板 / 内容营销 / 电商团队 / 独立开发者直接配齐
+| 业务痛点 | 国内直连首选 | 海外旗舰首选 | 成本参考 | 详细实测 |
+| --- | --- | --- | --- | --- |
+| **种草文案 / 短视频脚本** | **豆包 2.1 Pro / Turbo** | **Claude Fable 5.2** | 豆包免费；Claude Pro $20/月 | [文字 AI 实测](/tools/writing) |
+| **选品调研 / 财报与合同核对** | **Kimi K3 / K3.1** | **GPT-6.3 Astra** | Kimi 免费额度起；Plus $20/月 | [文字 AI 实测](/tools/writing) |
+| **批量 SKU 文案 / 高性价比推理** | **DeepSeek-V4 Pro / V4.1-Flash** | **Gemini 4 Neon / Hydrogen** | DeepSeek 低谷 ¥1/M 起；AI Pro $19.99/月 | [文字 AI 实测](/tools/writing) |
+| **高并发审核 / 差评打标 / 客服路由** | **DeepSeek-V4.1-Flash** | **Gemini Decision 1** | Decision 1 输入 $0.10/M，**输出 $0** | [文字 AI 实测](/tools/writing) |
+| **电商主图 / 分层改稿 / 品牌 KV** | **即梦 Seedream 5.5** / 通义万相 | **Nano Banana 3** / **Midjourney V9** | 即梦免费额度起；MJ $10/月起 | [AI 作图实测](/tools/image) |
+| **商品短视频 / 品牌广告片** | **可灵 4.0** / **即梦 Seedance 2.5** | **Google Veo 3.1 / Flow** | 可灵每日免费积分；即梦会员 | [AI 视频实测](/tools/video) |
+| **店铺客服 / 私域转化** | **晓多 AI** / 腾讯企点 / 快商通 | Intercom Fin | 按量或按坐席 | [AI 客服实测](/tools/service) |
+| **自动化干活 / 多 Agent 并行** | **腾讯 WorkBuddy** | **Claude Code** / **Codex** / **Antigravity** / **Orca** | 客户端 + 模型订阅/API | [执行型 Agent](/tools/coding-agents) |
 
 ---
 
-## 四、选型三步法（避免 95% 项目无回报的坑）
+## 三、选型三步法与避坑清单
 
-1. **先锁定 1 个最高频痛点**：每天都在做、耗时长、能验收的工作优先上（如电商主图、SKU 文案、客服高频问答、财报尽调）；
-2. **用免费额度跑通一周真实业务**：不要一上来就给全公司买年费会员，先拿免费额度验证产出质量；
-3. **工具只是起点，流程与 Skill 才是壁垒**：BCG 与 MIT 研究反复证明，只买账号不改流程、不沉淀团队 [Agent Skills](/agent-skills/index) 与 [MCP 数据连接](/mcp/index)，绝大部分投入都会打水漂。
+### 选型三步法
+1. **锁死 1 个高频痛点**：优先切入每天都在做、耗时且验收标准清晰的环节（如新品 50 张场景主图、200 条差评归因、每日短视频脚本）。
+2. **用免费额度跑通 7 天真实业务**：不要一上来给全员采买年费会员，先用小团队跑出一套可验收的交付样板。
+3. **把个人技巧沉淀成团队资产**：工具买完只是起点，把跑通的 SOP 封装进 [Agent Skills](/agent-skills/index)，并用 [MCP](/mcp/index) 接通店铺与表格数据，才是竞争对手抄不走的壁垒。
+
+### 避坑清单
+- **避坑 1：切勿再采购 Sora 独立渠道**——OpenAI Sora 独立 App/网页端已于 2026 年 4 月关停，官方 API 已于 2026 年 9 月终止服务；视频生产请直接聚焦 **可灵 4.0**、**即梦 Seedance** 与 **Google Veo 3.1 / Flow**。
+- **避坑 2：不要拿旗舰推理模型干体力活**——批量分类、合规检查、差评打标用 **Gemini Decision 1**（输出 $0）或 **DeepSeek-V4.1-Flash** 前置分流，比直接调旗舰模型省 70%–90% 账单。
+- **避坑 3：只买账号不改流程**——MIT 与 BCG 研究反复验证，未重构工作流的纯账号采购，绝大部分无法沉淀为可衡量的 ROI。
+
+---
+
+## 下一步去哪
+
+- 按品类深入实测：[文字 AI](/tools/writing) · [AI 作图](/tools/image) · [AI 视频](/tools/video) · [AI 客服](/tools/service) · [执行型 Agent](/tools/coding-agents)
+- 按岗位直接抄作业：[2026.12 模型全景对比与 4 类角色组合方案](/models/comparison)
+- 把工具升级为团队流程：[Agent Skills 教程](/agent-skills/index) · [工作流编排](/workflow/index)

@@ -5,7 +5,7 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 
 # 要素乘法模型
 
-> [要素金字塔 2.0](/content/foundations/pyramid-model) 讲要素分几层，[外壳内核模型](/content/foundations/shell-core-model) 讲每段管什么，这一篇是整套体系最底层的数学直觉：**要素之间怎么相互作用、怎么组合裂变出持续爆款。**
+> **15 秒速读**：[要素金字塔 2.0](/content/foundations/pyramid-model) 讲要素分几层，[外壳内核模型](/content/foundations/shell-core-model) 讲每段管什么，这一篇是整套体系最底层的数学直觉：<strong>要素之间怎么相互作用、怎么组合裂变出持续爆款。</strong>
 
 **内容 GMV = 要素₁ × 要素₂ × … × 要素ₙ**。这句话包含两层截然不同、但缺一不可的乘法：
 1. **打分的乘法**：每个要素都是其他要素的放大系数，一个短板就会把整条拉平；
@@ -27,8 +27,8 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <text x="16" y="54" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">A 团队 · 5 个都是 0.9（单看都还行）</text>
     <text x="16" y="74" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">0.9 × 0.9 × 0.9 × 0.9 × 0.9 =</text>
     <rect x="270" y="56" width="450" height="24" rx="6" fill="var(--vp-c-bg-soft)" />
-    <rect x="270" y="56" width="118" height="24" rx="6" fill="#B84A39" fill-opacity="0.72" />
-    <text x="734" y="73" fill="#B84A39" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">0.59</text>
+    <rect x="270" y="56" width="118" height="24" rx="6" fill="var(--jd-accent)" fill-opacity="0.72" />
+    <text x="734" y="73" fill="var(--jd-accent)" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">0.59</text>
     <!-- B 团队: 1.61 -> width = (1.61/2.25)*450 = 322 -->
     <text x="16" y="108" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">B 团队 · 5 个都是 1.1（每项微超同行）</text>
     <text x="16" y="128" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">1.1 × 1.1 × 1.1 × 1.1 × 1.1 =</text>
@@ -42,19 +42,19 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <rect x="270" y="164" width="146" height="24" rx="6" fill="var(--vp-c-yellow-1)" fill-opacity="0.78" />
     <text x="734" y="181" fill="var(--vp-c-yellow-1)" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">0.73</text>
     <!-- D 团队: 2.25 -> width = 450 -->
-    <text x="16" y="216" fill="#B84A39" font-size="13" font-weight="700">D 团队 · 2 个磨到 1.5（S 级）+ 3 个守住 1.0</text>
+    <text x="16" y="216" fill="var(--jd-accent)" font-size="13" font-weight="700">D 团队 · 2 个磨到 1.5（S 级）+ 3 个守住 1.0</text>
     <text x="16" y="236" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">1.5 × 1.5 × 1.0 × 1.0 × 1.0 =</text>
     <rect x="270" y="218" width="450" height="24" rx="6" fill="var(--vp-c-bg-soft)" />
-    <rect x="270" y="218" width="450" height="24" rx="6" fill="#B84A39" />
-    <text x="734" y="235" fill="#B84A39" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">2.25</text>
+    <rect x="270" y="218" width="450" height="24" rx="6" fill="var(--jd-accent)" />
+    <text x="734" y="235" fill="var(--jd-accent)" font-size="15" font-weight="700" font-family="var(--jd-font-mono),monospace">2.25</text>
     <text x="16" y="286" fill="var(--vp-c-text-3)" font-size="11.5">注：数值为性质示意。D 团队的打法正是「专项思维」的数学依据——先把 1–2 个高权重要素单点磨成 S 级，其余守住平均线。</text>
   </svg>
 </div>
 
-**为什么内容转化是连乘而不是相加？** 因为用户漏斗天然是连乘的（`曝光 × 停留率 × 完播率 × 点击率 × 下单率`），就像接力赛掉一棒全队淘汰、串联灯泡坏一个全串熄灭：
-- **A 团队（0.59）**：每项只差一丁点，乘完直接腰斩——这就是为什么「抄到七八成等于零分」；
-- **C 团队（0.73）**：一个 `0.5` 的烂画面可以把四个 `1.1` 的长板全部拖垮；
-- **D 团队（2.25）**：与其平均用力把每项都做 1.1，不如通过 [专项思维](/content/foundations/specialized-thinking) 先把一两个核心要素磨到 S 级（1.5），其余守住及格线（1.0）。
+<strong>为什么内容转化是连乘而不是相加？</strong> 因为用户漏斗天然是连乘的（`曝光 × 停留率 × 完播率 × 点击率 × 下单率`），就像接力赛掉一棒全队淘汰、串联灯泡坏一个全串熄灭：
+- <strong>A 团队（0.59）</strong>：每项只差一丁点，乘完直接腰斩——这就是为什么「抄到七八成等于零分」；
+- <strong>C 团队（0.73）</strong>：一个 `0.5` 的烂画面可以把四个 `1.1` 的长板全部拖垮；
+- <strong>D 团队（2.25）</strong>：与其平均用力把每项都做 1.1，不如通过 [专项思维](/content/foundations/specialized-thinking) 先把一两个核心要素磨到 S 级（1.5），其余守住及格线（1.0）。
 
 ---
 
@@ -66,7 +66,7 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
   <svg viewBox="0 0 820 342" role="img" aria-label="组合乘法双矩阵：美妆时节乘句式 12 条与家清 2 乘 6 乘 3 等于 36 种组合" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">COMBINATION MATRIX · 案例 A：时节 × 句式 = 12 条 ｜ 案例 B：2 × 6 × 3 = 36 种</text>
     <!-- 上半：4 × 3 矩阵 -->
-    <text x="16" y="48" fill="#B84A39" font-size="12.5" font-weight="700">案例 A（美妆）：把 1 条爆款拆成「4 个时节 × 3 个验证句式 = 12 条系列」</text>
+    <text x="16" y="48" fill="var(--jd-accent)" font-size="12.5" font-weight="700">案例 A（美妆）：把 1 条爆款拆成「4 个时节 × 3 个验证句式 = 12 条系列」</text>
     <!-- 表头 -->
     <rect x="16" y="58" width="94" height="28" rx="6" fill="var(--vp-c-bg-soft)" />
     <text x="63" y="76" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5" font-weight="700">时节 \ 句式</text>
@@ -81,24 +81,24 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <text x="63" y="107" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">秋天</text>
     <rect x="116" y="90" width="234" height="26" rx="5" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
     <text x="233" y="107" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">★ 原版已爆（起点）</text>
-    <rect x="356" y="90" width="218" height="26" rx="5" fill="rgba(217,160,62,0.13)" />
+    <rect x="356" y="90" width="218" height="26" rx="5" fill="var(--vp-c-yellow-soft)" />
     <text x="465" y="107" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">新组合 #2</text>
-    <rect x="580" y="90" width="224" height="26" rx="5" fill="rgba(217,160,62,0.13)" />
+    <rect x="580" y="90" width="224" height="26" rx="5" fill="var(--vp-c-yellow-soft)" />
     <text x="692" y="107" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">新组合 #3</text>
     <!-- 第 2 行 冬天 / 夏天 / 过年 -->
     <rect x="16" y="120" width="94" height="26" rx="5" fill="var(--vp-c-bg-soft)" />
     <text x="63" y="137" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">冬 / 夏 / 过年</text>
-    <rect x="116" y="120" width="234" height="26" rx="5" fill="rgba(184,74,57,0.09)" />
-    <text x="233" y="137" text-anchor="middle" fill="#B84A39" font-size="11">延伸 3 个时节新组合（#4–#6）</text>
-    <rect x="356" y="120" width="218" height="26" rx="5" fill="rgba(184,74,57,0.09)" />
-    <text x="465" y="137" text-anchor="middle" fill="#B84A39" font-size="11">延伸 3 个时节新组合（#7–#9）</text>
-    <rect x="580" y="120" width="224" height="26" rx="5" fill="rgba(184,74,57,0.09)" />
-    <text x="692" y="137" text-anchor="middle" fill="#B84A39" font-size="11">延伸 3 个时节新组合（#10–#12）</text>
+    <rect x="116" y="120" width="234" height="26" rx="5" fill="var(--jd-accent-soft)" />
+    <text x="233" y="137" text-anchor="middle" fill="var(--jd-accent)" font-size="11">延伸 3 个时节新组合（#4–#6）</text>
+    <rect x="356" y="120" width="218" height="26" rx="5" fill="var(--jd-accent-soft)" />
+    <text x="465" y="137" text-anchor="middle" fill="var(--jd-accent)" font-size="11">延伸 3 个时节新组合（#7–#9）</text>
+    <rect x="580" y="120" width="224" height="26" rx="5" fill="var(--jd-accent-soft)" />
+    <text x="692" y="137" text-anchor="middle" fill="var(--jd-accent)" font-size="11">延伸 3 个时节新组合（#10–#12）</text>
     <!-- 分隔线 -->
     <line x1="16" y1="164" x2="804" y2="164" stroke="var(--vp-c-divider)" />
     <!-- 下半：家清 2 × 6 × 3 = 36 -->
     <text x="16" y="190" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">案例 B（家庭清洁剂）：三要素相乘，2 × 6 × 3 = 36 种可拍组合（先挑 S × S 优先测）</text>
-    <rect x="16" y="204" width="188" height="114" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
+    <rect x="16" y="204" width="188" height="114" rx="10" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="30" y="228" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700">超级效果 × 2</text>
     <text x="30" y="254" fill="var(--vp-c-text-1)" font-size="12">• 擦灶面，透亮反光</text>
     <text x="30" y="278" fill="var(--vp-c-text-1)" font-size="12">• 擦玻璃，透亮反光</text>
@@ -109,14 +109,14 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
     <text x="250" y="276" fill="var(--vp-c-text-1)" font-size="12">微波炉 · 冰箱</text>
     <text x="250" y="298" fill="var(--vp-c-text-1)" font-size="12">灶台 · 沙发</text>
     <text x="450" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="20" font-weight="700">×</text>
-    <rect x="466" y="204" width="206" height="114" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="480" y="228" fill="#B84A39" font-size="12.5" font-weight="700">行业验证金句 × 3</text>
+    <rect x="466" y="204" width="206" height="114" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="480" y="228" fill="var(--jd-accent)" font-size="12.5" font-weight="700">行业验证金句 × 3</text>
     <text x="480" y="254" fill="var(--vp-c-text-1)" font-size="11.5">• 「世界上只有两种人…」</text>
     <text x="480" y="276" fill="var(--vp-c-text-1)" font-size="11.5">• 「今年不流行…」</text>
     <text x="480" y="298" fill="var(--vp-c-text-1)" font-size="11.5">• 「你以为 XX 只能…错了」</text>
     <text x="688" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="20" font-weight="700">=</text>
-    <rect x="704" y="204" width="100" height="114" rx="10" fill="var(--vp-c-bg-soft)" stroke="#B84A39" stroke-dasharray="4,3" />
-    <text x="754" y="256" text-anchor="middle" fill="#B84A39" font-size="28" font-weight="700" font-family="var(--jd-font-mono),monospace">36</text>
+    <rect x="704" y="204" width="100" height="114" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--jd-accent)" stroke-dasharray="4,3" />
+    <text x="754" y="256" text-anchor="middle" fill="var(--jd-accent)" font-size="28" font-weight="700" font-family="var(--jd-font-mono),monospace">36</text>
     <text x="754" y="282" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12">种高潜组合</text>
   </svg>
 </div>
@@ -137,11 +137,11 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
   <svg viewBox="0 0 820 190" role="img" aria-label="手工老师傅手搓整车对比流水线先做配件再组装图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">CRAFT VS ASSEMBLY LINE · 为什么「整条复刻」注定跑不过「配件组装」</text>
     <!-- 左：手搓整车 -->
-    <rect x="16" y="40" width="382" height="134" rx="12" fill="rgba(184,74,57,0.09)" stroke="#B84A39" stroke-opacity="0.5" />
-    <text x="34" y="66" fill="#B84A39" font-size="14" font-weight="700">✕ 手工老师傅手搓整车（整条 1:1 复刻）</text>
+    <rect x="16" y="40" width="382" height="134" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.5" />
+    <text x="34" y="66" fill="var(--jd-accent)" font-size="14" font-weight="700">✕ 手工老师傅手搓整车（整条 1:1 复刻）</text>
     <text x="34" y="92" fill="var(--vp-c-text-2)" font-size="12">找 1 条对标爆款从头抄到尾：</text>
     <text x="34" y="114" fill="var(--vp-c-text-1)" font-size="12">每个要素都只能做到原版的 70%–80%（0.8 档）</text>
-    <text x="34" y="136" fill="#B84A39" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">0.8 × 0.8 × 0.8 × 0.8 × 0.8 = 0.33（远不如原版）</text>
+    <text x="34" y="136" fill="var(--jd-accent)" font-size="12.5" font-weight="700" font-family="var(--jd-font-mono),monospace">0.8 × 0.8 × 0.8 × 0.8 × 0.8 = 0.33（远不如原版）</text>
     <text x="34" y="158" fill="var(--vp-c-text-2)" font-size="11.5">信息流赛马里，抄到七八成基本等于零分。</text>
     <!-- 右：先做配件再组装 -->
     <rect x="416" y="40" width="388" height="134" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
@@ -183,10 +183,10 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 要素乘法是一个极好用的**工程近似**，但并非精确财务公式，实战中须牢记四条边界：
 1. **边际递减**：单个要素从 `1.0` 提到 `1.5` 回报极大，从 `3.0` 提到 `3.5` 收益显著收窄；
 2. **强强也会冲突抢戏**：两个极强钩子硬挤在开头 2 秒，用户反而注意力分散——组合后依然必须靠测新裁决；
-3. **「大于 1」随赛道动态漂移**：红海标配在新品类可能是 S 级，基准线永远取决于当前赛道；
+3. <strong>「大于 1」随赛道动态漂移</strong>：红海标配在新品类可能是 S 级，基准线永远取决于当前赛道；
 4. **0→1 阶段与强叙事剧情慎用**：库里空着时没法做乘法，必须先硬广跑通最小内核；强连贯剧情片要素粘连紧，更适合借鉴思路而非机械拼装。
 
-**AI 组合爆炸怎么解？** 当要素库积累到 `10 × 10 × 10 = 1000` 种组合时，预算绝不可能全拍。正确排序规则是：**优先跑 `S × S` 组合 → 其次 `S × A` → 重点挖掘「两个都在 A 级以上、但行业从未放在一起出现过」的高潜跨界组合**（配套矩阵表见 [90 天路线图与可复制模板](/content/playbook/roadmap-templates)）。
+<strong>AI 组合爆炸怎么解？</strong> 当要素库积累到 `10 × 10 × 10 = 1000` 种组合时，预算绝不可能全拍。正确排序规则是：**优先跑 `S × S` 组合 → 其次 `S × A` → 重点挖掘「两个都在 A 级以上、但行业从未放在一起出现过」的高潜跨界组合**（配套矩阵表见 [90 天路线图与可复制模板](/content/playbook/roadmap-templates)）。
 
 ---
 
@@ -203,8 +203,6 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 3. **乘法失效的边界**：存在边际递减、强强元素可能互相抢戏、1.0 基准线因赛道而异、不可直接当财务算钱公式；此外 0→1 阶段无库可乘、强叙事剧情片难以硬拆。
 :::
 
-> 下一站：三大底座模型全部打通！正式进入 14 要素精讲的第一站 — [全局四要素总览](/content/elements/global-summary) 与 [E01 需求要素](/content/elements/e01-demand)。
-
 ---
 
 ## 相关阅读
@@ -214,3 +212,7 @@ description: 三大模型最底层的心法：看懂打分连乘（A/B/C/D 四�
 - [串起 14 要素拆一条片](/content/workflow/case-walkthrough)
 - [90 天路线图与可复制模板](/content/playbook/roadmap-templates)
 - [全局四要素总览](/content/elements/global-summary)
+
+---
+
+**阅读导航** — [← 上一篇：外壳内核模型](/content/foundations/shell-core-model) · [下一篇：全局四要素总览 →](/content/elements/global-summary) · [返回交互总控台](/content-science)

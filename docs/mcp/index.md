@@ -1,80 +1,54 @@
-# MCP 实战教程
+# MCP 实战教程：AI 世界的通用 USB-C 接口
 
-> MCP 就是 AI 世界的 USB 接口。以前每接一个工具要写一套代码，有了 MCP，接一次到处用。
+> **一句话核心价值**：**MCP（Model Context Protocol）** 是连接 AI 与外部业务系统的通用开放标准——以前给每个 AI 平台对接订单库、ERP 或飞书都要重写一遍胶水代码，有了 MCP，**做一次接口，所有主流 AI 与 Agent 通用**。
 
-## 什么是 MCP
+## 适用场景与前置条件
 
-**MCP（Model Context Protocol，模型上下文协议）** 是 Anthropic 在 2024 年 11 月发布的开放标准，用于连接 AI 和外部系统。
+- **适用场景**：需要让 AI 直接查公司商品数据库、读本地/云端文档、抓取竞品页面、读写飞书/钉钉/企微或调用内部 ERP，同时不想被某一家大模型厂商锁死。
+- **2026 年底生态现状**：MCP 已交由 Linux 基金会中立托管，成为事实上的行业通用协议——**Claude Code、Codex、Google Antigravity、Cursor、Dify、扣子、腾讯 WorkBuddy、阿里云百炼** 全部原生支持，国内 MCP 广场收录服务已超 15 万个。
 
-**一句话理解**：MCP 让 AI 能"插上"各种工具，就像 USB-C 接口让你的电脑能连接各种设备。
+---
 
-```
-没有 MCP：
-ChatGPT 要查数据库 → 写一套对接代码
-Claude 要查数据库 → 再写一套对接代码
-Cursor 要查数据库 → 又写一套对接代码
+## 一、有没有 MCP 的工程成本差距
 
-有了 MCP：
-数据库做一个 MCP 服务器 → ChatGPT、Claude、Cursor 全都能用
-```
+```text
+没有 MCP（M 个 AI × N 个系统 = M×N 套重复对接代码）：
+  Claude 查订单库 → 写一套代码
+  Codex  查订单库 → 再写一套代码
+  Dify   查订单库 → 又写一套代码
 
-来源：[MCP 官方网站](https://modelcontextprotocol.io/introduction)
-
-## 为什么现在必须关注
-
-### 全行业已经在用了
-
-| 时间 | 事件 |
-|------|------|
-| 2024.11 | Anthropic 发布 MCP |
-| 2025.3 | **OpenAI 采纳 MCP**，ChatGPT 桌面版支持 |
-| 2025.4 | **Google DeepMind** 加入 |
-| 2025.7 | **Microsoft** 集成 MCP |
-| 2025.11 | **AWS Bedrock** 支持；SDK 月下载量 **9700 万次** |
-| 2025.12 | Anthropic 将 MCP 捐给 **Linux 基金会**，OpenAI 联合创始 |
-| 2026 | **所有主流 AI 平台都支持 MCP** |
-
-来源：[MCP Wikipedia](https://en.wikipedia.org/wiki/Model_Context_Protocol)
-
-### 中国平台也全面跟进
-
-| 平台 | MCP 服务器数量 | 特点 |
-|------|-------------|------|
-| **百度 MCP World** | 56,700+ | 国内最大，企业级 |
-| **MCP Planet** | 54,500+ | 中立平台，有教程 |
-| **科大讯飞星辰** | 16,300+ | 语音 AI 集成 |
-| **阿里 ModelScope** | 9,200+ | 可视化调试 |
-| **腾讯云 MCP** | 1,000+ | 微信小程序集成 |
-| **阿里百炼** | 184+ | 5 分钟搭建 Agent |
-
-来源：各平台官网（2026 年数据）
-
-## 这个系列讲什么
-
-| 篇目 | 核心问题 | 适合谁 |
-|------|---------|--------|
-| [快速上手](/mcp/setup) | 10 分钟在 Claude/Cursor 中用上 MCP | 所有人 |
-| [MCP 生态](/mcp/ecosystem) | 有哪些现成的 MCP 服务器可以用？ | 找工具的人 |
-| [搭建自己的 MCP](/mcp/build) | 把你的业务系统接入 MCP | 技术负责人 |
-| [安全须知](/mcp/security) | MCP 的安全风险和防范措施 | 决策者 |
-
-## MCP 在学习路径中的位置
-
-```
-对话 → 用现成能力 → 写 Skill → 【接 MCP】→ Agent → 系统构建
-                                    ↑ 你在这里
+有了 MCP（M + N 一次封装、全平台复用）：
+  订单库封装 1 个 MCP Server → Claude / Codex / Antigravity / Dify / WorkBuddy 全部即插即用
 ```
 
-[写 Skill](/agent-skills/index) 是把你的经验变成 AI 能用的能力，**接 MCP** 是让这些能力能在所有 AI 平台上通用。一个 Skill 只能在一个平台用，一个 MCP 服务器到处都能用。
+- **MCP vs Skill 的分工**：[Agent Skills](/agent-skills/index) 沉淀的是「岗位手艺与 SOP」，**MCP** 负责把 AI 安全插到「外部数据源与业务系统」上；两者合用，才能跑通从查数据到交付结果的完整闭环。
 
-## 内容来源
+---
 
-| 来源 | 内容 |
-|------|------|
-| [MCP 官方规范](https://modelcontextprotocol.io/) | 协议定义、架构、安全指南 |
-| [MCP 2026 路线图](https://modelcontextprotocol.io/development/roadmap) | 未来发展方向 |
-| [Pinterest MCP 实践](https://www.infoq.com/news/2026/04/pinterest-mcp-ecosystem/) | 企业级部署案例 |
-| [Block/Square MCP 实践](https://www.cdata.com/blog/2026-year-enterprise-ready-mcp-adoption) | 员工效率提升 50-75% |
-| [Dify MCP 支持](https://dify.ai/blog/v1-6-0-built-in-two-way-mcp-support) | 国内平台接入方案 |
+## 二、国内主流 MCP 平台速览
 
-从 [快速上手](/mcp/setup) 开始。
+| 平台 | 规模与特点 | 最适合 |
+| --- | --- | --- |
+| **百度 MCP World** | 56,700+ 服务器，企业级分类齐全 | 寻找垂直商业服务 |
+| **阿里 ModelScope / 阿里云百炼** | 9,200+ 广场调试 + 百炼全托管沙箱，5 分钟免运维接入 | 淘宝/天猫生态及零运维团队 |
+| **腾讯云 MCP** | 1,000+ 服务器，原生打通微信小程序与企微生态 | 私域与微信生态品牌 |
+| **MCP Planet** | 54,500+ 中立目录，附中文接入教程 | 快速检索与入门学习 |
+| **科大讯飞星辰** | 16,300+ 服务器，侧重语音与多模态交互 | 语音客服与外呼场景 |
+
+---
+
+## 三、系列导览
+
+| 篇目 | 核心解决什么问题 | 推荐阅读对象 |
+| --- | --- | --- |
+| [MCP 快速上手](/mcp/setup) | 10 分钟在 Claude Desktop / Cursor / Dify / 阿里百炼接通第一个 MCP | 全员必读 |
+| [MCP 生态精选](/mcp/ecosystem) | 消费品电商、内容与通用办公现成可用的 MCP 清单与准入标准 | 业务与运营负责人 |
+| [搭建自己的 MCP](/mcp/build) | 用 Python / TypeScript / Dify 把公司内部 ERP 与订单系统封装成 MCP | 技术与研发人员 |
+| [MCP 安全须知](/mcp/security) | 防提示词注入、最小权限隔离与企业级审计红线 | 老板与 IT 负责人 |
+
+---
+
+## 下一步去哪
+
+- 立刻动手接通第一个本地/云端 MCP：[MCP 快速上手](/mcp/setup)
+- 回到能力层总架构：[Agent Skills 实战教程](/agent-skills/index) · [RAG 知识库](/rag/index)

@@ -148,7 +148,7 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
     <rect x="16" y="254" width="152" height="42" rx="7" fill="var(--jd-surface-soft)" />
     <text x="92" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-serif)">5. 凭什么信</text>
     <rect x="178" y="254" width="212" height="42" rx="7" fill="var(--jd-surface)" stroke="var(--jd-border)" />
-    <text x="284" y="280" text-anchor="middle" font-size="12" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">权威(事) · 名词化/数字化 · 文案实验</text>
+    <text x="284" y="280" text-anchor="middle" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">权威(事) · 名词数字化 · 文案实验</text>
     <rect x="400" y="254" width="222" height="42" rx="7" fill="rgba(217, 160, 62, 0.14)" stroke="var(--jd-amber, #B87A1E)" stroke-width="1.2" />
     <text x="511" y="280" text-anchor="middle" font-size="12" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">视觉权威(人/场) · 视觉实验</text>
     <rect x="632" y="254" width="172" height="42" rx="7" fill="var(--jd-surface)" stroke="var(--jd-border)" />
@@ -251,6 +251,17 @@ description: 对 14 要素「全局4/脚本5/视觉5」分层的一次核心结�
 | **视觉五要素** | **「这五件事不看画面就永远发现不了」的专项提醒清单** |
 | **脚本五要素** | **「这五件事从文案切入效率最高」的专项入口清单** |
 
----
+::: tip 跨层审计 · 实战决策口诀
+- **十二字心法**：**名不改、读法升、效果查五环、权威必看图**。
+- **防漏底线**：全 14 要素中只有**同框**与**符号动作**是纯视觉要素；拆其余跨层要素时，只要发现「文案说了没演」或「画面演了没命名」，立刻列为下一轮最高胜率的单变量优化选题。
+:::
 
-**下一篇**：[要素评级权重、出现位置地图与拆解逻辑精讲](/content/elements/rating-and-weights) — 拆出要素只是上半场，下一篇建立完整的 60 秒位置全景地图、权重与分数区分、以及 S 级两步评级判定体系。
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/elements/e14-emotion" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一篇：14 情绪</a>
+    <a href="/content/elements/rating-and-weights" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">体系收官：评级权重与时间轴地图 →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/rating-and-weights" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 要素总表与评级地图</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

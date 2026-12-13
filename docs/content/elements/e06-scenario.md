@@ -13,7 +13,9 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
 
 ## 落地卡：拿到产品就能用
 
-**它管什么**：把产品钉在用户的一年、一天、一生里的具体时刻，并放在对的位置干对的活——**开头 0–5 秒做钩子，中段 10–30 秒拿代入，收尾给截止日促单。**
+**它管什么**：把产品钉在用户一年、一天、一生里的具体时刻，让抽象卖点立刻拥有画面感与紧迫感。
+
+**主战位置**：**0–5 秒时节钩子**（借自然流量窗口） · **10–30 秒使用/带入段**（触发画面代入） · **收尾促单段**（给截止日逼单）。
 
 ### 拿到产品 4 步流程图
 
@@ -21,19 +23,19 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
   <svg viewBox="0 0 820 190" width="100%" role="img" aria-label="场景要素拿到产品四步流程图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="e06-step-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
     </defs>
     <!-- Step 1 -->
-    <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
+    <rect x="12" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-brand-1)" stroke-width="1.3"/>
     <rect x="24" y="28" width="58" height="22" rx="11" fill="rgba(184, 74, 57, 0.12)"/>
-    <text x="53" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">1 小时</text>
+    <text x="53" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-brand-1)">1 小时</text>
     <text x="24" y="72" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">1. 找</text>
     <text x="24" y="95" font-size="11.5" fill="var(--vp-c-text-2)">三把尺子：过一年、过一</text>
     <text x="24" y="113" font-size="11.5" fill="var(--vp-c-text-2)">天、过一生，列 15+ 场</text>
     <text x="24" y="131" font-size="11.5" fill="var(--vp-c-text-2)">景并标时节/使用/带入</text>
-    <text x="24" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：15+ 场景清单</text>
-    <line x1="194" y1="94" x2="214" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e06-step-arr)"/>
+    <text x="24" y="156" font-size="11" font-weight="600" fill="var(--vp-c-brand-1)">产出：15+ 场景清单</text>
+    <line x1="194" y1="94" x2="214" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e06-step-arr)"/>
     <!-- Step 2 -->
     <rect x="218" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="230" y="28" width="66" height="22" rx="11" fill="rgba(217, 160, 62, 0.14)"/>
@@ -43,7 +45,7 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
     <text x="230" y="113" font-size="11.5" fill="var(--vp-c-text-2)">离现在近；按最晚下单日</text>
     <text x="230" y="131" font-size="11.5" fill="var(--vp-c-text-2)">倒推 2–4 周排进日历</text>
     <text x="230" y="156" font-size="11" font-weight="600" fill="var(--vp-c-yellow-1)">产出：节点排期日历</text>
-    <line x1="400" y1="94" x2="420" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e06-step-arr)"/>
+    <line x1="400" y1="94" x2="420" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e06-step-arr)"/>
     <!-- Step 3 -->
     <rect x="424" y="16" width="182" height="156" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-width="1.3"/>
     <rect x="436" y="28" width="58" height="22" rx="11" fill="rgba(45, 106, 79, 0.12)"/>
@@ -53,16 +55,16 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
     <text x="436" y="113" font-size="11.5" fill="var(--vp-c-text-2)">/中段代入/收尾促单，画</text>
     <text x="436" y="131" font-size="11.5" fill="var(--vp-c-text-2)">面季节道具与文案对齐</text>
     <text x="436" y="156" font-size="11" font-weight="600" fill="var(--vp-c-green-1)">产出：3 位置话术+画面</text>
-    <line x1="606" y1="94" x2="626" y2="94" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e06-step-arr)"/>
+    <line x1="606" y1="94" x2="626" y2="94" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e06-step-arr)"/>
     <!-- Step 4 -->
-    <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="#B84A39" stroke-width="1.3"/>
+    <rect x="630" y="16" width="178" height="156" rx="10" fill="rgba(184, 74, 57, 0.10)" stroke="var(--vp-c-brand-1)" stroke-width="1.3"/>
     <rect x="642" y="28" width="64" height="22" rx="11" fill="var(--vp-c-bg-elv)"/>
-    <text x="674" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="#B84A39">3–7 天</text>
+    <text x="674" y="43" text-anchor="middle" font-size="11" font-weight="700" fill="var(--vp-c-brand-1)">3–7 天</text>
     <text x="642" y="72" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">4. 测</text>
     <text x="642" y="95" font-size="11.5" fill="var(--vp-c-text-2)">只换场景词或挪位置发</text>
     <text x="642" y="113" font-size="11.5" fill="var(--vp-c-text-2)">2–3 版；赢的句式和数</text>
     <text x="642" y="131" font-size="11.5" fill="var(--vp-c-text-2)">据沉淀进全年时节年历</text>
-    <text x="642" y="156" font-size="11" font-weight="600" fill="#B84A39">产出：年历资产沉淀</text>
+    <text x="642" y="156" font-size="11" font-weight="600" fill="var(--vp-c-brand-1)">产出：年历资产沉淀</text>
   </svg>
 </div>
 
@@ -101,33 +103,33 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
   <svg viewBox="0 0 820 248" width="100%" role="img" aria-label="场景要素常见翻车与修正对照图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="e06-fix-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
     </defs>
-    <text x="16" y="22" font-size="12" font-weight="700" fill="#B84A39">常见翻车症状</text>
+    <text x="16" y="22" font-size="12" font-weight="700" fill="var(--vp-c-brand-1)">常见翻车症状</text>
     <text x="448" y="22" font-size="12" font-weight="700" fill="var(--vp-c-green-1)">直接怎么改</text>
-    <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="34" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="53" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">硬蹭无关节日</text>
     <text x="30" y="70" font-size="11" fill="var(--vp-c-text-2)">节日和产品毫无联系，用户一眼反感</text>
-    <line x1="376" y1="56" x2="438" y2="56" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
+    <line x1="376" y1="56" x2="438" y2="56" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
     <rect x="446" y="34" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="60" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">换成需求真变强的时刻；找不到就用使用场景</text>
-    <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="88" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="107" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">场景太泛，只写了地点</text>
     <text x="30" y="124" font-size="11" fill="var(--vp-c-text-2)">只写「日常」「卫生间」，没有时刻和动作</text>
-    <line x1="376" y1="110" x2="438" y2="110" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
+    <line x1="376" y1="110" x2="438" y2="110" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
     <rect x="446" y="88" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="114" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">追问三句：几点、在哪、正在干什么</text>
-    <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="142" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="161" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">位置和干的活对不上</text>
     <text x="30" y="178" font-size="11" fill="var(--vp-c-text-2)">把截止日放开头、把时间钩子丢进收尾</text>
-    <line x1="376" y1="164" x2="438" y2="164" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
+    <line x1="376" y1="164" x2="438" y2="164" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
     <rect x="446" y="142" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="168" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">时间钩子放前 5 秒，使用放中段，截止日放收尾</text>
-    <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="16" y="196" width="356" height="44" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="30" y="215" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">节点当天才赶工上线</text>
     <text x="30" y="232" font-size="11" fill="var(--vp-c-text-2)">素材刚起量，节日和物流截单已经过了</text>
-    <line x1="376" y1="218" x2="438" y2="218" stroke="#B84A39" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
+    <line x1="376" y1="218" x2="438" y2="218" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#e06-fix-arr)"/>
     <rect x="446" y="196" width="358" height="44" rx="8" fill="rgba(45, 106, 79, 0.10)" stroke="var(--vp-c-green-1)" stroke-width="1"/>
     <text x="460" y="222" font-size="12.5" font-weight="600" fill="var(--vp-c-text-1)">按年历倒推，节点前 2–4 周上线，晚了推快交付档</text>
   </svg>
@@ -142,9 +144,9 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
 <div style="margin: 20px 0; padding: 20px; border-radius: 14px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider);">
   <svg viewBox="0 0 820 262" width="100%" role="img" aria-label="时节场景、使用场景与带入型场景三类尺度图" style="display: block; max-width: 820px; margin: 0 auto;">
     <!-- 1. 时节场景 -->
-    <rect x="14" y="14" width="254" height="232" rx="12" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-width="1.3"/>
+    <rect x="14" y="14" width="254" height="232" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-brand-1)" stroke-width="1.3"/>
     <rect x="28" y="28" width="96" height="24" rx="12" fill="rgba(184, 74, 57, 0.14)"/>
-    <text x="76" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B84A39">年尺度 · 日历</text>
+    <text x="76" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--vp-c-brand-1)">年尺度 · 日历</text>
     <text x="28" y="74" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">① 时节场景</text>
     <text x="28" y="94" font-size="11.5" fill="var(--vp-c-text-3)">大家共享的时间坐标</text>
     <text x="28" y="118" font-size="11.5" fill="var(--vp-c-text-2)">• 应季：降温、回南天、秋天</text>
@@ -153,7 +155,7 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
     <rect x="28" y="172" width="226" height="40" rx="6" fill="var(--vp-c-bg-soft)"/>
     <text x="38" y="189" font-size="11" fill="var(--vp-c-text-1)">「秋天早上起来你不化妆，</text>
     <text x="38" y="204" font-size="11" fill="var(--vp-c-text-1)">又不想素颜出门」</text>
-    <text x="28" y="232" font-size="11.5" font-weight="700" fill="#B84A39">作用：贴近此刻，强拉停留</text>
+    <text x="28" y="232" font-size="11.5" font-weight="700" fill="var(--vp-c-brand-1)">作用：贴近此刻，强拉停留</text>
     <!-- 2. 使用场景 -->
     <rect x="283" y="14" width="254" height="232" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-width="1.3"/>
     <rect x="297" y="28" width="96" height="24" rx="12" fill="rgba(217, 160, 62, 0.16)"/>
@@ -191,15 +193,15 @@ description: 脚本五要素第二关：时节/使用/带入三类时间尺度�
 <div style="margin: 20px 0; padding: 20px; border-radius: 14px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider);">
   <svg viewBox="0 0 820 184" width="100%" role="img" aria-label="场景在开头、中段、收尾三个位置的分工图" style="display: block; max-width: 820px; margin: 0 auto;">
     <!-- 顶部时间条 -->
-    <rect x="16" y="14" width="230" height="30" rx="6" fill="#B84A39" opacity="0.82"/>
+    <rect x="16" y="14" width="230" height="30" rx="6" fill="var(--vp-c-brand-1)" opacity="0.82"/>
     <text x="131" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F9F7F2">开头 0–5 秒 · 钩子</text>
     <rect x="254" y="14" width="312" height="30" rx="6" fill="rgba(217, 160, 62, 0.62)"/>
     <text x="410" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--vp-c-text-1)">中段 10–30 秒 · 代入</text>
     <rect x="574" y="14" width="230" height="30" rx="6" fill="rgba(45, 106, 79, 0.55)"/>
     <text x="689" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F9F7F2">收尾 · 促单</text>
     <!-- 三张分工卡 -->
-    <rect x="16" y="56" width="230" height="114" rx="10" fill="var(--vp-c-bg-elv)" stroke="#B84A39"/>
-    <text x="30" y="80" font-size="13" font-weight="700" fill="#B84A39">拿时间关联，拉停留</text>
+    <rect x="16" y="56" width="230" height="114" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-brand-1)"/>
+    <text x="30" y="80" font-size="13" font-weight="700" fill="var(--vp-c-brand-1)">拿时间关联，拉停留</text>
     <text x="30" y="104" font-size="11.5" fill="var(--vp-c-text-1)">「清明过后」「暑假只剩 30 天」</text>
     <text x="30" y="130" font-size="11" fill="var(--vp-c-text-2)">借用户此刻正在经历的日历词，</text>
     <text x="30" y="148" font-size="11" fill="var(--vp-c-text-2)">一听就觉得在说现在的自己</text>
@@ -290,6 +292,12 @@ DEMO-001 把「现在暑假（时间窗）+ 每天半小时（降门槛）+ 开�
 归**使用场景**（画面载体）。带入型场景专指年会、毕业、婚礼这类人生少数高光情绪时刻；在家写作业卡住是每天都会重复出现的日常时刻，属于使用场景。
 :::
 
----
-
-**下一篇**：[07 品类 PK：比解法不比品牌的先破后立术 →](/content/elements/e07-category-pk)
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/elements/e05-pain-point" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一要素：05 痛点</a>
+    <a href="/content/elements/e07-category-pk" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">下一要素：07 品类 PK →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/rating-and-weights" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 要素总表与评级地图</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

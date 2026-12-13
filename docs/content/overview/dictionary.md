@@ -8,17 +8,17 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
 > 本页是整套知识库的**唯一要素命名与编号基准**。无论是人工拆片、拉表统计、要素入库，还是编写 AI 拆解提示词，所有要素 ID 与标准名称一律以本表为准。
 
 本字典融合了两个互补维度：
-- **轴 1（专项入口）**：14 要素沿全局 / 脚本 / 视觉三大通道切分，回答「做专项时从哪拆效率最高」；
-- **轴 2（内容对象）**：按用户心理关口切分，并补全了传统视觉分类容易遗漏的 **F1–F6 效果链** 与 **R1–R5 原子单元**。跨层原理解析见 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)。
+- <strong>轴 1（专项入口）</strong>：14 要素沿全局 / 脚本 / 视觉三大通道切分，回答「做专项时从哪拆效率最高」；
+- <strong>轴 2（内容对象）</strong>：按用户心理关口切分，并补全了传统视觉分类容易遗漏的 **F1–F6 效果链** 与 **R1–R5 原子单元**。跨层原理解析见 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)。
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 278" role="img" aria-label="三维要素编码体系地图：E系列主表、F系列效果链与R系列原子单元" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ELEMENT TAXONOMY · E01–E14 + F1–F6 + R1–R5 三级编码体系</text>
     <!-- 第一层：E系列 -->
-    <rect x="16" y="38" width="788" height="94" rx="12" fill="rgba(184,74,57,0.09)" stroke="#B84A39" stroke-opacity="0.5" />
-    <text x="32" y="61" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">E SERIES · 14 大核心要素（类 / 专项入口）</text>
-    <rect x="32" y="72" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.35" />
-    <text x="44" y="92" fill="#B84A39" font-size="11.5" font-weight="700">全局 4 · E01–E04</text>
+    <rect x="16" y="38" width="788" height="94" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.5" />
+    <text x="32" y="61" fill="var(--jd-accent)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">E SERIES · 14 大核心要素（类 / 专项入口）</text>
+    <rect x="32" y="72" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--jd-accent)" stroke-opacity="0.35" />
+    <text x="44" y="92" fill="var(--jd-accent)" font-size="11.5" font-weight="700">全局 4 · E01–E04</text>
     <text x="44" y="110" fill="var(--vp-c-text-1)" font-size="12">需求 · 人群 · 类型 · 特征</text>
     <rect x="264" y="72" width="260" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.5" />
     <text x="276" y="92" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">脚本 5 · E05–E09（说服链顺序）</text>
@@ -27,16 +27,16 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
     <text x="550" y="92" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">视觉 5 · E10–E14（视觉确认链）</text>
     <text x="550" y="110" fill="var(--vp-c-text-1)" font-size="12">同框 · 超效 · 实验 · 动作 · 情绪</text>
     <!-- 第二层：F系列与R系列并排 -->
-    <rect x="16" y="146" width="446" height="116" rx="12" fill="rgba(217,160,62,0.12)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
+    <rect x="16" y="146" width="446" height="116" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
     <text x="32" y="170" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">F SERIES · 效果链六环（F1–F6，补齐脚本层效果缺口）</text>
     <rect x="32" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="64" y="206" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">F1</text>
+    <text x="64" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F1</text>
     <text x="64" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果需求</text>
     <rect x="102" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="134" y="206" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">F2 ★</text>
+    <text x="134" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F2 ★</text>
     <text x="134" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果承诺</text>
     <rect x="172" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="204" y="206" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">F3 ★</text>
+    <text x="204" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F3 ★</text>
     <text x="204" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果词</text>
     <rect x="242" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
     <text x="274" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">F4</text>
@@ -94,19 +94,19 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
   <svg viewBox="0 0 820 124" role="img" aria-label="效果链六环闭环图：从效果需求到承诺、效果词、镜头、证据与暗示" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <g>
       <rect x="10" y="20" width="116" height="84" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-      <text x="68" y="42" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F1 · 对应 E01</text>
+      <text x="68" y="42" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F1 · 对应 E01</text>
       <text x="68" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果需求</text>
       <text x="68" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">用户想要什么结果</text>
       <path d="M130 62 L142 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="142,58 148,62 142,66" fill="var(--vp-c-text-3)" />
-      <rect x="148" y="20" width="116" height="84" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
-      <text x="206" y="42" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F2 · 新增</text>
+      <rect x="148" y="20" width="116" height="84" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+      <text x="206" y="42" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F2 · 新增</text>
       <text x="206" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果承诺</text>
       <text x="206" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">形容词数字化句式</text>
       <path d="M268 62 L280 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="280,58 286,62 280,66" fill="var(--vp-c-text-3)" />
-      <rect x="286" y="20" width="116" height="84" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.55" />
-      <text x="344" y="42" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F3 · 新增</text>
+      <rect x="286" y="20" width="116" height="84" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+      <text x="344" y="42" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F3 · 新增</text>
       <text x="344" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果词</text>
       <text x="344" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">形容词名词化词库</text>
       <path d="M406 62 L418 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
@@ -123,7 +123,7 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
       <text x="620" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">可视对比与实验</text>
       <path d="M682 62 L694 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
       <polygon points="694,58 700,62 694,66" fill="var(--vp-c-text-3)" />
-      <rect x="700" y="20" width="110" height="84" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
+      <rect x="700" y="20" width="110" height="84" rx="10" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
       <text x="755" y="42" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F6 · 新增</text>
       <text x="755" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果暗示</text>
       <text x="755" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">旁证 / 氛围暗示</text>
@@ -169,12 +169,12 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
 
 | 易产生分歧的口径 | 全站统一裁决 |
 | --- | --- |
-| **S 级怎么判？** | 不单靠公式也不单靠拍脑袋：**公式初评 + 人工复核 + 测新裁决**。 |
-| **权重公式里的系数固定吗？** | `0.35 / 0.30 / 0.20 / 0.15` 是初始值；单次统计内保持不变，首次试点后用真实投放测新结果回校。 |
+| <strong>S 级怎么判？</strong> | 不单靠公式也不单靠拍脑袋：**公式初评 + 人工复核 + 测新裁决**。 |
+| <strong>权重公式里的系数固定吗？</strong> | `0.35 / 0.30 / 0.20 / 0.15` 是初始值；单次统计内保持不变，首次试点后用真实投放测新结果回校。 |
 | **可重复的量化阈值** | 「10 条中出现 ≥ 6 条」与 `f ≥ 0.6` 为同一条件，全站统一写作 `f ≥ 0.6`。 |
-| **三库（词库）何时建？** | **1→10 内核跑通后再建完整词库**；0→1 阶段只做金句频率表与核心句式库，避免过早重工程。 |
-| **「Live」指什么？** | 指小红书 / 抖音上的 **Live 图（实况图）**，不是直播间切片。 |
-| **场景放在收尾算浪费权重吗？** | **不算。** 场景放开头管时间关联，放中间管代入，放收尾管「现在就下单」的促单理由，各司其职。 |
+| <strong>三库（词库）何时建？</strong> | **1→10 内核跑通后再建完整词库**；0→1 阶段只做金句频率表与核心句式库，避免过早重工程。 |
+| <strong>「Live」指什么？</strong> | 指小红书 / 抖音上的 <strong>Live 图（实况图）</strong>，不是直播间切片。 |
+| <strong>场景放在收尾算浪费权重吗？</strong> | <strong>不算。</strong> 场景放开头管时间关联，放中间管代入，放收尾管「现在就下单」的促单理由，各司其职。 |
 
 ---
 
@@ -184,3 +184,7 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
 - [要素评级权重与拆解逻辑](/content/elements/rating-and-weights)
 - [14 要素拆解提示词](/content/prompts/14-elements-prompts)
 - [90 天路线图与可复制模板](/content/playbook/roadmap-templates)
+
+---
+
+**阅读导航** — [← 上一篇：核心概述与体系全貌](/content/overview/system-map) · [下一篇：20 对易混要素边界裁决表 →](/content/overview/boundaries) · [返回交互总控台](/content-science)

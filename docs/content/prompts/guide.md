@@ -5,7 +5,22 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
 
 # AI 拆解提示词总控与使用说明
 
-> 这不是「帮我分析一下这条视频为什么爆」的泛化聊天模板，而是一套严格贴合内容科学工程纪律的**结构化拆解与生成提示词体系**。先读懂规则与喂料标准，再去复制 [P0–P15 全套提示词](/content/prompts/14-elements-prompts) 或 [B1–B5 批量提示词](/content/prompts/batch-prompts)。
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px;">
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-accent);margin-bottom:4px;">本篇执行目标</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">掌握 AI 拆解与生成的喂料规范、2026.12 旗舰模型搭配与翻车自查，1 次跑出 S 级结果。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-amber);margin-bottom:4px;">适用角色</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">内容编导、AI 提效负责人、素材中台搭建工程师、操盘手。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-green);margin-bottom:4px;">预计耗时</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">通读规范 8 分钟 · 准备好首份 A 级喂料跑通首条提示词 10 分钟。</div>
+  </div>
+</div>
+
+> 这不是「帮我分析一下这条视频为什么爆」的泛化聊天模板，而是一套严格贴合内容科学工程纪律的**结构化拆解与生成提示词体系**。先用 8 分钟读懂喂料规范与模型搭配，再去一键复制 [P0–P15 全套提示词](/content/prompts/14-elements-prompts) 或 [B1–B5 批量提示词](/content/prompts/batch-prompts)。
 
 ---
 
@@ -92,16 +107,20 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
 
 ---
 
-## 三、场景路由：什么时候调用哪一条？
+## 三、场景路由与 2026.12 旗舰模型搭配矩阵
 
-| 业务场景 | 推荐提示词 | 入口链接 |
-| --- | --- | --- |
-| 推进单一要素专项（常态化 100+ 样本） | 对应单条 `P1–P14` + `B1` 批量专拆 | [14 要素提示词](/content/prompts/14-elements-prompts) / [批量提示词](/content/prompts/batch-prompts) |
-| 拆自家爆款做归因 / 团队共识语言培训 | `P0` 总控提示词（一次跑全 14 要素） | [P0 总控提示词](/content/prompts/14-elements-prompts#p0-总控提示词一次跑全-14-个要素) |
-| 汇总频率、算权重、筛 S 级要素与组合 | `B2` 频率评级 + `B3` 组合矩阵 | [批量专项提示词](/content/prompts/batch-prompts) |
-| 拆近 90 天自家爆款 vs 平庸素材 | `B4` 自家素材归因专项 | [批量专项提示词](/content/prompts/batch-prompts) |
-| 用已验证要素库产出 ABCD 测新脚本 | `P15` 要素组合生成提示词 | [P15 组合生成](/content/prompts/14-elements-prompts#p15-要素组合生成提示词做新素材用) |
-| 测新跑完后做四分法归因与下轮动作 | `B5` 复盘诊断提示词 | [批量专项提示词](/content/prompts/batch-prompts) |
+> 不同提示词对**推理深度、长上下文稳定性、多模态读帧与中文口语感**要求截然不同。完整价格与国内直连替代方案见 [2026 年 12 月模型对比与选型方案](/models/comparison)。
+
+| 适用任务 | 推荐提示词 | 推荐搭配 2026.12 旗舰模型（海外 / 国内直连） | 必备输入素材清单 | 入口链接 |
+| --- | --- | --- | --- | --- |
+| 拆自家爆款做全量归因 / 团队共识训练 | `P0` 总控提示词 | **Claude Fable 5.2** / **GPT-6.3 Astra** ｜ 国产：**DeepSeek-V4 Pro** | A 级喂料（元信息 + 带秒数转写 + 分镜 + BGM/字幕） | [P0 总控提示词](/content/prompts/14-elements-prompts#p0-总控提示词一次跑全-14-个要素) |
+| 单一要素专拆（脚本/全局层） | `P1–P9` | **Claude Fable 5.2** / **Gemini 4 Neon** ｜ 国产：**DeepSeek-V4 Pro** / **豆包 2.1 Pro** | 带秒数口播转写 + 关键帧简述（`P5/P6/P8/P9` 必带分镜） | [P1–P9 提示词](/content/prompts/14-elements-prompts) |
+| 单一要素专拆（视觉五要素读帧） | `P10–P14` | **Gemini 4 Neon**（原生视频/图读帧） ｜ 国产：**Qwen4-Max**（原生多模态） | A 级喂料 + 高潮段逐帧画面描述（可直接附关键帧截图/视频） | [P10–P14 提示词](/content/prompts/14-elements-prompts) |
+| 100+ 样本批量专拆与长上下文汇总 | `B1` 批量专拆 | **Gemini 4 Neon**（1M 上下文） ｜ 国产：**Kimi K3 / K3.1** / **DeepSeek-V4.1-Flash** | 20–100 条结构化素材数组 + 团队已有命名词表 | [B1 批量专拆](/content/prompts/batch-prompts) |
+| 频率公式评级与跨素材组合矩阵 | `B2` + `B3` | **GPT-6.3 Astra** / **Gemini Decision 1**（高并发打分输出 $0） ｜ 国产：**DeepSeek-V4 Pro** | `B1` 产出的标准 JSON 数组 + 消耗/点赞排名 | [B2/B3 统计提示词](/content/prompts/batch-prompts) |
+| 近 90 天自家爆款 vs 平庸组深度归因 | `B4` 拆自己 | **GPT-6.3 Astra**（长链路推理） / **Gemini 4 Carbon** ｜ 国产：**Kimi K3.1** | 近 90 天 Top 20% 与 Bottom 50% 素材包及投放数据 | [B4 自家归因](/content/prompts/batch-prompts) |
+| 用已验证要素库生成 ABCD 测新脚本 | `P15` 组合生成 | **Claude Fable 5.2**（高质感去 AI 味） ｜ 国产：**豆包 2.1 Pro / Turbo**（口语最自然） | 5 个 A 段候选 + 已验证 B/C/D 固定脚本 + 坐标库 | [P15 组合生成](/content/prompts/14-elements-prompts#p15-要素组合生成提示词做新素材用) |
+| 测新后四分法归因与下轮动作规划 | `B5` 复盘诊断 | **Claude Fable 5.2** / **Gemini 4 Carbon** ｜ 国产：**DeepSeek-V4 Pro** | T0 + T1–T5 测新脚本 + 真实消耗/转化/3s 完播数据 | [B5 复盘诊断](/content/prompts/batch-prompts) |
 
 ---
 
@@ -113,28 +132,28 @@ description: 内容科学 AI 拆解提示词的三大设计原则、喂料分级
 | **B 级（受限）** | 仅提供带时间戳的口播文案转写 | 仅可跑脚本五要素 + 需求 + 人群；**无法跑视觉五要素**，且会漏掉权威/场景的视觉载体 |
 | **C 级（不建议）** | 仅一段口头概括的文字描述 | 只会产出泛泛套话，禁止用于正式专项 |
 
-### A 级标准喂料模板（直接复制填入）
+### A 级标准喂料模板（粘贴即用 · 替换双大括号内变量）
 
 ```text
 【素材信息】
-品牌/账号：XXX
-链接：XXX
-发布时间：2026-06-12
-消耗排名：Top 3
-时长：47 秒
+品牌/账号：{{品牌或账号名}}
+链接：{{素材链接}}
+发布时间：{{YYYY-MM-DD}}
+消耗排名：{{如 Top 3 或 消耗金额}}
+时长：{{如 47 秒}}
 
 【逐句转写（带时间戳）】
-00:00-00:03  「……」
-00:03-00:07  「……」
+00:00-00:03  「{{逐字原句}}」
+00:03-00:07  「{{逐字原句}}」
 
 【分镜描述（带时间戳）】
-00:00-00:03  画面：中景，女性坐在黑板前，黑板写着「400分」，桌上摆着平板
-00:03-00:07  画面：切近景，手指点击屏幕，屏幕出现解题过程
+00:00-00:03  画面：{{景别 + 人物 + 道具 + 大字报/文字 + 动作}}
+00:03-00:07  画面：{{景别 + 动作变化 + 特写信息}}
 
 【其他信息】
-BGM：某首歌副歌前约 3 秒切入
-字幕样式：大字报，黄底黑字，位于画面上 1/3
-VO：同期声，带轻微生活口音
+BGM：{{曲名及是否副歌前 3 秒切入}}
+字幕样式：{{如 大字报、黄底黑字、画面上 1/3}}
+VO：{{同期声 / 配音 + 语气与口音特征}}
 ```
 
 > **高效省力技巧**：批量准备素材时，先用语音转写工具导出带秒数文案，再人工或用视频理解模型只补 **4 个关键时点** 的分镜描述——`0–3s`、`3–10s`、`效果高潮点`、`结尾`——就足以覆盖绝大多数有效视觉要素。
@@ -170,7 +189,17 @@ VO：同期声，带轻微生活口音
 
 ---
 
-## 六、常见失效排查速查表
+## 六、提示词翻车自查 3 条（发送前 10 秒扫一遍）
+
+::: warning 一次跑出 S 级输出的 3 条底线检查
+1. **查喂料是不是「缺秒数、缺分镜」**：只要没给精确时间戳或没写 `0–3s / 3–10s / 高潮 / 结尾` 四帧画面，模型必然靠猜输出空话；视觉要素（P10–P14）和权威/场景（P8/P9）必须喂 A 级素材。
+2. **查有没有删掉「未识别到」出口与跨层约束**：一旦图省事删掉防幻觉第 4 条，AI 会把每条普通台词都硬凑进 14 要素表，导致后续频率统计全被污染。
+3. **查模型和任务有没有错配**：拿纯文本轻量模型去硬拆视觉画面、或拿单条提示词一口气塞 50 条素材，都会触发截断与幻觉——**深度推理用旗舰推理模型，百条批量用 1M 长上下文模型，中文口语脚本交给口语强模型**（详见 [2026.12 模型对比](/models/comparison)）。
+:::
+
+---
+
+## 七、常见失效排查速查表
 
 | 失效症状 | 根因定位 | 立刻修法 |
 | --- | --- | --- |
@@ -184,8 +213,9 @@ VO：同期声，带轻微生活口音
 
 ---
 
-## 延伸阅读
+## 顺滑阅读导航
 
-- 立即复制提示词：[P0–P15 全套单要素与生成提示词](/content/prompts/14-elements-prompts)
-- 批量统计与真实样例：[B1–B5 批量专项提示词与实战验证](/content/prompts/batch-prompts)
-- 配套流程：[内容制作流程 SOP](/content/workflow/production-sop) ｜ [跨层性与二维矩阵](/content/elements/cross-layer-matrix)
+- **上一篇**：[高手实操 0→100 还原与一线问答精华](/content/workflow/master-workflow)
+- **下一篇**：[P0–P15 全套要素拆解与生成提示词](/content/prompts/14-elements-prompts)（一键复制 16 条单要素与生成提示词）
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **配套延伸**：[B1–B5 批量专项提示词与实战验证](/content/prompts/batch-prompts) ｜ [2026.12 模型对比与选型方案](/models/comparison)

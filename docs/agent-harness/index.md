@@ -1,35 +1,57 @@
-# Agent Harness 实战系列
+# Agent Harness 实战系列：生产级智能体工程护栏
 
-> 2025 年是 Agent 元年，2026 年是 Agent Harness 元年。做 Demo 容易，上生产难——难的不是模型，是管理模型的那套系统。
+> **一句话核心价值**：大模型能力正在快速趋同，**Agent Harness（智能体运行框架与护栏系统）才是 2026 年底企业真正的竞争壁垒**——模型负责「推理思考」，Harness 负责「状态持久化、上下文瘦身、工具防呆、权限审批、独立验收与成本熔断」。
 
-## 这个系列讲什么
+## 适用场景与前置条件
 
-**Agent Harness（智能体框架）** 是让 AI Agent 在真实业务中稳定运行的管理系统。就像你招了一个聪明的新员工，光有能力不够，还得有工作手册、汇报流程、权限管理、出错处理方案。
+- **适用对象**：需要评估供应商/研发团队 Agent 方案的创始人，以及正把 AI 从演示 Demo 推向 7×24 生产环境的技术负责人。
+- **为什么模型没换，效果却差 10 倍**：Manus 在半年内不换模型只重写 5 次 Harness 持续变强；LangChain 仅做 4 次架构迭代就把同模型评测排名从 30 名开外拉进前 5。**Demo 靠模型，生产靠 Harness。**
 
-这个系列用大白话讲清楚三件事：
+---
 
-| 篇目 | 核心问题 | 适合谁 |
-|------|---------|--------|
-| [为什么要懂](/agent-harness/why) | Agent 为什么上不了生产？Harness 解决什么问题？ | 所有想用 AI 的老板 |
-| [怎么搭建](/agent-harness/how) | 5 种经过验证的搭建模式，从简单到复杂 | 想动手的技术负责人 |
-| [核心组件](/agent-harness/what) | 一个完整的 Harness 包含哪 11 个部分？ | 要评估方案的决策者 |
+## 一、Agent Harness 六层生产护栏架构
 
-## 内容来源
+<div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+  <svg viewBox="0 0 820 356" role="img" aria-label="Agent Harness 六层生产级护栏架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.4" font-family="var(--jd-font-mono),monospace">AGENT HARNESS · 生产级智能体六层工程护栏与验收闭环</text>
+    <rect x="16" y="38" width="788" height="48" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.52" />
+    <text x="34" y="67" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · 输入与意图护栏</text>
+    <text x="230" y="67" fill="var(--vp-c-text-1)" font-size="12">防提示词注入 · 敏感词拦截 · Gemini Decision 1 极速路由分流</text>
+    <rect x="16" y="98" width="386" height="82" rx="10" fill="rgba(184,122,30,0.10)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.50" />
+    <text x="34" y="122" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">02 · 上下文与记忆工程</text>
+    <text x="34" y="144" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">控制注意力，拒绝上下文撑爆</text>
+    <text x="34" y="165" fill="var(--vp-c-text-2)" font-size="11.5">按需检索 RAG · JSON 进度快照 · 对话自动压缩</text>
+    <rect x="418" y="98" width="386" height="82" rx="10" fill="rgba(184,74,57,0.08)" stroke="#B84A39" stroke-opacity="0.45" />
+    <text x="436" y="122" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">03 · 编排循环与防呆工具</text>
+    <text x="436" y="144" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">TAO 思考-行动-观察 + 子 Agent 分治</text>
+    <text x="436" y="165" fill="var(--vp-c-text-2)" font-size="11.5">精简 5–10 工具 · 枚举防呆 · 沙箱隔离执行</text>
+    <rect x="16" y="192" width="386" height="82" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.50" />
+    <text x="34" y="216" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">04 · 独立验证循环</text>
+    <text x="34" y="238" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">拒绝自评偏差，达标才放行</text>
+    <text x="34" y="259" fill="var(--vp-c-text-2)" font-size="11.5">确定性脚本校验 · 浏览器实操验收 · 独立评审模型</text>
+    <rect x="418" y="192" width="386" height="82" rx="10" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.52" />
+    <text x="436" y="216" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">05 · 权限审批与熔断</text>
+    <text x="436" y="238" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">兜住资金与数据安全底线</text>
+    <text x="436" y="259" fill="var(--vp-c-text-2)" font-size="11.5">退款/外发人工确认 · 死循环步数上限 · 预算硬熔断</text>
+    <rect x="16" y="286" width="788" height="54" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
+    <text x="34" y="318" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">06 · 状态检查点、审计观测与定期瘦身</text>
+    <text x="312" y="318" fill="var(--vp-c-text-2)" font-size="12">断点续传 · 全链路 Trace 日志 · 随底层模型升级删减过时补丁</text>
+  </svg>
+</div>
 
-本系列内容基于以下权威来源，不是自己编的：
+---
 
-| 来源 | 内容 |
-|------|------|
-| [Anthropic《Building Effective Agents》](https://www.anthropic.com/research/building-effective-agents) | 5 种 Agent 架构模式 |
-| [Anthropic《Effective Harnesses for Long-Running Agents》](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | 长时间运行 Agent 的 Harness 设计 |
-| [Anthropic《Harness Design for Long-Running Apps》](https://www.anthropic.com/engineering/harness-design-long-running-apps) | 三 Agent 架构 + 性能数据 |
-| [Anthropic《Effective Context Engineering》](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | 上下文工程最佳实践 |
-| [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) | Agent 编排和生产化方案 |
-| [Microsoft Agent Framework 1.0](https://learn.microsoft.com/en-us/agent-framework/overview/) | 企业级 Agent 框架 |
-| [LangGraph](https://www.langchain.com/langgraph) | 状态图 Agent 编排 |
+## 二、系列三篇导览
 
-## 一句话总结
+| 篇目 | 核心问题 | 适合对象 |
+| --- | --- | --- |
+| **[为什么要懂 Agent Harness](/agent-harness/why)** | 拆解 Agent 线上 4 种崩法 + 老板评估供应商方案的 5 个必问 | 创始人 / 业务决策者 |
+| **[怎么搭建 Agent Harness](/agent-harness/how)** | Anthropic 认证 5 种架构模式 + 三 Agent 协作 + 2026.12 技术选型 | 技术负责人 / 架构师 |
+| **[Agent Harness 核心组件](/agent-harness/what)** | 11 个关键组件速查 + 电商客服完整链路蓝图 + 最小起步优先级 | 产品 / 研发与技术评估 |
 
-> **模型能力在趋同，Harness 才是真正的竞争壁垒。** Manus 团队六个月重写了五次 Harness（模型没换），每次都变强。LangChain 不换模型只改架构，从排行榜 30 名开外冲到第 5。
+---
 
-准备好了？从 [为什么要懂 Agent Harness](/agent-harness/why) 开始。
+## 下一步去哪
+
+- 从第一性原理搞清为什么需要护栏系统：[为什么要懂 Agent Harness](/agent-harness/why)
+- 先动手搭出第一个可测 Agent：[Agent 搭建实战指南](/agent-guide/index)

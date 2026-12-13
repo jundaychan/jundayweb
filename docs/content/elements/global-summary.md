@@ -15,27 +15,27 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
   <svg viewBox="0 0 820 340" width="100%" role="img" aria-label="全局四要素定位与联动架构图" style="display: block; max-width: 820px; margin: 0 auto;">
     <defs>
       <marker id="gs-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-        <path d="M 0 1 L 8 5 L 0 9 z" fill="#B84A39"/>
+        <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-brand-1)"/>
       </marker>
       <marker id="gs-arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
         <path d="M 0 1 L 8 5 L 0 9 z" fill="var(--vp-c-text-3)"/>
       </marker>
     </defs>
     <!-- 顶标题标签 -->
-    <rect x="20" y="14" width="780" height="36" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1"/>
+    <rect x="20" y="14" width="780" height="36" rx="8" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
     <text x="410" y="37" text-anchor="middle" font-size="14" font-weight="700" fill="var(--vp-c-text-1)">全局层（上层设定）：决定整条内容的战略坐标与外在辨识度</text>
     <!-- 左侧三大坐标容器 -->
     <rect x="20" y="68" width="540" height="170" rx="12" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1.2"/>
-    <text x="38" y="92" font-size="12" font-weight="700" fill="#B84A39">三大战略坐标（乘法盘子：需求 × 人群 × 类型）</text>
+    <text x="38" y="92" font-size="12" font-weight="700" fill="var(--vp-c-brand-1)">三大战略坐标（乘法盘子：需求 × 人群 × 类型）</text>
     <!-- 01 需求 -->
-    <rect x="36" y="106" width="154" height="116" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="#B84A39" stroke-width="1.2"/>
-    <text x="50" y="128" font-size="11" font-weight="700" fill="#B84A39">01 · 原点坐标</text>
+    <rect x="36" y="106" width="154" height="116" rx="10" fill="rgba(184, 74, 57, 0.12)" stroke="var(--vp-c-brand-1)" stroke-width="1.2"/>
+    <text x="50" y="128" font-size="11" font-weight="700" fill="var(--vp-c-brand-1)">01 · 原点坐标</text>
     <text x="50" y="150" font-size="16" font-weight="700" fill="var(--vp-c-text-1)">需求</text>
     <text x="50" y="172" font-size="12" fill="var(--vp-c-text-2)">回答：为什么买</text>
     <text x="50" y="191" font-size="11" fill="var(--vp-c-text-3)">前 3–10 秒必现</text>
     <text x="50" y="208" font-size="11" fill="var(--vp-c-text-3)">文案 + 画面双载体</text>
     <!-- 乘号 1 -->
-    <text x="202" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#B84A39">×</text>
+    <text x="202" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="var(--vp-c-brand-1)">×</text>
     <!-- 02 人群 -->
     <rect x="214" y="106" width="154" height="116" rx="10" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2"/>
     <text x="228" y="128" font-size="11" font-weight="700" fill="var(--vp-c-yellow-1)">02 · 对象坐标</text>
@@ -44,7 +44,7 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
     <text x="228" y="191" font-size="11" fill="var(--vp-c-text-3)">前 1–5 秒贴标签</text>
     <text x="228" y="208" font-size="11" fill="var(--vp-c-text-3)">文案定 + 同框定</text>
     <!-- 乘号 2 -->
-    <text x="380" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#B84A39">×</text>
+    <text x="380" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="var(--vp-c-brand-1)">×</text>
     <!-- 03 类型 -->
     <rect x="392" y="106" width="154" height="116" rx="10" fill="rgba(45, 106, 79, 0.12)" stroke="var(--vp-c-green-1)" stroke-width="1.2"/>
     <text x="406" y="128" font-size="11" font-weight="700" fill="var(--vp-c-green-1)">03 · 生产坐标</text>
@@ -53,7 +53,7 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
     <text x="406" y="191" font-size="11" fill="var(--vp-c-text-3)">贯穿整片生产流程</text>
     <text x="406" y="208" font-size="11" fill="var(--vp-c-text-3)">大/小/外壳三层</text>
     <!-- 连接箭头到 04 特征 -->
-    <line x1="560" y1="154" x2="594" y2="154" stroke="#B84A39" stroke-width="1.8" marker-end="url(#gs-arr)"/>
+    <line x1="560" y1="154" x2="594" y2="154" stroke="var(--vp-c-brand-1)" stroke-width="1.8" marker-end="url(#gs-arr)"/>
     <!-- 右侧 04 特征 -->
     <rect x="602" y="68" width="198" height="170" rx="12" fill="rgba(217, 160, 62, 0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.4"/>
     <text x="618" y="92" font-size="11" font-weight="700" fill="var(--vp-c-yellow-1)">04 · 显性兜底层</text>
@@ -91,6 +91,12 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
 | **主要载体** | 文案 + 画面 | 文案定 + 同框定 | 生产方式（人 / 场 / 拍剪） | 脚本 · 视觉 · 剪辑 · VO / BGM |
 | **DEMO-001 示例** | 孩子成绩太差，想提上来 | 补过课没效果的初中生家长 | 素人自述 + 录屏混剪 | 黑板大字报 + 分屏秒表 |
 | **换掉它的后果** | **整条片都要换** | **同一句话换群人就是新素材** | **要换整条生产流程** | **只改字幕、剪辑、配乐即可** |
+| **实战优先级** | 第 1 步先锁死（错则全废） | 第 2 步定标（高杠杆裂变） | 第 3 步选低成本宽框架 | 第 4 步高频换皮与资产沉淀 |
+
+::: tip 全局四要素 · 实战决策口诀
+- **定盘口诀**：先锁**需求**定方向，再喊**人群**对上号；选对**类型**控成本，最后**特征**做裂变。
+- **改片顺序**：跑不出量先查需求与人群是否错位；跑通内核后，按「换特征（20%）→ 换人群（45%）→ 换类型（75%）」由轻到重做乘法扩量，**绝不轻易动已验证的主需求**。
+:::
 
 ---
 
@@ -103,10 +109,10 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
     <text x="20" y="24" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">改动一个要素，对原素材的影响半径（条形越长 = 重构成本越高）</text>
     <!-- 行 1: 需求 -->
     <text x="20" y="64" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">01 换「需求」</text>
-    <rect x="150" y="46" width="520" height="28" rx="6" fill="rgba(184, 74, 57, 0.22)" stroke="#B84A39" stroke-width="1"/>
-    <rect x="150" y="46" width="520" height="28" rx="6" fill="#B84A39" opacity="0.78"/>
+    <rect x="150" y="46" width="520" height="28" rx="6" fill="rgba(184, 74, 57, 0.22)" stroke="var(--vp-c-brand-1)" stroke-width="1"/>
+    <rect x="150" y="46" width="520" height="28" rx="6" fill="var(--vp-c-brand-1)" opacity="0.78"/>
     <text x="164" y="65" font-size="12" font-weight="600" fill="#F9F7F2">100% 重构 — 目的地变了，脚本、画面、证据全部重写重拍</text>
-    <text x="684" y="65" font-size="12" font-weight="700" fill="#B84A39">整条重做</text>
+    <text x="684" y="65" font-size="12" font-weight="700" fill="var(--vp-c-brand-1)">整条重做</text>
     <!-- 行 2: 类型 -->
     <text x="20" y="108" font-size="13" font-weight="700" fill="var(--vp-c-text-1)">03 换「类型」</text>
     <rect x="150" y="90" width="520" height="28" rx="6" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" stroke-width="1"/>
@@ -157,3 +163,13 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
 
 - **做新品从哪起步？** 按照[新品专项顺序](/content/workflow/new-product-order)，必须先定**需求**与**人群**，再选低成本**类型**跑通[外壳内核模型](/content/foundations/shell-core-model)，最后用**特征**与金句做系列化裂变。
 - **下一步阅读**：逐篇精读 [01 需求](/content/elements/e01-demand) → [02 人群](/content/elements/e02-audience) → [03 类型](/content/elements/e03-type) → [04 特征](/content/elements/e04-feature)，或直接进入[脚本五要素总览](/content/elements/script-summary)掌握说服链五关。
+
+<div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <a href="/content/" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 内容科学导读总览</a>
+    <a href="/content/elements/e01-demand" style="font-size:13.5px;font-weight:700;color:var(--vp-c-brand-1);text-decoration:none;">01 需求：用户掏钱的原点理由 →</a>
+  </div>
+  <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--vp-c-divider);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-size:12.5px;">
+    <a href="/content/elements/rating-and-weights" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">14 要素总表与评级地图</a><span style="color:var(--vp-c-text-3);">·</span><a href="/content-science" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;">内容科学交互总控台 ↗</a>
+  </div>
+</div>

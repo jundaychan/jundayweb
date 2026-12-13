@@ -5,21 +5,21 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
 
 # 内容营销科学
 
-> 把「一条爆款视频」这个不可复现的整体，拆成 **14 类可命名、可统计、可单独测试、可相乘的最小单元（要素）**；用「专项」这个动作批量获取高分要素；再用「乘法组合 + 控制变量测新」把要素变成可复现的规模化产能。
+> **一句话定位**：把「一条爆款视频」这个不可复现的整体，拆成 <strong>14 类可命名、可统计、可单独测试、可相乘的最小单元（要素）</strong>；用「专项」批量获取高分要素，再用「乘法组合 + 控制变量测新」建立可复现的内容产能。
 
 <div style="margin:24px 0;padding:22px 20px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 236" role="img" aria-label="内容营销科学三句真言与体系核心全景" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <!-- 顶栏标签 -->
     <text x="410" y="24" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5" font-weight="600" letter-spacing="2.4" font-family="var(--jd-font-mono),monospace">CONTENT MARKETING SCIENCE · THREE AXIOMS</text>
     <!-- 三句真言卡片 -->
-    <rect x="20" y="42" width="246" height="96" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-width="1.2" stroke-opacity="0.55" />
-    <text x="40" y="68" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · DECOMPOSE</text>
+    <rect x="20" y="42" width="246" height="96" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.2" stroke-opacity="0.55" />
+    <text x="40" y="68" fill="var(--jd-accent)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · DECOMPOSE</text>
     <text x="40" y="96" fill="var(--vp-c-text-1)" font-size="21" font-weight="700" font-family="var(--jd-font-serif),serif">内容要素化</text>
     <text x="40" y="120" fill="var(--vp-c-text-2)" font-size="12.5">感性的爆款 → 14 类可统计最小单元</text>
     <!-- 箭头 1 -->
     <path d="M273 90 L285 90" stroke="var(--vp-c-text-3)" stroke-width="1.5" stroke-linecap="round" />
     <polygon points="285,86 291,90 285,94" fill="var(--vp-c-text-3)" />
-    <rect x="294" y="42" width="232" height="96" rx="12" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2" stroke-opacity="0.65" />
+    <rect x="294" y="42" width="232" height="96" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-width="1.2" stroke-opacity="0.65" />
     <text x="314" y="68" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">02 · SPECIALIZE</text>
     <text x="314" y="96" fill="var(--vp-c-text-1)" font-size="21" font-weight="700" font-family="var(--jd-font-serif),serif">获取专项化</text>
     <text x="314" y="120" fill="var(--vp-c-text-2)" font-size="12.5">分类 · 聚焦 · 突破，百条专拆定规律</text>
@@ -153,8 +153,8 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
   <svg viewBox="0 0 820 220" role="img" aria-label="三条阅读路线图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <!-- 路线 1 -->
     <rect x="14" y="14" width="792" height="58" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <rect x="14" y="14" width="6" height="58" rx="3" fill="#B84A39" />
-    <text x="34" y="38" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROUTE 01 · 2 小时建立体系骨架</text>
+    <rect x="14" y="14" width="6" height="58" rx="3" fill="var(--jd-accent)" />
+    <text x="34" y="38" fill="var(--jd-accent)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROUTE 01 · 2 小时建立体系骨架</text>
     <text x="34" y="59" fill="var(--vp-c-text-1)" font-size="13">体系全貌  →  为什么要做内容科学  →  要素字典  →  跨层二维矩阵 ★  →  三大模型  →  一页速查卡</text>
     <!-- 路线 2 -->
     <rect x="14" y="82" width="792" height="58" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
@@ -197,7 +197,9 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
 
 本知识库由两类互补的一线实战沉淀融合重构而成：**系统方法论骨架**（定义、模型、要素结构、EV 决策表、极简流程）与**真实业务沙盘推演**（AI 教育与消费品实操中的边界条件、判断标准、决策顺序、失败归因与 AI 工程化重构）。
 
-- **方法论回答「是什么」**：提供离散的元素周期表与结构模型；
-- **实战推演回答「怎么判、先做哪个、做错了怎么办」**：解决真实团队里「抄到七八成等于零分」「换壳跑不动」「测新看不出变量」等卡点。
+- <strong>方法论回答「是什么」</strong>：提供离散的元素周期表与结构模型；
+- <strong>实战推演回答「怎么判、先做哪个、做错了怎么办」</strong>：解决真实团队里「抄到七八成等于零分」「换壳跑不动」「测新看不出变量」等卡点。
 
-> 下一步推荐：如果你只有 3 分钟，直接翻开 [一页速查卡](/content/overview/quick-card)；如果你准备系统研读，请进入 [核心概述与体系全貌](/content/overview/system-map)。
+---
+
+**阅读导航** — [返回交互总控台](/content-science) · [下一篇：一页速查卡 →](/content/overview/quick-card)

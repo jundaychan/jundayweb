@@ -5,8 +5,8 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
 
 # 外壳内核模型
 
-> [要素金字塔 2.0](/content/foundations/pyramid-model) 是**纵切**（按层看依赖），这一篇是**横切**（按时间轴看分工）。
-> 一句话核心：**外壳负责让人停下来，内核负责让人买单。内核磨稳之后基本不动，外壳高频批量换新——这就是「换壳不换核」。**
+> **15 秒速读**：[要素金字塔 2.0](/content/foundations/pyramid-model) 是**纵切**（按层看依赖），这一篇是**横切**（按时间轴看分工）。
+> 一句话核心：<strong>外壳负责让人停下来，内核负责让人买单。内核磨稳之后基本不动，外壳高频批量换新——这就是「换壳不换核」。</strong>
 
 ## 一、四段式时间轴结构与连续小钩子
 
@@ -16,11 +16,11 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
   <svg viewBox="0 0 820 278" role="img" aria-label="外壳、接口、内核、收尾四段式时间轴与要素分布图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">SHELL-CORE TIMELINE · 外壳 / 接口 / 内核 / 收尾四段分工</text>
     <!-- 四段主条 -->
-    <rect x="16" y="42" width="196" height="86" rx="10" fill="rgba(184,74,57,0.13)" stroke="#B84A39" stroke-width="1.4" />
-    <text x="114" y="66" text-anchor="middle" fill="#B84A39" font-size="15" font-weight="700">外壳 · Shell</text>
+    <rect x="16" y="42" width="196" height="86" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.4" />
+    <text x="114" y="66" text-anchor="middle" fill="var(--jd-accent)" font-size="15" font-weight="700">外壳 · Shell</text>
     <text x="114" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">开头 1–10 秒</text>
     <text x="114" y="110" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">目标：拿停留</text>
-    <rect x="220" y="42" width="136" height="86" rx="10" fill="rgba(217,160,62,0.16)" stroke="var(--vp-c-yellow-1)" stroke-width="1.4" />
+    <rect x="220" y="42" width="136" height="86" rx="10" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-width="1.4" />
     <text x="288" y="66" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="15" font-weight="700">接口 · Bridge</text>
     <text x="288" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">约 3–10 秒</text>
     <text x="288" y="110" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">目标：接到卖点</text>
@@ -33,7 +33,7 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
     <text x="739" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5" font-family="var(--jd-font-mono),monospace">最后几秒</text>
     <text x="739" y="110" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">目标：临门一脚</text>
     <!-- 用户心声行 -->
-    <text x="114" y="152" text-anchor="middle" fill="#B84A39" font-size="12.5" font-weight="700">用户在想：停不停？</text>
+    <text x="114" y="152" text-anchor="middle" fill="var(--jd-accent)" font-size="12.5" font-weight="700">用户在想：停不停？</text>
     <text x="288" y="152" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="12.5" font-weight="700">还听不听？</text>
     <text x="515" y="152" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">信不信？要不要买？</text>
     <text x="739" y="152" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12.5" font-weight="700">现在买吗？</text>
@@ -55,8 +55,8 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
     <text x="686" y="206" fill="var(--vp-c-text-2)" font-size="11.5">福利 · 机制</text>
     <text x="686" y="223" fill="var(--vp-c-text-2)" font-size="11.5">行动截止场景</text>
     <!-- 底部诊断口诀 -->
-    <rect x="16" y="244" width="788" height="24" rx="6" fill="rgba(184,74,57,0.08)" />
-    <text x="410" y="260" text-anchor="middle" fill="#B84A39" font-size="12" font-weight="700">核心诊断口诀：有消耗、没转化 → 查后半段内核；连消耗都没有 → 先查外壳和人群</text>
+    <rect x="16" y="244" width="788" height="24" rx="6" fill="var(--jd-accent-soft)" />
+    <text x="410" y="260" text-anchor="middle" fill="var(--jd-accent)" font-size="12" font-weight="700">核心诊断口诀：有消耗、没转化 → 查后半段内核；连消耗都没有 → 先查外壳和人群</text>
   </svg>
 </div>
 
@@ -80,23 +80,23 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
   <svg viewBox="0 0 820 264" role="img" aria-label="换壳不换核：5 个外壳接入同 1 个验证内核流程图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
     <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">SWAP SHELL, KEEP CORE · 换壳不换核：只拍 5 个开头，批量跑出 5 条测新片</text>
     <!-- 左侧 5 个外壳 -->
-    <rect x="16" y="42" width="248" height="34" rx="8" fill="rgba(184,74,57,0.11)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="30" y="63" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="#B84A39">外壳 A：</tspan>黑板大字「数学 29」</text>
-    <rect x="16" y="84" width="248" height="34" rx="8" fill="rgba(184,74,57,0.11)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="30" y="105" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="#B84A39">外壳 B：</tspan>黑板大字「英语 38」</text>
-    <rect x="16" y="126" width="248" height="34" rx="8" fill="rgba(184,74,57,0.11)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="30" y="147" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="#B84A39">外壳 C：</tspan>班主任打电话叫去学校</text>
-    <rect x="16" y="168" width="248" height="34" rx="8" fill="rgba(184,74,57,0.11)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="30" y="189" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="#B84A39">外壳 D：</tspan>一桌厚厚的补习班收据</text>
-    <rect x="16" y="210" width="248" height="34" rx="8" fill="rgba(184,74,57,0.11)" stroke="#B84A39" stroke-opacity="0.55" />
-    <text x="30" y="231" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="#B84A39">外壳 E：</tspan>孩子写的检讨书特写</text>
+    <rect x="16" y="42" width="248" height="34" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="30" y="63" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="var(--jd-accent)">外壳 A：</tspan>黑板大字「数学 29」</text>
+    <rect x="16" y="84" width="248" height="34" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="30" y="105" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="var(--jd-accent)">外壳 B：</tspan>黑板大字「英语 38」</text>
+    <rect x="16" y="126" width="248" height="34" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="30" y="147" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="var(--jd-accent)">外壳 C：</tspan>班主任打电话叫去学校</text>
+    <rect x="16" y="168" width="248" height="34" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="30" y="189" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="var(--jd-accent)">外壳 D：</tspan>一桌厚厚的补习班收据</text>
+    <rect x="16" y="210" width="248" height="34" rx="8" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
+    <text x="30" y="231" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700" fill="var(--jd-accent)">外壳 E：</tspan>孩子写的检讨书特写</text>
     <!-- 汇聚连线 -->
-    <path d="M264 59 C308 59 308 143 348 143" fill="none" stroke="#B84A39" stroke-width="1.4" stroke-opacity="0.7" />
-    <path d="M264 101 C308 101 308 143 348 143" fill="none" stroke="#B84A39" stroke-width="1.4" stroke-opacity="0.7" />
-    <path d="M264 143 L348 143" fill="none" stroke="#B84A39" stroke-width="1.6" />
-    <path d="M264 185 C308 185 308 143 348 143" fill="none" stroke="#B84A39" stroke-width="1.4" stroke-opacity="0.7" />
-    <path d="M264 227 C308 227 308 143 348 143" fill="none" stroke="#B84A39" stroke-width="1.4" stroke-opacity="0.7" />
-    <polygon points="346,139 354,143 346,147" fill="#B84A39" />
+    <path d="M264 59 C308 59 308 143 348 143" fill="none" stroke="var(--jd-accent)" stroke-width="1.4" stroke-opacity="0.7" />
+    <path d="M264 101 C308 101 308 143 348 143" fill="none" stroke="var(--jd-accent)" stroke-width="1.4" stroke-opacity="0.7" />
+    <path d="M264 143 L348 143" fill="none" stroke="var(--jd-accent)" stroke-width="1.6" />
+    <path d="M264 185 C308 185 308 143 348 143" fill="none" stroke="var(--jd-accent)" stroke-width="1.4" stroke-opacity="0.7" />
+    <path d="M264 227 C308 227 308 143 348 143" fill="none" stroke="var(--jd-accent)" stroke-width="1.4" stroke-opacity="0.7" />
+    <polygon points="346,139 354,143 346,147" fill="var(--jd-accent)" />
     <!-- 中间：已验证同一内核 -->
     <rect x="356" y="76" width="254" height="134" rx="14" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-width="1.6" />
     <text x="483" y="102" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">LOCKED CORE · 锁死不动</text>
@@ -108,7 +108,7 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
     <path d="M610 143 L644 143" stroke="var(--vp-c-green-1)" stroke-width="1.8" />
     <polygon points="642,139 650,143 642,147" fill="var(--vp-c-green-1)" />
     <!-- 右侧结果 -->
-    <rect x="652" y="88" width="152" height="110" rx="12" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.65" />
+    <rect x="652" y="88" width="152" height="110" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.65" />
     <text x="728" y="116" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="22" font-weight="700" font-family="var(--jd-font-mono),monospace">5 条</text>
     <text x="728" y="138" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">低成本测新成片</text>
     <text x="728" y="160" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">只拍 5 个 3 秒开头</text>
@@ -132,25 +132,25 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
     <text x="32" y="158" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">硬广磨内核，验证有人买</text>
     <text x="32" y="176" fill="var(--vp-c-text-2)" font-size="11.5">最朴素硬广跑出 1–5 单，确认卖点成立</text>
     <!-- 阶梯 2 -->
-    <rect x="288" y="76" width="244" height="110" rx="10" fill="rgba(217,160,62,0.14)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
+    <rect x="288" y="76" width="244" height="110" rx="10" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
     <text x="304" y="100" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">STAGE 2 · 1 → 10</text>
     <text x="304" y="122" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">锁死内核，启动外壳专项</text>
     <text x="304" y="144" fill="var(--vp-c-text-2)" font-size="11.5">批量换壳测新，建立外壳库</text>
     <text x="304" y="164" fill="var(--vp-c-text-2)" font-size="11.5">按高 EV 优先攻克开头金句与画面</text>
     <!-- 阶梯 3 -->
-    <rect x="560" y="38" width="244" height="148" rx="10" fill="rgba(184,74,57,0.11)" stroke="#B84A39" stroke-opacity="0.6" />
-    <text x="576" y="62" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">STAGE 3 · 10 → 100</text>
+    <rect x="560" y="38" width="244" height="148" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.6" />
+    <text x="576" y="62" fill="var(--jd-accent)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">STAGE 3 · 10 → 100</text>
     <text x="576" y="84" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">外壳细分 + 叠壳 + S 级接口</text>
     <text x="576" y="106" fill="var(--vp-c-text-2)" font-size="11.5">多壳叠加相乘，把接口也固化为 S 级</text>
     <text x="576" y="126" fill="var(--vp-c-text-2)" font-size="11.5">跨人群 / 跨品类迁移验证过的句式壳</text>
-    <text x="576" y="146" fill="#B84A39" font-size="11.5" font-weight="700">规模化日产与多户持续放量</text>
+    <text x="576" y="146" fill="var(--jd-accent)" font-size="11.5" font-weight="700">规模化日产与多户持续放量</text>
     <!-- 下半：叠壳示意图 -->
     <rect x="16" y="204" width="788" height="92" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
-    <text x="32" y="226" fill="#B84A39" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">SHELL STACKING · 叠壳放量原理（两个已爆外壳相乘）</text>
-    <rect x="32" y="238" width="218" height="44" rx="8" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.45" />
+    <text x="32" y="226" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">SHELL STACKING · 叠壳放量原理（两个已爆外壳相乘）</text>
+    <rect x="32" y="238" width="218" height="44" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--jd-accent)" stroke-opacity="0.45" />
     <text x="141" y="257" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">已爆 A 壳：验证句式壳</text>
     <text x="141" y="274" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">「今年不流行 XX，流行 A+B+C」</text>
-    <text x="270" y="266" text-anchor="middle" fill="#B84A39" font-size="18" font-weight="700">×</text>
+    <text x="270" y="266" text-anchor="middle" fill="var(--jd-accent)" font-size="18" font-weight="700">×</text>
     <rect x="290" y="238" width="218" height="44" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
     <text x="399" y="257" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12.5" font-weight="700">已爆 B 壳：视觉/同框壳</text>
     <text x="399" y="274" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">明星出镜 / 超级效果特写 / 强情绪</text>
@@ -193,9 +193,9 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
 ### 5.1 内核里放几个卖点？坚持 1 + 3 + N
 用户刷一条短视频只记得住**一件事**。「伤其十指，不如断其一指」，内核必须遵循 USP 的 **1 + 3 + N** 结构：
 - **1 个核心卖点**：如「羊毛衫不扎人」或「触电思维：找到题根一片题都会」；
-- **3 个强支撑（是证据，不是并列卖点）**：如「表层毛鳞片原理 + 独特工艺 + 定制纱线」，或「问卡点 + 讲题根 + 生成三道变式」；
+- <strong>3 个强支撑（是证据，不是并列卖点）</strong>：如「表层毛鳞片原理 + 独特工艺 + 定制纱线」，或「问卡点 + 讲题根 + 生成三道变式」；
 - **N 个次级背书**：放在后段不抢主线，如团队背景、销量数据；
-- 再配上 **1 个主需求 + 1 个主痛点 + 至少 1 个可视证据（实验或超效）**。
+- 再配上 <strong>1 个主需求 + 1 个主痛点 + 至少 1 个可视证据（实验或超效）</strong>。
 
 ### 5.2 外壳跑不动的三个常见原因
 1. **内核不够硬**：前面把人拉进来了，后面卖点讲不清，出现「投了 500 块一单不出」；
@@ -227,8 +227,6 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
 
 **对 AI 内容中台的意义**：建库时务必把**外壳库**与**内核库**物理分离——内核库少而精、慢更新、标明适用需求与人群；外壳库多而快、按类型归类，最适合由 AI 每日从公域抓取热梗与验证句式自动生成候选，再由编导挑选拼接。
 
-> 下一篇：[要素乘法模型](/content/foundations/multiplication-model) — 三大模型中最底层的一个，看懂为什么「每个都还行 = 整体不行」以及如何靠配件组装实现产能爆发。
-
 ---
 
 ## 相关阅读
@@ -237,3 +235,7 @@ description: 三大模型之二：按时间轴把一条内容切成外壳、接�
 - [新品专项顺序](/content/workflow/new-product-order)
 - [测新与控制变量](/content/workflow/testing-and-attribution)
 - [高手实操流程](/content/workflow/master-workflow)
+
+---
+
+**阅读导航** — [← 上一篇：要素金字塔 2.0](/content/foundations/pyramid-model) · [下一篇：要素乘法模型 →](/content/foundations/multiplication-model) · [返回交互总控台](/content-science)

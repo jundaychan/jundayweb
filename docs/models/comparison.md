@@ -1,115 +1,153 @@
+---
+title: 2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业
+description: 板块 01 · AI 培训核心决策文档。汇总 2026.12 海外旗舰、国产四大模型、决策分流与多模态工具真实价格横评，附老板/内容/电商/独立开发者 4 套直接抄作业方案。
+---
+
 # 2026 年 12 月模型对比与选型方案
 
-> **最后更新：2026 年 12 月** · 汇总截至 2026 年底海外旗舰、国产四大模型、多模态创作工具的真实价格与能力横评，并按 **企业老板 / 内容营销 / 电商团队 / 独立开发者** 四类角色给出直接抄作业的组合方案。
+> **板块 01 · AI 培训 · 核心决策矩阵** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026 年 12 月
+
+::: tip 30 秒速览（核心结论）
+- **解决什么问题**：面对海内外数十个模型与相差 50 倍的 API 报价，给出 **可直接照抄的 4 类角色采购清单与场景选型表**，彻底避免多花冤枉钱或踩过时工具（如已关停的 Sora）的坑。
+- **适合谁看**：消费品公司老板、内容营销操盘手、电商视觉与运营负责人、独立开发者与一人公司。
+- **看完立刻拿走**：1 张 2026.12 四大角色模型选型矩阵图、海内外官方 API 真实价目表、4 大高频业务场景横评与 4 套预算透明的抄作业组合。
+:::
+
+## 一、2026.12 四大角色模型选型矩阵图
+
+不用背诵参数表——按你团队的真实岗位，直接对号入座下面这张 **四角色 × 四产线选型总图**：
+
+<div style="margin:20px 0 26px;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+  <svg viewBox="0 0 860 356" role="img" aria-label="2026.12 四大角色模型选型矩阵图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="430" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2.2" font-family="var(--jd-font-mono),monospace">2026.12 FOUR-PERSONA MODEL SELECTION MATRIX</text>
+    <rect x="20" y="40" width="402" height="142" rx="12" fill="var(--vp-c-bg-soft)" stroke="#B84A39" stroke-width="1.4" />
+    <rect x="20" y="40" width="402" height="30" rx="12" fill="rgba(184,74,57,0.12)" />
+    <text x="36" y="60" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROLE A · 企业老板 / 消费品创始人（¥0–300/月）</text>
+    <text x="36" y="92" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">核心目标：看透研报财报 · 高质量决策 · 零配置负担</text>
+    <text x="36" y="116" fill="var(--vp-c-text-2)" font-size="12">• 财报/合同/尽调：Kimi K3 / K3.1（国内直连）</text>
+    <text x="36" y="136" fill="var(--vp-c-text-2)" font-size="12">• 演讲/沟通/语音：豆包 2.1 Pro（免费）</text>
+    <text x="36" y="156" fill="var(--vp-c-text-2)" font-size="12">• 战略推演：DeepSeek-V4 Pro 或 Claude Pro / GPT Plus</text>
+    <rect x="438" y="40" width="402" height="142" rx="12" fill="var(--vp-c-bg-soft)" stroke="#C88A2E" stroke-width="1.4" />
+    <rect x="438" y="40" width="402" height="30" rx="12" fill="rgba(200,138,46,0.14)" />
+    <text x="454" y="60" fill="#C88A2E" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROLE B · 内容营销 / 品牌操盘手（¥150–400/月）</text>
+    <text x="454" y="92" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">核心目标：去 AI 味母稿 · 14 要素拆片 · 多模态衍生</text>
+    <text x="454" y="116" fill="var(--vp-c-text-2)" font-size="12">• 品牌深度母稿：Claude Fable 5.2 + 个人文风 Skill</text>
+    <text x="454" y="136" fill="var(--vp-c-text-2)" font-size="12">• 小红书/抖音口播：豆包 2.1 Pro 极速适配网感</text>
+    <text x="454" y="156" fill="var(--vp-c-text-2)" font-size="12">• 封面/短视频：Nano Banana 3 + 即梦 Seedance + Suno</text>
+    <rect x="20" y="198" width="402" height="142" rx="12" fill="var(--vp-c-bg-soft)" stroke="#2F6F5B" stroke-width="1.4" />
+    <rect x="20" y="198" width="402" height="30" rx="12" fill="rgba(47,111,91,0.14)" />
+    <text x="36" y="218" fill="#2F6F5B" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROLE C · 电商 / 消费品运营团队（¥500–2,000/月）</text>
+    <text x="36" y="250" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">核心目标：主图降本 99% · 千条 SKU 裂变 · 客服分流</text>
+    <text x="36" y="274" fill="var(--vp-c-text-2)" font-size="12">• 主图与场景图：即梦 Seedream 5.5 + Nano Banana 3</text>
+    <text x="36" y="294" fill="var(--vp-c-text-2)" font-size="12">• 带货短视频：可灵 4.0（4K HDR）+ 即梦 Seedance</text>
+    <text x="36" y="314" fill="var(--vp-c-text-2)" font-size="12">• 批量文案/质检：DeepSeek-V4.1-Flash + Gemini Decision 1</text>
+    <rect x="438" y="198" width="402" height="142" rx="12" fill="var(--vp-c-bg-soft)" stroke="#B84A39" stroke-width="1.4" />
+    <rect x="438" y="198" width="402" height="30" rx="12" fill="rgba(184,74,57,0.12)" />
+    <text x="454" y="218" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">ROLE D · 独立开发者 / 一人公司（$40–$200/月）</text>
+    <text x="454" y="250" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">核心目标：多 Agent 并发交付 · 极致生产 API 性价比</text>
+    <text x="454" y="274" fill="var(--vp-c-text-2)" font-size="12">• 核心产研：Claude Code + Codex / Google Antigravity</text>
+    <text x="454" y="294" fill="var(--vp-c-text-2)" font-size="12">• 生产主力 API：DeepSeek-V4.1-Flash + Gemini 4 Neon</text>
+    <text x="454" y="314" fill="var(--vp-c-text-2)" font-size="12">• 路由/RAG 重排：Gemini Decision 1（输出 $0）+ Midjourney V9</text>
+  </svg>
+</div>
 
 ---
 
-## 一、2026 年 12 月旗舰大模型全景对比矩阵
+## 二、2026 年 12 月旗舰大模型全景价目表
 
 ### 1. 海外旗舰大模型（需科学上网）
 
-| 厂商 | 旗舰模型（2026.12） | 核心定位与杀手锏 | 个人订阅参考 | API 标准价（每百万 Token，输入 / 输出） |
-|------|-------------------|----------------|-------------|--------------------------------------|
-| **OpenAI** | **GPT-6.3 Astra**（2026.12 发布） | 支持最长 24 小时 Persistent 自主长链路推理 + 原生音视频理解；编程 Agent **Codex** | ChatGPT Plus **$20/月**<br>Pro **$100 / $200 / $500/月** | ≤272K：**$8.00 / $40.00**（缓存读 $0.40）<br>>272K（至 ~1.1M）：**$16.00 / $60.00** |
-| **Anthropic** | **Claude Fable 5.2 / Mythos 5.2**（2026.11 发布） | 工程、复杂代码、长文档精读与指令遵循主力；协作主力 **Claude Code** / Agent Teams | Claude Pro **$20/月**（年付 $200）<br>Max **$100/月**（5x）/ Ultra **$200/月**（10x） | 标准：**$8.00 / $40.00**（缓存读 $0.20）<br>Batch 异步 5 折：**$4.00 / $20.00** |
-| **Google** | **Gemini 4 Carbon** | 旗舰重度推理、科学验证与复杂多步 Agent | Google AI Ultra：**5x $99.99/月** / **20x $199.99/月**（含最高 Antigravity 限额） | **$4.00 / $20.00**（缓存读 $0.20，1M 上下文） |
-| **Google** | **Gemini 4 Neon** | 高速代码、科学分析与高频知识工作主力 | Google AI Pro：**$19.99/月**（含 5TB 存储与 Antigravity 额度） | **$3.00 / $15.00**（缓存读 $0.15，1M 上下文） |
-| **Google** | **Gemini 4 Hydrogen** | 轻量极速日常交互与高并发生成 | 免费版 / AI Plus **$4.99/月** | **$1.50 / $7.50**（缓存读 $0.075，1M 上下文） |
-| **Google** | **Gemini Decision 1** | 专用多模态决策模型（文本/图/音/视频/PDF 路由、打分、合规审核） | AI Studio 免费开发额度 | 输入 **$0.10** / **输出 $0.00**（单次输入共享计费，可并发评 1000 题） |
+| 厂商 | 模型（2026.12） | 核心杀手锏 | 个人订阅参考 | API 标准价（每百万 Token，输入 / 输出） |
+|------|----------------|-----------|-------------|--------------------------------------|
+| **OpenAI** | **GPT-6.3 Astra**（2026.12） | 最长 24h Persistent 自主长链路推理 + 原生音视频理解；编程 Agent **Codex** | Plus $20/月；Pro $100/$200/$500 | ≤272K：**$8 / $40**（缓存 $0.40）；>272K 至 ~1.1M：**$16 / $60** |
+| **Anthropic** | **Claude Fable 5.2**（2026.11） | 工程代码、去 AI 味深度写作与高可靠指令遵循；驱动 **Claude Code** | Pro $20/月（年 $200）；Max $100 / Ultra $200 | 标准：**$8 / $40**（缓存 $0.20）；Batch 5 折：**$4 / $20** |
+| **Google** | **Gemini 4 Carbon** | 旗舰重度推理、科学验证与复杂多步 Agent（1M 上下文） | AI Ultra：5x $99.99 / 20x $199.99 | **$4 / $20**（缓存 $0.20） |
+| **Google** | **Gemini 4 Neon** | 高速代码、科学分析与高频知识工作主力（1M 上下文） | AI Pro $19.99/月（含 Antigravity 额度） | **$3 / $15**（缓存 $0.15） |
+| **Google** | **Gemini 4 Hydrogen** | 轻量极速日常交互与高并发多语种生成（1M 上下文） | 免费版 / AI Plus $4.99/月 | **$1.50 / $7.50**（缓存 $0.075） |
+| **Google** | **Gemini Decision 1** | 专用多模态决策分流（路由、打分、合规审核、RAG 重排） | AI Studio 免费开发额度 | **输入 $0.10 / 输出 $0.00**（单次输入可并发评 1,000 题） |
 
-> 注：Claude Mythos 5.2 与 Fable 5.2 同源架构，Fable 5.2 全量开放，Mythos 5.2 面向 Anthropic 安全与生命科学认证项目；Google 同期还提供 **Gemini 4 Live** 实时多模态交互与 **Google Antigravity** 开发环境。
+> 补充说明：Anthropic 同期发布的 **Claude Mythos 5.2** 与 Fable 5.2 同源架构，面向安全与生命科学认证项目；Google 同期提供 **Gemini 4 Live** 实时全双工多模态交互与 **Google Antigravity** 开发环境。
 
 ### 2. 国产四大主流大模型（国内直连）
 
-| 厂商 | 主力模型（2026.12） | 核心定位与杀手锏 | 网页/App 使用 | 官方 API 标准价（每百万 Token，输入 / 输出） |
-|------|-------------------|----------------|-------------|------------------------------------------|
-| **DeepSeek** | **DeepSeek-V4 Pro** / **DeepSeek-V4.1-Flash** | 百万级上下文、数学逻辑与代码推理、API 极致性价比 | 免费使用 | **V4.1-Flash**：低谷 **¥1 / ¥4**，高峰 **¥2 / ¥8**（缓存 ¥0.02/¥0.04）<br>**V4 Pro**：低谷 **¥4.5 / ¥13.5**，高峰 **¥9 / ¥27**（缓存 ¥0.15/¥0.30） |
-| **月之暗面** | **Kimi K3 / K3.1** | 超长文档、百页 PDF、财报与多合同交叉核对王者 | 免费额度 + 会员 | 国际站约 **$2–$3 / $10–$15**（国内折合约 ¥14–20 / ¥70–100，支持上下文缓存） |
-| **阿里巴巴** | **Qwen4-Max** / **Qwen3.8-Max** | 原生文本/图/视频多模态、1M 上下文、公文/表格与钉钉/阿里云生态稳健 | 免费使用 | **Qwen4-Max**：国内 **¥10 / ¥30**（国际 $1.5/$4.5）；**Qwen3.8-Max**：国内 **¥12 / ¥36** |
-| **字节跳动** | **豆包 2.1 Pro / Turbo** | 中文口语最自然、语音拟真、短视频脚本与内容营销强项 | 免费使用 | **2.1 Pro**：**¥6 / ¥30**（缓存 ¥1.2）<br>**2.1 Turbo**：**¥3 / ¥15**（缓存 ¥0.6，Batch 半价） |
+| 厂商 | 主力模型（2026.12） | 核心杀手锏 | 网页 / App | 官方 API 价（每百万 Token，输入 / 输出） |
+|------|-------------------|-----------|-----------|----------------------------------------|
+| **DeepSeek** | **DeepSeek-V4 Pro** / **V4.1-Flash** | 1M 上下文、数学逻辑与代码推理、极致 API 性价比 | 免费使用 | **V4.1-Flash**：低谷 **¥1 / ¥4**，高峰 ¥2 / ¥8（缓存 ¥0.02/¥0.04）；**V4 Pro**：低谷 **¥4.5 / ¥13.5**，高峰 ¥9 / ¥27 |
+| **月之暗面** | **Kimi K3 / K3.1** | 超长文档、百页 PDF、财报与多合同交叉核对王者 | 免费额度 + 会员 | 国际站约 **$2–$3 / $10–$15**（国内折合约 ¥14–20 / ¥70–100，支持缓存） |
+| **阿里巴巴** | **Qwen4-Max** / **Qwen3.8-Max** | 原生文本/图/视频多模态、1M 上下文、钉钉/阿里云生态稳健 | 免费使用 | **Qwen4-Max**：国内 **¥10 / ¥30**（国际 $1.5/$4.5）；Qwen3.8-Max：国内 ¥12 / ¥36 |
+| **字节跳动** | **豆包 2.1 Pro / Turbo** | 中文口语最自然、语音拟真、短视频脚本与社媒内容强项 | 免费使用 | **2.1 Pro**：**¥6 / ¥30**（缓存 ¥1.2）；**2.1 Turbo**：**¥3 / ¥15**（缓存 ¥0.6，Batch 半价） |
 
 ---
 
-## 二、典型商业场景横向实测
+## 三、四大消费品高频商业场景实测横评
 
 ### 场景 1：小红书 / 抖音种草文案与短视频脚本
 
-| 模型 | 风格特点 | 中文口语感 | 种草转化力 | 推荐指数 |
-|------|----------|----------|-----------|----------|
-| **豆包 2.1 Pro / Turbo** | 极其贴近国内社交平台语感，节奏明快、口语自然 | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **Claude Fable 5.2** | 文风克制有质感、无“AI 腔”，适合高客单品牌专栏 | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **Gemini 4 Neon** | 信息密度高，成分/卖点拆解专业，擅长多模态看图写文 | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **DeepSeek-V4 Pro** | 结构清晰、论证扎实，适合理性种草与测评脚本 | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
+| 模型 | 风格实测 | 口语自然度 | 转化力 | 推荐 |
+|------|----------|-----------|--------|------|
+| **豆包 2.1 Pro / Turbo** | 最贴近国内社媒语感，前 3 秒情绪钩子与口播节奏极佳 | ★★★★★ | ★★★★★ | ★★★★★ |
+| **Claude Fable 5.2** | 文风克制高级、几乎零 AI 腔，适合高客单品牌专栏与销售页 | ★★★★★ | ★★★★☆ | ★★★★★ |
+| **Gemini 4 Neon** | 信息密度高，成分卖点拆解严谨，擅长看图写测评 | ★★★★★ | ★★★★☆ | ★★★★★ |
+| **DeepSeek-V4 Pro** | 逻辑链清晰、论证扎实，适合理性种草与参数对比 | ★★★★☆ | ★★★★☆ | ★★★★☆ |
 
-### 场景 2：百页财报 / 合同交叉核对与深度商业研究
+### 场景 2：百页研报 / 财报 / 供应链合同交叉核对
 
-| 模型 | 超长上下文稳健度 | 事实提取精度 | 多文档对比 | 推荐指数 |
-|------|----------------|------------|-----------|----------|
-| **Kimi K3 / K3.1** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **GPT-6.3 Astra**（Persistent 模式） | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **Claude Fable 5.2** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **Qwen4-Max** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
+| 模型 | 长上下文稳健度 | 事实提取精度 | 多文档比对 | 推荐 |
+|------|--------------|------------|-----------|------|
+| **Kimi K3 / K3.1** | ★★★★★ | ★★★★★ | ★★★★★ | ★★★★★ |
+| **GPT-6.3 Astra**（Persistent） | ★★★★★ | ★★★★★ | ★★★★★ | ★★★★★ |
+| **Claude Fable 5.2** | ★★★★★ | ★★★★★ | ★★★★☆ | ★★★★★ |
+| **Qwen4-Max** | ★★★★★ | ★★★★☆ | ★★★★☆ | ★★★★☆ |
 
-### 场景 3：批量生成 1,000+ SKU 文案 / 高并发审核与客服路由
+### 场景 3：1,000+ SKU 批量生成 / 评论打标与客服路由
 
 | 模型 | 吞吐速度 | 单位成本 | 综合推荐 |
 |------|---------|---------|----------|
-| **Gemini Decision 1**（路由/打分/合规审核） | ⭐⭐⭐⭐⭐ | **输入 $0.10/M、输出 $0**（碾压级省钱） | ⭐⭐⭐⭐⭐ |
-| **DeepSeek-V4.1-Flash**（批量生成，低谷期） | ⭐⭐⭐⭐⭐ | **¥1 输入 / ¥4 输出**（缓存 ¥0.02） | ⭐⭐⭐⭐⭐ |
-| **豆包 2.1 Turbo**（中文批量营销文案） | ⭐⭐⭐⭐⭐ | **¥3 输入 / ¥15 输出**（Batch 半价） | ⭐⭐⭐⭐⭐ |
-| **Gemini 4 Hydrogen**（跨境多语种批量生成） | ⭐⭐⭐⭐⭐ | **$1.50 / $7.50** | ⭐⭐⭐⭐ |
+| **Gemini Decision 1**（路由/打分/审核） | ★★★★★ | 输入 $0.10/M、**输出 $0**（降本 90%+） | ★★★★★ |
+| **DeepSeek-V4.1-Flash**（低谷期批量生成） | ★★★★★ | **¥1 输入 / ¥4 输出**（缓存 ¥0.02） | ★★★★★ |
+| **豆包 2.1 Turbo**（中文批量营销文案） | ★★★★★ | **¥3 输入 / ¥15 输出**（Batch 半价） | ★★★★★ |
+| **Gemini 4 Hydrogen**（跨境多语种批量） | ★★★★★ | **$1.50 / $7.50** | ★★★★☆ |
 
-### 场景 4：商业生图与视频创作（2026.12）
+### 场景 4：商业生图与视频创作（2026.12 避坑版）
 
-| 类别 | 第一梯队主力 | 核心强项 | 避坑提示 |
+| 产线 | 第一梯队主力 | 核心强项 | 避坑红线 |
 |------|------------|---------|----------|
-| **AI 生图** | **Nano Banana 3** / **Midjourney V9** / **即梦（Seedream 5.5）** | Nano Banana 3 强在对话式分层精修与精准文字；Midjourney V9（2026.12 新发）新增网页实时预览、思考模式与原生 4K 放大；即梦国内直连且与抖音/电商无缝衔接 | 批量出主图优先 Nano Banana 3 或即梦；品牌视觉主 KV 首选 Midjourney V9 |
-| **AI 视频** | **可灵 4.0** / **即梦（Seedance 2.0 & 2.5）** / **Google Veo 3.1 & Flow** | 可灵 4.0 原生最高 30 秒 4K 10-bit HDR + 最多 15 项全能参考；即梦 Seedance 与剪映深度联动且多模态参考强；Google Veo 3.1 / Flow 擅长影视光影与音乐协同 | ⚠️ **OpenAI Sora 独立 App/网页端已于 2026 年 4 月关停，Sora API 于 2026 年 9 月终止服务**，切勿再采购过时的 Sora 渠道 |
+| **AI 生图** | **Nano Banana 3** / **Midjourney V9** / **即梦 Seedream 5.5** | Nano Banana 3 强在分层精修与精准文字；Midjourney V9（2026.12 新发）带实时预览、思考模式与原生 4K；即梦国内直连且中文海报稳 | 日常电商主图用即梦 + Nano Banana 3；高溢价品牌 KV 首选 Midjourney V9 |
+| **AI 视频** | **可灵 4.0** / **即梦 Seedance 2.0 & 2.5** / **Google Veo 3.1 & Flow** | 可灵 4.0 支持原生 30 秒 4K 10-bit HDR + 15 项全能参考；即梦深度联动剪映；Veo 3.1 / Flow 擅长影视光影与 C2PA 合规溯源 | **OpenAI Sora 独立端已于 2026 年 4 月关停，Sora API 于 2026 年 9 月终止**，切勿采购过时 Sora 渠道 |
 
 ---
 
-## 三、按角色直接抄作业：4 套 2026 年底最优组合方案
+## 四、4 类角色预算与落地抄作业清单
 
-### 方案 A：企业老板 / 创始人（预算 ¥0–300/月）
-> 目标：快速看透行业与财报、高质量对外沟通、不被工具复杂度绑架。
+### 方案 A：企业老板 / 消费品创始人（月预算 ¥0–300）
+- **财报、行业研报、合同核对**：Kimi K3 / K3.1（国内直连，免费起步）
+- **日常商务沟通、演讲与口播初稿**：豆包 2.1 Pro（免费）
+- **重大战略推演与商业测算**：DeepSeek-V4 Pro（国内免费）或 Claude Pro / ChatGPT Plus（$20/月二选一）
+- **配合确定性决策工具**：上新前用 [选品量化体检](/product-selection) 核查生命线红线，用 [最小盈利模型](/min-profit-model) 锁定 S 级高毛利原点
 
-| 场景 | 直接抄作业选型 | 费用 |
-|------|--------------|------|
-| 财报、合同、尽调资料核对 | **Kimi K3 / K3.1**（国内直连） | 免费起 |
-| 日常文案、语音备忘、演讲稿 | **豆包 2.1 Pro** | 免费 |
-| 战略推演、商业计划书、深度决策 | **DeepSeek-V4 Pro**（国内）或 **Claude Pro / ChatGPT Plus**（海外二选一） | ¥0 或 $20/月 |
-| 会议纪要与办公集成 | 飞书/钉钉内置 AI + **通义千问 Qwen4-Max** | 随现有办公套件 |
+### 方案 B：内容营销 / 个人品牌操盘手（月预算 ¥150–400）
+- <strong>深度母稿（去 AI 味）</strong>：Claude Fable 5.2（Claude Pro $20/月），配合个人文风 Skill
+- **国内社媒口语改编**：豆包 2.1 Pro，批量产出小红书与抖音钩子变体
+- **信息图与封面精修**：Nano Banana 3 + 即梦 Seedream 5.5，对话式局部改字不返工
+- **短视频与无版权 BGM**：即梦 Seedance + 剪映 + Suno，搭配 [内容营销科学 14 要素提示词](/content-science) 批量测新
 
-### 方案 B：内容营销 / 个人品牌操盘手（预算 ¥150–400/月）
-> 目标：搭建“选题雷达 → 深度长文 → 多平台衍生 → 视觉配图与短视频”的工业化内容流水线。
+### 方案 C：电商运营团队（月预算 ¥500–2,000）
+- **商品主图与多场景裂变**：即梦 Seedream 5.5 + Nano Banana 3，将单张出图成本压至几毛钱
+- **带货短视频产线**：真人实拍口播 + 可灵 4.0 / 即梦 Seedance 补高质感产品演示镜头
+- **千条 SKU 卖点与多语种**：DeepSeek-V4.1-Flash（低谷 API）或豆包 2.1 Turbo（Batch 半价）
+- **客服路由与差评质检**：Gemini Decision 1（输出 $0）初筛 90% 常规问询，人工只接高价值客诉
 
-| 场景 | 直接抄作业选型 | 作用 |
-|------|--------------|------|
-| 深度专栏、观点打磨（去 AI 味） | **Claude Fable 5.2**（Claude Pro $20/月） | 封装个人文风 Skill，输出克制有质感的母稿 |
-| 小红书/抖音口语改编与脚本 | **豆包 2.1 Pro** | 极速适配国内社媒语感 |
-| 封面图、信息图、分层改稿 | **Nano Banana 3** + **即梦（Seedream 5.5）** | 对话式精准改字、换构图，免去反复返工 |
-| 短视频素材与 BGM | **即梦（Seedance）** + 剪映 + **Suno** | 一键打通脚本、分镜、配乐与成片 |
-
-### 方案 C：电商团队（预算 ¥500–2,000/月）
-> 目标：把主图、详情页、短视频、客服与差评质检全部降本提速。
-
-| 场景 | 直接抄作业选型 | 作用 |
-|------|--------------|------|
-| 商品主图与多场景裂变 | **即梦（Seedream 5.5）** + **Nano Banana 3** | 单张成本降至几毛钱，支持商品主体一致性与分层精修 |
-| 展示短视频与口播切片 | **可灵 4.0**（动作物理与商品细节）+ **即梦（Seedance）** | 30 秒 4K HDR 广告片与多参考素材保真 |
-| 批量 SKU 标题/卖点/多语种 | **DeepSeek-V4.1-Flash** 或 **豆包 2.1 Turbo**（Batch） | 几块钱跑完上千 SKU 文案 |
-| 客服意图路由与差评/合规质检 | **Gemini Decision 1**（输出 $0）+ 晓多 AI / 垂类客服 | 先低成本分流 90% 常规问题，人工只处理高价值客诉 |
-
-### 方案 D：独立开发者 / 一人公司技术团队（预算 $40–$200/月）
-> 目标：多 Agent 并发开发、低成本 API 生产部署、一个人顶一支产研团队。
-
-| 场景 | 直接抄作业选型 | 作用 |
-|------|--------------|------|
-| 核心代码工程与多 Agent 协作 | **Claude Code**（Claude Fable 5.2）+ **Codex**（GPT-6.3 Astra）或 **Google Antigravity**（Gemini 4 Neon/Carbon） | 复杂架构交由旗舰推理，多任务可用 **Orca / OpenHands** 并行编排 |
-| 生产环境主力 API | **DeepSeek-V4.1-Flash / V4 Pro** + **Gemini 4 Neon / Hydrogen** | 极低延迟与可控成本，配合 Prompt Cache 降本 90% |
-| 分类/风控/RAG 相关性重排 | **Gemini Decision 1**（输入 $0.10/M，输出 $0） | 替代昂贵的 LLM-as-a-Judge，吞吐高且成本近乎为零 |
-| 品牌官网与设计资产 | **Midjourney V9** + **Nano Banana 3** + Cloudflare Pages | 从视觉设计到全球边缘上线一人闭环 |
+### 方案 D：独立开发者 / 一人公司（月预算 $40–$200）
+- **核心产研与多 Agent 协同**：Claude Code（Claude Fable 5.2）+ Codex（GPT-6.3 Astra）或 Google Antigravity（Gemini 4），多任务配合 Orca / OpenHands 并发
+- **生产主力 API**：DeepSeek-V4.1-Flash / V4 Pro + Gemini 4 Neon / Hydrogen（开启 Prompt Cache 降本 90%）
+- **分类 / 风控 / RAG 相关性重排**：Gemini Decision 1 替代昂贵的 LLM-as-a-Judge
+- **品牌门户视觉**：Midjourney V9 + Nano Banana 3 + Cloudflare Pages 全球边缘部署
 
 ---
 
-👉 继续阅读细分实测：[文字文案模型](/models/text) · [图片生成模型](/models/image) · [视频生成模型](/models/video) · [执行型 Agent 工具实测](/tools/coding-agents)
+## 下一步推荐阅读
+
+- **分产线深读**：[文字与推理模型](/models/text) · [图片生成模型](/models/image) · [视频生成模型](/models/video) · [音频与配乐模型](/models/audio)
+- **进阶工具实测**：[执行型 Agent（Claude Code / Codex / Antigravity）横评](/tools/coding-agents)
+- **配好模型立刻写指令**：[提示词模板库与工程技巧](/prompts/index) · [Agent Skills 设计指南](/agent-skills/index)
+- **落到业务增长**：[选品量化体检系统](/product-selection) · [内容营销科学](/content-science)

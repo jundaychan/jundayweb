@@ -1,73 +1,80 @@
+---
+title: 提示词模板库：从商业角色系统提示词到 Agent Skills
+description: 板块 01 · AI 培训提示词总览。精选全球高星开源商业提示词与 DAIR.AI 权威方法论，面向消费品创始人与业务操盘手，打通从单点提问到可复用 Agent Skills 的三阶跃迁。
+---
+
 # 提示词模板库
 
-> 全球开发者验证过的提示词，翻译成中文，直接复制粘贴就能用。
+> **板块 01 · AI 培训 · 指令与角色兵器库** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026 年 12 月
 
-## 来源说明
-
-这个模板库的内容**不是我自己编的**，全部来自 GitHub 上最受认可的开源提示词项目：
-
-| 来源 | GitHub Stars | 内容 |
-|------|-------------|------|
-| [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) | 143,000+ | 全球最大的开源提示词库，被 Forbes、Harvard 等引用 |
-| [awesome-prompts](https://github.com/ai-boost/awesome-prompts) | 高星 | 65+ 个专业级商业角色系统提示词，每个都是完整框架 |
-| [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 72,800+ | DAIR.AI 出品的提示词工程权威指南 |
-
-我做的事情是：**筛选出对企业老板最有用的部分，翻译成中文，加上使用说明。**
-
-## 三个板块
-
-### [商业决策角色](/prompts/business)
-
-来自 ai-boost/awesome-prompts，每个都是**几千字的专业级系统提示词**。相当于给AI装上一个完整的商业大脑——包含方法论框架、决策流程、输出模板。
-
-包含：产品经理、销售策略师、CFO财务顾问、增长黑客、市场调研总监、运营经理、数据分析师
-
-**适合场景**：需要 AI 像一个资深顾问一样，系统性地帮你分析问题、给出方案。
-
-### [万能角色扮演](/prompts/roles)
-
-来自 awesome-chatgpt-prompts（全球 143K Star），精选了 20+ 个最适合企业使用的角色。每个提示词简短直接，复制粘贴就能用。
-
-包含：广告策划、社交媒体经理、销售员、CEO、财务分析师、招聘顾问、创业点子生成器等
-
-**适合场景**：快速让 AI 扮演某个角色，帮你完成具体任务。
-
-### [提示词工程技巧](/prompts/techniques)
-
-来自 DAIR.AI Prompt Engineering Guide（全球 72K Star），这是学术界和工程界公认的提示词方法论。
-
-包含：零样本提示、少样本提示、思维链、思维树、自我一致性、ReAct、检索增强生成（RAG）等
-
-**适合场景**：当你觉得 AI 的回答不够好，想系统性地提升提示词质量。
-
-## 怎么用
-
-### 商业角色提示词的用法
-
-这些是**系统提示词**（System Prompt），设计上是作为 AI 的"人格设定"来用的：
-
-1. 打开 ChatGPT / Claude
-2. 复制整个角色提示词
-3. 粘贴到对话开头（或设置为自定义指令 / System Prompt）
-4. 然后像跟一个真正的顾问对话一样，提出你的具体问题
-
-### 万能角色的用法
-
-这些更轻量：
-
-1. 复制提示词
-2. 粘贴到 AI 对话框
-3. 在后面接上你的具体需求
-4. 直接发送
-
-### 提示词技巧的用法
-
-这些是**方法论**，不是模板：
-
-1. 了解每种技巧的原理
-2. 把技巧应用到你自己的提问方式中
-3. 最实用的是**思维链**（Chain-of-Thought）：在提问末尾加一句"请一步一步思考"
-
-::: tip 用哪个 AI 工具都行
-这些提示词不限定工具。ChatGPT、Claude、Gemini、豆包、通义千问都能用。
+::: tip 30 秒速览（核心结论）
+- **解决什么问题**：90% 的老板觉得 AI 回答「浮于表面、全是正确的废话」，不是模型太弱，而是缺一套带方法论骨架的 <strong>系统提示词（System Prompt）</strong> 与结构化提问技巧。
+- **适合谁看**：消费品创始人、品牌/内容操盘手、电商运营与各业务部门主管。
+- **看完立刻拿走**：8 套生产级商业决策系统提示词、20 个高频岗位角色模板、10 项经论文验证的提示词工程技巧，以及把高频提示词升级为 [Agent Skills](/agent-skills/index) 的清晰路径。
 :::
+
+## 一、2026 年底提示词工程的 3 阶跃迁
+
+在 2026 年底，提示词不再是「背诵神秘咒语」，而是 **把隐性商业判断翻译成 AI 可稳定执行标准的第一步**——当你把一条高频提示词跑通后，下一步就是把它沉淀为跨平台复用的 **Agent Skill**，变成团队资产。
+
+<div style="margin:20px 0 26px;padding:20px 18px 16px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+  <svg viewBox="0 0 860 248" role="img" aria-label="提示词工程 3 阶跃迁图：从临时问答到角色系统 Prompt 再到可复用 Agent Skills" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="430" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2.2" font-family="var(--jd-font-mono),monospace">PROMPT ENGINEERING · 3-STAGE MATURITY LADDER</text>
+    <rect x="20" y="44" width="246" height="132" rx="12" fill="var(--vp-c-bg-soft)" stroke="#C88A2E" stroke-width="1.3" />
+    <text x="38" y="68" fill="#C88A2E" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">LEVEL 01 · 万能角色与技巧</text>
+    <text x="38" y="94" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-serif),serif">单点结构化指令</text>
+    <text x="38" y="118" fill="var(--vp-c-text-2)" font-size="12">• 20 个高频业务角色扮演</text>
+    <text x="38" y="138" fill="var(--vp-c-text-2)" font-size="12">• 少样本示例 + 思维链 + 提示链</text>
+    <text x="38" y="162" fill="#C88A2E" font-size="11" font-weight="600">价值：1 分钟拉升单次回答质量</text>
+    <path d="M270 110 L294 110" stroke="var(--vp-c-text-3)" stroke-width="1.5" />
+    <polygon points="294,106 300,110 294,114" fill="var(--vp-c-text-3)" />
+    <rect x="304" y="44" width="252" height="132" rx="12" fill="rgba(184,74,57,0.09)" stroke="#B84A39" stroke-width="1.5" />
+    <text x="322" y="68" fill="#B84A39" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">LEVEL 02 · 商业决策大脑</text>
+    <text x="322" y="94" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-serif),serif">系统提示词（System Prompt）</text>
+    <text x="322" y="118" fill="var(--vp-c-text-2)" font-size="12">• 8 大核心高管/顾问完整框架</text>
+    <text x="322" y="138" fill="var(--vp-c-text-2)" font-size="12">• 内置 RICE / AARRR / 财务诊断</text>
+    <text x="322" y="162" fill="#B84A39" font-size="11" font-weight="600">价值：让 AI 按资深顾问标准交付</text>
+    <path d="M560 110 L584 110" stroke="#2F6F5B" stroke-width="1.5" />
+    <polygon points="584,106 590,110 584,114" fill="#2F6F5B" />
+    <rect x="594" y="44" width="246" height="132" rx="12" fill="rgba(47,111,91,0.09)" stroke="#2F6F5B" stroke-width="1.5" />
+    <text x="612" y="68" fill="#2F6F5B" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">LEVEL 03 · 团队复利资产</text>
+    <text x="612" y="94" fill="var(--vp-c-text-1)" font-size="17" font-weight="700" font-family="var(--jd-font-serif),serif">封装为 Agent Skills</text>
+    <text x="612" y="118" fill="var(--vp-c-text-2)" font-size="12">• 沉淀品牌红线 + 业务 SOP + 案例</text>
+    <text x="612" y="138" fill="var(--vp-c-text-2)" font-size="12">• 跨 Claude / Codex / Dify 复用</text>
+    <text x="612" y="162" fill="#2F6F5B" font-size="11" font-weight="600">价值：新人也能稳定出 85 分初稿</text>
+    <rect x="20" y="192" width="820" height="40" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
+    <text x="430" y="216" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12">适用模型（2026.12）：全站模板兼容 Claude Fable 5.2 / GPT-6.3 Astra / Gemini 4 / DeepSeek-V4 / Kimi K3 / 豆包 2.1 / Qwen4-Max</text>
+  </svg>
+</div>
+
+---
+
+## 二、三大板块速查导航（按需求直接进）
+
+| 板块 | 核心内容 | 最适合什么场景 | 开源权威来源 |
+|------|----------|--------------|-------------|
+| **[商业决策角色](/prompts/business)** | 8 套千字级完整 System Prompt（产品经理 / 销售策略师 / CFO / 增长黑客 / 市场调研 / 运营 / 数据分析 / 客户成功） | 新品立项、经营财务体检、增长审计、供应链与运营排障 | [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts) |
+| **[万能角色扮演](/prompts/roles)** | 20 个精炼高频业务角色（广告策划 / 社媒经理 / CEO / 招聘顾问 / UX / 物流等，附英文原版） | 快速切换视角、头脑风暴、一分钟启动日常营销与管理任务 | [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)（143K+ Stars） |
+| **[提示词工程技巧](/prompts/techniques)** | 10 项经论文实证的方法论（少样本、思维链、思维树、自我一致性、提示链、ReAct、RAG、PAL 等） | 觉得 AI 输出空泛、格式不统一或复杂推理易出错时系统调优 | [DAIR.AI Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)（72K+ Stars） |
+
+---
+
+## 三、3 分钟上手 Checklist（拒绝复制完就吃灰）
+
+1. <strong>做重大业务分析（如选品、定价、增长审计）</strong>：打开 [商业决策角色](/prompts/business)，把对应角色完整复制到 **Claude Fable 5.2**、**GPT-6.3 Astra** 或 **DeepSeek-V4 Pro** 的 System Prompt / 对话开头，再附带你的真实品类、价格带与数据背景；
+2. **做高频营销与日常沟通**：打开 [万能角色扮演](/prompts/roles)，选好角色，再用「**角色模板 + 我的产品/受众背景 + 输出格式与字数限制**」三段式发给 **豆包 2.1 Pro**；
+3. **调优输出质量**：只记住最核心的 3 招——给 2–3 个范例（**少样本提示**）、拆成 3–4 步流水线（**提示链**）、要求展示推理依据（**思维链**），详见 [提示词工程技巧](/prompts/techniques)；
+4. **把跑通的模板变成组织复利**：某条提示词你一周用到 3 次以上，就立刻按 [如何设计 Agent Skills](/agent-skills/design) 沉淀成团队共享 Skill。
+
+::: tip 消费品内容专项提示词在哪里？
+如果你正在做抖音、小红书爆款短视频拆解与批量脚本生成，本库提供通用商业底座；专门针对 **14 要素爆款拆片与批量统计** 的专用提示词工作台，已沉淀在 [内容营销科学 · AI 提示词总控指南](/content/prompts/guide) 中。
+:::
+
+---
+
+## 下一步推荐阅读
+
+- **重度商业顾问**：[商业角色系统提示词（8 套完整框架）](/prompts/business)
+- **轻量高频角色**：[万能角色扮演提示词（20 个企业精选）](/prompts/roles)
+- **系统调优方法**：[提示词工程 10 大技巧（2026.12 实操版）](/prompts/techniques)
+- **进阶跃迁**：[Agent Skills 设计与搭建](/agent-skills/index) · [2026.12 模型选型方案](/models/comparison) · [选品量化体检](/product-selection)

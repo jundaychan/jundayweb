@@ -1,106 +1,87 @@
-# 工作流自动化：让 AI 帮你干重复的活
+# 工作流自动化：把重复业务交给确定性流水线
 
-> 你每天花 2 小时整理数据、发报表、跟进客户——这些活可以让 AI 自动干。
+> **一句话核心价值**：不是所有业务都需要复杂 Agent——**工作流（Workflow）** 把「拉数据 → AI 分析 → 规则校验 → 推送通知」固化成确定性流水线，零失控风险、每步可追踪，是消费品团队见效最快、ROI 最高的 AI 落地第一步。
 
-## 什么是 AI 工作流
+## 适用场景与前置条件
 
-**工作流**（Workflow）= 把一系列步骤串起来自动执行。加上 AI 节点，就是 AI 工作流。
+- **核心决策铁律（Anthropic 最佳实践）**：**步骤固定、流程清晰的事用工作流；开放式探索、路径不确定的事才用 Agent。** 先用工作流把高频重复活跑稳，再把确实需要自主决策的节点升级为 Agent。
 
-```
-例子：每日销售报告自动化
-
-以前（手动）：
-  登录后台 → 导出数据 → 用 Excel 分析 → 写总结 → 发到群里
-  耗时：30-60 分钟/天
-
-现在（AI 工作流）：
-  定时触发 → 自动拉数据 → AI 分析趋势 → AI 写总结 → 自动发群
-  耗时：0 分钟（全自动）
-```
-
-### 工作流 vs Agent：什么时候用哪个
-
-这是一个关键区分，选错了会浪费时间：
-
-| | 工作流 | Agent |
-|--|--------|-------|
-| **步骤** | 固定的，你预先设计好 | AI 自己决定下一步 |
-| **可预测性** | 高，每次执行结果一致 | 低，AI 可能走不同路径 |
-| **适合** | 重复性任务、流程明确 | 复杂决策、开放式任务 |
-| **出错风险** | 低 | 较高（AI 可能判断失误） |
-| **调试难度** | 容易（每步有日志） | 较难（AI 思路难追踪） |
-
-**Anthropic 的建议**：
-
-> "从工作流开始，不要急着上 Agent。先用固定步骤把流程跑通，效果稳定了再考虑让 AI 自主决策。"
->
-> — [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)
-
-### 8 个最值得自动化的场景
-
-| 场景 | 手动耗时 | 自动化后 | 推荐平台 |
-|------|---------|---------|---------|
-| **每日销售报告** | 30 分钟/天 | 全自动 | n8n / 飞书多维表格 |
-| **客户跟进提醒** | 每天检查 CRM | 自动提醒 | n8n / 钉钉宜搭 |
-| **社交媒体发布** | 手动写+发 | AI 写+定时发 | n8n / Coze |
-| **竞品监控** | 手动浏览网站 | 自动抓取+AI 分析 | n8n |
-| **发票/订单处理** | 手动录入 | AI 识别+自动录入 | Dify 工作流 |
-| **邮件自动回复** | 逐封处理 | AI 分类+模板回复 | n8n / 飞书 |
-| **周报生成** | 1-2 小时/周 | AI 汇总+自动生成 | n8n / Dify |
-| **库存预警** | 手动查库存 | 低于阈值自动通知 | n8n / 钉钉宜搭 |
+| 维度 | 确定性工作流（Workflow） | 自主智能体（Agent） |
+| --- | --- | --- |
+| **执行路径** | 预先设计固定步骤，100% 可预测 | AI 自主规划下一步，路径动态变化 |
+| **出错与成本风险** | 极低，每一步独立日志、易排错 | 较高，存在死循环与判断跑偏风险 |
+| **消费品最佳场景** | 每日销售日报、竞品调价预警、差评自动归因、库存告急播报 | 复杂客诉协商、开放式新品选品调研、跨代码库功能开发 |
 
 ---
 
-## 平台选择
+## 一、消费品团队 AI 自动化工作流全景架构
 
-### 开源/国际平台
-
-| 平台 | 特点 | 适合谁 | 成本 |
-|------|------|--------|------|
-| **[n8n](https://n8n.io)** | 700+ 集成，可视化拖拽，开源可自部署 | 想要灵活定制的技术团队 | 开源免费 / 云版 €20/月起 |
-| **[Dify](https://dify.ai) 工作流** | RAG + Agent + 工作流一站式 | 已在用 Dify 做 RAG/Agent 的团队 | 开源免费 |
-| **[Coze](https://www.coze.cn) 工作流** | 零代码，字节出品，和豆包/飞书生态打通 | 不会代码、在字节生态内 | 免费 |
-
-### 中国本土平台
-
-| 平台 | 特点 | 适合谁 | 成本 |
-|------|------|--------|------|
-| **飞书多维表格** | 内置 AI 公式，自动化流程，和飞书深度集成 | 用飞书的团队 | 飞书企业版含 |
-| **钉钉宜搭** | 低代码搭建，和钉钉/阿里云生态打通 | 用钉钉的团队 | 钉钉企业版含 |
-| **腾讯微搭** | 和企业微信/腾讯云打通 | 用企业微信的团队 | 按量付费 |
-
-### 怎么选
-
-```
-已经用飞书 → 飞书多维表格（零学习成本）
-已经用钉钉 → 钉钉宜搭（零学习成本）
-要跨平台对接 → n8n（700+ 集成最灵活）
-要 RAG + 工作流 → Dify（一站式）
-零代码快速搭 → Coze 工作流
-```
+<div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+  <svg viewBox="0 0 820 278" role="img" aria-label="消费品团队 AI 自动化工作流四阶段架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.4" font-family="var(--jd-font-mono),monospace">WORKFLOW PIPELINE · 消费品与品牌业务确定性 AI 流水线</text>
+    <rect x="16" y="42" width="176" height="168" rx="11" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
+    <text x="30" y="66" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · TRIGGER</text>
+    <text x="30" y="88" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">事件与定时触发</text>
+    <text x="30" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 每日 08:00 定时跑批</text>
+    <text x="30" y="136" fill="var(--vp-c-text-2)" font-size="11.5">· 新差评 / 新工单到达</text>
+    <text x="30" y="158" fill="var(--vp-c-text-2)" font-size="11.5">· SKU 库存跌破安全线</text>
+    <text x="30" y="180" fill="var(--vp-c-text-2)" font-size="11.5">· 新品上架 / 表单提交</text>
+    <path d="M196 126 L216 126" stroke="#B84A39" stroke-width="2" />
+    <polygon points="214,121 222,126 214,131" fill="#B84A39" />
+    <rect x="224" y="42" width="176" height="168" rx="11" fill="rgba(184,122,30,0.10)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.52" />
+    <text x="238" y="66" fill="var(--vp-c-yellow-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">02 · ROUTE &amp; FETCH</text>
+    <text x="238" y="88" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">拉数与低成本分流</text>
+    <text x="238" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· SQL / MCP 查订单库存</text>
+    <text x="238" y="136" fill="var(--vp-c-text-2)" font-size="11.5">· 抓取竞品价格与评论</text>
+    <text x="238" y="158" fill="var(--vp-c-text-2)" font-size="11.5">· Decision 1 / Flash 分流</text>
+    <text x="238" y="180" fill="var(--vp-c-text-2)" font-size="11.5">· 过滤无变化噪音数据</text>
+    <path d="M404 126 L424 126" stroke="#B84A39" stroke-width="2" />
+    <polygon points="422,121 430,126 422,131" fill="#B84A39" />
+    <rect x="432" y="42" width="176" height="168" rx="11" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-opacity="0.52" />
+    <text x="446" y="66" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">03 · AI &amp; CHECK</text>
+    <text x="446" y="88" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">模型加工与合规质检</text>
+    <text x="446" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 检索 RAG 商品资料库</text>
+    <text x="446" y="136" fill="var(--vp-c-text-2)" font-size="11.5">· 生成洞察 / 脚本 / 回复</text>
+    <text x="446" y="158" fill="var(--vp-c-text-2)" font-size="11.5">· 自动校验广告法极限词</text>
+    <text x="446" y="180" fill="var(--vp-c-text-2)" font-size="11.5">· JSON 结构化字段校验</text>
+    <path d="M612 126 L632 126" stroke="#B84A39" stroke-width="2" />
+    <polygon points="630,121 638,126 630,131" fill="#B84A39" />
+    <rect x="640" y="42" width="164" height="168" rx="11" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.52" />
+    <text x="654" y="66" fill="var(--vp-c-green-1)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">04 · DELIVER</text>
+    <text x="654" y="88" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">审批卡点与分发</text>
+    <text x="654" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 飞书 / 钉钉 / 企微群</text>
+    <text x="654" y="136" fill="var(--vp-c-text-2)" font-size="11.5">· 写回多维表 / 工单池</text>
+    <text x="654" y="158" fill="var(--vp-c-text-2)" font-size="11.5">· 对外发布前人工审批</text>
+    <text x="654" y="180" fill="var(--vp-c-text-2)" font-size="11.5">· 失败自动告警通知</text>
+    <rect x="16" y="224" width="788" height="40" rx="9" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" />
+    <text x="410" y="249" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="12" font-weight="600">落地口诀：先挑 1 条最耗时的 3 步流程跑通，关键对外动作留人工确认，每月节省 15–30 小时纯体力活</text>
+  </svg>
+</div>
 
 ---
 
-## 三篇文章，三个阶段
+## 二、消费品团队最值得自动化的 6 个场景与平台选型
 
-| 篇目 | 解决什么问题 |
-|------|-------------|
-| [工作流是什么](/workflow/index)（本篇） | 理解概念，选对平台 |
-| [平台实操指南](/workflow/platforms) | n8n、Dify、飞书多维表格手把手 |
-| [常用工作流配方](/workflow/recipes) | 6 个拿来就能用的工作流模板 |
+| 高频痛点 | 自动化前 | 自动化后 | 首选平台 |
+| --- | --- | --- | --- |
+| **每日销售与投产比日报** | 每天导出多表手工汇总 45 分钟 | 08:00 自动拉数、标异常、推送管理群 | **n8n** / 飞书多维表格 |
+| **竞品价盘与新品监测** | 运营每周手工翻链接记录 | 定时抓取对比，**仅在调价或上新时告警** | **n8n** |
+| **店铺差评实时预警与归因** | 周末复盘才发现某批次包装漏液 | 新差评触发情绪分级，高危客诉秒推群 | **Dify 工作流** / n8n |
+| **社媒内容初稿流水线** | 每次手工复制产品参数写笔记 | 上新触发批量出 5 套文案 + 合规初审待确认 | **Coze** / Dify |
+| **VIP / 经销商跟进提醒** | 靠销售记性翻表，常漏跟进 | 超过 3 天未联系自动生成话术提醒负责人 | **飞书多维表格** / 钉钉宜搭 |
+| **库存与补货预警** | 断货才发现，损失自然流量 | 销量速率叠加库存阈值，自动推采购单草稿 | **钉钉宜搭** / n8n |
 
-## 在学习路径中的位置
+### 平台一句话选型
+- **已在用飞书** → 飞书多维表格 + AI 字段（零学习成本）；
+- **已在用钉钉** → 钉钉宜搭 + 通义千问节点；
+- **需跨 700+ 外部系统且数据自控** → **n8n**（开源自部署）；
+- **需深度结合 RAG 知识库与 MCP** → **Dify 工作流**；
+- **国内零代码快速搭社媒/客服流程** → **扣子（Coze）工作流**。
 
-```
-对话 → 工具 → 知识库 RAG → 【工作流自动化】→ Agent → 系统运营
-                                  ↑ 你在这里
-```
+---
 
-工作流是通往 Agent 的桥梁。把工作流跑稳了，你才知道哪些步骤真的需要 AI 自主判断，哪些固定流程就够了。
+## 下一步去哪
 
-::: info 来源
-- [Anthropic: Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)
-- [n8n 官方文档](https://docs.n8n.io)
-- [Dify 工作流文档](https://docs.dify.ai/guides/workflow)
-- [IDC 2025 中国低代码平台报告](https://www.idc.com/)
-:::
+- 跟着手把手搭出第一条流水线：[工作流平台实操指南](/workflow/platforms)
+- 直接抄 6 套现成消费品模板：[常用工作流配方](/workflow/recipes)
+- 当流程分支超过 10 个需要升级自治能力：[Agent 搭建实战指南](/agent-guide/index)

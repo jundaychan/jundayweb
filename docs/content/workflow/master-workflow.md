@@ -5,7 +5,22 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 
 # 高手实操 0→100 还原与一线问答精华
 
-> SOP 是写给团队协作的，而资深内容操盘手在实战中运转的是被彻底内化过的「体感版」体系。本篇完整还原一线高手如何从 0 做到 100、看片时大脑里的 4 个动作、组织带教与 AI 智能集群落地边界，并收录 28 条直击痛点的一线实战问答精华。
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px;">
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-accent);margin-bottom:4px;">本篇执行目标</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">打通 0→1→10→100 阶段节奏、AI 智能集群人机分工，并备好 28 条一线高频判断标尺。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-amber);margin-bottom:4px;">适用角色</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">创始人、内容总监、资深操盘手、AI 中台搭建负责人。</div>
+  </div>
+  <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
+    <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-green);margin-bottom:4px;">预计耗时</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">精读 15 分钟 · 28 问按需检索 2 分钟直达答案。</div>
+  </div>
+</div>
+
+> SOP 写给团队协作，资深操盘手运转的是彻底内化的「体感版」体系。本篇还原 0→100 四阶段打法、看片 4 动作、AI 智能集群人机分工，以及 28 条一线尖锐问答精华。
 
 ---
 
@@ -113,6 +128,26 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
   </svg>
 </div>
 
+### 四阶段跃迁 Checklist 与红黄绿线信号
+
+| 项目阶段 | 本阶段必过 Checklist | 🟢 绿线（进入下一阶段） | 🟡 黄线（原地调整） | 🔴 红线（严禁越界） |
+| --- | --- | --- | --- | --- |
+| **0→1 验证策略** | 事实卡 + 需求地图 + 3 版最小内核硬广 | 硬广稳定跑出 1–5 单或稳定问价 | 有点击无下单 → 换 PK / USP 路径 | 未出单就套外壳、拍剧情、建词库 |
+| **1→10 单点放大** | 锁死内核 + 双外壳专项（视觉/金句）+ 剪辑裂变 | 跑出 ≥2 个 S 级外壳且转化率不掉 | 完播涨但转化跌 → 补过渡口播接口 | 测通后又另写同水平平庸硬广 |
+| **10→100 多点开花** | 叠壳（A+B）+ 权威升级 + 三大词库 + 11 类镜头仓 | 单月裂变产出占比 ≥60%，新人可按库出片 | 裂变效率放缓 → 跨品类引入外延要素 | 沉迷无序测新，验证过的 S 级不裂变 |
+| **衰退期破局** | 重跑 B4 拆自己 + 全库权重重检 + 二代 USP | 跑出新 S 级外壳或二代 USP 接棒 | 单壳红利期只剩 50% → 提高搭档分数 | 抱着去年 S 级旧壳死磕出价硬扛 |
+
+### AI 智能集群 × 2026.12 旗舰模型落位建议
+
+> 详细模型价格、国内直连可用性与场景横评，见全站 [2026 年 12 月模型对比与选型方案](/models/comparison)。
+
+| 集群节点 | 自动化程度 | 推荐 2026.12 旗舰模型（海外 / 国内直连） | 人工不可替代的拍板关口 |
+| --- | --- | --- | --- |
+| **1. 决策 / 复盘 Agent** | 人在环（低） | **GPT-6.3 Astra** / **Claude Fable 5.2** ｜ 国产：**DeepSeek-V4 Pro** | 拍板 EV 优先级、剥离非内容干扰 |
+| **2. 拆解 Agent（视觉+脚本）** | 高 | **Gemini 4 Neon**（1M + 原生音视频读帧） ｜ 国产：**Qwen4-Max** | 首轮核验坐标与关键帧语义防幻觉 |
+| **3. 批量统计 / 粗筛 Agent** | 极高 | **Gemini Decision 1**（输出 $0 路由打分） / **Kimi K3.1** ｜ 国产：**DeepSeek-V4.1-Flash** | 对照公式中间值复核 S/A/B/C 评级 |
+| **4. 改写 / 测新生成 Agent** | 中高 | **Claude Fable 5.2**（高质感去 AI 味） ｜ 国产：**豆包 2.1 Pro / Turbo**（口语最自然） | 核对控制变量 `= 1` 与品牌合规红线 |
+
 ### 做外壳必须同时满足的三个前提
 1. **转化内核已经被验证过**（否则拉进来再多流量也不买单）。
 2. **套用的外壳本身已经在公域被验证过**（通常来自自然流高互动内容）。
@@ -183,7 +218,7 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 7. **高成本要素（如剧情、明星）就永远不做吗？** 不是，EV 要看三维度综合：若胜率与价值都极高，高成本也值得投；只是在起步阶段坚持先赢小仗、优先低成本建正循环。
 8. **像「便宜」这种抽象需求怎么找对标？** 先转译成内容化载体——「便宜」对应的内容载体是**机制福利**，于是跨品类去找机制福利做得最强的品牌对标。
 9. **不知道自家产品该打什么需求怎么办？** 无同品时上溯相邻成熟市场 + 与产品负责人共创假设，再用关键词搜索检验同行真正在打什么需求，破除「自嗨需求」。
-10. **找对标最容易混的两个方向是什么？** <strong>做深（需求深挖）</strong>看同需求最强品牌怎么把一件事讲透；<strong>做宽（横向拓展）</strong>看同品类不同需求找增量。方向相反，绝不能混在一张表里拆。
+10. **找对标最容易混的两个方向是什么？** **做深**（需求深挖）看同需求最强品牌怎么把一件事讲透；**做宽**（横向拓展）看同品类不同需求找增量。方向相反，绝不能混在一张表里拆。
 
 ### C 组 · 关于专拆与统计
 11. **拆一条片必须把 14 个要素全填满吗？** 做日常专项时**严禁精拆，坚持专拆**——做金句专项只看金句，做需求专项只看前 3–10 秒，其他全跳过，否则 100 条根本拆不完。
@@ -213,8 +248,9 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 
 ---
 
-## 延伸阅读
+## 顺滑阅读导航
 
-- 流程回看：[内容制作流程 SOP](/content/workflow/production-sop) ｜ [测新与控制变量](/content/workflow/testing-and-attribution)
-- 进入 AI 提效：[AI 拆解提示词总控指南](/content/prompts/guide) ｜ [14 要素全套提示词](/content/prompts/14-elements-prompts)
-- 避坑与规划：[高阶技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls) ｜ [90 天落地路线图](/content/playbook/roadmap-templates)
+- **上一篇**：[测新、控制变量与归因](/content/workflow/testing-and-attribution)
+- **下一篇**：[AI 拆解提示词总控与使用说明](/content/prompts/guide)（把工作流直接接入工业级 AI 提示词集群）
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **延伸参考**：[2026.12 模型对比与选型方案](/models/comparison) ｜ [高阶技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls) ｜ [90 天落地路线图](/content/playbook/roadmap-templates)
