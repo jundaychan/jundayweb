@@ -8,7 +8,7 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
     ['meta', { name: 'author', content: 'Junday' }],
-    ['meta', { name: 'keywords', content: 'AI, 人工智能, 企业AI, 大语言模型, AI转型' }],
+    ['meta', { name: 'keywords', content: 'Junday, 个人品牌, 内容营销, AI商业指南, 人工智能, 企业AI, 品牌增长, 大语言模型, AI转型' }],
   ],
 
   themeConfig: {
@@ -17,7 +17,7 @@ export default defineConfig({
     // 导航栏：按学习曲线排列
     // 对话 → 用现成能力 → 写Skill → Agent → 系统构建
     nav: [
-      { text: '首页', link: '/' },
+      { text: '指南首页', link: '/guide/' },
       { text: '学习路线', link: '/roadmap' },
       {
         text: '学会对话',

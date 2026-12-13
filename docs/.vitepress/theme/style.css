@@ -413,3 +413,21 @@
 code, pre, pre *, img, svg, video, canvas {
   transition: none !important;
 }
+
+/* ============================================================
+   个人品牌杂志首页（/）：彻底隔离 VitePress 文档壳层
+   ============================================================ */
+.junday-brand-page .VPNav,
+.junday-brand-page .VPLocalNav,
+.junday-brand-page .VPFooter {
+  display: none !important;
+}
+
+.junday-brand-page .VPContent {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.junday-brand-page .VPPage {
+  padding: 0 !important;
+}
