@@ -180,4 +180,4 @@
 
 **举个例子**：你说"帮我把这个功能加到项目里"。普通AI给你一段代码，你需要自己理解、复制、粘贴、调试。而Claude Code这样的Agent会：1）读懂你的整个项目结构；2）规划要修改哪些文件；3）写代码；4）运行测试；5）发现问题自己修复。Amazon内部使用AI Agent完成代码迁移，节省了4500个开发者年的工作量。
 
-**行动建议**：2026 年底，AI 编程与企业自动化已经进入**“Skills + MCP + 多 Agent 并发编排”**成熟期（如 Claude Code Agent Teams、Codex、Google Antigravity、Orca、OpenHands）。优先关注能直接接入你现有业务系统与代码库的执行型 Agent。
+**行动建议**：2026 年底，AI 编程与企业自动化已经进入<strong>“Skills + MCP + 多 Agent 并发编排”</strong>成熟期（如 Claude Code Agent Teams、Codex、Google Antigravity、Orca、OpenHands）。优先关注能直接接入你现有业务系统与代码库的执行型 Agent。

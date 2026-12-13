@@ -2,8 +2,8 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'AI 商业指南',
-  description: '面向企业创始人的 AI 概念普及与实践指南',
+  title: 'Junday',
+  description: '以 AI 驱动的消费品创新 · AI 培训 × 选品与爆品 × 内容科学',
 
   head: [
     ['meta', { name: 'robots', content: 'noindex, nofollow, noarchive, nosnippet, noimageindex' }],
@@ -12,18 +12,18 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'author', content: 'Junday' }],
-    ['meta', { name: 'keywords', content: 'Junday, 个人品牌, 内容营销, AI商业指南, 人工智能, 企业AI, 品牌增长, 大语言模型, AI转型' }],
+    ['meta', { name: 'keywords', content: 'Junday, AI驱动消费品创新, AI培训, AI商业指南, 选品与爆品, 消费品选品量化体检, 内容科学, 14要素内容营销, 最小盈利模型' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Junday' }],
-    ['meta', { property: 'og:title', content: 'Junday — 内容营销 · AI · 品牌' }],
-    ['meta', { property: 'og:description', content: '用 AI 重构内容营销，做有复利的个人与商业品牌。涵盖《AI 商业指南》、消费品选品量化体检与企业最小盈利模型。' }],
+    ['meta', { property: 'og:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 培训 × 选品与爆品 × 内容科学' }],
+    ['meta', { property: 'og:description', content: '打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，涵盖 AI 培训、消费品选品与爆品引擎、内容营销科学三大核心板块。' }],
     ['meta', { property: 'og:url', content: 'https://junday.net/' }],
     ['meta', { property: 'og:image', content: 'https://junday.net/og-image.png' }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Junday — 内容营销 · AI · 品牌' }],
-    ['meta', { name: 'twitter:description', content: '用 AI 重构内容营销，做有复利的个人与商业品牌。' }],
+    ['meta', { name: 'twitter:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 培训 × 选品与爆品 × 内容科学' }],
+    ['meta', { name: 'twitter:description', content: '以 AI 驱动的消费品创新：AI 培训 × 选品与爆品 × 内容科学三大核心板块。' }],
     ['meta', { name: 'twitter:image', content: 'https://junday.net/og-image.png' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
@@ -42,189 +42,73 @@ export default defineConfig({
   ],
 
   themeConfig: {
-    siteTitle: 'Junday / 商业指南',
+    siteTitle: 'Junday',
 
-    // 导航栏：跨站品牌统一入口 + 学习曲线
+    // 导航栏：极简「首页 + 三大核心板块」全局统一架构
     nav: [
       { text: '首页', link: '/' },
-      { text: '指南首页', link: '/guide/' },
-      { text: '学习路线', link: '/roadmap' },
       {
-        text: '学会对话',
+        text: 'AI 培训',
+        activeMatch: '^/(guide|roadmap|concepts|prompts|practice|ai100|aicode100|tools|models|agent-skills|mcp|rag|agent-guide|agent-harness|workflow|ai-landing|ecommerce|digest|sources|faq|consulting|about)',
         items: [
           {
-            text: '入门指南',
+            text: '路线与学会对话',
             items: [
+              { text: '指南首页', link: '/guide/' },
+              { text: '4 阶段学习路线', link: '/roadmap' },
               { text: '什么是 AI', link: '/guide/what-is-ai' },
-              { text: '为什么企业需要关注 AI', link: '/guide/why-ai-matters' },
-              { text: '如何开始 AI 转型', link: '/guide/getting-started' },
+              { text: '提示工程与模板库', link: '/prompts/index' },
+              { text: 'AI 100 核心概念', link: '/ai100/index' },
             ],
           },
           {
-            text: '核心概念',
+            text: '用现成能力',
             items: [
-              { text: '大语言模型', link: '/concepts/llm' },
-              { text: '提示工程', link: '/concepts/prompt-engineering' },
+              { text: '旗舰模型对比', link: '/models/comparison' },
+              { text: 'AI 工具对比总览', link: '/tools/index' },
+              { text: '执行型 Coding Agents', link: '/tools/coding-agents' },
+              { text: 'AI 编程 100 概念', link: '/aicode100/index' },
             ],
           },
           {
-            text: '提示词模板库',
+            text: '写 Skill + 接 MCP',
             items: [
-              { text: '模板库概览', link: '/prompts/index' },
-              { text: '商业决策角色', link: '/prompts/business' },
-              { text: '万能角色扮演', link: '/prompts/roles' },
-              { text: '提示词工程技巧', link: '/prompts/techniques' },
+              { text: 'Agent Skills 实战', link: '/agent-skills/index' },
+              { text: 'MCP 协议实战', link: '/mcp/index' },
+              { text: 'RAG 知识库搭建', link: '/rag/index' },
             ],
           },
           {
-            text: '概念速查',
+            text: 'Agent + 体系落地',
             items: [
-              { text: 'AI 100概念', link: '/ai100/index' },
-              { text: 'AI编程 100概念', link: '/aicode100/index' },
-            ],
-          },
-        ],
-      },
-      {
-        text: '用现成能力',
-        items: [
-          {
-            text: 'AI工具实测',
-            items: [
-              { text: '工具对比总览', link: '/tools/index' },
-              { text: '文字AI工具', link: '/tools/writing' },
-              { text: 'AI作图工具', link: '/tools/image' },
-              { text: 'AI视频工具', link: '/tools/video' },
-              { text: 'AI客服工具', link: '/tools/service' },
-              { text: '执行型 Agent', link: '/tools/coding-agents' },
-            ],
-          },
-          {
-            text: '模型选择',
-            items: [
-              { text: '模型选择指南', link: '/models/index' },
-              { text: '模型对比', link: '/models/comparison' },
-            ],
-          },
-        ],
-      },
-      {
-        text: '写Skill + 接MCP',
-        items: [
-          {
-            text: 'Agent Skills（写Skill）',
-            items: [
-              { text: '系列概览', link: '/agent-skills/index' },
-              { text: '什么是 Skills', link: '/agent-skills/what' },
-              { text: '如何设计 Skills', link: '/agent-skills/design' },
-              { text: '手把手搭建', link: '/agent-skills/build' },
-              { text: '实战案例', link: '/agent-skills/cases' },
-              { text: '热门 Skills 推荐', link: '/agent-skills/recommended' },
-            ],
-          },
-          {
-            text: 'MCP 实战（接MCP）',
-            items: [
-              { text: '什么是 MCP', link: '/mcp/index' },
-              { text: '快速上手', link: '/mcp/setup' },
-              { text: 'MCP 生态', link: '/mcp/ecosystem' },
-              { text: '搭建自己的 MCP', link: '/mcp/build' },
-              { text: '安全须知', link: '/mcp/security' },
-            ],
-          },
-          {
-            text: 'RAG 知识库（给AI喂数据）',
-            items: [
-              { text: 'RAG 是什么', link: '/rag/index' },
-              { text: '搭建知识库', link: '/rag/build' },
-              { text: '优化和排错', link: '/rag/optimize' },
-            ],
-          },
-        ],
-      },
-      {
-        text: 'Agent + 体系',
-        items: [
-          {
-            text: '搭 Agent',
-            items: [
-              { text: 'AI Agent 是什么', link: '/concepts/agents' },
               { text: '搭建第一个 Agent', link: '/agent-guide/first-agent' },
-              { text: '测试和评估', link: '/agent-guide/testing' },
-              { text: '上生产', link: '/agent-guide/production' },
+              { text: 'Agent Harness 架构', link: '/agent-harness/index' },
+              { text: '工作流编排实战', link: '/workflow/index' },
+              { text: '企业落地 AI', link: '/ai-landing/index' },
+              { text: '电商 AI 实战', link: '/ecommerce/index' },
+              { text: 'AI 日报与信息源', link: '/digest/' },
             ],
           },
-          {
-            text: 'Agent Harness',
-            items: [
-              { text: '系列概览', link: '/agent-harness/index' },
-              { text: '为什么要懂', link: '/agent-harness/why' },
-              { text: '怎么搭建', link: '/agent-harness/how' },
-              { text: '核心组件', link: '/agent-harness/what' },
-            ],
-          },
-          {
-            text: '工作流编排',
-            items: [
-              { text: '工作流是什么', link: '/workflow/index' },
-              { text: '平台实操指南', link: '/workflow/platforms' },
-              { text: '常用配方', link: '/workflow/recipes' },
-            ],
-          },
-          {
-            text: '系统构建：企业落地',
-            items: [
-              { text: '概览', link: '/ai-landing/index' },
-              { text: 'Agent篇', link: '/ai-landing/agents' },
-              { text: '大模型篇', link: '/ai-landing/llm' },
-              { text: '提效篇', link: '/ai-landing/productivity' },
-              { text: '案例篇', link: '/ai-landing/cases' },
-              { text: '避坑篇', link: '/ai-landing/pitfalls' },
-              { text: 'FDE篇', link: '/ai-landing/fde' },
-            ],
-          },
-          {
-            text: '系统构建：电商AI',
-            items: [
-              { text: '概览', link: '/ecommerce/index' },
-              { text: 'AI作图革命', link: '/ecommerce/ai-image' },
-              { text: '生图实操框架', link: '/ecommerce/image-framework' },
-              { text: '爆款裂变与获客', link: '/ecommerce/growth' },
-              { text: '组织管理与智能体', link: '/ecommerce/management' },
-            ],
-          },
-          {
-            text: '商业方法论专题',
-            items: [
-              { text: '内容营销科学', link: '/content-science', target: '_self' },
-              { text: '选品量化体检', link: '/product-selection', target: '_self' },
-              { text: '最小盈利模型', link: '/min-profit-model', target: '_self' },
-            ],
-          },
+        ],
+      },
+      {
+        text: '选品与爆品',
+        items: [
+          { text: '消费品选品量化体检', link: '/product-selection', target: '_self' },
+          { text: '完整选品生产工作台 ↗', link: 'https://xuanpin.junday.net' },
+          { text: '企业最小盈利模型', link: '/min-profit-model', target: '_self' },
         ],
       },
       {
         text: '内容科学',
+        activeMatch: '^/content',
         items: [
           { text: '交互总控台', link: '/content-science', target: '_self' },
-          { text: '完整知识库（47 篇）', link: '/content/' },
+          { text: '完整 47 篇图文知识库', link: '/content/' },
           { text: '一页速查卡', link: '/content/overview/quick-card' },
           { text: '14 要素字典', link: '/content/overview/dictionary' },
-          { text: 'AI 提示词库', link: '/content/prompts/guide' },
-          { text: '类目实战手册', link: '/content/cases/' },
-        ],
-      },
-      {
-        text: '商业专题',
-        items: [
-          { text: '内容营销科学', link: '/content-science', target: '_self' },
-          { text: '选品量化体检', link: '/product-selection', target: '_self' },
-          { text: '最小盈利模型', link: '/min-profit-model', target: '_self' },
-          { text: 'AI 日报', link: '/digest/' },
-          { text: '信息源推荐', link: '/sources' },
-          { text: '常见问题', link: '/faq' },
-          { text: '付费咨询', link: '/consulting' },
-          { text: '关于 Junday', link: '/about' },
+          { text: 'AI 拆解提示词库', link: '/content/prompts/guide' },
+          { text: '真实类目实战', link: '/content/cases/' },
         ],
       },
     ],

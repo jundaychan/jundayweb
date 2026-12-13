@@ -4,7 +4,8 @@ import { useData, useRouter } from 'vitepress'
 import {
   brandMeta,
   nowFocus,
-  editorialPillars,
+  longTermCapabilities,
+  pillarFilterTabs,
   selectedWorks,
   featuredEssays,
   collaborationTopics,
@@ -13,6 +14,8 @@ import {
   statMetrics,
   toolStackGroups,
   shockManifestoSegments,
+  type CorePillarId,
+  type LongTermCapabilityItem,
   type EssayItem,
   type WorkItem,
 } from '../../data/brandHome'
@@ -41,7 +44,26 @@ const { isDark } = useData()
 const router = useRouter()
 
 function navigateSecondary(href: string) {
+  sideDrawerOpen.value = false
   void router.go(href)
+}
+
+const activePillarFilter = ref<CorePillarId>('all')
+
+const filteredWorks = computed<WorkItem[]>(() => {
+  if (activePillarFilter.value === 'all') return selectedWorks
+  return selectedWorks.filter((w) => w.pillarId === activePillarFilter.value)
+})
+
+function selectPillarFilter(pillarId: CorePillarId) {
+  activePillarFilter.value = pillarId
+  hoverCardVisible.value = false
+}
+
+function jumpToCapabilityPillar(cap: LongTermCapabilityItem) {
+  activePillarFilter.value = cap.targetPillar
+  hoverCardVisible.value = false
+  scrollToSection('works')
 }
 const isNight = ref(false)
 const preloaderRef = ref<InstanceType<typeof PreloaderCurtain> | null>(null)
@@ -99,21 +121,21 @@ function handlePreloaderReveal() {
   }
 }
 
-const navLinks = [
-  { id: 'manifesto', label: '宣言' },
-  { id: 'works', label: '作品' },
-  { id: 'essays', label: '思考' },
-  { id: 'about', label: '游乐场' },
-  { id: 'connect', label: '连接' },
+const drawerSectionLinks = [
+  { id: 'manifesto', label: '愿景与五大能力' },
+  { id: 'works', label: '三大核心板块' },
+  { id: 'essays', label: '精选深度思考' },
+  { id: 'about', label: '关于与武器库' },
+  { id: 'connect', label: '微信联系' },
 ]
 
 const scrubberChapters: ScrubberChapter[] = [
   { id: 'top', label: '00 封面' },
-  { id: 'manifesto', label: '01 宣言' },
-  { id: 'pillars', label: '02 主张' },
-  { id: 'works', label: '03 画廊' },
+  { id: 'manifesto', label: '01 愿景' },
+  { id: 'capabilities', label: '02 能力' },
+  { id: 'works', label: '03 板块' },
   { id: 'essays', label: '04 思考' },
-  { id: 'about', label: '05 游乐场' },
+  { id: 'about', label: '05 武器库' },
   { id: 'connect', label: '06 连接' },
 ]
 
@@ -425,9 +447,10 @@ function clampCardPosition(clientX: number, clientY: number) {
   }
 }
 
-function handleWorkEnter(idx: number, e: MouseEvent) {
+function handleWorkEnter(work: WorkItem, e: MouseEvent) {
   if (!hoverCardEnabled.value) return
-  hoveredWorkIndex.value = idx
+  const realIdx = selectedWorks.findIndex((w) => w.index === work.index)
+  hoveredWorkIndex.value = realIdx >= 0 ? realIdx : 0
   const pos = clampCardPosition(e.clientX, e.clientY)
   if (!hoverCardVisible.value) {
     hoverState.cx = pos.x
@@ -583,7 +606,7 @@ function runMetricsCountUp() {
    ============================================================ */
 function updateMoodAndSection() {
   if (typeof window === 'undefined') return
-  const sectionIds = ['top', 'manifesto', 'pillars', 'works', 'essays', 'about', 'connect', 'footer']
+  const sectionIds = ['top', 'manifesto', 'capabilities', 'works', 'essays', 'about', 'connect', 'footer']
   const offsets = sectionIds
     .map((id) => {
       const el = document.getElementById(id)
@@ -764,18 +787,29 @@ onUnmounted(() => {
 
         <div class="pill-links">
           <a
-            v-for="item in navLinks"
-            :key="item.id"
-            :href="`#${item.id}`"
+            href="#manifesto"
             class="pill-link"
-            :class="{ 'is-active': activeSection === item.id }"
-            @click.prevent="scrollToSection(item.id)"
+            :class="{ 'is-active': activeSection === 'manifesto' || activeSection === 'capabilities' }"
+            @click.prevent="scrollToSection('manifesto')"
           >
-            {{ item.label }}
+            愿景
           </a>
-          <a href="/guide/" class="pill-guide-link">
-            <span>AI 商业指南</span>
-            <span aria-hidden="true">↗</span>
+          <a href="/guide/" class="pill-link pill-pillar-link">
+            AI 培训
+          </a>
+          <a href="/product-selection" class="pill-link pill-pillar-link">
+            选品与爆品
+          </a>
+          <a href="/content-science" class="pill-link pill-pillar-link">
+            内容科学
+          </a>
+          <a
+            href="#connect"
+            class="pill-link"
+            :class="{ 'is-active': activeSection === 'connect' }"
+            @click.prevent="scrollToConnectMorph"
+          >
+            联系
           </a>
         </div>
 
@@ -884,7 +918,7 @@ onUnmounted(() => {
           <!-- 顶部杂志眉标 -->
           <div class="issue-bar">
             <span class="mono-label">{{ brandMeta.eyebrow }}</span>
-            <span class="mono-label issue-edition">{{ brandMeta.issueLabel }} · V3</span>
+            <span class="mono-label issue-edition">{{ brandMeta.issueLabel }}</span>
           </div>
 
           <!-- 巨型横跨全屏撞击排版 -->
@@ -902,25 +936,25 @@ onUnmounted(() => {
 
             <h1 class="hero-giant-headline" data-cursor="giant">
               <span class="headline-line line-top">
-                <span class="hl-solid">用 AI 重构</span>
-                <span class="hl-en-tag">APPLIED AI</span>
+                <span class="hl-solid">打造 AI 驱动的</span>
+                <span class="hl-en-tag">AI-DRIVEN</span>
               </span>
               <span class="headline-line line-mid">
-                <span class="hl-solid">内容营销，</span>
-                <span class="hl-outline">BRAND</span>
+                <span class="hl-solid">消费品</span>
+                <span class="hl-outline">INNOVATION</span>
               </span>
               <span class="headline-line line-bottom">
-                <span class="hl-solid">做有</span>
-                <em class="hl-terracotta">复利</em>
-                <span class="hl-solid">的品牌。</span>
+                <span class="hl-solid">创新</span>
+                <em class="hl-terracotta">公司</em>
+                <span class="hl-solid">。</span>
               </span>
             </h1>
 
-            <!-- 底部电影字幕信息带：左身份解密 + CTA，右紧凑 NOW 胶囊 -->
+            <!-- 底部电影字幕信息带：左身份解密 + CTA，右紧凑三大核心板块卡片 -->
             <div class="hero-lower-band">
               <div class="hero-sub-col">
                 <p class="hero-scramble-sentence">
-                  我是 <strong>Junday</strong>，深耕
+                  我是 <strong>Junday</strong>，围绕
                   <button
                     type="button"
                     class="scramble-chip"
@@ -931,11 +965,11 @@ onUnmounted(() => {
                     <span class="scramble-dot" aria-hidden="true"></span>
                     <span class="scramble-text">{{ scrambleDisplay }}</span>
                   </button>
-                  的长期主义构建者。
+                  构建消费品长期复利。
                 </p>
 
                 <p class="hero-lead">
-                  长期实践于 AI 工程落地、内容营销体系与品牌增长模型的交叉地带——不追逐转瞬即逝的流量噪音，专注把前沿技术与底层商业逻辑，打磨成可复制的增长系统。
+                  用 <strong>AI 实战技术</strong>、<strong>消费品选品量化引擎</strong> 与 <strong>内容营销科学工程</strong>，把爆品创新从偶然灵感变成可复现的长期复利。
                 </p>
 
                 <div class="hero-actions">
@@ -944,32 +978,30 @@ onUnmounted(() => {
                     class="btn-primary"
                     @click.prevent="scrollToSection('works')"
                   >
-                    <span>进入暗黑作品画廊</span>
+                    <span>三大核心板块</span>
                     <span aria-hidden="true">↓</span>
                   </a>
-                  <a href="/guide/" class="btn-secondary">
-                    <span>AI 商业指南</span>
-                    <span aria-hidden="true">↗</span>
+                  <a
+                    href="#capabilities"
+                    class="btn-secondary"
+                    @click.prevent="scrollToSection('capabilities')"
+                  >
+                    <span>五种长期能力</span>
+                    <span aria-hidden="true">↓</span>
                   </a>
                   <a
-                    href="/product-selection"
+                    href="#connect"
                     class="btn-ghost"
+                    @click.prevent="scrollToConnectMorph"
                   >
-                    <span>选品体检</span>
-                    <span aria-hidden="true">↗</span>
-                  </a>
-                  <a
-                    href="/min-profit-model"
-                    class="btn-ghost"
-                  >
-                    <span>最小盈利模型</span>
-                    <span aria-hidden="true">↗</span>
+                    <span>微信联系小海豹</span>
+                    <span aria-hidden="true">↓</span>
                   </a>
                 </div>
               </div>
 
-              <!-- 紧凑悬浮当期焦点卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
-              <aside class="now-compact-card" aria-label="当期焦点">
+              <!-- 紧凑悬浮三大核心板块直达卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
+              <aside class="now-compact-card" aria-label="三大核心板块">
                 <div class="now-compact-head">
                   <span class="now-status">
                     <span class="status-dot" aria-hidden="true"></span>
@@ -979,11 +1011,17 @@ onUnmounted(() => {
                 </div>
                 <ol class="now-compact-list">
                   <li v-for="item in nowFocus.items" :key="item.code" class="now-compact-item">
-                    <span class="mono-code">{{ item.code }}</span>
-                    <div>
-                      <strong>{{ item.title }}</strong>
-                      <span>{{ item.detail }}</span>
-                    </div>
+                    <a :href="item.href" class="now-compact-link">
+                      <span class="mono-code">{{ item.code }}</span>
+                      <div class="now-compact-body">
+                        <div class="now-compact-title-row">
+                          <strong>{{ item.title }}</strong>
+                          <span v-if="item.badge" class="now-compact-badge">{{ item.badge }}</span>
+                        </div>
+                        <span class="now-compact-detail">{{ item.detail }}</span>
+                      </div>
+                      <span class="now-compact-arrow" aria-hidden="true">↗</span>
+                    </a>
                   </li>
                 </ol>
               </aside>
@@ -1027,7 +1065,7 @@ onUnmounted(() => {
         <div class="shock-bg-grid" aria-hidden="true"></div>
         <div class="container shock-container">
           <div class="shock-eyebrow-row">
-            <span class="shock-badge">ACT 02 · SHOCK MANIFESTO</span>
+            <span class="shock-badge">ACT 02 · COMPANY VISION &amp; MANIFESTO</span>
             <span class="shock-scroll-hint">
               SCROLL PROGRESS · {{ String(Math.round(manifestoProgress * 100)).padStart(2, '0') }}%
             </span>
@@ -1046,31 +1084,31 @@ onUnmounted(() => {
           </p>
 
           <div class="shock-footnote">
-            <span>// NO SHORT-TERM TRAFFIC NOISE</span>
-            <span>// ONLY COMPOUNDING BRAND ASSETS</span>
+            <span>// AI-DRIVEN CONSUMER INNOVATION COMPANY</span>
+            <span>// BUILT ON FIVE LONG-TERM CAPABILITIES</span>
           </div>
         </div>
 
         <!-- 左右反向撕裂错位视差大字带 -->
         <div class="kinetic-ribbons" aria-hidden="true">
           <div class="kinetic-row is-outline" :style="{ transform: kineticTopTransform }">
-            <span>AI ENGINE · CONTENT COMPOUNDING · HIGH ROI · AI ENGINE · CONTENT COMPOUNDING ·</span>
+            <span>FIVE CAPABILITIES · DISCOVER DEMAND · UNDERSTAND CONSUMERS · TECH OPTIONS ·</span>
           </div>
           <div class="kinetic-row is-solid" :style="{ transform: kineticBottomTransform }">
-            <span>BRAND ARCHITECTURE · APPLIED AI · JUNDAY.NET · BRAND ARCHITECTURE · APPLIED AI ·</span>
+            <span>SCIENTIFIC TRUST · FASTER LEARNING · JUNDAY.NET · AI-DRIVEN INNOVATION ·</span>
           </div>
         </div>
       </section>
 
-      <!-- 核心主张三支柱 + 150px 磁性大圆球 + 数字计数条 -->
-      <section id="pillars" class="editorial-section pillars-act-section">
+      <!-- 方案 A：长期护城河 · 五种长期能力编辑矩阵 + 150px 磁性大圆球 -->
+      <section id="capabilities" class="editorial-section capabilities-act-section">
         <div class="container">
           <div class="manifesto-banner">
             <div class="manifesto-copy">
-              <p class="mono-label accent-label">SECTION 01 · THREE PILLARS OF COMPOUNDING</p>
-              <h2 class="section-title" data-cursor="giant">三条不可动摇的底层主张</h2>
+              <p class="mono-label accent-label">LONG-TERM MOAT · FIVE CAPABILITIES</p>
+              <h2 class="section-title" data-cursor="giant">五种长期底层能力</h2>
               <p class="manifesto-lead">
-                技术周期每十八个月刷新一次，但<strong>信任积累</strong>、<strong>效率杠杆</strong>与<strong>盈利模型</strong>的底层规律始终不变。
+                红利会消退、流量会变贵，唯独沉淀在组织里的<strong>需求发现</strong>、<strong>消费者洞察</strong>、<strong>AI 技术选项</strong>、<strong>科学价值表达</strong>与<strong>高速学习复盘</strong>，能构成消费品创新公司不可复制的长期护城河。
               </p>
             </div>
 
@@ -1078,35 +1116,40 @@ onUnmounted(() => {
               <MagneticCircle
                 :size="150"
                 variant="dark"
-                aria-label="跳到物理标签游乐场与关于我"
-                @click="scrollToSection('about')"
+                aria-label="进入三大核心板块实战系统"
+                @click="scrollToSection('works')"
               >
-                <span class="mc-en">PLAYGROUND</span>
-                <span class="mc-cn">互动游乐场 ↓</span>
+                <span class="mc-en">THREE PILLARS</span>
+                <span class="mc-cn">三大核心板块 ↓</span>
               </MagneticCircle>
             </div>
           </div>
 
-          <div class="pillars-grid">
+          <div class="capabilities-grid">
             <article
-              v-for="pillar in editorialPillars"
-              :key="pillar.number"
-              class="pillar-column"
+              v-for="cap in longTermCapabilities"
+              :key="cap.number"
+              class="capability-card"
             >
-              <div class="pillar-top">
-                <span class="pillar-num">{{ pillar.number }}</span>
-                <span class="mono-label muted">{{ pillar.enLabel }}</span>
+              <div class="capability-top">
+                <span class="capability-num">{{ cap.number }}</span>
+                <span class="mono-label muted">{{ cap.enLabel }}</span>
               </div>
 
-              <h3 class="pillar-title">{{ pillar.title }}</h3>
-              <p class="pillar-thesis">{{ pillar.thesis }}</p>
-              <p class="pillar-desc">{{ pillar.description }}</p>
+              <h3 class="capability-title">{{ cap.title }}</h3>
+              <p class="capability-desc">{{ cap.description }}</p>
 
-              <ul class="keyword-list">
-                <li v-for="kw in pillar.keywords" :key="kw" class="keyword-chip">
-                  {{ kw }}
-                </li>
-              </ul>
+              <div class="capability-foot">
+                <span class="mono-label muted capability-link-label">关联板块</span>
+                <button
+                  type="button"
+                  class="capability-pillar-btn"
+                  @click="jumpToCapabilityPillar(cap)"
+                >
+                  <span>{{ cap.pillarTag }}</span>
+                  <span class="cap-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
             </article>
           </div>
         </div>
@@ -1132,18 +1175,36 @@ onUnmounted(() => {
       </section>
 
       <!-- ========================================================
-           第三幕：深邃暗黑画廊级「3D 速度倾角浮卡」代表作品区 (#111214)
+           第三幕：深邃暗黑画廊级「三大核心板块」实战系统与 3D 倾角浮卡 (#111214)
            ======================================================== -->
       <section id="works" class="dark-gallery-section">
         <div class="container">
           <div class="gallery-head">
             <div>
-              <p class="mono-label gallery-kicker">ACT 03 · SELECTED WORKS & PUBLIC ASSETS</p>
-              <h2 class="gallery-title" data-cursor="giant">暗黑画廊 · 代表作品</h2>
+              <p class="mono-label gallery-kicker">ACT 03 · THREE CORE PILLARS &amp; SYSTEMS</p>
+              <h2 class="gallery-title" data-cursor="giant">三大核心板块 · 实战系统</h2>
             </div>
             <p class="gallery-note">
-              悬停任意作品行并快速移动鼠标，感受 3D 速度倾角画册浮卡与实时光泽；点击直达专题或深度方法论。
+              全站资产清晰归类为 AI 培训、选品与爆品、内容科学三大核心板块。悬停任意系统行预览 3D 倾角画册浮卡，或按板块快速筛选。
             </p>
+          </div>
+
+          <!-- 三大核心板块交互筛选胶囊条 -->
+          <div class="gallery-filter-bar" role="tablist" aria-label="按三大核心板块筛选">
+            <button
+              v-for="tab in pillarFilterTabs"
+              :key="tab.id"
+              type="button"
+              role="tab"
+              :aria-selected="activePillarFilter === tab.id"
+              class="gallery-filter-pill"
+              :class="{ 'is-active': activePillarFilter === tab.id }"
+              @click="selectPillarFilter(tab.id)"
+            >
+              <span v-if="tab.code" class="filter-code">{{ tab.code }}</span>
+              <span>{{ tab.label }}</span>
+              <span class="filter-count">{{ tab.count }}</span>
+            </button>
           </div>
 
           <!-- 桌面端：大压迫感暗黑画廊列表 -->
@@ -1154,11 +1215,11 @@ onUnmounted(() => {
             @mousemove="handleWorkMove"
           >
             <div
-              v-for="(work, idx) in selectedWorks"
+              v-for="work in filteredWorks"
               :key="work.index"
               class="gallery-row"
-              :class="{ 'is-hovered': hoverCardVisible && hoveredWorkIndex === idx }"
-              @mouseenter="handleWorkEnter(idx, $event)"
+              :class="{ 'is-hovered': hoverCardVisible && selectedWorks[hoveredWorkIndex]?.index === work.index }"
+              @mouseenter="handleWorkEnter(work, $event)"
             >
               <span class="gallery-shimmer" aria-hidden="true"></span>
 
@@ -1172,7 +1233,7 @@ onUnmounted(() => {
                 >
                   <div class="gallery-index-col">
                     <span class="gallery-idx-num">{{ work.index }}</span>
-                    <span class="gallery-status-pill">{{ work.status }}</span>
+                    <span class="gallery-pillar-badge">{{ work.pillarBadge }}</span>
                     <span v-if="work.privateAccess" class="gallery-private-pill" aria-label="私享密码保护">
                       <svg viewBox="0 0 16 16" width="10" height="10" fill="none" aria-hidden="true">
                         <rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5" />
@@ -1180,6 +1241,7 @@ onUnmounted(() => {
                       </svg>
                       <span>私享密码保护</span>
                     </span>
+                    <span v-else class="gallery-status-pill">{{ work.status }}</span>
                   </div>
 
                   <div class="gallery-title-col">
@@ -1205,18 +1267,8 @@ onUnmounted(() => {
                   </div>
                 </a>
                 <template v-if="work.secondaryHref">
-                  <a
-                    v-if="work.secondaryOpenInNewTab"
-                    :href="work.secondaryHref"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="gallery-secondary-link"
-                  >
-                    <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
-                    <span aria-hidden="true">↗</span>
-                  </a>
                   <button
-                    v-else
+                    v-if="work.secondaryUseRouter"
                     type="button"
                     class="gallery-secondary-link"
                     @click="navigateSecondary(work.secondaryHref)"
@@ -1224,6 +1276,16 @@ onUnmounted(() => {
                     <span>{{ work.secondaryCtaText || '完整知识库' }}</span>
                     <span aria-hidden="true">↗</span>
                   </button>
+                  <a
+                    v-else
+                    :href="work.secondaryHref"
+                    :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
+                    :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                    class="gallery-secondary-link"
+                  >
+                    <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
                 </template>
               </template>
 
@@ -1235,14 +1297,8 @@ onUnmounted(() => {
                 >
                   <div class="gallery-index-col">
                     <span class="gallery-idx-num">{{ work.index }}</span>
+                    <span class="gallery-pillar-badge">{{ work.pillarBadge }}</span>
                     <span class="gallery-status-pill">{{ work.status }}</span>
-                    <span v-if="work.privateAccess" class="gallery-private-pill" aria-label="私享密码保护">
-                      <svg viewBox="0 0 16 16" width="10" height="10" fill="none" aria-hidden="true">
-                        <rect x="3" y="7" width="10" height="7" rx="1.6" stroke="currentColor" stroke-width="1.5" />
-                        <path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                      </svg>
-                      <span>私享密码保护</span>
-                    </span>
                   </div>
 
                   <div class="gallery-title-col">
@@ -1273,13 +1329,13 @@ onUnmounted(() => {
 
           <!-- 移动端 / 触屏：直出 4:3 暗黑画廊质感作品卡片 -->
           <div class="mobile-works-grid">
-            <article v-for="work in selectedWorks" :key="work.index" class="mobile-gallery-card">
+            <article v-for="work in filteredWorks" :key="work.index" class="mobile-gallery-card">
               <div class="mobile-work-preview">
                 <WorkVisualPreview :visual-id="work.visualId" compact />
               </div>
               <div class="mobile-work-body">
                 <div class="mobile-work-meta">
-                  <span class="mono-label gallery-kicker">{{ work.index }} · {{ work.category }}</span>
+                  <span class="gallery-pillar-badge">{{ work.pillarBadge }}</span>
                   <div class="mobile-work-meta-right">
                     <span v-if="work.privateAccess" class="gallery-private-pill">
                       <svg viewBox="0 0 16 16" width="9" height="9" fill="none" aria-hidden="true">
@@ -1315,23 +1371,23 @@ onUnmounted(() => {
                     {{ work.ctaText }} <span aria-hidden="true">→</span>
                   </button>
                   <template v-if="work.secondaryHref">
-                    <a
-                      v-if="work.secondaryOpenInNewTab"
-                      :href="work.secondaryHref"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="mobile-gallery-secondary"
-                    >
-                      {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
-                    </a>
                     <button
-                      v-else
+                      v-if="work.secondaryUseRouter"
                       type="button"
                       class="mobile-gallery-secondary"
                       @click="navigateSecondary(work.secondaryHref)"
                     >
                       {{ work.secondaryCtaText || '完整知识库' }} <span aria-hidden="true">↗</span>
                     </button>
+                    <a
+                      v-else
+                      :href="work.secondaryHref"
+                      :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
+                      :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      class="mobile-gallery-secondary"
+                    >
+                      {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
+                    </a>
                   </template>
                 </div>
               </div>
@@ -1413,10 +1469,10 @@ onUnmounted(() => {
             <!-- Anthony Fu 风格正文内嵌带图标微型品牌徽章自述 -->
             <div class="antfu-bio-box">
               <p class="bio-paragraph">
-                你好，我是 <strong>Junday</strong>。过去几年我一直专注在商业内容与前沿技术的交界处，试图回答一个朴素的问题：<em>如何让小团队与超级个体，在流量红利消退后依然拥有持续增长的复利引擎？</em>
+                你好，我是 <strong>Junday</strong>。我正在围绕一个清晰的长期愿景持续实践：<em>打造一家以 AI 驱动的消费品创新公司，把爆品打造从偶然灵感升级为可复现的科学工程。</em>
               </p>
               <p class="bio-paragraph">
-                目前我正在持续维护面向创始人的公开知识库
+                在 <strong>01 AI 培训</strong> 板块，我持续维护面向创始人与业务团队的公开实战库
                 <a href="/guide/" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M2.5 3.2h4.2c1 0 1.3.5 1.3 1.3v8.3c0-.7-.6-1.1-1.4-1.1H2.5V3.2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
@@ -1424,11 +1480,15 @@ onUnmounted(() => {
                   </svg>
                   <span>AI 商业指南</span>
                 </a>
-                ，并打造了用 23 维双轨方程做消费品决策的
-                <a
-                  href="/product-selection"
-                  class="inline-badge"
-                >
+                与
+                <a href="/roadmap" class="inline-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                    <path d="M3 12.5 12.5 3M6.5 3H12.5V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>4 阶段学习路线</span>
+                </a>
+                ；在 <strong>02 选品与爆品</strong> 板块，我打造了 23 维双轨方程
+                <a href="/product-selection" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
                     <rect x="9" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
@@ -1437,7 +1497,7 @@ onUnmounted(() => {
                   </svg>
                   <span>选品量化体检</span>
                 </a>
-                （完整生产版运行于
+                （生产工作台运行于
                 <a
                   href="https://xuanpin.junday.net"
                   target="_blank"
@@ -1450,11 +1510,8 @@ onUnmounted(() => {
                   </svg>
                   <span>xuanpin.junday.net</span>
                 </a>
-                ），以及帮助创业者先算清高 ROI 原点的交互工具
-                <a
-                  href="/min-profit-model"
-                  class="inline-badge"
-                >
+                ）及算账底座
+                <a href="/min-profit-model" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M2.5 12.5h11M4 10V7.2M7.3 10V4.5M10.6 10V6M13 10V8.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
                   </svg>
@@ -1463,43 +1520,14 @@ onUnmounted(() => {
                 。
               </p>
               <p class="bio-paragraph">
-                在日常实战中，我围绕
-                <a
-                  href="#pillars"
-                  class="inline-badge"
-                  @click.prevent="scrollToSection('pillars')"
-                >
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
-                    <path d="M3 12.5 12.5 3M6.5 3H12.5V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                  <span>内容营销</span>
-                </a>
-                的信任基建方法论，用多角色协作的
-                <button
-                  type="button"
-                  class="inline-badge"
-                  @click="openWorkByVisual('workflow')"
-                >
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
-                    <circle cx="4" cy="8" r="2" stroke="currentColor" stroke-width="1.3" />
-                    <circle cx="12" cy="4.2" r="2" stroke="currentColor" stroke-width="1.3" />
-                    <circle cx="12" cy="11.8" r="2" stroke="currentColor" stroke-width="1.3" />
-                    <path d="M5.8 7.1 10.2 5M5.8 8.9 10.2 11" stroke="currentColor" stroke-width="1.2" />
-                  </svg>
-                  <span>AI Agent</span>
-                </button>
-                工作流承接调研、生产与分发，同时通过
-                <button
-                  type="button"
-                  class="inline-badge"
-                  @click="openWorkByVisual('brand')"
-                >
+                在 <strong>03 内容科学</strong> 板块，我通过
+                <a href="/content-science" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M8 2.2 13 5v6l-5 2.8L3 11V5l5-2.8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
                   </svg>
-                  <span>独立品牌</span>
-                </button>
-                实验把思考和代码持续开源沉淀在
+                  <span>14 要素内容科学</span>
+                </a>
+                与 47 篇图文手册建立可拆解、可测新的科学表达产能，并把相关开源工程沉淀在
                 <a
                   :href="brandMeta.githubUrl"
                   target="_blank"
@@ -1624,15 +1652,7 @@ onUnmounted(() => {
             </a>
 
             <a href="/guide/" class="footer-pill-btn">
-              <span>《AI 商业指南》</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-
-            <a
-              href="/content-science"
-              class="footer-pill-btn"
-            >
-              <span>内容营销科学</span>
+              <span>01 AI 培训</span>
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -1640,7 +1660,7 @@ onUnmounted(() => {
               href="/product-selection"
               class="footer-pill-btn"
             >
-              <span>选品体检</span>
+              <span>02 选品与爆品</span>
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -1649,6 +1669,14 @@ onUnmounted(() => {
               class="footer-pill-btn"
             >
               <span>最小盈利模型</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="/content-science"
+              class="footer-pill-btn"
+            >
+              <span>03 内容科学</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -1788,50 +1816,73 @@ onUnmounted(() => {
               </button>
             </div>
 
-            <nav class="side-drawer-nav" aria-label="侧栏大号导航">
+            <nav class="side-drawer-nav" aria-label="侧栏章节导航">
               <a
-                v-for="(item, idx) in navLinks"
+                v-for="(item, idx) in drawerSectionLinks"
                 :key="item.id"
                 :href="`#${item.id}`"
                 class="side-nav-item"
                 :class="{ 'is-active': activeSection === item.id }"
-                @click.prevent="scrollToSection(item.id)"
+                @click.prevent="item.id === 'connect' ? scrollToConnectMorph() : scrollToSection(item.id)"
               >
                 <span class="side-nav-idx">0{{ idx + 1 }}</span>
                 <span class="side-nav-label">{{ item.label }}</span>
               </a>
             </nav>
 
-            <div class="side-drawer-assets">
-              <span class="mono-label">FEATURED DESTINATIONS</span>
-              <div class="side-asset-links">
-                <a href="/guide/" class="side-asset-chip">《AI 商业指南》文档站 ↗</a>
-                <a
-                  href="/content-science"
-                  class="side-asset-chip"
-                >
-                  内容营销科学体系 ↗
-                </a>
-                <a
-                  href="/product-selection"
-                  class="side-asset-chip"
-                >
-                  消费品选品量化体检 ↗
-                </a>
-                <a
-                  href="/min-profit-model"
-                  class="side-asset-chip"
-                >
-                  企业最小盈利模型 ↗
-                </a>
-                <a
-                  :href="brandMeta.githubUrl"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="side-asset-chip"
-                >
-                  GitHub ↗
-                </a>
+            <div class="side-drawer-pillars">
+              <div class="side-pillar-group">
+                <span class="mono-label side-pillar-kicker">01 · AI 培训</span>
+                <div class="side-asset-links">
+                  <a href="/guide/" class="side-asset-chip">AI 商业指南首页 ↗</a>
+                  <a href="/roadmap" class="side-asset-chip">4 阶段学习路线 ↗</a>
+                  <a href="/models/comparison" class="side-asset-chip">旗舰模型对比 ↗</a>
+                  <a href="/tools/index" class="side-asset-chip">工具栈与 Coding Agents ↗</a>
+                </div>
+              </div>
+
+              <div class="side-pillar-group">
+                <span class="mono-label side-pillar-kicker">02 · 选品与爆品</span>
+                <div class="side-asset-links">
+                  <a href="/product-selection" class="side-asset-chip">选品量化体检系统 ↗</a>
+                  <a
+                    href="https://xuanpin.junday.net"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="side-asset-chip"
+                  >
+                    完整选品工作台 ↗
+                  </a>
+                  <a href="/min-profit-model" class="side-asset-chip">企业最小盈利模型 ↗</a>
+                </div>
+              </div>
+
+              <div class="side-pillar-group">
+                <span class="mono-label side-pillar-kicker">03 · 内容科学</span>
+                <div class="side-asset-links">
+                  <a href="/content-science" class="side-asset-chip">交互总控台 ↗</a>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/content/')"
+                  >
+                    47 篇图文知识库 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/content/overview/quick-card')"
+                  >
+                    一页速查卡 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/content/prompts/guide')"
+                  >
+                    AI 拆解提示词库 ↗
+                  </button>
+                </div>
               </div>
             </div>
 
@@ -2165,7 +2216,8 @@ onUnmounted(() => {
 .pill-links {
   display: flex;
   align-items: center;
-  gap: 2px;
+  gap: 4px;
+  flex-wrap: nowrap;
 }
 
 .pill-link {
@@ -2173,9 +2225,20 @@ onUnmounted(() => {
   color: var(--ink-secondary);
   font-size: 13.5px;
   font-weight: 500;
-  padding: 7px 12px;
+  padding: 7px 13px;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.pill-pillar-link {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.glass-pill-nav.is-dark-surface .pill-pillar-link {
+  color: rgba(249, 247, 242, 0.92);
 }
 
 .glass-pill-nav.is-dark-surface .pill-link {
@@ -2680,14 +2743,29 @@ onUnmounted(() => {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 6px;
 }
 
 .now-compact-item {
+  display: block;
+}
+
+.now-compact-link {
   display: grid;
-  grid-template-columns: 24px 1fr;
+  grid-template-columns: 24px 1fr 16px;
   gap: 8px;
-  align-items: baseline;
+  align-items: start;
+  padding: 7px 8px;
+  margin: 0 -8px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.now-compact-link:hover {
+  background: var(--badge-bg);
+  transform: translateX(2px);
 }
 
 .mono-code {
@@ -2695,21 +2773,56 @@ onUnmounted(() => {
   font-size: 11px;
   font-weight: 700;
   color: var(--accent);
+  padding-top: 2px;
+}
+
+.now-compact-body {
+  min-width: 0;
+}
+
+.now-compact-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
 }
 
 .now-compact-item strong {
-  display: block;
+  display: inline-block;
   font-size: 13.5px;
   font-weight: 700;
   color: var(--ink);
 }
 
-.now-compact-item span {
+.now-compact-badge {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 1.5px 6px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+
+.now-compact-detail {
   display: block;
   font-size: 12px;
   line-height: 1.5;
   color: var(--ink-secondary);
   margin-top: 2px;
+}
+
+.now-compact-arrow {
+  font-size: 12px;
+  color: var(--ink-muted);
+  padding-top: 2px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.now-compact-link:hover .now-compact-arrow {
+  color: var(--accent);
+  transform: translate(2px, -2px);
 }
 
 /* 首屏底部巨型速度感应跑马灯 */
@@ -2932,85 +3045,123 @@ onUnmounted(() => {
   font-weight: 600;
 }
 
-.pillars-grid {
+/* 方案 A：五种长期能力编辑矩阵（6 列非对称高级杂志排布：3 + 2） */
+.capabilities-grid {
   margin-top: 44px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 22px;
 }
 
-.pillar-column {
-  padding: 28px 26px;
+.capability-card {
+  grid-column: span 2;
+  position: relative;
+  padding: 28px 26px 24px;
   border-radius: 16px;
   background: var(--paper-elevated);
   border: 1px solid var(--rule);
+  border-top: 2px solid var(--accent);
   display: flex;
   flex-direction: column;
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
 }
 
-.pillar-column:hover {
-  transform: translateY(-5px);
-  border-color: var(--accent);
-  box-shadow: 0 22px 46px rgba(18, 18, 16, 0.08);
+.capability-card:nth-child(4),
+.capability-card:nth-child(5) {
+  grid-column: span 3;
 }
 
-.pillar-top {
+.capability-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 22px 46px rgba(18, 18, 16, 0.09);
+}
+
+.editorial-root.is-night .capability-card:hover {
+  box-shadow: 0 22px 46px rgba(0, 0, 0, 0.42);
+}
+
+.capability-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
   padding-bottom: 14px;
   border-bottom: 1px solid var(--rule);
 }
 
-.pillar-num {
+.capability-num {
   font-family: var(--font-serif);
-  font-size: 32px;
+  font-size: 36px;
   font-style: italic;
+  font-weight: 600;
   color: var(--accent);
   line-height: 1;
 }
 
-.pillar-title {
-  margin: 18px 0 6px;
+.capability-title {
+  margin: 18px 0 12px;
   font-family: var(--font-serif);
-  font-size: 26px;
+  font-size: clamp(20px, 1.8vw, 25px);
   font-weight: 700;
+  line-height: 1.32;
   color: var(--ink);
 }
 
-.pillar-thesis {
-  margin: 0 0 12px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--accent);
-}
-
-.pillar-desc {
-  margin: 0 0 20px;
+.capability-desc {
+  margin: 0 0 22px;
   font-size: 14.5px;
-  line-height: 1.76;
+  line-height: 1.78;
   color: var(--ink-secondary);
   flex: 1;
 }
 
-.keyword-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+.capability-foot {
+  padding-top: 14px;
+  border-top: 1px dashed var(--rule-strong);
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
   flex-wrap: wrap;
-  gap: 6px;
 }
 
-.keyword-chip {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  padding: 4px 10px;
+.capability-link-label {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.capability-pillar-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
   border-radius: 999px;
-  background: var(--badge-bg);
-  border: 1px solid var(--badge-border);
-  color: var(--ink-secondary);
+  background: var(--accent-soft);
+  border: 1px solid rgba(184, 74, 57, 0.34);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.capability-pillar-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.cap-arrow {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.capability-pillar-btn:hover .cap-arrow {
+  transform: translateX(3px);
 }
 
 /* 数字计数条 */
@@ -3104,6 +3255,71 @@ onUnmounted(() => {
   color: rgba(244, 241, 234, 0.65);
 }
 
+.gallery-filter-bar {
+  margin-top: 26px;
+  margin-bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.gallery-filter-pill {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 241, 234, 0.16);
+  background: rgba(244, 241, 234, 0.04);
+  color: rgba(244, 241, 234, 0.76);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.gallery-filter-pill:hover {
+  border-color: rgba(232, 107, 79, 0.55);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.gallery-filter-pill.is-active {
+  background: #c84b31;
+  border-color: #c84b31;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(200, 75, 49, 0.34);
+}
+
+.filter-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  opacity: 0.78;
+}
+
+.filter-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(244, 241, 234, 0.12);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  line-height: 1;
+}
+
+.gallery-filter-pill.is-active .filter-count {
+  background: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
 .gallery-catalog {
   margin-top: 10px;
 }
@@ -3144,7 +3360,7 @@ onUnmounted(() => {
   z-index: 1;
   width: 100%;
   display: grid;
-  grid-template-columns: 112px minmax(0, 1.85fr) minmax(0, 1fr) 148px;
+  grid-template-columns: 162px minmax(0, 1.8fr) minmax(0, 1fr) 152px;
   gap: 24px;
   align-items: center;
   padding: clamp(28px, 3.6vh, 42px) 12px;
@@ -3180,6 +3396,29 @@ onUnmounted(() => {
 .gallery-row:hover .gallery-idx-num,
 .gallery-row.is-hovered .gallery-idx-num {
   color: #e86b4f;
+}
+
+.gallery-pillar-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 3.5px 9px;
+  border-radius: 999px;
+  background: rgba(244, 241, 234, 0.10);
+  border: 1px solid rgba(244, 241, 234, 0.22);
+  color: #faf7f0;
+  white-space: nowrap;
+}
+
+.gallery-row:hover .gallery-pillar-badge,
+.gallery-row.is-hovered .gallery-pillar-badge {
+  border-color: rgba(232, 107, 79, 0.65);
+  background: rgba(232, 107, 79, 0.20);
+  color: #ffffff;
 }
 
 .gallery-status-pill {
@@ -4055,11 +4294,22 @@ onUnmounted(() => {
   line-height: 1.1;
 }
 
-.side-drawer-assets {
+.side-drawer-pillars {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  color: rgba(244, 241, 234, 0.55);
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.side-pillar-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.side-pillar-kicker {
+  color: #e86b4f;
+  font-weight: 600;
 }
 
 .side-asset-links {
@@ -4071,11 +4321,23 @@ onUnmounted(() => {
 .side-asset-chip {
   text-decoration: none;
   color: #f4f1ea;
-  font-size: 13px;
-  padding: 7px 13px;
+  font-size: 12.5px;
+  padding: 6px 12px;
   border-radius: 999px;
   background: rgba(244, 241, 234, 0.08);
   border: 1px solid rgba(244, 241, 234, 0.16);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.side-asset-chip.is-btn {
+  appearance: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.side-asset-chip:hover {
+  border-color: #e86b4f;
+  background: rgba(232, 107, 79, 0.18);
 }
 
 .side-drawer-foot {
@@ -4318,7 +4580,7 @@ onUnmounted(() => {
   }
 
   .gallery-link-wrap {
-    grid-template-columns: 84px minmax(0, 1.6fr) minmax(0, 1fr) 118px;
+    grid-template-columns: 146px minmax(0, 1.55fr) minmax(0, 1fr) 128px;
     gap: 16px;
   }
 }
@@ -4328,7 +4590,19 @@ onUnmounted(() => {
     grid-template-columns: 1fr;
   }
 
-  .pillars-grid,
+  .capabilities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .capability-card,
+  .capability-card:nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .capability-card:nth-child(5) {
+    grid-column: span 2;
+  }
+
   .stack-grid,
   .topics-grid {
     grid-template-columns: 1fr;
@@ -4428,6 +4702,26 @@ onUnmounted(() => {
   .btn-secondary,
   .btn-ghost {
     justify-content: center;
+  }
+
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-card,
+  .capability-card:nth-child(4),
+  .capability-card:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .gallery-filter-bar {
+    gap: 8px;
+  }
+
+  .gallery-filter-pill {
+    height: 34px;
+    padding: 0 12px;
+    font-size: 12px;
   }
 
   .desktop-works-catalog {

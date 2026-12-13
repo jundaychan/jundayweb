@@ -331,6 +331,22 @@
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
 }
 
+.jd-nav-section-tag {
+  font-family: var(--jd-font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  margin-left: -2px;
+}
+
+@media (max-width: 480px) {
+  .jd-nav-section-tag {
+    display: none;
+  }
+}
+
 /* 桌面端隐藏 VitePress 默认小滑块，改用全站统一的「日刊 / 夜刊」胶囊 */
 @media (min-width: 768px) {
   .VPNavBarAppearance {
@@ -397,7 +413,8 @@
   font-size: 13.5px !important;
   font-weight: 500 !important;
   color: var(--vp-c-text-2) !important;
-  padding: 0 10px !important;
+  padding: 0 12px !important;
+  white-space: nowrap !important;
 }
 
 .VPNavBarMenuLink:hover,
@@ -407,8 +424,10 @@
 
 .VPNavBarMenuGroup .button {
   font-size: 13.5px !important;
+  font-weight: 500 !important;
   color: var(--vp-c-text-2) !important;
-  padding: 0 10px !important;
+  padding: 0 12px !important;
+  white-space: nowrap !important;
 }
 
 .VPNavBarMenuGroup .button:hover,

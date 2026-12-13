@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Junday — 内容营销 · AI · 品牌
+title: Junday — 以 AI 驱动的消费品创新 · AI 培训 × 选品与爆品 × 内容科学
 titleTemplate: false
-description: 用 AI 重构内容营销，做有复利的个人与商业品牌。Junday 个人品牌官网，聚焦内容营销体系、AI 工程落地与长期品牌增长模型。
+description: 打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，用 AI 实战技术、消费品选品量化引擎与内容营销科学工程，把爆品创新从偶然灵感变成可复现的长期复利。
 navbar: false
 footer: false
 pageClass: junday-brand-page

@@ -162,7 +162,7 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 
 ### 图 1：问题型 vs 欲望型 × 脚本/画面 四象限图
 
-需求可以从两个独立维度切开：一刀切**「谁在说」**（脚本说出来 vs 画面直接给），另一刀切**「往哪推」**（摆脱麻烦的问题型 vs 变得更好的欲望型）。
+需求可以从两个独立维度切开：一刀切<strong>「谁在说」</strong>（脚本说出来 vs 画面直接给），另一刀切<strong>「往哪推」</strong>（摆脱麻烦的问题型 vs 变得更好的欲望型）。
 
 <div style="margin: 20px 0; padding: 20px; border-radius: 14px; background: var(--vp-c-bg-soft); border: 1px solid var(--vp-c-divider);">
   <svg viewBox="0 0 820 330" width="100%" role="img" aria-label="问题型与欲望型乘以脚本与画面四象限图" style="display: block; max-width: 820px; margin: 0 auto;">

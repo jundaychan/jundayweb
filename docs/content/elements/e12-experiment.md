@@ -104,7 +104,7 @@ description: 广义实验是画面版的「形容词名词化」。深度精讲4
 
 ### 图 3：拆片必记「双清单」& 描述可视法四步补全
 
-拆解一条素材时，千万不要只记「它做了一个实验」——必须同时列出**「已实验化」**和**「纯描述（说了没演）」**两张清单，右边那张就是下一轮的高胜率拍摄选题池：
+拆解一条素材时，千万不要只记「它做了一个实验」——必须同时列出<strong>「已实验化」</strong>和<strong>「纯描述（说了没演）」</strong>两张清单，右边那张就是下一轮的高胜率拍摄选题池：
 
 <div style="margin:22px 0;padding:18px 16px 14px;border-radius:14px;border:1px solid var(--jd-border);background:var(--jd-surface);">
   <svg viewBox="0 0 780 228" width="100%" style="max-width:780px;height:auto;display:block;margin:0 auto;" role="img" aria-label="双清单对照与描述可视法四步流程图">

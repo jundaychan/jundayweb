@@ -13,7 +13,7 @@ description: 一句台词或一个镜头往往同时承担多个任务。本页�
 **同一个素材（一句话、一个镜头、一个道具）可以同时记在好几个要素下，但每个要素只记它自己管的那一面。**
 :::
 
-真实爆款里的好镜头几乎都是复合的——一句话可能同时在扎痛点、踩老方案、带情绪。拆解时不要陷入非此即彼的争论「它到底归谁」，而是明确**「在这个要素栏下，我记的是它的哪一面」**。各要素视角互相承认，统计时既不会重复膨胀，也不会遗漏高价值信号。
+真实爆款里的好镜头几乎都是复合的——一句话可能同时在扎痛点、踩老方案、带情绪。拆解时不要陷入非此即彼的争论「它到底归谁」，而是明确<strong>「在这个要素栏下，我记的是它的哪一面」</strong>。各要素视角互相承认，统计时既不会重复膨胀，也不会遗漏高价值信号。
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 232" role="img" aria-label="一镜多面立体拆解裁决示意图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
