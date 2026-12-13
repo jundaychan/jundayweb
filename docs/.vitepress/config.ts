@@ -163,6 +163,12 @@ export default defineConfig({
               { text: '组织管理与智能体', link: '/ecommerce/management' },
             ],
           },
+          {
+            text: '商业方法论专题',
+            items: [
+              { text: '企业最小盈利模型分析（互动页）', link: '/min-profit-model.html', target: '_blank' },
+            ],
+          },
         ],
       },
       { text: '常见问题', link: '/faq' },
