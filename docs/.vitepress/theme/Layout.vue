@@ -19,8 +19,8 @@ const route = useRoute()
 
 const isBrandHome = computed(() => frontmatter.value.pageClass === 'junday-brand-page')
 const isProtectedPage = computed(() => isProtectedContentRoute(route.path))
-const shouldLockCurrentPage = computed(
-  () => isProtectedPage.value && (!gateState.checked || !gateState.unlocked),
+const shouldShowLockOverlay = computed(
+  () => isProtectedPage.value && gateState.checked && !gateState.unlocked,
 )
 
 function toggleJournalTheme() {
@@ -79,72 +79,71 @@ watch(
 </script>
 
 <template>
+  <Layout>
+    <template #layout-top>
+      <div v-if="!isBrandHome" class="jd-film-grain" aria-hidden="true"></div>
+    </template>
+
+    <template #nav-bar-title-before>
+      <JundaySealLogo :size="28" class="jd-nav-seal" />
+    </template>
+
+    <template #nav-bar-content-after>
+      <button
+        type="button"
+        class="jd-theme-pill"
+        aria-label="切换日刊暖纸或夜刊深黑模式"
+        @click="toggleJournalTheme"
+      >
+        <svg
+          class="jd-icon-sun"
+          viewBox="0 0 20 20"
+          width="14"
+          height="14"
+          fill="none"
+          aria-hidden="true"
+        >
+          <circle cx="10" cy="10" r="3.8" stroke="currentColor" stroke-width="1.5" />
+          <path
+            d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M15.5 4.5l-1.1 1.1M5.6 14.4l-1.1 1.1"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linecap="round"
+          />
+        </svg>
+        <svg
+          class="jd-icon-moon"
+          viewBox="0 0 20 20"
+          width="14"
+          height="14"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M15.6 12.2A6.2 6.2 0 0 1 7.8 4.4a6.4 6.4 0 1 0 7.8 7.8Z"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <span class="jd-label-day">日刊</span>
+        <span class="jd-label-night">夜刊</span>
+      </button>
+    </template>
+  </Layout>
+
   <PasswordGate
-    v-if="shouldLockCurrentPage"
+    v-if="shouldShowLockOverlay"
     :target-path="route.path"
-    :checking="gateState.checking || !gateState.checked"
+    :checking="gateState.checking"
     @unlocked="handleInlineUnlocked"
   />
-  <template v-else>
-    <Layout>
-      <template #layout-top>
-        <div v-if="!isBrandHome" class="jd-film-grain" aria-hidden="true"></div>
-      </template>
 
-      <template #nav-bar-title-before>
-        <JundaySealLogo :size="28" class="jd-nav-seal" />
-      </template>
-
-      <template #nav-bar-content-after>
-        <button
-          type="button"
-          class="jd-theme-pill"
-          aria-label="切换日刊暖纸或夜刊深黑模式"
-          @click="toggleJournalTheme"
-        >
-          <svg
-            class="jd-icon-sun"
-            viewBox="0 0 20 20"
-            width="14"
-            height="14"
-            fill="none"
-            aria-hidden="true"
-          >
-            <circle cx="10" cy="10" r="3.8" stroke="currentColor" stroke-width="1.5" />
-            <path
-              d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M15.5 4.5l-1.1 1.1M5.6 14.4l-1.1 1.1"
-              stroke="currentColor"
-              stroke-width="1.4"
-              stroke-linecap="round"
-            />
-          </svg>
-          <svg
-            class="jd-icon-moon"
-            viewBox="0 0 20 20"
-            width="14"
-            height="14"
-            fill="none"
-            aria-hidden="true"
-          >
-            <path
-              d="M15.6 12.2A6.2 6.2 0 0 1 7.8 4.4a6.4 6.4 0 1 0 7.8 7.8Z"
-              stroke="currentColor"
-              stroke-width="1.5"
-              stroke-linejoin="round"
-            />
-          </svg>
-          <span class="jd-label-day">日刊</span>
-          <span class="jd-label-night">夜刊</span>
-        </button>
-      </template>
-    </Layout>
-
-    <PasswordGate
-      v-if="gateState.modalOpen"
-      :target-path="gateState.pendingPath"
-      :closable="true"
-      :hard-navigate="true"
-      @close="gateState.modalOpen = false"
-    />
-  </template>
+  <PasswordGate
+    v-else-if="gateState.modalOpen"
+    :target-path="gateState.pendingPath"
+    :closable="true"
+    :hard-navigate="true"
+    @close="gateState.modalOpen = false"
+  />
 </template>

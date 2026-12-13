@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
-import { useData } from 'vitepress'
+import { useData, useRouter } from 'vitepress'
 import {
   brandMeta,
   nowFocus,
@@ -38,6 +38,11 @@ import JundaySealLogo from './JundaySealLogo.vue'
    基础状态：双主题（日刊暖米纸 / 夜刊深曜石黑，全站统一 junday-theme 同步）
    ============================================================ */
 const { isDark } = useData()
+const router = useRouter()
+
+function navigateSecondary(href: string) {
+  void router.go(href)
+}
 const isNight = ref(false)
 const preloaderRef = ref<InstanceType<typeof PreloaderCurtain> | null>(null)
 const readerPanelRef = ref<HTMLElement | null>(null)
@@ -1199,16 +1204,27 @@ onUnmounted(() => {
                     </span>
                   </div>
                 </a>
-                <a
-                  v-if="work.secondaryHref"
-                  :href="work.secondaryHref"
-                  :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
-                  :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
-                  class="gallery-secondary-link"
-                >
-                  <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
+                <template v-if="work.secondaryHref">
+                  <a
+                    v-if="work.secondaryOpenInNewTab"
+                    :href="work.secondaryHref"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="gallery-secondary-link"
+                  >
+                    <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button
+                    v-else
+                    type="button"
+                    class="gallery-secondary-link"
+                    @click="navigateSecondary(work.secondaryHref)"
+                  >
+                    <span>{{ work.secondaryCtaText || '完整知识库' }}</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </template>
               </template>
 
               <template v-else>
@@ -1298,15 +1314,25 @@ onUnmounted(() => {
                   >
                     {{ work.ctaText }} <span aria-hidden="true">→</span>
                   </button>
-                  <a
-                    v-if="work.secondaryHref"
-                    :href="work.secondaryHref"
-                    :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
-                    :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
-                    class="mobile-gallery-secondary"
-                  >
-                    {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
-                  </a>
+                  <template v-if="work.secondaryHref">
+                    <a
+                      v-if="work.secondaryOpenInNewTab"
+                      :href="work.secondaryHref"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mobile-gallery-secondary"
+                    >
+                      {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
+                    </a>
+                    <button
+                      v-else
+                      type="button"
+                      class="mobile-gallery-secondary"
+                      @click="navigateSecondary(work.secondaryHref)"
+                    >
+                      {{ work.secondaryCtaText || '完整知识库' }} <span aria-hidden="true">↗</span>
+                    </button>
+                  </template>
                 </div>
               </div>
             </article>
@@ -3301,6 +3327,7 @@ onUnmounted(() => {
   font-size: 11px;
   font-weight: 600;
   text-decoration: none;
+  cursor: pointer;
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
