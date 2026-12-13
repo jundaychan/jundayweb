@@ -58,3 +58,33 @@
 - 把消费品电商具体提效打法落下去：[电商 AI 实战概览](/ecommerce/index)
 
 > **延伸权威信源**：Andrew Ng / DeepLearning.AI *Evaluation-Driven Development (EDD)*；Anthropic Engineering *Unhobbling & Context Engineering*；MIT / BCG / IBM *Enterprise AI Adoption Studies*。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-guide/testing"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 测试与评测驱动开发（EDD）：上线前的硬门槛</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/fde"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">FDE 篇：每个公司都需要一个「AI 落地负责人」</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">电商与消费品 AI 实战全链路指南</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-landing/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">企业落地 AI 实战：从工具采购到真实 ROI</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/cases"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">案例篇：全球标杆与消费品中小企业 AI 实录</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/productivity"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提效篇：真实数据与企业 AI 投资回报自算表</span></a>
+<a class="jd-backlink-chip" href="/guide/why-ai-matters"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">为什么企业必须立刻用好 AI：老板视角的 ROI 与效率账</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

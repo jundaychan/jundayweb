@@ -254,3 +254,35 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 - **下一篇**：[AI 拆解提示词总控与使用说明](/content/prompts/guide)（把工作流直接接入工业级 AI 提示词集群）
 - **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
 - **延伸参考**：[2026.12 模型对比与选型方案](/models/comparison) ｜ [高阶技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls) ｜ [90 天落地路线图](/content/playbook/roadmap-templates)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/guide"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">AI 拆解提示词总控与使用说明</span></a>
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/guide"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">AI 拆解提示词总控与使用说明</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

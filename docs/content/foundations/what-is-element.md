@@ -189,6 +189,38 @@ description: 要素思维第一性原理：拆解重要、可重复、相对独�
 - [测新与控制变量](/content/workflow/testing-and-attribution)
 - [批量专项提示词](/content/prompts/batch-prompts)
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/foundations/why-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">为什么要做内容科学</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
+<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/why-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">为什么要做内容科学</span></a>
+<a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 **阅读导航** — [← 上一篇：为什么要做内容科学](/content/foundations/why-science) · [下一篇：专项思维 →](/content/foundations/specialized-thinking) · [返回交互总控台](/content-science)

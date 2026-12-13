@@ -185,6 +185,45 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
 - [14 要素拆解提示词](/content/prompts/14-elements-prompts)
 - [90 天路线图与可复制模板](/content/playbook/roadmap-templates)
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/what-is-element"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">什么是要素</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/why-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">为什么要做内容科学</span></a>
+<a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
+<a class="jd-backlink-chip" href="/content/overview/quick-card"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">一页速查卡</span></a>
+<a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">78 条行业黑话与内部术语词典</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 **阅读导航** — [← 上一篇：核心概述与体系全貌](/content/overview/system-map) · [下一篇：20 对易混要素边界裁决表 →](/content/overview/boundaries) · [返回交互总控台](/content-science)

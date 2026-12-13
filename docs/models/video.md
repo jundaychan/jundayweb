@@ -79,3 +79,34 @@ Step 4 · 混剪精修与多平台适配（10 分钟）
 - **先定好视觉锚点**：[2026.12 图片生成模型（Nano Banana 3 / Midjourney V9 / 即梦）](/models/image)
 - **配齐声音与 BGM**：[2026.12 音频、实时语音与音乐模型](/models/audio)
 - **让视频真正带货**：[内容营销科学（用 14 要素乘法模型决定视频拍什么）](/content-science) · [AI 视频工具实测](/tools/video) · [电商 AI 全链路实战](/ecommerce/index)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/models/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">图片生成模型（2026.12）：电商主图分层编辑与 4K 品牌视觉选型</span></a>
+<a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
+<a class="jd-backlink-chip" href="/tools/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 视频工具实测（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">电商与消费品 AI 实战全链路指南</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
+<a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/models/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">图片生成模型（2026.12）：电商主图分层编辑与 4K 品牌视觉选型</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

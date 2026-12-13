@@ -848,3 +848,38 @@ RICE分数 = (Reach × Impact × Confidence) / Effort
 - **提升追问质量**：[提示词工程 10 大技巧（2026.12 实操版）](/prompts/techniques)
 - **进阶沉淀组织资产**：把高频商业角色改造成 [Agent Skills 工作手册](/agent-skills/design)
 - **联动消费品实战工具**：[消费品选品量化体检](/product-selection) · [企业最小盈利模型](/min-profit-model) · [内容营销科学](/content-science)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/prompts/roles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">万能角色扮演提示词（20 个高频企业场景精选）</span></a>
+<a class="jd-backlink-chip" href="/prompts/techniques"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词工程 10 大技巧（2026.12 商业实操版）</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/design"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何设计好的 Agent Skills</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-skills/recommended"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">热门 Skills 与开源模板推荐（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
+<a class="jd-backlink-chip" href="/models/text"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">文字与推理模型（2026.12）：国产四大主力与海外三大旗舰选型</span></a>
+<a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/prompts/roles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">万能角色扮演提示词（20 个高频企业场景精选）</span></a>
+<a class="jd-backlink-chip" href="/prompts/techniques"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词工程 10 大技巧（2026.12 商业实操版）</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

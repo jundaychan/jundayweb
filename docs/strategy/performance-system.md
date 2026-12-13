@@ -226,6 +226,37 @@ SABCD 擅长筛选和奖励单兵精英，但要拉动整个小组的执行力�
 
 绩效体系能把合适的人推向巅峰，但它无法把一个根本不适合的人改造成战神。如果招进来的人一开始就错配，再精妙的 SABCD 也只是在互相折磨。如何从源头用好「招、选、用、留、淘」全链条？请进入下一篇。
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">1</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/anti-pitfalls-checklist"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">老板经营避坑总清单：招人、分钱、合伙、绩效与扩张 30 条高频死坑</span></a>
+<a class="jd-backlink-chip" href="/strategy/equity-and-partners"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">股权设计与合伙人机制：控制权生命线、股权激励与退出底线</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+<a class="jd-backlink-chip" href="/strategy/talent-lifecycle"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">用人、选人、留人与淘汰全链条：构建反内卷的人才供应链</span></a>
+<a class="jd-backlink-chip" href="/strategy/xhs-team-playbook"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">小红书运营团队实操指南：招聘、28 天上岗、SABCD 与矩阵奖金</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 12px;padding:16px 20px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

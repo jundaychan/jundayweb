@@ -717,3 +717,37 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 - **返回板块入口**：[板块 01 · AI 研究（指南首页）](/guide/) · [企业最小盈利模型](/min-profit-model)
 
 > **延伸权威信源**：Andrew Ng / DeepLearning.AI *Agentic Workflows & The Batch*；Anthropic Engineering *Building Effective Agents*；OpenAI *A Practical Guide to Building Agents*。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/guide/what-is-ai"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 AI：消费品与商业操盘手的底层认知课</span></a>
+<a class="jd-backlink-chip" href="/guide/why-ai-matters"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">为什么企业必须立刻用好 AI：老板视角的 ROI 与效率账</span></a>
+<a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
+<a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
+<a class="jd-backlink-chip" href="/tools/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 工具实测对比（2026 年 12 月）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
+<a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
+<a class="jd-backlink-chip" href="/guide/what-is-ai"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 AI：消费品与商业操盘手的底层认知课</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

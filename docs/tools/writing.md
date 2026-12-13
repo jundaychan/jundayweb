@@ -57,3 +57,30 @@
 - 零预算起步直接配齐：**豆包 2.1**（口语文案）+ **Kimi K3**（长文档核对）+ **DeepSeek-V4**（推理与批量脚本）+ **通义千问 Qwen4-Max**（公文表格）。
 - 完整 4 类角色抄作业方案：[2026.12 模型全景对比](/models/comparison)
 - 把写文案 SOP 固化成团队资产：[Agent Skills 实战案例](/agent-skills/cases) · [AI 作图工具实测](/tools/image)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-skills/design"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何设计好的 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/cases"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战案例：消费品与企业 4 套蓝图</span></a>
+<a class="jd-backlink-chip" href="/tools/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图工具实测（2026 年 12 月）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/models/text"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">文字与推理模型（2026.12）：国产四大主力与海外三大旗舰选型</span></a>
+<a class="jd-backlink-chip" href="/tools/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 工具实测对比（2026 年 12 月）</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

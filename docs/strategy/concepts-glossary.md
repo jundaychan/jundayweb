@@ -180,6 +180,36 @@ description: 将战略、财务、分钱激励、组织形态与用人领导力 
 | <strong>29</strong> | <strong>下属力</strong> | 从下属一侧整合领导力与管理力的实战能力：<strong>不只把交代的事「做完」，而是主动交付超预期满意结果</strong>。 | 五大支柱：选对朝阳行业与好领导 → 细节超预期供应 → 跨界重构知识的学习力 → 用数字呈现业绩（牛人说话短但句句带数字）→ 死磕交出结果。高阶武器是<strong>抢占决策链第一步「提议权」</strong>并掌握一线无法被轻易替代的「本地专有信息」。 |
 | <strong>30</strong> | <strong>仆人领导力</strong> | 领导者以「发自内心地服务下属、托举团队成长」为天性，靠感召而非权力压制释放组织最高潜能的领导哲学。 | 与强结果导向的「锦标文化（重赏勇夫、财散人聚）」互为阴阳两极：<strong>锦标文化解决让团队「立刻动起来」，仆人领导力解决让团队「长期心相通」</strong>。西南航空连续 30 多年盈利、老板从「使用人」转向「成就人」正是其商业典范。详见 [文化心智与沟通谈判](/strategy/culture-and-communication)。 |
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
+<a class="jd-backlink-chip" href="/strategy/decision-and-change"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">变革与决策 · 抗偏误决断、危机回路、失败学与组织变革</span></a>
+<a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+<a class="jd-backlink-chip" href="/strategy/equity-and-partners"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">股权设计与合伙人机制：控制权生命线、股权激励与退出底线</span></a>
+<a class="jd-backlink-chip" href="/strategy/leadership-mindset"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">领导力与老板修炼 · 从做事人到做平台者的四阶跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/culture-and-communication"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">文化、团队心智与沟通/谈判/会议三层体系</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 12px;padding:16px 20px;border-radius:12px;border:1px solid var(--jd-border);background:var(--jd-surface-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

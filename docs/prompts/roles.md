@@ -273,3 +273,31 @@ description: 板块 01 · AI 研究轻量角色提示词库。精选自 143K+ St
 - **拉满输出稳定度**：[提示词工程 10 大技巧（2026.12 实操版）](/prompts/techniques)
 - **配对合适模型**：[2026.12 模型全景对比与 4 类角色抄作业方案](/models/comparison)
 - **联动业务战场**：[内容营销科学 · AI 拆解提示词](/content/prompts/guide) · [消费品选品量化体检](/product-selection)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/prompts/business"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">商业决策角色系统提示词（8 套完整高管大脑）</span></a>
+<a class="jd-backlink-chip" href="/prompts/techniques"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词工程 10 大技巧（2026.12 商业实操版）</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/prompts/business"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">商业决策角色系统提示词（8 套完整高管大脑）</span></a>
+<a class="jd-backlink-chip" href="/prompts/techniques"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词工程 10 大技巧（2026.12 商业实操版）</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

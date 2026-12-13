@@ -30,11 +30,12 @@ description: 为 junday.net 或任意中文知识/商业文档生成「一图讲
 底部用一行简洁赤陶红总结条：「{1 句让人过目不忘的老板金句}」
 ```
 
-### 写好概念图 Prompt 的 4 条铁律
+### 写好概念图 Prompt 的 5 条铁律（含「说人话白板图标题」原则）
 1. **一图只讲透 1 个概念**：绝不把 5 个不相关主题硬塞进一张图。
-2. **字数克制**：全图总汉字控制在 **45–90 字** 之间，短词短句优先，字越多越容易笔画发糊。
-3. **必须有视觉隐喻或空间对比**：用木凳、冰山、木桶、天平、瀑布、红线、左右对比把抽象逻辑具象化。
-4. **必须视觉验字**：生成后必须用读图工具逐张检查中文是否清晰零错别字；凡发现错别字、糊字或构图崩坏，立刻单张重生成并覆盖上传 R2。
+2. **说人话白板图标题原则**：主标题和副标题必须用老板/普通人一眼秒懂的大白话，严禁堆砌晦涩英文缩写或顾问黑话；若必须保留专业词，用「专业词说人话：大白话直译」结构（例如「差别阈限说人话：看不出区别就只能打价格战」「购前 6 秒生死线：刷到瞬间怎么留住人」）。
+3. **字数克制**：全图总汉字控制在 **45–90 字** 之间，短词短句优先，字越多越容易笔画发糊。
+4. **必须有视觉隐喻或空间对比**：用木凳、冰山、木桶、天平、瀑布、红线、左右对比把抽象逻辑具象化。
+5. **必须视觉验字**：生成后必须用读图工具逐张检查中文是否清晰零错别字；凡发现错别字、糊字或构图崩坏，立刻单张重生成并覆盖上传 R2。
 
 ---
 
@@ -50,7 +51,7 @@ description: 为 junday.net 或任意中文知识/商业文档生成「一图讲
 ### 2. 图片压缩与 Cloudflare R2 上传
 - 统一用 Pillow 转为 RGB WebP：`quality=86, method=6`（单张约 `120KB–280KB`）。
 - 统一上传至 Cloudflare R2 存储桶 **`junday-cdn`**，对象路径规则：
-  - 概念图解：`concepts/<domain>-<slug>.webp`（前缀：`ai-` / `st-` / `ps-` / `cs-`）
+  - 概念图解：`concepts/<domain>-<slug>.webp`（前缀：`ai-` / `st-` / `ps-` / `sel-` / `cs-` / `br-`）
   - 公开访问域名：**`https://cdn.junday.net/concepts/<slug>.webp`**
 - 上传命令（使用本机已登录的 `wrangler`）：
   ```bash
@@ -83,15 +84,30 @@ python3 skills/junday-concept-infographic/scripts/gen_and_upload.py \
 
 ---
 
-## 四、在 junday.net Markdown / HTML 中的标准嵌入格式
+## 四、在 junday.net 中的「一概念一配图」嵌入密度与完稿闭环规范
 
-为确保 VitePress 兼容 CommonMark HTML-Block（**块内绝对不能有空行！**）与日/夜刊柔和融合，统一使用 `.jd-concept-figure` 容器：
+### 1. 一概念一配图嵌入密度
+- 每篇长文原则上嵌入 **2–4 张**概念图解——文内每讲到一个核心新概念，就紧跟一张手绘商业信息图，把大白话解释变成 3 秒可懂的视觉锚点。
+- **先复用、后补生**：优先检索全站已有 R2 概念图库（`https://cdn.junday.net/concepts/*.webp`）做跨支柱精准复用；遇到尚无配图的新核心概念，再调用本 Skill 补生、验字并上传 R2。
+
+### 2. 标准嵌入容器（严格 0 空行）
+为确保 VitePress 兼容 CommonMark HTML-Block（**块内绝对不能有空行！**）与日/夜刊柔和融合，统一使用带「看大图 ↗」链接的 `.jd-concept-figure` 容器：
 
 ```html
 <figure class="jd-concept-figure">
-  <img src="https://cdn.junday.net/concepts/<slug>.webp" alt="<概念标题>：一图看懂核心逻辑" loading="lazy" decoding="async" />
-  <figcaption><span class="jd-fig-dot"></span><strong>一图看懂 · <概念标题></strong> — <一句话解读></figcaption>
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/<slug>.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：<概念标题>">
+    <img src="https://cdn.junday.net/concepts/<slug>.webp" alt="<概念标题>：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · <概念标题></strong> — <一句话解读></span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/<slug>.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
 </figure>
 ```
 
-> 嵌入后务必核查：1）HTML 块内 0 空行；2）图片 `complete && naturalWidth > 0`；3）桌面 `1440px` 与移动 `390px` 均 0 横向溢出；4）暗黑夜刊下柔和不刺眼。
+### 3. 完稿必跑双向链接网与构建验收
+每次新增配图或更新文档后，必须按顺序执行完稿闭环：
+1. 正文首次提及站内已有概念时，补充大白话正向 Markdown 链接；
+2. **必跑 `npm run docs:backlinks`**，自动刷新全站 `.jd-backlinks` 双向概念链接网并确认幂等；
+3. 运行 `npm run docs:build` 验收 **0 死链、0 裸露 `**`**；
+4. 视觉核查：HTML 块内 0 空行、图片 `complete && naturalWidth > 0`、桌面 `1440px` 与移动 `390px` 均 0 横向溢出、暗黑夜刊下柔和不刺眼。

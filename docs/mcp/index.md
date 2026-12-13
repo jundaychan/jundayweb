@@ -62,3 +62,42 @@
 
 - 立刻动手接通第一个本地/云端 MCP：[MCP 快速上手](/mcp/setup)
 - 回到能力层总架构：[Agent Skills 实战教程](/agent-skills/index) · [RAG 知识库](/rag/index)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/mcp/setup"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 快速上手：10 分钟接通第一个外部系统</span></a>
+<a class="jd-backlink-chip" href="/mcp/ecosystem"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 生态精选：消费品与企业现成可用清单</span></a>
+<a class="jd-backlink-chip" href="/mcp/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">搭建自己的 MCP 服务器：30 分钟接入公司内部系统</span></a>
+<a class="jd-backlink-chip" href="/mcp/security"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 安全须知：防提示词注入、沙箱隔离与人工审批红线</span></a>
+<a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 搭建实战指南：从 0 到生产级运行</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/recommended"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">热门 Skills 与开源模板推荐（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/what"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 篇：企业如何用好 AI 智能体</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/llm"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">大模型篇：选对组合、降级省钱与上下文工程</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">组织管理与智能体：把个人手感沉淀为公司数字资产</span></a>
+<a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
+<a class="jd-backlink-chip" href="/guide/what-is-ai"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 AI：消费品与商业操盘手的底层认知课</span></a>
+<a class="jd-backlink-chip" href="/mcp/security"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 安全须知：防提示词注入、沙箱隔离与人工审批红线</span></a>
+<a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/prompts/techniques"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词工程 10 大技巧（2026.12 商业实操版）</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

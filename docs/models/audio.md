@@ -62,3 +62,32 @@ description: 板块 01 · AI 研究音频产线。2026 年 12 月 MiniMax、豆�
 - **配齐完整视频链路**：[2026.12 视频生成模型（可灵 4.0 / 即梦 Seedance / Veo 3.1）](/models/video)
 - **回到模型全景**：[2026.12 模型全景对比与 4 类角色抄作业方案](/models/comparison) · [模型选择指南总览](/models/index)
 - **让声音服务内容转化**：[内容营销科学（用情绪与脚本五要素打磨口播）](/content-science) · [提示词模板库](/prompts/index)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
+<a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

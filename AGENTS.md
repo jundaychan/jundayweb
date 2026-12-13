@@ -32,7 +32,26 @@
 
 ---
 
-## 三、「一图讲清概念」商业信息图硬规范
+## 三、内容写作三大硬规范（说人话 / 一概念一配图 / 双向链接）
+
+凡为 `junday.net` 撰写、重写或大幅更新任何教程、专栏、案例或方法论文档，**必须同时遵守以下三条不可妥协的内容生产铁律**：
+
+1. **铁律 1 · 必须说人话（零顾问腔、零孤立黑话）**：
+   - **严禁**只丢专业黑话、学术词或英文缩写不解释（如直接甩 `UE`、`MOT`、`差别阈限`、`消费介入度`、`CCPPR`、`逆向 AIDA` 而不讲人话）；
+   - **固定句式**：凡遇专业术语，**先用大白话 + 一句生活/生意具体例子讲明白**，再在括号里附注行业专业词（例如：「扣完货款、快递、退货、投流和 8% 运营税费后，每卖一单口袋里还能净剩多少钱（行话叫单单真净利 UE）」）；
+   - **老板 30 秒结论**：每篇长文开头必须给出直白、可执行的「30 秒掏心窝大实话 / 一句话说人话」导读，让创始人扫一眼立刻明白干不干、怎么干、避什么坑。
+
+2. **铁律 2 · 一概念一配图（统一托管 Cloudflare R2）**：
+   - **拒绝装饰性插画**：绝不配抽象、无信息量的装饰图；文内**每讲到一个核心新概念，就紧跟一张「一图讲清概念」手绘商业信息图**，单篇长文保持 **2–4 张**高密度概念图解；
+   - **先复用、再补生**：写稿前先检索全站已有 R2 概念图库（`https://cdn.junday.net/concepts/*.webp`，支持跨支柱精准复用）；遇到全站尚未覆盖的新概念，立即调用 `junday-concept-infographic` Skill 补生、逐张视觉验字确保零错别字后直传 R2，严禁把大图提交进 Git 仓库。
+
+3. **铁律 3 · 正文正向概念内链 + 自动双向概念链接网（`.jd-backlinks`）**：
+   - **正文主动织网**：正文首次提到站内已有核心概念（含跨支柱概念，如选品 ↔ 品牌 ↔ 战略 ↔ 内容科学 ↔ AI 研究）时，必须顺手加上指向规范路由的 Markdown 内链（如 `[超级价值锚](/selection/value-anchor-scream)`、`[零售九大指标](/strategy/retail-nine-metrics)`）；
+   - **完稿必刷双向网**：新增或修改任何文档后，**必须运行 `npm run docs:backlinks`** 自动重建全站 `.jd-backlinks` 双向概念链接网卡片（脚本幂等、跨支柱优先、自动过滤公开页到私享页的链接防止 401 预取与搜索泄露），再运行 `npm run docs:build` 验收 **0 死链、0 裸露 `**`**。
+
+---
+
+## 四、「一图讲清概念」商业信息图硬规范
 
 凡在本仓库**新增或大幅更新任何教程、方法论、专栏或专题页面**，必须优先遵循以下配图规范：
 
@@ -54,15 +73,16 @@
        </figcaption>
      </figure>
      ```
-   - **CommonMark 铁律**：`<figure class="jd-concept-figure">...</figure>` 块内**严禁出现任何空行**，防止 VitePress Markdown 解析断块导致标签裸露。
+   - **CommonMark 铁律**：`<figure class="jd-concept-figure">...</figure>` 与 `<!-- BACKLINKS:START -->...<!-- BACKLINKS:END -->` 块内**严禁出现任何空行**，防止 VitePress Markdown 解析断块导致标签裸露。
 
 ---
 
-## 四、发布前必过验收清单
+## 五、发布前必过验收清单
 
 每次提交推送 `origin/main` 触发 Cloudflare Pages 部署前，必须全部通过：
-1. `npm run docs:build`（不跳过死链检查）0 报错、0 死链；
-2. 构建产物 `docs/.vitepress/dist` 正文裸露 `**` = 0；
-3. 公开搜索索引 `@localSearchIndex*.js` 确认不含 `/content/`、`/strategy/`、`/brand/` 与 `/selection/`；
-4. 仓库敏感词审计：API Key 模式 = 0，前端与产物明文门控密码 = 0；
-5. 双端验收（桌面 `1440×900` + 移动 `390×844`）：0 裂图（`complete && naturalWidth > 0`）、0 Console/Page Errors、0px 横向溢出。
+1. `npm run docs:backlinks` 运行通过且二次运行 100% 幂等（`filesModified: 0`）；
+2. `npm run docs:build`（不跳过死链检查）0 报错、0 死链；
+3. 构建产物 `docs/.vitepress/dist` 正文裸露 `**` = 0；
+4. 公开搜索索引 `@localSearchIndex*.js` 确认不含 `/content/`、`/strategy/`、`/brand/` 与 `/selection/`；
+5. 仓库敏感词审计：API Key 模式 = 0，前端与产物明文门控密码 = 0，无本机绝对路径泄露；
+6. 双端验收（桌面 `1440×900` + 移动 `390×844`）：0 裂图（`complete && naturalWidth > 0`）、0 Console/Page Errors、0px 横向溢出。

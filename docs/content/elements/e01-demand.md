@@ -5,9 +5,9 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 
 # 01 需求：用户掏钱的那个原点理由
 
-> **一句话定义**：需求就是**用户掏钱的那个理由**，而且必须用他自己会说的大白话写出来。看完开头几秒，用户心里会冒出一句「这东西能帮我……」，省略号里填的那半句话，就是这条内容的需求。
+> **一句话说人话**：别拿开会时的专业黑话糊弄自己！所谓「需求」，说白了就是**顾客愿意掏钱包的那个最直接的理由**，而且必须用他跟朋友聊天会说的大白话写出来。刷到开头 3 秒，观众心里冒出一句「这玩意能帮我……」，后面那半句话就是真需求。
 >
-> 再往深一层：**需求 ＝ 人群 × 场景 × 卡点**——某一类人在某一刻想做成一件事却卡住了。需求分三层，挖到第三层才算挖透；排优先级看「强度 × 广度 × 急度 × 兑现度 ÷ 拥挤度」；怎么开口，取决于用户此刻知道多少。
+> 再往深拆一步：**需求 ＝ 哪类人 × 哪个时刻 × 遇上什么闹心卡点**。找准真需求不仅决定视频能不能爆，也直接决定选品是不是真刚需（详见 [00–04 选品基础概率与替代性](/selection/thirteen-lessons)）；至于怎么去电商评论区找骂得最狠的痛点，可以直接对照 [战略大单品 CCPPR 与差评金矿](/selection/blockbuster-ccppr)。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e01-demand.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：01 需求要素：问题型 vs 欲望型与推拉模型">
@@ -81,8 +81,8 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 </div>
 
 ::: tip 找需求最快的三个来源
-1. **评论区与差评**：在自己和同行的评论区搜「每次」「一到」「之前」「的时候」。
-2. **搜索下拉联想**：在抖音、小红书搜品类词，抄下拉框自动补出来的长尾需求词。
+1. **评论区与差评**：在自己和同行的评论区搜「每次」「一到」「之前」「的时候」，专门扒 1–2 星毒舌差评抄答案（实操拆法见 [战略大单品 CCPPR · 差评金矿](/selection/blockbuster-ccppr)）。
+2. **搜索下拉联想**：在抖音、小红书搜品类词，抄下拉框自动补出来的长尾需求词，先确认这是人人离不开的主干刚需还是可有可无的伪需求（判断标准见 [消费替代性与基础概率](/selection/thirteen-lessons)）。
 3. **同行 Top20 前 3 秒**：按消耗或互动排序，只记他前 3 秒喊了什么需求。
 :::
 
@@ -484,6 +484,49 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 ::: details 参考要点
 不需要。这类用户已在认知第 3 级（知道有问题且在找办法），开头应直接切入[品类 PK](/content/elements/e07-category-pk)拆穿补习班/刷题为什么不灵，再接自己的新解法。
 :::
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
+<a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e09-authority"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">09 权威：人场事六宫格与多层免费背书叠法</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/brand/case-popmart-and-blindbox"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜泡泡玛特、潮玩盲盒与情绪价值商业模式</span></a>
+<a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
+<a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
+<a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
+<a class="jd-backlink-chip" href="/content/elements/global-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">全局四要素总览：需求 · 人群 · 类型 · 特征</span></a>
+<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 <div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">

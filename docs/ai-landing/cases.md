@@ -55,3 +55,28 @@
 
 - 对照自查企业 AI 项目的 8 大死坑：[避坑篇](/ai-landing/pitfalls)
 - 解决「谁来把 AI 焊死进业务」的组织难题：[FDE 篇：设立内部 AI 落地负责人](/ai-landing/fde)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-landing/pitfalls"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">避坑篇：95% 企业 AI 项目失败的 10 大模式</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/fde"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">FDE 篇：每个公司都需要一个「AI 落地负责人」</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-landing/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">企业落地 AI 实战：从工具采购到真实 ROI</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/productivity"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提效篇：真实数据与企业 AI 投资回报自算表</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

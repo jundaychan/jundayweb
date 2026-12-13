@@ -319,7 +319,7 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 03',
-    value: 88,
+    value: 100,
     suffix: '',
     label: '张一图讲清概念图解',
     note: '五大支柱全覆盖 · 暖米手绘商业信息图 · R2 全球加速',
@@ -360,7 +360,7 @@ export const toolStackGroups: ToolStackGroup[] = [
     subtitle: '把爆款玄学拆成可命名、可测新的科学产能',
     items: [
       { name: '14 要素内容拆解体系', role: '外壳 × 内核双轨、乘法木桶与 60 秒时间轴' },
-      { name: 'VitePress + 边缘鉴权架构', role: '47 篇图文知识库、双主题出版与全球边缘加速' },
+      { name: 'VitePress + 边缘鉴权架构', role: '51 篇图文知识库、双主题出版与全球边缘加速' },
       { name: '多模态视觉衍生管线', role: 'Nano Banana 3 / 即梦 Seedance / 可灵 4.0 实战' },
     ],
   },

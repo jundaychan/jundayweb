@@ -206,6 +206,24 @@ description: 深度复盘华为、某电商夫妻 40% 实股反例、晋商身�
   4. <strong>跨行业极限对标 + 例外管理仪表盘</strong>：练速度不学隔壁加油站，直接跨界对标 <strong>F1 赛车 10 秒换胎团队</strong>；练微笑直接对标 <strong>丽思卡尔顿五星酒店</strong>；站长每日盯驾驶舱仪表盘，正常区间按 SOP 自动运转，一旦指标亮红灯立刻触发「例外管理」介入。
 - <strong>成果与可迁移启示</strong>：仅用 3 年，美孚北美 ROA 从 <strong>7% 跃升至 12%（增幅 71%）</strong>。对消费品老板的最大启发有三点：① <strong>战略本质是放弃（放弃那 40% 纯薅羊毛的价格敏感客）</strong>；② 任何「体验好、内容有质感、客服亲和力」等软指标，都可以拆成 10–25 条第三方抽检观测点；③ <strong>战略地图是一把手工程，交给人力部自己画挂在墙上必死无疑</strong>。
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid jd-backlinks-grid--single">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 12px;padding:16px 20px;border-radius:12px;border:1px solid var(--jd-border);background:var(--jd-surface-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

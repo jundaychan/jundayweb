@@ -412,3 +412,42 @@ PK对象	路径1-4	够大(1-5)	够痛(1-5)	够相关(1-5)	AABB可用表达	验�
 - **下一篇**：[类目实战总览 & 跨类目要素借鉴](/content/cases/)（进入定制歌曲、冰箱贴、医美与礼物投放真实全案）
 - **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
 - **全流程回查**：[新品专项顺序与卡关诊断](/content/workflow/new-product-order) ｜ [内容制作流程 SOP](/content/workflow/production-sop) ｜ [P0–P15 提示词库](/content/prompts/14-elements-prompts)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
+<a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/production-sop"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容制作流程 SOP</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/tools-methods"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">36 个内容方法与工具库</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/master-workflow"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高手实操 0→100 还原与一线问答精华</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/production-sop"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容制作流程 SOP</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

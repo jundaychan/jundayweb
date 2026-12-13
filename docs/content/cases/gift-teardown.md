@@ -147,6 +147,41 @@ description: 横跨 48 个聚光带单/客资榜与 161 条私信在投花费数
 
 **延伸阅读**：[类目实战总览 & 跨类目借鉴](/content/cases/) · [实战 01 · 定制歌曲](/content/cases/custom-song) · [实战 02 · 定制冰箱贴](/content/cases/custom-magnet)
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e14-emotion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">14 情绪：全片放大乘数与信任的第三条路径</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反常与双 4 分招牌动作设计</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 **阅读导航** — [← 上一篇：实战 03 · 医美医院 IP 全链路](/content/cases/medical-aesthetics) · [下一篇：一页速查卡（重温总纲） →](/content/overview/quick-card) · [返回交互总控台](/content-science)

@@ -108,3 +108,30 @@
 ---
 
 > **参考致谢**：本文基础流程参考 [gpt-codex 中文教程（MaynorAI）](https://github.com/xianyu110/gpt-codex) 整理并结合 2026 年 12 月最新生态本土化重构，示意图为本站原创。产品价格与入口变化较快，请以官方最新说明为准。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/tools/claude-code-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Claude Code 完全上手指南：最强工程型编程 Agent</span></a>
+<a class="jd-backlink-chip" href="/tools/workbuddy-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">腾讯 WorkBuddy 完全上手指南：国内直连的办公数字同事</span></a>
+<a class="jd-backlink-chip" href="/tools/coding-agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">执行型 Agent 与多 Agent 编排指南（2026 年 12 月）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/tools/claude-code-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Claude Code 完全上手指南：最强工程型编程 Agent</span></a>
+<a class="jd-backlink-chip" href="/tools/coding-agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">执行型 Agent 与多 Agent 编排指南（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/tools/workbuddy-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">腾讯 WorkBuddy 完全上手指南：国内直连的办公数字同事</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

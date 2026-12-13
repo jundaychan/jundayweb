@@ -6,8 +6,8 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
 # 新品上市期媒体与 KOL 投放方法论：节奏、阶梯与转化闭环
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
-  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒核心结论</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>红利消退后的新品冷启动，靠砸几个大 V 或猛投硬广已经必亏无疑——唯一高 ROI 路径是「逆向 AIDA 节奏 + 三层媒体协同」。</strong> 任何新品上市投放必须严守三步顺序：第一步按 <strong>AIDA 决策阶段</strong>配置“硬广覆面 × 社媒种草 × 精准收割”媒体组合，克制用大额促销催熟透支生命周期；第二步按<strong>产品内容容量</strong>挑选精准触点，并同步配齐<strong>转化型、背书型、氛围型</strong>三层内容；第三步<strong>逆向排期</strong>——准备期先建好站内外搜索承接与权威素材，再按“销售场景内 → 垂直社媒 → 泛人群信息流”三轮阶梯放大，边转化边为大促节点蓄水。</div>
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>今天推新品，最容易亏光本钱的死法就是：详情页和口碑还没铺好，一上来就砸钱找几个大 V 或猛投硬广——流量来了全是漏水！</strong> 真正稳赚不赔的顺序刚好要「倒着来」（行话叫<strong>逆向 AIDA 节奏</strong>）：先把承接水池修好（搜索口碑、权威背书、真实评价和好详情页），再按「先赚站内高意向现钱 → 再投垂直达人扩圈种草 → 最后拿跑赢的大 V 素材喂信息流借大促总爆」三轮阶梯放大，千万别靠大额降价去催熟还没听过你的陌生人。</div>
 </div>
 
 <figure class="jd-concept-figure">
@@ -97,7 +97,7 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
 
 许多整合营销能力薄弱的新锐品牌，为了追求当月投放立刻回本，习惯跳过 A/I 阶段的耐心沟通，直接用大力度破价促销去强行催熟认知度极低的新客。
 
-商业底层规律非常残酷：<strong>用户对产品的认知与信任度越低，你为了让他立刻下单就必须给出越狠的折扣</strong>。过度依赖破价促销虽然短期能拉出一条好看的成交曲线，却会迅速透支价格锚点、招来大量无忠诚度的羊毛党，导致新品生命周期被压缩到短短几个月便提前衰亡。成熟的新品上市策略，必然是<strong>以高效的内容沟通缩短决策周期为主，以克制的促销利益做临门一脚为辅</strong>。
+商业底层规律非常残酷：<strong>用户对产品的认知与信任度越低，你为了让他立刻下单就必须给出越狠的折扣</strong>。过度依赖破价促销虽然短期能拉出一条好看的成交曲线，却会迅速透支价格锚点、招来大量无忠诚度的羊毛党，导致新品生命周期被压缩到短短几个月便提前衰亡。成熟的新品上市策略，必然是<strong>以高效的内容沟通缩短决策周期为主，以克制的促销利益做临门一脚为辅</strong>——在砸投放预算前，先确认你的品牌切口够不够锋利（见 [品牌定位与切入点](/brand/positioning-and-entry)），并算清楚整盘生意的动销与盈利健康线（见 [零售九大经营指标](/strategy/retail-nine-metrics)）。
 
 ---
 
@@ -156,7 +156,7 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
 
 ### 阶段 1–3：投放转化期三轮阶梯放量
 
-承接水池一旦修好，即围绕电商平台核心大促节点，启动三轮“先易后难、边转边蓄”的阶梯放量：
+承接水池一旦修好，即围绕电商平台核心大促节点，启动三轮“先易后难、边转边蓄”的阶梯放量；而一旦跑出首批种子销量，必须同步接上 [爆品热启动与私域复购闭环](/selection/hot-launch-fusion)，把公域买来的新客变成能反复复购的老客资产：
 
 | 放量轮次 | 核心目标人群 | 主力渠道组合 | 核心经营目的 |
 | --- | --- | --- | --- |
@@ -179,6 +179,34 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
 3. <strong>提前 10 天逆向排期，素材复用闭环</strong>：正式上市前 10 天先跑站外 SEO 与站内测评达人搭好承接底盘；随后中关村/知乎/小红书硬核横评陆续上线，紧接着把这些权威大 V 横评素材直接打包喂给信息流广告定向触达高意向人群，配合站内搜索广告精准收割，彻底打通了从“专业信任建立”到“高客单下单转化”的最后一公里。
 
 另一净水滤水壶品牌在超级品牌日战役中亦验证了同样逻辑：先用破圈音乐话题制造 4500 万+ 社交认知（Awareness），再用双微一抖 KOL 矩阵与信息流加热筛选出 400 万+ 精准兴趣人群（Interest/Desire），最后拿着自有数据包叠加前期触达人群，用开屏与站内精准广告定向轰炸 6000 万+ 曝光（Action），不仅推动核心爆款日销暴涨 140 倍、新客占比高达 75%，更顺手为下一个大促节点蓄下 73 万+ 可重复收割的高意向人群资产。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
+<a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>
+<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/brand/case-beauty-war"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜HFP × 新锐国货美妆的投放破局与复购拷问</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 ---
 

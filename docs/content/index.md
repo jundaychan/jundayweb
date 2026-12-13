@@ -5,7 +5,9 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
 
 # 内容营销科学
 
-> **一句话定位**：把「一条爆款视频」这个不可复现的整体，拆成 <strong>14 类可命名、可统计、可单独测试、可相乘的最小单元（要素）</strong>；用「专项」批量获取高分要素，再用「乘法组合 + 控制变量测新」建立可复现的内容产能。
+> **一句话说人话**：别再把爆款当成玄学碰运气了！这套体系就是把「一条爆款视频」拆成 **14 个叫得出名字、算得清分数、能单独练、能相乘放大的最小零件（行话叫“要素”）**；先挑 1 个薄弱零件集中练透，再把高分零件拼在一起相乘，让普通团队也能稳稳复制爆款。
+>
+> 如果还没把产品底盘算明白，建议先走 [选品与爆品作战地图](/selection/) 守住不亏钱的底线；等好内容跑出流量后，再用 [品牌定位与长期资产](/brand/) 沉淀溢价，并用 [战略研究与盈利算账](/strategy/) 管住公司利润盘。
 
 <div style="margin:24px 0;padding:22px 20px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 236" role="img" aria-label="内容营销科学三句真言与体系核心全景" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
@@ -207,8 +209,51 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
 
 本知识库由两类互补的一线实战沉淀融合重构而成：**系统方法论骨架**（定义、模型、要素结构、EV 决策表、极简流程）与**真实业务沙盘推演**（AI 教育与消费品实操中的边界条件、判断标准、决策顺序、失败归因与 AI 工程化重构）。
 
-- <strong>方法论回答「是什么」</strong>：提供离散的元素周期表与结构模型；
-- <strong>实战推演回答「怎么判、先做哪个、做错了怎么办」</strong>：解决真实团队里「抄到七八成等于零分」「换壳跑不动」「测新看不出变量」等卡点。
+- **方法论回答「是什么」**：提供离散的元素周期表与结构模型，还能结合 [AI 研究实战指南](/guide/) 搭起批量拆片流水线；
+- **实战推演回答「怎么判、先做哪个、做错了怎么办」**：解决真实团队里「抄到七八成等于零分」「换壳跑不动」「测新看不出变量」等卡点，并与 [选品与爆品双段体系](/selection/)、[品牌资产与心智溢价](/brand/) 无缝咬合。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content/overview/quick-card"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">一页速查卡</span></a>
+<a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
+<a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/why-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">为什么要做内容科学</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">电商与消费品 AI 实战全链路指南</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/growth"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">爆款裂变与获客：消费品业务的 AI 放大器</span></a>
+<a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
+<a class="jd-backlink-chip" href="/content/growth/launch-media-kol"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品上市期媒体与 KOL 投放方法论：节奏、阶梯与转化闭环</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">78 条行业黑话与内部术语词典</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/tools-methods"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">36 个内容方法与工具库</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 ---
 

@@ -88,3 +88,43 @@
 - 给 Skill 接上真实业务数据：[MCP 实战教程](/mcp/index) · [RAG 知识库教程](/rag/index)
 
 > **延伸权威信源**：Anthropic Engineering *Equipping Agents for the Real World with Agent Skills* & *Effective Context Engineering*。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-skills/what"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/design"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何设计好的 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/cases"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战案例：消费品与企业 4 套蓝图</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/recommended"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">热门 Skills 与开源模板推荐（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
+<a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 搭建实战指南：从 0 到生产级运行</span></a>
+<a class="jd-backlink-chip" href="/agent-harness/how"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">怎么搭建 Agent Harness：5 种认证模式、通用原语与选型</span></a>
+<a class="jd-backlink-chip" href="/agent-harness/why"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">为什么要懂 Agent Harness：为什么 90% 的 Agent 死在上线前</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 篇：企业如何用好 AI 智能体</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/fde"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">FDE 篇：每个公司都需要一个「AI 落地负责人」</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/llm"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">大模型篇：选对组合、降级省钱与上下文工程</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/pitfalls"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">避坑篇：95% 企业 AI 项目失败的 10 大模式</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/ai-image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图革命：消费品视觉的成本重构与平权</span></a>
+<a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
+<a class="jd-backlink-chip" href="/guide/what-is-ai"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 AI：消费品与商业操盘手的底层认知课</span></a>
+<a class="jd-backlink-chip" href="/guide/why-ai-matters"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">为什么企业必须立刻用好 AI：老板视角的 ROI 与效率账</span></a>
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

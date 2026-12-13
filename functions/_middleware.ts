@@ -283,7 +283,7 @@ function getSectionCopy(targetPath: string): {
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
       title: '选品与爆品产品学知识库 · 私享访问',
       subtitle:
-        '6 篇职业商品人选品微观十三讲、颈枕产品定义方法论与直播组品策略仅向受邀读者开放，请输入访问密码解锁进入。',
+        '15 篇选品守门 × 爆品进攻双段知识库（23 要素体检、产品定义与战略大单品 14 案例）仅向受邀读者开放，请输入访问密码解锁进入。',
     }
   }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {

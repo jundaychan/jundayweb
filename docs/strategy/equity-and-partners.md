@@ -8,9 +8,9 @@ description: 工资与身股能让骨干「像老板一样想」，只有股权�
 <div style="margin:20px 0 26px;padding:20px 22px;border-radius:14px;border:1px solid rgba(184,74,57,0.32);border-left:4px solid #B84A39;background:var(--vp-c-bg-elv);">
   <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.12em;color:#B84A39;text-transform:uppercase;margin-bottom:8px;">EXECUTIVE BRIEF · 老板 30 秒核心结论</div>
   <div style="font-size:14.5px;line-height:1.78;color:var(--vp-c-text-1);">
-    <div>1. <strong>股权发放四条铁律</strong>：能合作不合伙、能现金不分股、能分红权不给投票权、能用身股绝不轻给注册实股。早年乱发实股且无退出条款，90% 会在公司壮大后反噬控制权与融资。</div>
-    <div style="margin-top:6px;">2. <strong>控制权高于一切</strong>：守住法律三条线（<strong>67% 完全控制 / 51% 相对控制 / 34% 一票否决</strong>）与实战两条线（<strong>大股东持股 ≥ 第二名 2 倍</strong>、严禁 50/50 或 49/51）；善用持股平台、一致行动人、AB 股将「分红权」与「投票权」分离。</div>
-    <div style="margin-top:6px;">3. <strong>没有退出机制的股权，不是激励而是派发</strong>：「先小人后君子，最后都是君子」。签股前必须白纸黑字写死触发条件、估值定价（宽进严出、进出同估值）与回购方式，并用未分红资金池构建股权滚动闭环。</div>
+    <div>1. <strong>分股之前先默念四句保命大白话</strong>：能合作别合伙、能给钱别分股、能给分红别给投票权、能用身股绝不轻给工商实股。创业前两年凭兄弟义气乱发实股、又没写退出条款，90% 会在公司做大时演成股东内战。</div>
+    <div style="margin-top:6px;">2. <strong>控制权是创始人的命根子</strong>：死守法律三条线（<strong>67% 说了全算 / 51% 日常说了算 / 34% 别人能一票否决卡死你</strong>）和实战铁律（<strong>老大股份至少是老二的 2 倍</strong>，千万别搞 50/50 均分）；善用有限合伙持股平台（老板当 GP 占 1% 照样管 100% 投票权）把“分钱权”和“拍板权”拆开。</div>
+    <div style="margin-top:6px;">3. <strong>没写退路的分股，等于白送定时炸弹</strong>：“先小人后君子，最后才都是君子”。发股当天必须把离职怎么退、犯错怎么收、按什么价回购全部白纸黑字钉死，否则人走了还趴在账上永久白拿分红。</div>
   </div>
 </div>
 
@@ -33,9 +33,19 @@ description: 工资与身股能让骨干「像老板一样想」，只有股权�
 2. <strong>共享决策</strong>：一旦进入工商登记与股东会，创始人必须面对「这家公司还是不是我说了算」的治理挑战；
 3. <strong>共写未来</strong>：合伙人不再只是执行 KPI 的雇员，而是共同决定商业模式与战略生死的同行者。
 
-因此，成熟的股权授予绝不是一步到位，而是沿着<strong>六阶渐进路径</strong>严格筛选：
+因此，成熟的股权授予绝不是一步到位，而是沿着<strong>六阶渐进路径</strong>严格筛选（各阶段工具边界对照见[分钱模式横向对比](/strategy/profit-sharing-comparison)与[财务剩余控制权](/strategy/finance-and-control)）：
 
 > <strong>工资/提成</strong>（解决干得动） → <strong>身股</strong>（不出资分红，验证经营能力） → <strong>期权</strong>（用未来换高阶能力，尤其适合外部挖高管） → <strong>限制性注册股权</strong>（经验证的少数核心，配锁定期与退出机制） → <strong>内部/外部合伙人</strong>（投名状出资 + 风险共担） → <strong>命股</strong>（极少数同生死共进退的创始核心）。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：五大分钱模式适用边界一目了然">
+    <img src="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" alt="五大分钱模式适用边界一目了然：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 分钱工具阶梯：先身股验人，再期权/实股绑定</strong> — 注册股权是全公司最昂贵、最难撤回的核武器，务必先用提成、绩效与身股完成多轮经营验证。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
 ---
 
@@ -102,11 +112,15 @@ description: 工资与身股能让骨干「像老板一样想」，只有股权�
 | <strong>一票否决线</strong> | <strong>34%</strong>（或 35%） | 又称「捣蛋线」，单一外部股东跨过即可卡死重大资本运作 | 绝不让单一外部财务股东或纯资源方跨过 34% |
 | <strong>实战防僵局线</strong> | <strong>老大 ≥ 老二 × 2</strong> | 避免两个势均力敌的股东互不服气陷入议事僵局 | <strong>50/50、49/51、55/45</strong> 都是公认的定时炸弹，历史上的明星合伙人散伙案多源于此 |
 
+> <strong>有限合伙持股平台（GP/LP）说人话就是：</strong> 别把 15 个核心员工的名字直接写进主公司工商股东名册里（人一多签个字都凑不齐），而是专门在外面成立一个“小池子”（有限合伙企业）统一持有主公司 20% 股份；员工全当 <strong>LP（只按份拿分红、不管经营投票）</strong>，创始人哪怕只占这个小池子 1% 的 <strong>GP（普通合伙人）</strong>，法律上也天然掌握这整包 20% 股份的 <strong>100% 投票权</strong>！
+
 ---
 
 ## 三、钱权十字象限与退出机制闭环
 
 90% 的股权悲剧，根源在于谈股份之前根本没想清楚：<strong>我作为创始人到底要「钱」还是「权」？对方到底要「钱」还是「权」？</strong>
+
+<strong>“宽进严出、进出同估值”说人话就是：</strong> 进来时按友好内部价买（比如 10 万买 1%）；万一没满 3 年中途走人，只能按原价退回（保护留下拼命的人）；如果干满 3 年和平退休，当初怎么按净资产或 2 倍利润算价进来的，走的时候还按同一套公式算价买回去，大家明明白白、绝不撕破脸。
 
 把「资产收益权（钱）」进一步拆成<strong>分红权、股权增值权、清算剩余财产分配权</strong>三项，再与「决策表决权（权）」交叉，便得到股权设计最核心的心智模型——<strong>钱权十字象限</strong>；而任何落到纸面的股权，都必须同步挂钩<strong>退出机制三维度</strong>。
 
@@ -233,7 +247,52 @@ description: 工资与身股能让骨干「像老板一样想」，只有股权�
 8. <strong>小公司套用大企业复杂法律文本却不讲人情底线</strong>：对于早期小微团队，保持清晰的「老大核心决策 + 明确分红契约 + 留有体面的双轨退出（过错没收 + 友好清退）」比百页僵化协议更有生命力。
 :::
 
-分好顶层股权，稳住了「共担风险」的极少数核心；而对于占公司 90% 的日常经营与中基层执行，如何把战略目标精准拆成每个人的动作、评出高低、发对奖金？这正是下一篇《绩效管理体系》要攻克的核心战场。
+分好顶层股权，稳住了「共担风险」的极少数核心（这也是老板从“干活”跃迁到[做局与做平台](/strategy/leadership-mindset)的成人礼）；而对于占公司 90% 的日常经营与中基层执行，如何把战略目标精准拆成每个人的动作、评出高低、发对奖金？这正是下一篇 [绩效管理体系](/strategy/performance-system) 与 [组织架构演化](/strategy/org-evolution) 要攻克的核心战场。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-leadership-4-stages.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：老板修炼四阶跃迁：从干活到做平台">
+    <img src="https://cdn.junday.net/concepts/st-leadership-4-stages.webp" alt="老板修炼四阶跃迁：从干活到做平台：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 老板修炼四阶跃迁：股权治理是走向“做局/做平台”的入场券</strong> — 敢分钱、锁住权、写死退路，老板才能真正把小作坊做成吸引顶尖合伙人的大平台。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-leadership-4-stages.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+<a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
+<a class="jd-backlink-chip" href="/strategy/leadership-mindset"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">领导力与老板修炼 · 从做事人到做平台者的四阶跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/performance-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">绩效管理体系：SABCD、2332、OKR 与杜邦拆解的实战落地</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/anti-pitfalls-checklist"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">老板经营避坑总清单：招人、分钱、合伙、绩效与扩张 30 条高频死坑</span></a>
+<a class="jd-backlink-chip" href="/strategy/concepts-glossary"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">30 大核心经营与管理概念词典：战略、财务、激励、组织与用人全解</span></a>
+<a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 ---
 

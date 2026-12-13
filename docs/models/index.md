@@ -114,3 +114,34 @@ description: 板块 01 · AI 研究核心选型入口。2026 年 12 月文字推
 - **核心必读**：[2026.12 模型全景对比与 4 类角色抄作业方案](/models/comparison)
 - **按产线深潜**：[文字与推理](/models/text) · [图片生成](/models/image) · [视频生成](/models/video) · [音频与配乐](/models/audio)
 - **配好模型立刻干活**：[提示词模板库](/prompts/index) · [内容营销科学（把模型注入 14 要素拆片）](/content-science) · [选品量化体检](/product-selection)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/models/text"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">文字与推理模型（2026.12）：国产四大主力与海外三大旗舰选型</span></a>
+<a class="jd-backlink-chip" href="/models/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">图片生成模型（2026.12）：电商主图分层编辑与 4K 品牌视觉选型</span></a>
+<a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>
+<a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

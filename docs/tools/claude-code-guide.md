@@ -103,3 +103,35 @@ Anthropic 官方对中国大陆及中资控股企业有严格访问限制；国�
 ---
 
 > **参考致谢**：本文基于 [Claude Code 官方文档](https://code.claude.com/docs/en/overview)、[Anthropic 工程最佳实践](https://www.anthropic.com/product/claude-code) 与 [claude-code-guide 中文指南](https://github.com/claude-code-chinese/claude-code-guide) 精修整理，配图为本站原创示意图。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/tools/workbuddy-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">腾讯 WorkBuddy 完全上手指南：国内直连的办公数字同事</span></a>
+<a class="jd-backlink-chip" href="/tools/codex-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Codex 完全上手指南：让 AI 替你写代码与跑任务</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建 Agent Skills</span></a>
+<a class="jd-backlink-chip" href="/mcp/setup"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 快速上手：10 分钟接通第一个外部系统</span></a>
+<a class="jd-backlink-chip" href="/mcp/security"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 安全须知：防提示词注入、沙箱隔离与人工审批红线</span></a>
+<a class="jd-backlink-chip" href="/tools/coding-agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">执行型 Agent 与多 Agent 编排指南（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/agent-harness/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 实战系列：生产级智能体工程护栏</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/tools/codex-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Codex 完全上手指南：让 AI 替你写代码与跑任务</span></a>
+<a class="jd-backlink-chip" href="/tools/coding-agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">执行型 Agent 与多 Agent 编排指南（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/tools/workbuddy-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">腾讯 WorkBuddy 完全上手指南：国内直连的办公数字同事</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

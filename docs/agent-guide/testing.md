@@ -95,3 +95,37 @@
 - 补齐系统级护栏与验证闭环：[Agent Harness 核心组件](/agent-harness/what)
 
 > **延伸权威信源**：Andrew Ng / DeepLearning.AI *Evaluation-Driven Development (EDD) & Trace Error Analysis*；OpenAI *Evals & Model Degradation Best Practices*；Anthropic Engineering *Demystifying Evals for AI Agents*。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-guide/production"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 上生产：监控、降本路由、沙箱与故障预案</span></a>
+<a class="jd-backlink-chip" href="/agent-harness/what"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 的 11 个核心组件与长程防失忆架构</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">11</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 搭建实战指南：从 0 到生产级运行</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/first-agent"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">搭建你的第一个 Agent：1 小时跑通最小闭环</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/production"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 上生产：监控、降本路由、沙箱与故障预案</span></a>
+<a class="jd-backlink-chip" href="/agent-harness/what"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 的 11 个核心组件与长程防失忆架构</span></a>
+<a class="jd-backlink-chip" href="/agent-harness/why"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">为什么要懂 Agent Harness：为什么 90% 的 Agent 死在上线前</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/llm"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">大模型篇：选对组合、降级省钱与上下文工程</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/pitfalls"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">避坑篇：95% 企业 AI 项目失败的 10 大模式</span></a>
+<a class="jd-backlink-chip" href="/mcp/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">搭建自己的 MCP 服务器：30 分钟接入公司内部系统</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/rag/optimize"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 优化和排错：准确率拉升与成本压降指南</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

@@ -306,6 +306,43 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点原
 一是威胁选错了（外貌恐吓既撞红线又招反感），二是缺效能句导致用户落入「躲开」象限。应把威胁改到「钱与判断的损失」（如「打了两次还是有，可能是做错了层」），并在 5 秒内紧跟效能句（「先在头模判断哪一层，能不做的先帮你划掉」）。
 :::
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e14-emotion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">14 情绪：全片放大乘数与信任的第三条路径</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/blockbuster-cases"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">14 大爆品实战案例大白话速查库：30 万小团队能直接抄啥、千万别碰啥</span></a>
+<a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
+<a class="jd-backlink-chip" href="/selection/new-consumer-criteria"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">新消费品牌选品硬标准：说人话教小团队怎么绕开巨头捡肥肉</span></a>
+<a class="jd-backlink-chip" href="/brand/user-mindset-and-expectation"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">消费预期管理、用户兴奋度曲线与自传播动机</span></a>
+<a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
+<a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 <div style="margin:28px 0 8px;padding:16px 20px;border-radius:14px;background:var(--vp-c-bg-soft);border:1px solid var(--vp-c-border);">
   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
     <a href="/content/elements/e04-feature" style="font-size:13.5px;font-weight:600;color:var(--vp-c-text-1);text-decoration:none;">← 上一要素：04 特征</a>

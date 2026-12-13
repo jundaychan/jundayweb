@@ -211,6 +211,33 @@ description: 企业文化不是贴在墙上的标语，而是老板每天行为�
 - <strong>板书胜过 PPT</strong>：老板与管理者在关键对齐会上尽量用白板手绘逻辑框图（半脱稿），既能倒逼自己理顺底层结构，又能让团队跟上真实推导过程。
 :::
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">1</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/concepts-glossary"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">30 大核心经营与管理概念词典：战略、财务、激励、组织与用人全解</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+<a class="jd-backlink-chip" href="/strategy/leadership-mindset"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">领导力与老板修炼 · 从做事人到做平台者的四阶跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 12px;padding:16px 20px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

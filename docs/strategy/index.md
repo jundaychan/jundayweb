@@ -7,7 +7,7 @@ description: Junday 战略研究专栏总览：面向 AI 驱动消费品创新�
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
   <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒核心结论</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>战略不是年终 PPT，而是用有限资源打穿高 ROI 盈利原点并构建可复制组织机器的系统工程。</strong> 消费品公司真正拉开代差的，从来不是“拼命做加法”，而是把<strong>盈利模型（算得清）→ 战略规划（选得准）→ 财务控制（管得住）→ 组织与激励（放得大）→ 一线团队（打得赢）</strong>串成一套自洽的经营操作系统。先守住一个高毛利增长原点，再用机制与 AI 能力把它放大 100 倍。</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>说人话：战略根本不是年底关在会议室里画出来的 50 页 PPT，而是拿你手里有限的钱和人，先打穿一个稳赚的生意原点，再把它做成普通人照着干也能赚的机器。</strong> 绝大多数消费品公司死得憋屈，不是不够拼，而是“光顾着做加法”——今天开新平台、明天拓新品类、后天猛招人，结果流水涨了、利润赔穿。真正拉开代差的做法，是把<strong>算清真利润（盈利模型）→ 选对低卷战场（战略规划）→ 管住现金不失血（财务控制）→ 搭对架构分对钱（组织与激励）→ 一线团队能复制（实战手册）</strong>串成一套闭环操作系统。</div>
 </div>
 
 <div style="margin:22px 0;padding:18px 22px;border-radius:14px;border:1px solid rgba(184,74,57,0.38);background:linear-gradient(135deg, rgba(184,74,57,0.10) 0%, rgba(200,138,46,0.10) 100%);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
@@ -33,7 +33,17 @@ description: Junday 战略研究专栏总览：面向 AI 驱动消费品创新�
 
 ## 一、消费品创新公司的全景经营闭环
 
-大多数成长型消费品公司陷入内耗，根源在于<strong>用碎片化的局部动作替代系统化的经营闭环</strong>：选品靠灵感、投流看总流水、招人凭感觉、分钱拍脑袋、扩张靠老板透支体力。本专栏将经典管理学底座（波特、杜邦、平衡计分卡、西蒙斯控制杆、科特变革、格雷纳演化）与高周转消费品一线经营法则深度融合，构建出五大环环相扣的经营系统，并与站内三大业务支柱形成双向联动。
+大多数成长型消费品公司陷入内耗，说白了就是<strong>“头疼医头、脚疼医脚”</strong>：选品靠老板拍脑袋、投流只看虚假 GMV、招人凭第一眼缘、分钱看老板心情、扩张全靠老板熬夜硬扛。本专栏把经过百年验证的经典管理学工具（波特竞争、杜邦财务、平衡计分卡、西蒙斯控制杆、科特变革、格雷纳演化）翻译成高周转消费品老板听得懂、明天就能落地的经营操作系统，并与站内[AI 研究](/guide/)、[选品与爆品](/selection/)、[内容科学](/content/)、[品牌研究](/brand/)四大支柱全面打通。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-point-line-plane.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：点线面战略：加法扩张 vs 乘法扩张">
+    <img src="https://cdn.junday.net/concepts/st-point-line-plane.webp" alt="点线面战略：加法扩张 vs 乘法扩张：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 点线面战略：停止盲目做加法，开启复利做乘法</strong> — 先集中兵力打透一个高 ROI 盈利单点，再沉淀傻瓜化 SOP 复制成线，最后跨渠道铺面放大（详见<a href="/strategy/profit-model">企业最小盈利模型</a>）。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-point-line-plane.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 840 370" role="img" aria-label="AI 驱动消费品创新公司全景经营操作系统闭环图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
@@ -175,13 +185,13 @@ description: Junday 战略研究专栏总览：面向 AI 驱动消费品创新�
 
 Junday 战略研究专栏坚持<strong>“第一性原理 × 消费品高周转实战”</strong>双重视角，在每一篇专题中都会显性摊开以下五大经营张力，并给出不同企业规模下的明确选型边界：
 
-| 核心经营张力 | 经典管理学（长周期 / 大组织视角） | 高周转消费品实战（快迭代 / 中小团队视角） | Junday 裁决原则（何时用哪一套） |
+| 核心经营张力 | 经典管理学（长周期 / 大组织视角） | 高周转消费品实战（快迭代 / 中小团队视角） | Junday 裁决原则（说人话怎么选） |
 | --- | --- | --- | --- |
-| **战略目标设定** | 强调 SMART 量化目标与年度财务预算对齐 | 公司层少定虚高销售 KPI，重抓 1–2 个关键策略与经营毛利率 | 流程成熟期用量化预算锁底盘；探索与爆品期用关键策略牵引增量 |
-| **盈利与扩张节奏** | 通过多元化分散风险、追求跨周期协同 | 反对盲目加法，先打透单个高 ROI 盈利原点，再同心复制成线成面 | 用「80/20 双盘切分制」：80% 主业严控 S/A/B/C，20% 探索盘试错 |
-| **财务核算粒度** | 严谨归集固定/间接费用，用 ABC 作业成本法还原客户真利润 | 按天/周核算剔除固定分摊的「经营毛利」，快踩油门快刹车 | 日常经营看经营毛利提速；季度复盘跑 ABC 排查隐形利润黑洞 |
-| **控制与授权边界** | 西蒙斯四杠杆平衡信仰与边界，重视制度与概率文化 | 3–6 人小组织 + 共享中台 + 经营政委，拆清策略与执行职责 | 30 人以下先拆岗建 SOP；50 人以上建前中台与决策内阁过滤噪音 |
-| **失败与淘汰机制** | 承认创新失败必然性，强调失败复盘与知识沉淀 | 严抓人效底线，用 SABCD 与强制分布保证高绩效密度 | <strong>宽容探索型失败，零容忍态度与惰性型平庸</strong>：奖惩与包容分轨并行 |
+| **战略目标设定** | 强调 SMART 量化目标与年度财务预算对齐 | 公司层少定虚高销售 KPI，重抓 1–2 个关键策略与经营毛利率 | 流程稳定了用[预算与平衡计分卡](/strategy/finance-and-control)锁底盘；打新品爆款时用[关键策略 OKR](/strategy/strategic-planning)拉增量 |
+| **盈利与扩张节奏** | 通过多元化分散风险、追求跨周期协同 | 反对盲目加法，先打透单个高 ROI 盈利原点，再同心复制成线成面 | 用[80/20 双盘切分制](/strategy/profit-model)：80% 主业死守 S/A/B/C 真毛利，20% 小队隔离试错 |
+| **财务核算粒度** | 严谨归集固定/间接费用，用 ABC 作业成本法还原客户真利润 | 按天/周核算剔除固定分摊的「经营毛利」，快踩油门快刹车 | 平时每周看[经营毛利](/strategy/profit-model)快决策；每季度跑一次[ABC 作业成本法](/strategy/finance-and-control)抓隐形亏损黑洞 |
+| **控制与授权边界** | 西蒙斯四杠杆平衡信仰与边界，重视制度与概率文化 | 3–6 人小组织 + 共享中台 + 经营政委，拆清策略与执行职责 | 30 人以下先[拆岗建视频 SOP](/strategy/org-evolution)；50 人以上建前中台与决策内阁过滤噪音 |
+| **失败与淘汰机制** | 承认创新失败必然性，强调失败复盘与知识沉淀 | 严抓人效底线，用 [SABCD 绩效](/strategy/performance-system)与强制分布保证高绩效密度 | <strong>宽容探索型失败，零容忍摆烂与敷衍</strong>：试错可以复盘，混日子必须清退 |
 
 ---
 
@@ -236,11 +246,57 @@ Junday 战略研究专栏坚持<strong>“第一性原理 × 消费品高周转�
 
 ## 六、跨板块联动入口
 
-战略与组织决定公司的上限，而 <strong>AI 能力、选品基本面与内容放量</strong> 构成消费品创新公司的三大作战引擎：
+战略与组织决定公司的上限，而 <strong>AI 能力、选品基本面、内容放量与品牌溢价</strong> 共同构成消费品创新公司的五种长期底层能力：
 
-- [AI 研究知识库（/guide/）](/guide/)：把高 ROI 业务动作固化为可复用的 Agent Skill 与活的 SOP。
-- [消费品选品与爆品（/product-selection）](/product-selection)：用 23 要素量化体检品类基本面与单单 UE 真净利。
-- [内容营销科学（/content-science）](/content-science)：用 14 要素拆解与控制变量测新，把流量原点变成工业化产能。
+- [AI 研究知识库（/guide/）](/guide/) & [实战路线图（/roadmap）](/roadmap)：把高 ROI 业务动作固化为可复用的 Agent Skill 与活的 SOP。
+- [消费品选品与爆品（/selection/）](/selection/) & [量化体检（/product-selection）](/product-selection)：用 23 要素量化体检品类基本面与单单 UE 真净利。
+- [内容营销科学（/content-science）](/content-science) & [内容知识库（/content/）](/content/)：用 14 要素拆解与控制变量测新，把流量原点变成工业化产能。
+- [品牌研究专栏（/brand/）](/brand/)：把流量爆品沉淀为[银弹单品势能](/brand/silver-bullet-and-upgrade)、[五感高毛利溢价](/brand/sensory-and-pricing-power)与[老客私域复购](/brand/private-domain-and-loyalty)。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-five-capabilities.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：五种长期底层能力闭环">
+    <img src="https://cdn.junday.net/concepts/ai-five-capabilities.webp" alt="五种长期底层能力闭环：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 五大长期底层能力闭环</strong> — 战略算账管全局，选品守底盘，内容造流量，品牌锁溢价，AI 当放大器，五轮咬合才能跑出穿越周期的复利。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-five-capabilities.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
+<a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
+<a class="jd-backlink-chip" href="/brand/private-domain-and-loyalty"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新锐品牌私域流量真相与电商客户忠诚度模型</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">
   <div style="color:var(--vp-c-text-3);">当前位置：战略研究总览</div>

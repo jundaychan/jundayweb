@@ -78,3 +78,33 @@ Step 3 · 终审校色与多尺寸规范（5 分钟）
 - **进阶电商视觉体系**：[电商 AI 作图实操框架](/ecommerce/image-framework) · [AI 作图工具深度实测](/tools/image)
 - **静图转动态视频**：[2026.12 视频生成模型（可灵 4.0 / 即梦 Seedance / Veo 3.1）](/models/video)
 - **提升主图点击率**：用 [内容营销科学（视觉五要素：同框/超级效果/实验）](/content-science) 指导每一张图该拍什么，用 [选品量化体检](/product-selection) 验证产品视觉表达空间
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/image-framework"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">生图实操框架：从「老板语言」到「4+1」精准指令</span></a>
+<a class="jd-backlink-chip" href="/tools/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图工具实测（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

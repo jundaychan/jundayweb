@@ -8,9 +8,9 @@ description: 告别「今天给提成、明天发奖金、后天送股权」的�
 <div style="margin:20px 0 26px;padding:20px 22px;border-radius:14px;border:1px solid rgba(184,74,57,0.32);border-left:4px solid #B84A39;background:var(--vp-c-bg-elv);">
   <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.12em;color:#B84A39;text-transform:uppercase;margin-bottom:8px;">EXECUTIVE BRIEF · 老板 30 秒核心结论</div>
   <div style="font-size:14.5px;line-height:1.78;color:var(--vp-c-text-1);">
-    <div>1. <strong>激励不是「发奖金」，而是自下而上的分层系统</strong>：基层靠工资、福利、提成、过程奖与 PK 解决「愿意来、干得动」；中层靠身股或级别对赌解决「像老板一样经营」；高层靠期权、实股与合伙解决「共担风险」。层级错配，工具必废。</div>
-    <div style="margin-top:6px;">2. <strong>没有唯一标准答案，只有行业与周期的匹配</strong>：实业/连锁偏重超额利润身股，电商强控组织偏重级别工资与 <strong>SABCD</strong>，高协同组织偏重机制化五段合伙。选型前先判断自身所处的行业流动率与红利周期。</div>
-    <div style="margin-top:6px;">3. <strong>分配制度是企业最强的底层律法</strong>：激励让人不离开，系统不怕人离开，平台让人离不开。先在 <a href="/min-profit-model">最小盈利模型</a> 里算清利润底盘，再把老板想要的和担心的，写成员工看得见、算得清、兑现快的利益机制。</div>
+    <div>1. <strong>分钱不是“看心情发红包”，说人话就是按层级给对钩子</strong>：基层员工在乎“干完马上有钱花”，要用底薪、提成、过程奖和 PK 解决“愿意来、干得动”；中层店长/主管在乎“管好这摊我能拿大头”，要用身股分红或级别对赌让他“像老板一样省钱赚钱”；高层在乎“未来分蛋糕”，才动用期权、实股与合伙。给基层画股权大饼、给高层发小提成，全都会失灵。</div>
+    <div style="margin-top:6px;">2. <strong>没有万能分钱模板，选错流派会害死公司</strong>：实业连锁适合超额利润身股，流量波动大的电商适合市场价级别工资 + <strong>SABCD 绩效</strong>，多店集团适合机制化五段合伙。</div>
+    <div style="margin-top:6px;">3. <strong>分配制度就是公司最硬的法律</strong>：先在 <a href="/min-profit-model">最小盈利模型</a> 里算清利润底盘，再把你最想要的（高毛利、零客诉）和最怕的（压死货、老客流失），写成 5 分钟用计算器就算明白的兑现规则。</div>
   </div>
 </div>
 
@@ -79,16 +79,26 @@ description: 告别「今天给提成、明天发奖金、后天送股权」的�
 
 基层员工的心理需求具备三个鲜明特征：<strong>看得见</strong>（规则直观）、<strong>限期短</strong>（最好周发、月发，绝不拖到年底）、<strong>确定性强</strong>（只要达成动作就 100% 兑现）。
 
-- <strong>海氏岗位分类定底盘</strong>：根据岗位属性配置固浮比——<strong>上山型岗位</strong>（销售、拓客）用低底薪 + 高弹性；<strong>下山型岗位</strong>（研发、技术、核心设计）用高固定 + 节点奖；<strong>平路型岗位</strong>（行政、财务、客服）用稳底薪 + 级别晋升 + 服务质量奖。
+- <strong>海氏岗位分类定底盘（说人话就是：看这岗位像爬山、下山还是走平路）</strong>：<strong>上山型岗位</strong>（销售、商务拓客——多跑一单就多一单业绩）给低底薪 + 高提成；<strong>下山型岗位</strong>（研发、技术、核心视觉——前期攻关苦、一旦做成长期躺享成果）给高固定底薪 + 阶段突破奖；<strong>平路型岗位</strong>（行政、财务、[客服团队](/strategy/cs-team-playbook)——每天工作量稳稳当当）给稳定底薪 + 级别晋升 + 服务质量奖。
 - <strong>提成四原则</strong>：只要启用提成，必须同时满足「<strong>导向一致</strong>（对齐当前最要的利润或新客）、<strong>数量足够</strong>（多干 50% 至少多拿 30% 总收入）、<strong>简单易算</strong>（阶梯不超过 4 阶）、<strong>发放及时</strong>（当月兑现 100% 效力，拖到年终衰减至 30%）」。
-- <strong>过程奖远胜年终奖</strong>：把原本年底一次性发的 13 薪或大额年终奖切碎到月度或关键里程碑发放。基层员工在年底早已忘记年初的拼搏，及时反馈才是行为强化的核心。
-- <strong>低成本杠杆——PK 机制</strong>：在实力相当、产出可量化的团队间发起小额高频 PK（例如用 3000 元奖金池与荣誉榜单撬动超 60% 产能提升），但必须避免强弱悬殊导致弱队摆烂。
+- <strong>过程奖远胜年终奖</strong>：把原本年底一次性发的 13 薪或大额年终奖切碎到月度或关键里程碑发放。基层员工在年底早已忘记年初的拼搏，及时反馈才是行为强化的核心（绩效评级配套见[绩效管理体系](/strategy/performance-system)）。
+- <strong>低成本杠杆——PK 机制</strong>：在实力相当、产出可量化的团队间发起小额高频 PK（例如用 3000 元奖金池与荣誉榜单撬动超 60% 产能提升，可对照[小红书团队内容赛马实战](/strategy/xhs-team-playbook)），但必须避免强弱悬殊导致弱队摆烂。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-performance-sabcd.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：绩效管理：SABCD 强制分布与激励挂钩">
+    <img src="https://cdn.junday.net/concepts/st-performance-sabcd.webp" alt="绩效管理：SABCD 强制分布与激励挂钩：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · SABCD 绩效强制分布与激励挂钩</strong> — 强协同的电商与消费品团队不适合滥发单一提成，通过 SABCD 拉开档次、直接挂钩调薪与功劳奖，既能奖勤罚懒又避免“诸侯割据”。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-performance-sabcd.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
 ### 2. 中层（L3）：解决「像老板一样想和算」
 
 中层管理者（店长、部门经理、车间主任、运营组长）的职责是<strong>综合性的</strong>：既要业绩增长，又要控成本、降损耗、稳团队、带新人、保客户满意度与回款。单纯的「工资 + 销售提成」只能激励他做好一件事，甚至会诱导他为了冲单而透支利润和团队。
 
-在实业与连锁经营体系中，中层最核心的破局工具是<strong>身股（不出资的岗位分红权）</strong>，落地必须完整填满<strong>身股六要素</strong>：
+在实业与连锁经营体系中，中层最核心的破局工具是<strong>身股</strong>。<strong>什么叫“身股”？说人话就是“不用你掏一分钱买股份、也不给你工商投票权，但你只要在这个位置干，就把你管的那家店或那个部门赚来的利润分你一大块；哪天离职走人，分红权自动收回”</strong>（就像一家年净利 100 万的门店，店长不用掏本钱，超出 80 万基准线以上的超额利润直接拿 40% 分红，干劲瞬间拉满）。落地必须完整填满<strong>身股六要素</strong>：
 
 | 要素序号 | 核心问题 | 实操铁律与防雷要点 |
 | --- | --- | --- |
@@ -101,7 +111,7 @@ description: 告别「今天给提成、明天发奖金、后天送股权」的�
 
 ### 3. 高层（L4–L5）：解决「与企业共担风险、共写未来」
 
-当激励到达总监、事业部一号位及联合创始人层级，薪酬与短期分红已不足以锁定长期承诺，必须引入<strong>剩余索取权</strong>（分红权 + 股权增值权 + 剩余财产分配权）。这一层必须守住三条铁律：
+当激励到达总监、事业部一号位及联合创始人层级，薪酬与短期分红已不足以锁定长期承诺，必须引入<strong>剩余索取权</strong>（<strong>说人话就是：扣完工资、货款和税以后，公司真正剩下的利润归谁分、公司卖掉或上市涨了十倍谁能套现</strong>）。这一层必须守住三条铁律：
 - <strong>路径递进</strong>：先用「身股」验证经营担当 → 再用「期权」以未来换取当下高阶能力（尤其适用于外部空降高管）→ 最后对经过验证的少数核心授予「注册股权」或「合伙人资格」；
 - <strong>控制权生命线</strong>：牢记 <strong>67%（完全控制）/ 51%（相对控制）/ 34%（一票否决）</strong> 三道红线，善用有限合伙持股平台、一致行动人、委托投票、AB 股等工具把「分钱权」和「投票权」分离；
 - <strong>先写退出再谈进入</strong>：锁定时间、触发事件（过错/非过错）、退出价格（宽进严出、进出同估值）与退出方式（只转原股东）。具体操盘方法详见 [股权设计与合伙人机制](/strategy/equity-and-partners)。
@@ -180,6 +190,16 @@ description: 告别「今天给提成、明天发奖金、后天送股权」的�
 | <strong>提成立场</strong> | 基层核心引擎，只要守住四原则即可大用 | <strong>坚决反对运营挂提成</strong>，认为易造成「诸侯不听调动」 | 反对纯销售提成，改用利润核算与多维绩效机制替代 |
 | <strong>利润分享态度</strong> | 大胆分：超额利润分 40%–60% 才能点燃中层 | 极度谨慎：仅少数合伙人分享公司级分红，不拆单品利润 | 机制化动态分配：效仿华为虚拟饱和配股，滚动稀释 |
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：五大分钱模式适用边界一目了然">
+    <img src="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" alt="五大分钱模式适用边界一目了然：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 五大分钱模式适用边界</strong> — 选实业身股、改良阿米巴还是级别对赌，核心看你的行业人员流动率与核算清晰度（详拆见<a href="/strategy/profit-sharing-comparison">分钱模式横向对比</a>）。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-profit-sharing-compare.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 四、心理需求工具速查矩阵
@@ -226,9 +246,48 @@ description: 告别「今天给提成、明天发奖金、后天送股权」的�
 把激励体系放进企业长周期治理中看，分配机制只是起点而非终点。企业想要真正摆脱「离了老板就停转、走了能人就塌方」的宿命，必须按顺序完成四层跃迁：
 
 1. <strong>定机制</strong>：用科学分钱系统解决短期动力，让优秀人才<strong>不离开</strong>；
-2. <strong>搭班子</strong>：围绕关键能力补齐核心管理团队，改变老板一人唱独角戏的格局；
+2. <strong>搭班子</strong>：围绕关键能力补齐核心管理团队（参考[用人选人留人](/strategy/talent-lifecycle)与[老板修炼四阶跃迁](/strategy/leadership-mindset)），改变老板一人唱独角戏的格局；
 3. <strong>建系统</strong>：将选品、运营、交付与财务沉淀为标准化流程与数据中台，做到<strong>不怕人离开</strong>（参考 [组织架构演化](/strategy/org-evolution) 与 [财务与控制](/strategy/finance-and-control)）；
-4. <strong>筑平台</strong>：用品牌势能、供应链壁垒与内部创业通道构建高转换成本，让核心骨干<strong>离不开</strong>。
+4. <strong>筑平台</strong>：用[品牌势能](/brand/)、供应链壁垒与内部创业通道构建高转换成本，让核心骨干<strong>离不开</strong>。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/strategy/cs-team-playbook"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">客服团队高转化管理指南：分型、跨界招聘、话术三段位与现金墙</span></a>
+<a class="jd-backlink-chip" href="/strategy/performance-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">绩效管理体系：SABCD、2332、OKR 与杜邦拆解的实战落地</span></a>
+<a class="jd-backlink-chip" href="/strategy/xhs-team-playbook"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">小红书运营团队实操指南：招聘、28 天上岗、SABCD 与矩阵奖金</span></a>
+<a class="jd-backlink-chip" href="/strategy/equity-and-partners"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">股权设计与合伙人机制：控制权生命线、股权激励与退出底线</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+<a class="jd-backlink-chip" href="/strategy/talent-lifecycle"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">用人、选人、留人与淘汰全链条：构建反内卷的人才供应链</span></a>
+<a class="jd-backlink-chip" href="/strategy/leadership-mindset"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">领导力与老板修炼 · 从做事人到做平台者的四阶跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/equity-and-partners"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">股权设计与合伙人机制：控制权生命线、股权激励与退出底线</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+<a class="jd-backlink-chip" href="/strategy/leadership-mindset"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">领导力与老板修炼 · 从做事人到做平台者的四阶跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+<a class="jd-backlink-chip" href="/strategy/strategic-planning"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略规划全流程 · 从环境洞察到超级模型落地</span></a>
+<a class="jd-backlink-chip" href="/strategy/xhs-team-playbook"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">小红书运营团队实操指南：招聘、28 天上岗、SABCD 与矩阵奖金</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 ---
 

@@ -248,6 +248,35 @@ description: 留人的本质是从一开始就选对人。全链条拆解跨界�
 
 当「分钱、分权、绩效、用人」四套硬机制全部咬合之后，企业里真正决定上限的，其实是那些看不见却无处不在的隐形力量：<strong>老板每天的行为投射、组织里的共同体层次、派系暗流，以及把每天的沟通、谈判与会议变成高信噪比执行力的系统方法。</strong>请阅读本板块收官之作——《文化、团队心智与高效沟通/谈判/会议三层体系》。
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">1</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/performance-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">绩效管理体系：SABCD、2332、OKR 与杜邦拆解的实战落地</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/anti-pitfalls-checklist"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">老板经营避坑总清单：招人、分钱、合伙、绩效与扩张 30 条高频死坑</span></a>
+<a class="jd-backlink-chip" href="/strategy/cs-team-playbook"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">客服团队高转化管理指南：分型、跨界招聘、话术三段位与现金墙</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 12px;padding:16px 20px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

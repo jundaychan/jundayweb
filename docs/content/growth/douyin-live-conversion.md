@@ -169,6 +169,26 @@ description: 从零售流通流量入口迁徙与“基于用户协同推荐”�
 1. <strong>达人矩阵探路（建模型 + 造背书）</strong>：优先用垂类中小达人批量跑出高转化脚本与真实人群 HVA 画像，用头腰部达人配合大促节点制造全网背书与瞬时声量；
 2. <strong>品牌自播 + 自产短视频承接（抓复利 + 控毛利）</strong>：一旦跑通单品内容模型，务必组建懂短视频节奏的自有内容团队（或深度嵌入第三方团队联合共创，绝不做甩手掌柜式外包），用<strong>自产定向短视频 + 精准信息流加热 + 日不落品牌自播间</strong>把每一分投流沉淀为自有复购资产。
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid jd-backlinks-grid--single">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>
+<a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
+<a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

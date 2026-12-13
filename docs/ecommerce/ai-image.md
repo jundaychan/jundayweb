@@ -54,3 +54,29 @@
 
 - 学会把老板脑中的画面翻译成稳定出大片的提示词：[生图实操框架（4+1）](/ecommerce/image-framework)
 - 实操 12 套电商主图模板：[AI 作图工具实测](/tools/image)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/image-framework"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">生图实操框架：从「老板语言」到「4+1」精准指令</span></a>
+<a class="jd-backlink-chip" href="/tools/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图工具实测（2026 年 12 月）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ecommerce/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">电商与消费品 AI 实战全链路指南</span></a>
+<a class="jd-backlink-chip" href="/tools/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图工具实测（2026 年 12 月）</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

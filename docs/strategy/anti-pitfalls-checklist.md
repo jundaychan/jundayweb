@@ -203,6 +203,35 @@ description: 综合全库实战教训精编的消费品老板 30 条经营止血
 | <strong>29</strong> | <strong>业务帐与老板个人家底混成一团糊涂账</strong>：没有真实权责发生制利润表，看着银行卡余额做决策。 | 电商预收款、供应商账期与在途退货极易制造「账上很有钱」的致命幻觉，等账期集中挤兑时瞬间崩盘。 | 哪怕只有 5 个人也要独立建账：按月看清<strong>毛利、推广费、退货损、履约费、人效与真实净现金流</strong>六张底牌。 |
 | <strong>30</strong> | <strong>扩张速度超过干部孵化速度</strong>：看见流量红利就疯狂招基层扩店，却没有合格组长与店长带队。 | 缺乏受过价值观与方法论洗礼的中层中枢，新单元必然迅速失控、服务与内容双双变形，反噬品牌基本盘。 | 学海底捞与韩都衣舍前置搭建<strong>后备干部池（一年后要 10 名组长，今天就开始养 15 名储备骨干）</strong>，没有合格带队人宁可不扩新盘。 |
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/strategy/talent-lifecycle"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">用人、选人、留人与淘汰全链条：构建反内卷的人才供应链</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-sharing-comparison"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">分钱模式横向对比：提成、阿米巴、身股、承包与股权的适用边界</span></a>
+<a class="jd-backlink-chip" href="/strategy/equity-and-partners"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">股权设计与合伙人机制：控制权生命线、股权激励与退出底线</span></a>
+<a class="jd-backlink-chip" href="/strategy/performance-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">绩效管理体系：SABCD、2332、OKR 与杜邦拆解的实战落地</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/decision-and-change"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">变革与决策 · 抗偏误决断、危机回路、失败学与组织变革</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 12px;padding:16px 20px;border-radius:12px;border:1px solid var(--jd-border);background:var(--jd-surface-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

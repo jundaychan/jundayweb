@@ -60,3 +60,33 @@ cd dify/docker && cp .env.example .env && docker compose up -d
 
 - 拿 50 道黄金测试题给你的 V1 体检：[Agent 测试和评估](/agent-guide/testing)
 - 给 Agent 补齐私有文档精确检索：[搭建 RAG 知识库](/rag/build)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/mcp/setup"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 快速上手：10 分钟接通第一个外部系统</span></a>
+<a class="jd-backlink-chip" href="/workflow/platforms"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流平台实操指南：n8n / Dify / 飞书 / 钉钉</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/testing"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 测试与评测驱动开发（EDD）：上线前的硬门槛</span></a>
+<a class="jd-backlink-chip" href="/rag/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建企业 RAG 知识库</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 搭建实战指南：从 0 到生产级运行</span></a>
+<a class="jd-backlink-chip" href="/agent-harness/how"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">怎么搭建 Agent Harness：5 种认证模式、通用原语与选型</span></a>
+<a class="jd-backlink-chip" href="/agent-skills/cases"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战案例：消费品与企业 4 套蓝图</span></a>
+<a class="jd-backlink-chip" href="/rag/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建企业 RAG 知识库</span></a>
+<a class="jd-backlink-chip" href="/workflow/recipes"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">消费品与企业常用 6 大工作流配方</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

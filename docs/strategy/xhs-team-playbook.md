@@ -302,6 +302,35 @@ description: 面向消费品与电商老板的小红书运营团队全链路搭�
 | <strong>08</strong> | 让同一家店混搭女装、箱包与饰品 | 人群标签彻底混乱，推荐流精准度断崖下跌 | 严格执行<strong>单店一品类一风格</strong>，矩阵是多店复制而非单店大杂烩 |
 | <strong>09</strong> | 团队沉迷「刷同行点赞养号 7 天」 | 浪费冷启动黄金窗口，且无法改变笔记自身的点击与转化模型 | 确立底层共识：<strong>账号标签由持续发布的垂直内容决定</strong>，非行为玄学 |
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/strategy/performance-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">绩效管理体系：SABCD、2332、OKR 与杜邦拆解的实战落地</span></a>
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 12px;padding:16px 20px;border-radius:12px;border:1px solid var(--jd-border);background:var(--jd-surface-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

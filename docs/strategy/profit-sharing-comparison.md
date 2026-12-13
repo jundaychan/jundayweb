@@ -8,9 +8,9 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 <div style="margin:20px 0 26px;padding:20px 22px;border-radius:14px;border:1px solid rgba(184,74,57,0.32);border-left:4px solid #B84A39;background:var(--vp-c-bg-elv);">
   <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.12em;color:#B84A39;text-transform:uppercase;margin-bottom:8px;">EXECUTIVE BRIEF · 老板 30 秒核心结论</div>
   <div style="font-size:14.5px;line-height:1.78;color:var(--vp-c-text-1);">
-    <div>1. <strong>六大分钱模式构成了从「零分钱」到「近单干」的连续光谱</strong>：工资解决生存底盘，提成/奖金撬动基层产出，阿米巴与身股激活中层经营，股权绑定高层风险共担，而承包制本质是「甩包袱」而非管理升级。</div>
-    <div style="margin-top:6px;">2. <strong>30–100 人是分钱体系的生死分水岭</strong>：30 人以下别硬套阿米巴（财务成本吃光利润），也绝不要轻易用承包制（短期行为必然掏空品牌与资产）；选身股还是选改良阿米巴，取决于老板更看重「利益重绑定」还是「人才可裂变」。</div>
-    <div style="margin-top:6px;">3. <strong>组合使用永远优于单点豪赌</strong>：没有任何一种工具能通吃全公司。用 <a href="/strategy/incentive-system">激励体系总览</a> 的分层思想组合出拳，再在 <a href="/min-profit-model">最小盈利模型</a> 里提前验算安全边际。</div>
+    <div>1. <strong>老板最头疼的不是“分不分钱”，而是“拿什么工具分才不踩坑”</strong>：六大分钱模式就像一把刻度尺，从左到右分别是固定工资（纯打工）→ 提成/奖金（多劳多得）→ 阿米巴（划小团队独立算账）→ 身股（中层不出钱分红）→ 股权（高层真金白银共担风险）→ 承包制（说白了就是甩包袱当甩手掌柜，极易毁品牌）。</div>
+    <div style="margin-top:6px;">2. <strong>30–100 人是分钱最容易翻车的鬼门关</strong>：30 人以下千万别学大厂搞复杂阿米巴（光招经营会计算账就把利润吃光了），更别把门店或店铺直接承包出去；选身股还是选横向赛马，取决于你是重线下门店稳态经营，还是高流动电商打法。</div>
+    <div style="margin-top:6px;">3. <strong>千万别拿一把锤子敲全公司</strong>：按 <a href="/strategy/incentive-system">五层激励金字塔</a> 组合出拳，落地前先在 <a href="/min-profit-model">最小盈利模型</a> 里算一遍最坏和最好两种情况，绝不能赚多了临时反悔。</div>
   </div>
 </div>
 
@@ -122,7 +122,7 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 ### 1. 固定工资：警惕「棘轮效应」与高薪养懒人
 
 工资是所有分配体系的底座，但它存在两个天然的经济规律：
-- <strong>棘轮效应</strong>：工资能涨不能降。一旦在行情好时盲目拉高固定底薪，淡季来临时就会变成压垮现金流的刚性包袱；
+- <strong>棘轮效应（说人话就是“只能往上拧、没法往下退的单向齿轮”）</strong>：旺季行情好，你一拍脑门把运营底薪从 8000 涨到 15000；等淡季来了想往回降 2000，员工立马炸锅走人——结果淡季刚性工资直接压垮现金流；
 - <strong>高薪养懒人</strong>：旱涝保收叠加管理松散，必然滋生怠惰。华为内部调研曾揭示一个反直觉规律：在<strong>吸引人才</strong>时基本工资排第 1，但在<strong>留住人才</strong>时基本工资仅排第 6，排在第 1 的是成长与发展机会。
 
 正确做法是结合岗位特征配比：销售类（上山型）低底薪高弹性，研发技术类（下山型）高底薪配里程碑奖，并用 [用人选人留人](/strategy/talent-lifecycle) 中的「市场价定薪法」锚定薪酬带宽。
@@ -131,7 +131,7 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 
 在传统销售与制造领域，六大提成法（新老客户差异提成、四阶以内阶梯提成、毛利/指导价提成、超指导价提成、计件/产值提成、PK 提成）是点燃一线动能的利器。例如某教培公司早年设了 1% 到 12% 共 12 个阶梯，结果新人前几档几乎拿不到钱大量流失；压缩到 4 阶以内、抬高起步档后，人效立刻翻倍。
 
-但在强协同的电商与流量运营业务中，<strong>单一提成制会暴露出五大结构性缺陷</strong>：
+但在强协同的电商与流量运营业务中，<strong>单一提成制会暴露出五大结构性缺陷</strong>（强协同团队更推荐结合[绩效管理体系](/strategy/performance-system)的 SABCD 评级）：
 1. <strong>万事皆谈钱</strong>：没有提成的事情没人干，跨部门协作成本极高；
 2. <strong>老员工变「诸侯」</strong>：手里握着爆款链接拿高提成的运营，老板根本调不动，也不愿带新人；
 3. <strong>带兵不带将</strong>：一线拿提成比当主管赚得多，优秀业务员拒绝晋升管理岗；
@@ -140,9 +140,9 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 
 ### 3. 阿米巴：原教旨、改良派与本土化水土不服
 
-同样叫「阿米巴」，商业世界里实际上存在三种截然不同的运行版本：
+<strong>什么叫“阿米巴”？原意是会分裂繁殖的单细胞变形虫；说人话就是“把一家大公司切成一个个 3–8 人的独立小核算店，每个小组自己算收入、算成本、算赚了多少钱”。</strong> 但同样叫「阿米巴」，商业世界里实际上存在三种截然不同的运行版本：
 - <strong>京瓷原版阿米巴</strong>：按纵向工序链条切分，极度依赖精细的经营会计（单位时间核算）与日本终身雇佣文化底座，<strong>几乎不与物质分红直接挂钩</strong>，靠哲学与使命驱动；
-- <strong>电商改良版阿米巴</strong>：放弃复杂的纵向内部买卖定价，改为<strong>横向同质小组并行赛马</strong>（如多组运营共抢流量），配合级别工资、定额奖金与内部 PK 升级，<strong>不直接按组净利润分红</strong>；
+- <strong>电商改良版阿米巴</strong>：放弃复杂的纵向内部买卖定价，改为<strong>横向同质小组并行赛马</strong>（如多组运营共抢流量，详见[组织架构演化前中台小组织](/strategy/org-evolution)），配合级别工资、定额奖金与内部 PK 升级，<strong>不直接按组净利润分红</strong>；
 - <strong>照搬翻车版阿米巴</strong>：30 人的小公司盲目模仿大厂搞「内部市场化」，招十几个财务天天算内部交易定价，年增百万管理成本，部门间为了内部结算价吵得不可开交，对外反而丢了客户。
 
 ::: warning 阿米巴启用边界
@@ -152,13 +152,23 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 
 ### 4. 身股：中国民营企业性价比最高的中层过渡器
 
-源于晋商票号的「薪金百两是外人，身股一厘自家人」，身股本质上是<strong>不出资、不可继承、不可转让、无表决权、负盈不负亏的岗位利润分红权</strong>。
+源于晋商票号的「薪金百两是外人，身股一厘自家人」，<strong>说人话就是“在位就能分利润、不用掏本钱、离职自动清零的岗位分红权”</strong>（不出资、不可继承、不可转让、无表决权、负盈不负亏）。
 
 与阿米巴相比，阿米巴偏重「经营核算与哲学训练」，身股偏重「清晰分钱与利益重绑定」；与实股相比，直接让中层掏钱入股往往会踩中三大坑：① 并非所有能干的中层都有积蓄和胆量出资；② 就算掏钱入股也只占 1%–5%，分红体感极弱，反而沦为大锅饭；③ 涉及工商变更与法律退出，日后人掉队了极难收回。<strong>中层激励的稳妥路线，永远是先从身股切入，经受住经营周期检验后再谈期权与实股。</strong>
 
 ### 5. 注册股权（实股）：高层绑定与四大天然缺陷
 
 实股只适用于解决「共担风险、共写未来」的极少数核心层，同时天然伴随<strong>四大缺陷</strong>：<strong>易养懒人</strong>（早年固化股权导致老臣躺平）、<strong>适用面极窄</strong>（只适合对人对岗的高层）、<strong>操作与税务复杂度高</strong>、<strong>让员工出资未必收得上来</strong>。若未提前锁死控制权（67%/51%/34% 三红线）与退出机制，实股就会从动力源变成定时炸弹（详拆见 [股权设计与合伙人机制](/strategy/equity-and-partners)）。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-equity-redlines.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：创始人股权控制权 3 条生命线">
+    <img src="https://cdn.junday.net/concepts/st-equity-redlines.webp" alt="创始人股权控制权 3 条生命线：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 创始人股权控制权 3 条生命线</strong> — 能用现金和身股解决的，绝不轻易动注册实股；一旦发实股，必须先锁死 67%/51%/34% 生命线和退出回购条款。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-equity-redlines.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
 ### 6. 承包制：为什么绝大多数行业必须禁用？
 
@@ -260,6 +270,16 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 | <strong>高人力服务业</strong> | 底薪 + 新老客户差异提成 + PK | 门店身股 / 极少数独立个人业务特例 | 内部裂变孵化（新公司实股） |
 | <strong>科技 / 互联网</strong> | 高固定市场薪 + 里程碑项目奖 | 前置期权（4 年成熟期）+ OKR 突破奖 | 注册实股 + 顶层控制权架构 |
 
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/st-incentive-pyramid.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：五层科学分钱激励金字塔">
+    <img src="https://cdn.junday.net/concepts/st-incentive-pyramid.webp" alt="五层科学分钱激励金字塔：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 五层科学分钱激励金字塔</strong> — 不同行业选型不同，但底层永远遵循分层组合逻辑：基层靠短期及时奖、中层靠身股或赛马对赌、高层靠股权合伙。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/st-incentive-pyramid.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 五、分钱实战的六大反模式清单
@@ -274,6 +294,40 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 :::
 
 分钱的本质不是「老板大方」，而是<strong>用一套严密、可算、可持续的规则，把雇佣关系升级为价值共创关系</strong>。把基层与中层的短期和中长期分钱理顺之后，真正的深水区在于顶层治理：如何给极少数核心骨干分股、保住控制权并写死退出退路？请继续阅读下一篇。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/strategy/talent-lifecycle"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">用人、选人、留人与淘汰全链条：构建反内卷的人才供应链</span></a>
+<a class="jd-backlink-chip" href="/strategy/performance-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">绩效管理体系：SABCD、2332、OKR 与杜邦拆解的实战落地</span></a>
+<a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
+<a class="jd-backlink-chip" href="/strategy/equity-and-partners"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">股权设计与合伙人机制：控制权生命线、股权激励与退出底线</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/strategy/anti-pitfalls-checklist"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">老板经营避坑总清单：招人、分钱、合伙、绩效与扩张 30 条高频死坑</span></a>
+<a class="jd-backlink-chip" href="/strategy/concepts-glossary"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">30 大核心经营与管理概念词典：战略、财务、激励、组织与用人全解</span></a>
+<a class="jd-backlink-chip" href="/strategy/equity-and-partners"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">股权设计与合伙人机制：控制权生命线、股权激励与退出底线</span></a>
+<a class="jd-backlink-chip" href="/strategy/frameworks-atlas"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">29 大经营与战略经典框架速查图谱</span></a>
+<a class="jd-backlink-chip" href="/strategy/incentive-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">激励体系总览：工资、提成、奖金、身股与股权的分层协同</span></a>
+<a class="jd-backlink-chip" href="/strategy/leadership-mindset"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">领导力与老板修炼 · 从做事人到做平台者的四阶跃迁</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 ---
 

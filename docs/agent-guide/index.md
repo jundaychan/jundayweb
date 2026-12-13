@@ -53,3 +53,34 @@
 - 如果你的任务步骤完全固定，建议先用更稳的方案：[工作流自动化](/workflow/index)
 
 > **延伸权威信源**：OpenAI *A Practical Guide to Building Agents*；Andrew Ng / DeepLearning.AI *Agentic Workflows & Evaluation-Driven Development*；Lilian Weng *LLM Powered Autonomous Agents*。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
+<a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/first-agent"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">搭建你的第一个 Agent：1 小时跑通最小闭环</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/testing"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 测试与评测驱动开发（EDD）：上线前的硬门槛</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/production"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 上生产：监控、降本路由、沙箱与故障预案</span></a>
+<a class="jd-backlink-chip" href="/workflow/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流自动化：把重复业务交给确定性流水线</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-harness/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 实战系列：生产级智能体工程护栏</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+<a class="jd-backlink-chip" href="/workflow/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流自动化：把重复业务交给确定性流水线</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

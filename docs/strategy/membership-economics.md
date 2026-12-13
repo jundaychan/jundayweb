@@ -160,6 +160,26 @@ description: 从天时（零售进化从捕食者到同伴）、地利（决策�
 3. <strong>坚守“不满意无条件退会费”的同伴承诺</strong>：如顶级会员制标杆所实践的，敢承诺“如果一年内省下的金额未覆盖年费，差额自动退还或全额退卡”，能瞬间击穿用户的开卡防备心理，反而换来极高的真实留存与口碑裂变；
 4. <strong>用自有品牌构建最终护城河</strong>：大牌低价只能用来获客引流，真正把会员牢牢锁死在体系内、同时赚取合理稳健毛利的，永远是只有你这里才能买到的高质价比自有品牌核心爆品。
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid jd-backlinks-grid--single">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/brand/case-duozhuayu-and-membership"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜多抓鱼 C2B2C 重服务与高粘性会员品牌</span></a>
+<a class="jd-backlink-chip" href="/brand/private-domain-and-loyalty"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新锐品牌私域流量真相与电商客户忠诚度模型</span></a>
+<a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

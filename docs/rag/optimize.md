@@ -69,3 +69,29 @@
 - 系统学习如何用评测驱动开发（EDD）给完整 Agent 做测试与上线监控：[Agent 测试和评估](/agent-guide/testing)
 
 > **延伸权威信源**：Anthropic Engineering *Contextual Retrieval & Context Engineering*；Andrew Ng / DeepLearning.AI *The Batch: Context Pruning, Compaction & Agentic Search*。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/rag/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建企业 RAG 知识库</span></a>
+<a class="jd-backlink-chip" href="/workflow/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流自动化：把重复业务交给确定性流水线</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/testing"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 测试与评测驱动开发（EDD）：上线前的硬门槛</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
+<a class="jd-backlink-chip" href="/rag/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建企业 RAG 知识库</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

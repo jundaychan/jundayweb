@@ -68,3 +68,29 @@
 - 把爆款打法沉淀为公司带不走的组织资产：[组织管理与智能体](/ecommerce/management)
 - 深入系统化的 14 要素爆款内容工程：[内容营销科学知识库](/content/)
 - 实测视频工具搭配：[AI 视频工具实测](/tools/video)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ecommerce/management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">组织管理与智能体：把个人手感沉淀为公司数字资产</span></a>
+<a class="jd-backlink-chip" href="/tools/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 视频工具实测（2026 年 12 月）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ecommerce/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">电商与消费品 AI 实战全链路指南</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/image-framework"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">生图实操框架：从「老板语言」到「4+1」精准指令</span></a>
+<a class="jd-backlink-chip" href="/tools/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 视频工具实测（2026 年 12 月）</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

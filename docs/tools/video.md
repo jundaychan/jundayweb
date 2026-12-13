@@ -48,3 +48,32 @@ OpenAI 已于 **2026 年 4 月 26 日** 正式关停 Sora 消费级网页端与 
 - 准备高质量视频首帧：[AI 作图工具实测](/tools/image)
 - 打通爆款内容要素与批量测新：[电商爆款裂变与获客](/ecommerce/growth)
 - 完整工具与模型成本账单：[2026.12 模型全景对比](/models/comparison)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/tools/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图工具实测（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/growth"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">爆款裂变与获客：消费品业务的 AI 放大器</span></a>
+<a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ecommerce/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">电商与消费品 AI 实战全链路指南</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/growth"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">爆款裂变与获客：消费品业务的 AI 放大器</span></a>
+<a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>
+<a class="jd-backlink-chip" href="/tools/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 工具实测对比（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/tools/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图工具实测（2026 年 12 月）</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

@@ -154,6 +154,24 @@ description: 揭示数字化媒体「信息、资料、知识」三档效力留�
 | <strong>高速放量期（1 → 10）</strong> | <strong>30%</strong>（爆款内容加热放大 + 节点信息流拦截） | <strong>50%</strong>（A 级号年框高频复投 + 持续 20% 预算测新号） | <strong>20%</strong>（随新品拓展同步补齐细分功效词搜索卡位） | A/B 级账号贡献占比 ≥ 60% + 全域综合 ROI 稳步爬升 |
 | <strong>成熟守盘期（10 → 100）</strong> | <strong>35%</strong>（大促节点全域人群再营销定向收割） | <strong>40%</strong>（多 SKU 轮换复投激活老客与泛人群破圈） | <strong>25%</strong>（权威背书更新 + 负面词防御与长尾词垄断） | 品牌主动搜索指数持续增长 + 综合获客成本跑赢大盘均值 |
 
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid jd-backlinks-grid--single">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/brand/case-beauty-war"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜HFP × 新锐国货美妆的投放破局与复购拷问</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
+
 ---
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">

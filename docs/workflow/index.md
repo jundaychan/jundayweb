@@ -116,3 +116,33 @@
 - 当流程分支超过 10 个需要升级自治能力：[Agent 搭建实战指南](/agent-guide/index)
 
 > **延伸权威信源**：Andrew Ng / DeepLearning.AI *Agentic Workflows (4 Design Patterns)*；OpenAI *A Practical Guide to Building Agents*；Anthropic Engineering *Building Effective Agents*。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/workflow/platforms"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流平台实操指南：n8n / Dify / 飞书 / 钉钉</span></a>
+<a class="jd-backlink-chip" href="/workflow/recipes"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">消费品与企业常用 6 大工作流配方</span></a>
+<a class="jd-backlink-chip" href="/agent-guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 搭建实战指南：从 0 到生产级运行</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 搭建实战指南：从 0 到生产级运行</span></a>
+<a class="jd-backlink-chip" href="/ai-landing/fde"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">FDE 篇：每个公司都需要一个「AI 落地负责人」</span></a>
+<a class="jd-backlink-chip" href="/rag/optimize"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 优化和排错：准确率拉升与成本压降指南</span></a>
+<a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
+<a class="jd-backlink-chip" href="/tools/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 工具实测对比（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/workflow/platforms"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流平台实操指南：n8n / Dify / 飞书 / 钉钉</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

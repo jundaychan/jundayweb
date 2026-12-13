@@ -1,21 +1,21 @@
 ---
-title: 选品与爆品 · 上半场守门（23 要素量化体检）× 下半场进攻（战略大单品锻造）双段闭环总览
-description: Junday 选品与爆品终极升级版总览：将「上半场守门（00–23 量化体检 × V2.0 双轨数学方程）」与「下半场进攻（战略大单品 CCPPR 爆品锻造与 14 大实战案例）」熔铸为 15 篇双段闭环作战系统，先定生死排致命伤，再定天下暴力打爆。
+title: 选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览
+description: 说人话的选品与爆品全攻略总览：先把「上半场守门（00–23 要素体检与 V2.0 算账工具）」和「下半场进攻（大单品改造与 14 个实战案例）」串成 15 篇大白话手册，帮你先躲开必亏的坑，再把好产品卖出高毛利。
 ---
 
-# 选品与爆品 · 双段闭环终极总览
+# 选品与爆品 · 说人话的作战总地图
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
-  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒核心结论</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>做爆品有且只有一条生死铁律：先过上半场「选品守门」，再开下半场「爆品进攻」，顺序绝不可逆！</strong> 绝大多数消费品创业团队死在两类对称失误里——要么没算清底盘就直接拍创意、赌网感，把启动资金全烧给无复购、无需求的烂赛道；要么只会盯着红海标品打分算账，却造不出 6 秒穿透心智的溢价大单品。本专栏将<strong>上半场 00–23 量化体检 × V2.0 双轨方程（定生死 / 排致命伤）</strong>、<strong>中段 4 篇经典产品定义与渠道实操</strong>、以及<strong>下半场战略大单品 CCPPR 锻造体系（定天下 / 暴力打爆）</strong>深度咬合为 15 篇完整作战系统，并用<strong>冷启动 ≤ 30 万、V6 必复购、V7 增速门控、全口径 UE（扣 8% 刚性运营税费）与 18 制度合规防注水</strong>五道硬刹车，守住小团队高胜率盈利底线。</div>
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>做爆品只有一条铁律：先过上半场「选品守门」，再开下半场「爆品进攻」，顺序绝不能反！</strong> 见过太多小老板，要么没算清账就直接拍脑袋赌创意，把几十万血汗钱全烧给“没人复购、没人真需要”的烂赛道；要么只会盯着红海通货抠几毛钱成本，造不出让人一眼就想掏钱的高毛利爆品。这套 15 篇专栏，先把<strong>上半场 00–23 项体检 + 算账底线（定生死、排雷）</strong>讲透，再带你走<strong>中段 4 篇产品定义与渠道实操</strong>，最后进<strong>下半场大单品改造（定天下、打爆量）</strong>，并用<strong>启动资金 ≤ 30 万、必须有复购、品类不能萎缩、扣完 8% 运营税费还能赚真钱、绝不碰违规宣传</strong>五道硬刹车，替小团队兜住本钱。</div>
 </div>
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin:22px 0;">
   <div style="padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.38);background:linear-gradient(135deg, rgba(184,74,57,0.10) 0%, rgba(200,138,46,0.08) 100%);display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
     <div>
-      <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">INTERACTIVE CALCULATOR · 站内 0ms 交互计算器</div>
-      <div style="font-family:var(--jd-font-serif),serif;font-size:18.5px;font-weight:700;color:var(--vp-c-text-1);margin-top:5px;">23 要素图谱与 V2.0 双轨方程实时试算</div>
-      <div style="font-size:13.5px;line-height:1.65;color:var(--vp-c-text-2);margin-top:6px;">内置高反差实战样本与 6 条生命线硬熔断，拖动滑块 0 毫秒算出单单 UE 真净利、冷启动 30 万资金安全水位与几何木桶评级。</div>
+      <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">INTERACTIVE CALCULATOR · 站内免费算账工具</div>
+      <div style="font-family:var(--jd-font-serif),serif;font-size:18.5px;font-weight:700;color:var(--vp-c-text-1);margin-top:5px;">23 要素体检表 &amp; V2.0 双轨算账计算器</div>
+      <div style="font-size:13.5px;line-height:1.65;color:var(--vp-c-text-2);margin-top:6px;">把你的备选产品拉进去拉几下进度条，马上算出每一单落袋真净利、30 万够不够启动、有没有踩中 6 条一票否决红线。</div>
     </div>
     <div>
       <a href="/product-selection" style="display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;background:#B84A39;color:#F9F7F2;font-weight:600;font-size:13.5px;border:none;text-decoration:none;white-space:nowrap;">打开站内选品计算器 →</a>
@@ -23,9 +23,9 @@ description: Junday 选品与爆品终极升级版总览：将「上半场守门
   </div>
   <div style="padding:18px 20px;border-radius:14px;border:1px solid rgba(47,111,91,0.38);background:linear-gradient(135deg, rgba(47,111,91,0.10) 0%, rgba(200,138,46,0.08) 100%);display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
     <div>
-      <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#2F6F5B;">PRODUCTION WORKBENCH · 完整生产级 AI 体检与锻造台</div>
+      <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#2F6F5B;">PRODUCTION WORKBENCH · AI 选品体检与爆品改造台</div>
       <div style="font-family:var(--jd-font-serif),serif;font-size:18.5px;font-weight:700;color:var(--vp-c-text-1);margin-top:5px;">Junday 选品体检 × 爆品锻造生产工作台</div>
-      <div style="font-size:13.5px;line-height:1.65;color:var(--vp-c-text-2);margin-top:6px;">集成 Step 1（23 要素与 V2.0 精确数学测算）与 Step 2（战略大单品价值锚、131 表达与评测脚本 AI 实时锻造），支持多场景权重切换与历史存档。</div>
+      <div style="font-size:13.5px;line-height:1.65;color:var(--vp-c-text-2);margin-top:6px;">第一步做完 23 要素打分与财务压测，第二步直接让 AI 帮你出卖点口号、视觉道具和合规评测脚本，还能存档反复对比。</div>
     </div>
     <div>
       <a href="https://xuanpin.junday.net" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;background:#2F6F5B;color:#F9F7F2;font-weight:600;font-size:13.5px;border:none;text-decoration:none;white-space:nowrap;">进入完整生产工作台 ↗</a>
@@ -34,251 +34,316 @@ description: Junday 选品与爆品终极升级版总览：将「上半场守门
 </div>
 
 <figure class="jd-concept-figure">
-  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/sel-system-overview.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：选品与爆品双段闭环体系：上半场守门 × 下半场进攻">
-    <img src="https://cdn.junday.net/concepts/sel-system-overview.webp" alt="选品与爆品双段闭环体系：上半场守门 × 下半场进攻：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/sel-system-overview.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：选品与爆品双段体系：先守门不亏钱，再进攻打爆款">
+    <img src="https://cdn.junday.net/concepts/sel-system-overview.webp" alt="选品与爆品双段体系：先守门不亏钱，再进攻打爆款：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
   </a>
   <figcaption>
-    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 选品与爆品双段闭环体系：上半场守门 × 下半场进攻</strong> — 上半场以 00–23 要素与 V2.0 双轨数学方程做立项冷血风控，下半场以战略大单品 CCPPR、6 秒视觉穿透与 131 表达做溢价爆破，终局借私域复购滚大复利。</span>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 选品与爆品双段作战图</strong> — 上半场拿 00–23 要素和算账公式挡掉烂项目，下半场靠大单品改造、6 秒看懂画面和顺口大口号卖上高价，最后把老客沉淀到私域赚长久复购钱。</span>
     <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/sel-system-overview.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
   </figcaption>
 </figure>
 
 ---
 
-## 一、四段闭环作战架构：从「定生死」到「定天下」再到「赚复利」
+## 一、为什么要「先守门、再进攻」？顺序搞反必交学费
 
-在供给过剩、投流成本持续高企的存量时代，消费品从立项到长红绝不是单点创意的偶然爆发，而是严格按顺序推进的<strong>四段闭环作战工程</strong>：
+跟朋友喝茶聊选品，最常听见两种亏钱故事。
 
-1. <strong>段① · 上半场守门员（00–23 量化体检 × V2.0 数学引擎，定生死）</strong>：在花出第一分研发与拍摄预算前，先穿透需求概率、复购损耗、消费特质、用户体验、七大壁垒与宏观定价 23 要素，同时用 V2.0 双轨方程算清<strong>全口径单单 UE（含 8% 运营税费刚性摊销 + 类目真实退货损耗）</strong>与<strong>冷启动资金 ≤ 30 万</strong>安全线。凡触发红牌硬熔断，直接毙掉换品，绝不靠营销幻想洗白。
-2. <strong>段② · 下半场爆品锻造炉（战略大单品 CCPPR 产品定义与价值锚，定天下）</strong>：对底盘过关（或仅缺差异化与视觉外显的 B+ 候选品）启动精准改造——用“砍-切-聚”与三跨杂交切出高增缝隙，从 1–2 星毒舌差评金矿挖透一级痛点，铸造「可感知 × 可 PK × 难抄袭」价值锚，并优先用零教育成本的<strong>公域 IP 私有化</strong>跃迁至产品 IP 控制点。
-3. <strong>段③ · 内容放量器（6 秒视觉穿透 × 131 表达 × 合规暴力评测，放流量）</strong>：把隐性性能翻译成肉眼秒懂的物理对比道具，用“1 句数学大口号 + 3 个强购买理由 + 1 张可 PK 对比表”重构短视频前 6 秒与详情页前 3 屏，在严格遵守广告法与反不正当竞争法前提下，借小红书精准种草 + KOC 佣金矩阵 1–3 个月热启动冲榜。
-4. <strong>段④ · 长期复利池（私域建档 × 周期补货 × 3–6 个月快反迭代，赚复利）</strong>：公域获客永远越来越贵，从卖出的第 100 单起就必须铺设私域回访、坦诚劝退式信任建立、替芯/周期装补货路径，把老客复购费率压至极低水位，并用高净利复购现金流反哺公域拓新与微迭代。
+第一种是<strong>只顾进攻、不管守门</strong>：看到个漂亮杯子或新奇特小玩具，觉得“拍短视频肯定爆”，砸 20 万开模投流。卖出去几百单才发现，顾客用完一次再也不买，投流越投越亏，最后货全砸在仓库里。
+
+第二种是<strong>只顾守门、不敢进攻</strong>：把纸巾、普通保温杯、公模毛巾的账算得明明白白，但做出来的货跟全网 1000 家一模一样。顾客根本看不出区别，只能一分钱一分钱卷低价，忙活一年赚个寂寞。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/sel-dual-stage-order.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：选品守门 × 爆品进攻顺序铁律">
+    <img src="https://cdn.junday.net/concepts/sel-dual-stage-order.webp" alt="选品守门 × 爆品进攻顺序铁律：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 选品守门 × 爆品进攻顺序铁律</strong> — 先筛出“有人买、有复购、能算正账”的好底盘，再去花心思做差异化包装和短视频放量；底盘错了，营销越猛死得越快。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/sel-dual-stage-order.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
+所以，一个普通小团队把爆品跑通，必须老老实实按<strong>四个先后步骤</strong>走，一步都不能跳：
+
+1. <strong>第一步 · 上半场当守门员（定生死、先排雷）</strong>：一分钱研发和拍摄费都别急着花！先把备选产品放进 [00–04 基础概率](/selection/thirteen-lessons)、[05–12 特质体验](/selection/traits-and-experience)、[13–19 七大护城河](/selection/seven-moats)、[20–23 格局定价](/selection/macro-and-pricing) 过一遍筛子，再算清<strong>每卖一单扣完货款、快递、退货、广告费和 8% 运营税费后，口袋里还能剩多少钱</strong>（行话叫“单单真净利 UE”），顺便看启动资金能不能压在 <strong>30 万以内</strong>。只要踩中一票否决红线，当场换品，绝不幻想“拍条爆款视频就能救活”。
+2. <strong>第二步 · 下半场造大单品（定天下、卖上价）</strong>：底盘过关了，再进入 [战略大单品 CCPPR](/selection/blockbuster-ccppr) 改造。去电商翻 1–2 星毒舌差评挖出最扎心的 [痛点冰山](/content/elements/e05-pain-point)，用跨界组合切出新卖点，再造一个“顾客一眼能看懂、拿来对比稳赢、同行半年抄不走”的 [超级价值锚](/selection/value-anchor-scream)。
+3. <strong>第三步 · 做内容把流量放大（放流量、提转化）</strong>：好东西藏在详情页小字里没人看！用 [6 秒视觉穿越与 MOT](/selection/visual-crossing-mot) 把看不见的好处变成肉眼秒懂的物理小实验（比如拿张纸巾现场测吸油、拿块布现场测防水），再套上 [131 表达模型](/selection/expression-131-pk)（1 句带数字的大口号 + 3 个实在理由 + 1 张合法对比表），借小红书和 KOC 佣金铺量 1–3 个月冲榜。
+4. <strong>第四步 · 拉进私域赚长久钱（赚复利、越做越轻松）</strong>：公域流量永远越来越贵。从卖出第 100 单开始，就要按 [热启动与私域复购](/selection/hot-launch-fusion) 把买过的老客留下来，做好回访、推替换装或周期装，把老客复购的推广成本压到极低，再拿赚到的稳当利润去拉新客。
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-  <svg viewBox="0 0 840 400" role="img" aria-label="选品与爆品双段四步闭环作战系统全景架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <text x="420" y="24" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2" font-family="var(--jd-font-mono),monospace">JUNDAY SELECTION OS · 上半场守门 × 下半场进攻四段闭环作战全景</text>
+  <svg viewBox="0 0 840 400" role="img" aria-label="选品与爆品四步作战全景图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="420" y="24" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2" font-family="var(--jd-font-mono),monospace">JUNDAY SELECTION OS · 先守门不亏钱 × 再进攻打爆款四步路线图</text>
     <rect x="20" y="42" width="188" height="230" rx="13" fill="rgba(184,74,57,0.09)" stroke="#B84A39" stroke-width="1.35" stroke-opacity="0.72" />
-    <text x="34" y="65" fill="#B84A39" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STAGE 01 · 上半场守门</text>
-    <text x="34" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">23 要素 × V2.0 体检</text>
-    <text x="34" y="106" fill="#B84A39" font-size="11.5" font-weight="600">定生死 · 排致命伤</text>
+    <text x="34" y="65" fill="#B84A39" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 01 · 上半场守门</text>
+    <text x="34" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">23 要素 × 算真账</text>
+    <text x="34" y="106" fill="#B84A39" font-size="11.5" font-weight="600">定生死 · 先把烂品拦在门外</text>
     <rect x="34" y="118" width="160" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="44" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">轨道 1：财务硬底线</text>
-    <text x="44" y="152" fill="var(--vp-c-text-2)" font-size="10.5">UE含8%税费 · 启动≤30万</text>
+    <text x="44" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">第一把尺：算清钱袋</text>
+    <text x="44" y="152" fill="var(--vp-c-text-2)" font-size="10.5">扣8%税费赚真钱 · 启动≤30万</text>
     <rect x="34" y="170" width="160" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="44" y="188" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">轨道 2：木桶与熔断</text>
-    <text x="44" y="204" fill="var(--vp-c-text-2)" font-size="10.5">00-23全检 · V6/V7/18合规</text>
+    <text x="44" y="188" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">第二把尺：排掉暗雷</text>
+    <text x="44" y="204" fill="var(--vp-c-text-2)" font-size="10.5">00-23全检 · 复购/增速/合规</text>
     <rect x="34" y="222" width="160" height="36" rx="7" fill="rgba(184,74,57,0.14)" stroke="#B84A39" stroke-opacity="0.45" stroke-dasharray="3 2" />
-    <text x="114" y="244" text-anchor="middle" fill="#B84A39" font-size="11" font-weight="700">❌ 红牌一票毙掉换品</text>
+    <text x="114" y="244" text-anchor="middle" fill="#B84A39" font-size="11" font-weight="700">❌ 踩红线直接换品不硬撑</text>
     <path d="M212 157 L224 157" stroke="#B84A39" stroke-width="2" />
     <polygon points="221,152 229,157 221,162" fill="#B84A39" />
     <rect x="230" y="42" width="188" height="230" rx="13" fill="rgba(200,138,46,0.10)" stroke="#C88A2E" stroke-width="1.35" stroke-opacity="0.72" />
-    <text x="244" y="65" fill="#C88A2E" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STAGE 02 · 下半场锻造</text>
-    <text x="244" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">CCPPR 大单品定义</text>
-    <text x="244" y="106" fill="#C88A2E" font-size="11.5" font-weight="600">定天下 · 造高溢价</text>
+    <text x="244" y="65" fill="#C88A2E" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 02 · 下半场造爆</text>
+    <text x="244" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">大单品差异改造</text>
+    <text x="244" y="106" fill="#C88A2E" font-size="11.5" font-weight="600">定天下 · 让顾客愿付高价</text>
     <rect x="244" y="118" width="160" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="254" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">品类战 &amp; 差评金矿</text>
-    <text x="254" y="152" fill="var(--vp-c-text-2)" font-size="10.5">三跨杂交 · 1-2星毒舌差评</text>
+    <text x="254" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">挖差评 &amp; 跨界组合</text>
+    <text x="254" y="152" fill="var(--vp-c-text-2)" font-size="10.5">翻1-2星差评 · 找新卖点</text>
     <rect x="244" y="170" width="160" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="254" y="188" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">价值锚 &amp; 尖叫公式</text>
-    <text x="254" y="204" fill="var(--vp-c-text-2)" font-size="10.5">可感知×可PK×难抄袭</text>
+    <text x="254" y="188" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">造超级价值锚</text>
+    <text x="254" y="204" fill="var(--vp-c-text-2)" font-size="10.5">摸得着 · 敢对比 · 难抄袭</text>
     <rect x="244" y="222" width="160" height="36" rx="7" fill="var(--vp-c-bg-soft)" stroke="#C88A2E" stroke-opacity="0.45" />
-    <text x="324" y="244" text-anchor="middle" fill="#C88A2E" font-size="11" font-weight="700">公域 IP 私有化跃迁 L6</text>
+    <text x="324" y="244" text-anchor="middle" fill="#C88A2E" font-size="11" font-weight="700">借熟悉词省掉教育费</text>
     <path d="M422 157 L434 157" stroke="#C88A2E" stroke-width="2" />
     <polygon points="431,152 439,157 431,162" fill="#C88A2E" />
     <rect x="440" y="42" width="188" height="230" rx="13" fill="rgba(47,111,91,0.09)" stroke="#2F6F5B" stroke-width="1.35" stroke-opacity="0.72" />
-    <text x="454" y="65" fill="#2F6F5B" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STAGE 03 · 流量爆破</text>
-    <text x="454" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">6 秒视觉与 131 表达</text>
-    <text x="454" y="106" fill="#2F6F5B" font-size="11.5" font-weight="600">放流量 · 转化翻倍</text>
+    <text x="454" y="65" fill="#2F6F5B" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 03 · 流量放量</text>
+    <text x="454" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">6 秒看懂 + 顺口口号</text>
+    <text x="454" y="106" fill="#2F6F5B" font-size="11.5" font-weight="600">放流量 · 让转化率翻倍</text>
     <rect x="454" y="118" width="160" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="464" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">性能颜值视觉穿越</text>
-    <text x="464" y="152" fill="var(--vp-c-text-2)" font-size="10.5">MOT 首因 6 秒物理演示</text>
+    <text x="464" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">把好处演给肉眼看</text>
+    <text x="464" y="152" fill="var(--vp-c-text-2)" font-size="10.5">前6秒做直观物理小实验</text>
     <rect x="454" y="170" width="160" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="464" y="188" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">131 数学大口号</text>
-    <text x="464" y="204" fill="var(--vp-c-text-2)" font-size="10.5">合规暴力自测 · 双夸上位</text>
+    <text x="464" y="204" fill="var(--vp-c-text-2)" font-size="10.5">说清数字 · 合法做对比</text>
     <rect x="454" y="222" width="160" height="36" rx="7" fill="var(--vp-c-bg-soft)" stroke="#2F6F5B" stroke-opacity="0.45" />
-    <text x="534" y="244" text-anchor="middle" fill="#2F6F5B" font-size="11" font-weight="700">KOC 热启动 1-3 月冲榜</text>
+    <text x="534" y="244" text-anchor="middle" fill="#2F6F5B" font-size="11" font-weight="700">达人种草 1-3 月冲榜单</text>
     <path d="M632 157 L644 157" stroke="#2F6F5B" stroke-width="2" />
     <polygon points="641,152 649,157 641,162" fill="#2F6F5B" />
     <rect x="650" y="42" width="170" height="230" rx="13" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" stroke-width="1.35" />
-    <text x="664" y="65" fill="var(--vp-c-text-2)" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STAGE 04 · 复利收割</text>
-    <text x="664" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">私域复购与快反</text>
-    <text x="664" y="106" fill="#B84A39" font-size="11.5" font-weight="600">赚多久 · 滚大复利</text>
+    <text x="664" y="65" fill="var(--vp-c-text-2)" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 04 · 复利收割</text>
+    <text x="664" y="88" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">留住老客滚雪球</text>
+    <text x="664" y="106" fill="#B84A39" font-size="11.5" font-weight="600">赚长久 · 摆脱广告绑架</text>
     <rect x="664" y="118" width="142" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="674" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">私域建档与替芯</text>
-    <text x="674" y="152" fill="var(--vp-c-text-2)" font-size="10.5">老客复购费率压至 ≤5%</text>
+    <text x="674" y="136" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">私域建档推替芯</text>
+    <text x="674" y="152" fill="var(--vp-c-text-2)" font-size="10.5">老客复购成本压到≤5%</text>
     <rect x="664" y="170" width="142" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="674" y="188" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">3-6 月快反迭代</text>
-    <text x="674" y="204" fill="var(--vp-c-text-2)" font-size="10.5">差评驱动 2.0/3.0 升级</text>
+    <text x="674" y="188" fill="var(--vp-c-text-1)" font-size="11.5" font-weight="700">3-6 月快改新版</text>
+    <text x="674" y="204" fill="var(--vp-c-text-2)" font-size="10.5">照着老客差评升2.0版</text>
     <rect x="664" y="222" width="142" height="36" rx="7" fill="var(--vp-c-bg-elv)" stroke="#B84A39" stroke-opacity="0.4" />
-    <text x="735" y="244" text-anchor="middle" fill="#B84A39" font-size="11" font-weight="700">高净利反哺公域拓新</text>
+    <text x="735" y="244" text-anchor="middle" fill="#B84A39" font-size="11" font-weight="700">拿复购利润再去拉新客</text>
     <rect x="20" y="290" width="800" height="92" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
-    <text x="420" y="313" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="10.5" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ECOSYSTEM SYNERGY · 全站跨专栏联动闭环</text>
+    <text x="420" y="313" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="10.5" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">全站联动 · 选品不是孤军奋战，还要和这四个专栏打配合</text>
     <rect x="38" y="326" width="178" height="42" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="127" y="344" text-anchor="middle" fill="#B84A39" font-size="12" font-weight="700">战略研究（/strategy/）</text>
-    <text x="127" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">最小盈利模型与经营毛利</text>
+    <text x="127" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">算最小盈利模型与总账</text>
     <rect x="233" y="326" width="178" height="42" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="322" y="344" text-anchor="middle" fill="#2F6F5B" font-size="12" font-weight="700">内容科学（/content-science）</text>
-    <text x="322" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">14 要素把爆品卖点放量</text>
+    <text x="322" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">把爆品卖点拍成爆单视频</text>
     <rect x="428" y="326" width="178" height="42" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="517" y="344" text-anchor="middle" fill="#C88A2E" font-size="12" font-weight="700">品牌研究（/brand/）</text>
-    <text x="517" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">将大单品沉淀为品牌资产</text>
+    <text x="517" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">把一个爆品做成值钱品牌</text>
     <rect x="623" y="326" width="178" height="42" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
     <text x="712" y="344" text-anchor="middle" fill="#B84A39" font-size="12" font-weight="700">AI 研究（/guide/）</text>
-    <text x="712" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">AI 差评挖掘与立项自动化</text>
+    <text x="712" y="360" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="10.5">用 AI 批量扒差评提速</text>
   </svg>
 </div>
 
 ---
 
-## 二、全专栏 15 篇终极双段闭环导航地图
+## 二、23 要素全景长啥样？15 篇文章怎么读最省事？
 
-本专栏共沉淀 <strong>15 篇出版级深度手册（本总览 + 上半场守门 4 篇 + 经典产品定义与渠道 4 篇 + 下半场战略大单品进攻 6 篇）</strong>，并与站内 [交互计算器](/product-selection) 及 [生产工作台](https://xuanpin.junday.net) 无缝打通。
+很多人一听“23 个选品要素”就头大，觉得背不下来。其实根本不用背！<strong>说人话就是：给一个产品做全身 5 项体检</strong>——先看有人买不买（00–04），再看有没有暗坑、顾客顺不顺手（05–12），接着看同行抄不抄得走（13–19），最后看大环境顺不顺风、能不能定高价（20–23）。
 
-### 第一阵营 · 上半场守门：00–23 量化体检终极升级版（4 篇，定生死）
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ps-23-factors-5-modules.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：23 个选品要素五大体检模块全景图">
+    <img src="https://cdn.junday.net/concepts/ps-23-factors-5-modules.webp" alt="23 个选品要素五大体检模块全景图：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 23 要素五大体检模块全景</strong> — 把 23 个选品判断收拢进“基础概率、消费特质、用户体验、七大壁垒、宏观定价”五大抽屉，立项前照单打勾就行。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ps-23-factors-5-modules.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
-彻底取代早期零散选品笔记，完整覆盖 <strong>00–23 全量 24 张底层选品决策框架</strong>、6 条生命线红牌熔断、V6 必复购与 V7 增速硬门控：
+本专栏一共 <strong>15 篇大白话手册（本总览 + 上半场守门 4 篇 + 产品实操 4 篇 + 下半场爆品进攻 6 篇）</strong>，还直接连着站内的 [23 要素选品计算器](/product-selection) 和 [生产工作台](https://xuanpin.junday.net)：
+
+### 第一阵营 · 上半场守门：23 要素体检避坑（4 篇，决定做不做）
+
+先把 00–23 这 24 张底牌摸透，专门帮你挡掉那些看着热闹、一干就亏的烂赛道：
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:14px;margin:18px 0 24px;">
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">MODULE 01 · 00–04 基础概率底座</div>
-    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">概率本质、4P 上下限与基础 5 级梯队</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">确立选品概率本质与 4P 利润上下限；深度拆透 01 替代性（决策树主干+三层竞争）、02 复购率（损耗速度+V6 硬门控）、03 叠加性、04 普及度与 5 级梯队裁决。</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">模块一 · 00–04 有人买吗、会再买吗</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">买单概率、4P 赚钱账与 5 级好卖榜</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">讲透为啥“好用”根本不算选品标准；用 01 替代性、02 复购率、03 叠加性、04 普及度把产品排成 5 档，一眼踢掉伪需求。</div>
     <a href="/selection/thirteen-lessons" style="color:#B84A39;font-weight:700;font-size:13px;text-decoration:none;">进入模块一（00–04）→</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">MODULE 02–03 · 05–12 特质与体验</div>
-    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">消费特质排雷与用户体验四维</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">拆透 05 三类节点、06 高权重 3 秒视觉触发、07 单一/多样性极端、08 伴生品类红牌排雷；串联 09 认知拐点、10 理解/观察/尝试、11 相容性脱域再植入、12 利益四象限。</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">模块二&amp;三 · 05–12 压不压货、顺不顺手</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">躲开库存配件暗雷，让顾客第一眼就想买</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">避开 05 换季压死货、06 找错渠道、07 尝鲜不复购、08 配件做不大；再用 09–12 把东西做得一看就懂、顺手好用、当下就爽。</div>
     <a href="/selection/traits-and-experience" style="color:#B84A39;font-weight:700;font-size:13px;text-decoration:none;">进入模块二&amp;三（05–12）→</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">MODULE 04 · 13–19 七大护城河</div>
-    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">前 4 中 2 后 1 七大竞争壁垒全景</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">贯通前端 4（13 渠道/14 认知反内卷/15 全口径成本/16 社交网络）、中端 2（17 技术窗口期/18 制度合规防注水生命线）、后端 1（19 供应链灵魂两问）与跨层壁垒复利。</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">模块四 · 13–19 同行能抄走吗</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">七道真护城河与小团队防幻觉指南</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">按前端 4 张牌、中端 2 张牌、后端 1 张牌拆穿“认识代工厂=有壁垒”“不用办证=好做”的错觉，教 30 万小团队怎么稳着赚。</div>
     <a href="/selection/seven-moats" style="color:#B84A39;font-weight:700;font-size:13px;text-decoration:none;">进入模块四（13–19）→</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">MODULE 05 · 20–23 宏观格局与定价</div>
-    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">宏观生命周期与定价 6 象限矩阵</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">吃透 20 差别阈限（同质做零售/异质做品牌）、21 介入度先抬后降动力学、22 新用户生命周期与 V7 增速门控、23 价值感知 3 路径 + 轻重决策纺锤体 + 6 象限定位矩阵。</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">模块五 · 20–23 顺不顺风、能卖多少钱</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">看懂大势风口与 6 个定价段位</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">拆透为啥看不出区别就只能打价格战、老客怎么养成闭眼回购、风口看新客不看流水，以及小团队最肥的“便宜带里卖稍贵”甜点区。</div>
     <a href="/selection/macro-and-pricing" style="color:#B84A39;font-weight:700;font-size:13px;text-decoration:none;">进入模块五（20–23）→</a>
   </div>
 </div>
 
-### 第二阵营 · 经典产品定义与渠道实操（4 篇，承上启下）
+### 第二阵营 · 产品落地与渠道实操（4 篇，怎么做成好货）
 
-将上半场 23 要素落地到 0→1 物理产品定义、新消费缝隙捕捉、直播 3–5 分钟限时组货与消费周期定价带实战：
+懂了 23 要素后，真正动手造产品、选直播间货盘、在消费分级里定价格，全看这 4 篇实操案例：
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:14px;margin:18px 0 24px;">
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">PRACTICE 01 · 0→1 PRODUCT DEFINITION</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">实操 01 · 从 0 到 1 做一款好产品</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">爆品产品定义方法论</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">从一款“脖子不会酸的颈枕”全流程拆解：真痛点物理结构创新、周期人群切分、购用分离社交绑定、显性场景媒介匹配与双品牌定价防线。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">手把手拿“20 块普通颈枕改成 100 多块还卖爆”当例子，讲清真痛点结构改造、送礼不比价、办公室显眼场景和主副双牌防线。</div>
     <a href="/selection/product-methodology" style="color:#C88A2E;font-weight:700;font-size:13px;text-decoration:none;">阅读爆品产品定义 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">PRACTICE 02 · NEW CONSUMER CRITERIA</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">实操 02 · 小团队怎么绕开大牌</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">新消费品牌选品硬标准</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">穿透表层动机直达底层诱因，精准捕捉巨头盘踞下的萌芽、细分、鱼群、创新四类缝隙，借平行替代把旧品类重做成高毛利新物种。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">教你从差评里挖真痛点、盯住大牌懒得弯腰捡的四类缝隙机会，还会把几十块洗衣液对标大牌香水卖出高毛利。</div>
     <a href="/selection/new-consumer-criteria" style="color:#C88A2E;font-weight:700;font-size:13px;text-decoration:none;">阅读新消费硬标准 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">PRACTICE 03 · LIVE COMMERCE ASSORTMENT</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">实操 03 · 直播间 3 分钟怎么组货</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">零售选品在直播电商中的应用</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">破解 3–5 分钟限时决策极端场景，落地引流款 × 利润款 × 形象款组品阵型、现场演示铁律、相对/绝对性价比模型与采购组织分工。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">拆掉“网感”玄学：直播间怎么配引流款、利润款、高价镇场款，为啥 200 块是生死线，现场演示怎么把转化率拉爆。</div>
     <a href="/selection/live-commerce-selection" style="color:#C88A2E;font-weight:700;font-size:13px;text-decoration:none;">阅读直播电商选品 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">PRACTICE 04 · CYCLES &amp; PRICING BANDS</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.08em;">实操 04 · 消费分级里怎么定价</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">消费升级与降级并存期的定价策略</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">从零售四方流转环路看透性价比与细分化双重矛盾，排雷“伪升级死亡陷阱”，设计穿越经济周期的多价格带防御结构。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">讲透为啥同一个人买纸巾抠 5 块钱、买心头好却爽快花几千，帮你躲开“只换包装硬涨价”的死胡同，搭出三层价格带。</div>
     <a href="/selection/consumption-cycles" style="color:#C88A2E;font-weight:700;font-size:13px;text-decoration:none;">阅读周期定价策略 →</a>
   </div>
 </div>
 
-### 第三阵营 · 下半场爆品锻造：战略大单品 CCPPR 进攻体系（6 篇，定天下）
+### 第三阵营 · 下半场爆品进攻：战略大单品打法（6 篇，决定赚多少）
 
-通过上半场守门体检后，启动战略大单品暴力锻造外挂——用极低冷启动预算实现品类杂交、痛点爆破、6 秒视觉穿透与热启动冲榜：
+底盘体检过关后，就轮到这套大单品进攻武器上场，用小预算把好产品卖出高溢价：
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:14px;margin:18px 0 24px;">
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">OFFENSE 01 · CCPPR 总纲与杂交创新</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">进攻 01 · 大单品总纲与跨界找痛点</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">战略大单品 CCPPR、杂交与差评金矿</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">吃透“1 个 SKU 干翻 100 个”底层哲学，掌握品类战砍-切-聚与三跨杂交创新，用 100 灯塔 KOC 与 1–2 星毒舌差评挖出真痛点。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">吃透“1 个单品干翻 100 个货”的打法，靠跨界组合切出新赛道，用 1–2 星毒舌差评挖出最值钱的痛点。</div>
     <a href="/selection/blockbuster-ccppr" style="color:#2F6F5B;font-weight:700;font-size:13px;text-decoration:none;">进入爆品总纲与痛点战 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">OFFENSE 02 · 价值锚与控制点</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">进攻 02 · 让顾客觉得超值</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">价值锚、尖叫值公式与 10 级控制点</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">打造“可感知 × 可 PK × 难抄袭”超级价值锚，用尖叫值（收益 ÷ 成本）与一厘米宽一公里深实现从 Level 4 向 Level 6 产品 IP 跃迁。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">打造“摸得着 × 敢对比 × 难抄袭”的超级卖点，把一厘米宽的痛点打一公里深，从普通卖货升级成自有产品 IP。</div>
     <a href="/selection/value-anchor-scream" style="color:#2F6F5B;font-weight:700;font-size:13px;text-decoration:none;">进入价值锚与尖叫公式 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">OFFENSE 03 · 视觉穿透与产品 IP</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">进攻 03 · 6 秒抓住肉眼</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">性能颜值穿越、MOT 6 秒与产品 IP 网</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">凡不能视觉化的性能在短视频一定跑不出：落地 5 大低成本视觉外显道具、First MOT 购前 6 秒、极限词合规转译与零教育费公域 IP 私有化。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">看不见的好处在短视频里一定卖不动：5 种低成本视觉道具、购前 6 秒抢眼神、违规词合法改写和借熟词省教育费。</div>
     <a href="/selection/visual-crossing-mot" style="color:#2F6F5B;font-weight:700;font-size:13px;text-decoration:none;">进入视觉穿越与 MOT →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">OFFENSE 04 · 131 表达与暴力 PK</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">进攻 04 · 顺口口号与合法对比</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">爆品表达 131 模型与合规暴力 PK 营销</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">能数学绝不语文：1 句 6 秒大口号 + 3 个强购买理由 + 1 套可 PK 对比表；叠加人咬狗自传播、双夸上位、专业装置与反不正当竞争合规红线。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">能说数字绝不扯形容词：1 句 6 秒口号 + 3 个买单理由 + 1 张合法对比表，学会夸大牌顺带把自己夸上位。</div>
     <a href="/selection/expression-131-pk" style="color:#2F6F5B;font-weight:700;font-size:13px;text-decoration:none;">进入 131 表达与 PK 营销 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">OFFENSE 05 · 热启动与四段总控</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">进攻 05 · 上榜与私域复购</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">热启动上榜、私域复购与融合总控</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">小红书精准种草 + KOC 佣金热启动、三模型冲榜、3–6 个月快反迭代、私域建档二单闭环，以及全套 ≤30 万小团队防爆冷气阀总控表。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">小红书精准铺草 + 佣金达人带货冲榜、3–6 个月快改新版、私域留人做复购，外加 30 万以内小团队防爆账总控表。</div>
     <a href="/selection/hot-launch-fusion" style="color:#2F6F5B;font-weight:700;font-size:13px;text-decoration:none;">进入热启动与融合总控 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">OFFENSE 06 · 14 大实战案例库</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.08em;">进攻 06 · 14 个真案例抄作业</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">14 大战略大单品经典案例精编速查库</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">经 V2.0 硬刹车过滤后的 14 个消费品爆破样本深度拆解（轻运动高跟鞋、分装营养品、双夸冲锋衣、深睡枕等），标明可低成本抄作业与禁区红线。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">拆解 14 个真实打爆的消费品案例（轻运动高跟鞋、分装营养品、冲锋衣、深睡枕等），直接标好哪招小团队能抄、哪招不能碰。</div>
     <a href="/selection/blockbuster-cases" style="color:#2F6F5B;font-weight:700;font-size:13px;text-decoration:none;">进入 14 大案例速查库 →</a>
   </div>
 </div>
 
 ---
 
-## 三、上半场短板 → 下半场爆品外挂精准映射（哪些能救，哪些直接枪毙）
+## 三、体检发现短板，哪些能靠“改造”救活、哪些必须直接毙掉？
 
-并不是所有低分项都能靠“爆品创意”救活。下表是双段闭环的最高作战索引：<strong>基本面过关但存在表达/差异短板的，精准调用下半场提分外挂；触碰先天死穴的，直接一票否决！</strong>
+很多老板测完 23 要素分数不高，就问：“我花钱拍好视频、找大网红带货，能不能把它救活？”
 
-| 上半场 23 要素 × V2.0 暴露短板 | 能否靠下半场外挂救？ | 精准调用的下段攻略篇目 | 实战提分机制与生死界限 |
+说句实在话：<strong>好比买房，墙皮旧了、格局暗了，靠装修能救；但地基是烂泥塘，贴金箔也是危房。</strong> 下表直接告诉你哪些毛病能救、去哪篇找药方，哪些绝症直接弃坑：
+
+| 上半场体检暴露的毛病 | 能不能靠下半场改造救？ | 对症去翻哪几篇？ | 一句话大实话 |
 | --- | --- | --- | --- |
-| <strong>06 视觉外显弱 / 10 验证周期长</strong> | <strong>✅ 强烈可救（提分最猛）</strong> | [视觉穿越与 MOT](/selection/visual-crossing-mot) · [131 表达与 PK](/selection/expression-131-pk) | 把隐性功效做成 6 秒物理可视化自测道具，吃满视觉对比奖励分，大幅压低退货率 |
-| <strong>14 无认知 / 20 同质化内卷 / 09 难懂</strong> | <strong>✅ 高度可救</strong> | [爆品总纲与杂交](/selection/blockbuster-ccppr) · [视觉穿越与 MOT](/selection/visual-crossing-mot) | 用三跨杂交切出新子赛道 + 零教育费公域 IP 私有化 + 数学大口号跳出公模通货 |
-| <strong>23 卖不上价 / 15 成本毛利偏薄</strong> | <strong>✅ 可救（需结构升维）</strong> | [价值锚与尖叫公式](/selection/value-anchor-scream) · [131 表达与 PK](/selection/expression-131-pk) | 越级 PK 2–10 倍大牌 + 双夸上位 + 高端成分大众化重构价值感知上限 |
-| <strong>02 复购率处于黄灯区（50–65 分）</strong> | <strong>⚠️ 有限度可救</strong> | [热启动与融合总控](/selection/hot-launch-fusion) · [爆品产品定义](/selection/product-methodology) | 借防忘吃独立分装设计 + 替芯周期装 + 私域回访把理论复购拉回真损耗周期 |
-| <strong>🔴 01 伪需求细枝 / 🔴 08 伴生品类</strong> | <strong>❌ 绝不可救！直接否决</strong> | 退回 [模块一（00–04）](/selection/thirteen-lessons) · [模块二&amp;三（05–12）](/selection/traits-and-experience) | 营销救不了没需求或上限被上游锁死的品类，必须换品或彻底跨品类杂交重构 |
-| <strong>🔴 V6 复购熔断 / UE 负净利 / StartupCap &gt;30 万 / 🔴 18 合规越界</strong> | <strong>❌ 绝不可救！硬刹车</strong> | 退回 [模块四（13–19）](/selection/seven-moats) · [交互计算器](/product-selection) | 违背财务与法规第一性规律，强干只会把启动资金全烧给投流或遭遇合规封店 |
+| <strong>06 看不出好处 / 10 见效太慢</strong> | <strong>✅ 最容易救（见效最猛）</strong> | [视觉穿越与 MOT](/selection/visual-crossing-mot) · [视觉实验](/content/elements/e12-experiment) | 把看不见的功效做成 6 秒肉眼小实验，立竿见影拉转化、压退货 |
+| <strong>14 没人认识 / 20 跟同行太像 / 09 难懂</strong> | <strong>✅ 很有得救</strong> | [爆品总纲与杂交](/selection/blockbuster-ccppr) · [131 表达与 PK](/selection/expression-131-pk) | 跨界组合切新卖点 + 借大家熟知的词省教育费 + 换上数字大口号 |
+| <strong>23 卖不上价 / 15 毛利偏薄</strong> | <strong>✅ 能救（得往上靠）</strong> | [价值锚与尖叫公式](/selection/value-anchor-scream) · [感官溢价](/brand/sensory-and-pricing-power) | 拿自己和大牌合法对比 + 把高端成分做到平价带，把值钱感拉上去 |
+| <strong>02 复购一般（打分 50–65 分）</strong> | <strong>⚠️ 勉强能救一半</strong> | [热启动与融合总控](/selection/hot-launch-fusion) · [爆品产品定义](/selection/product-methodology) | 做成独立小袋防忘吃、卖替换芯、私域提醒补货，硬拉回正常损耗周期 |
+| <strong>🔴 01 伪需求冷门货 / 🔴 08 配件伴生品</strong> | <strong>❌ 绝救不活！立刻换品</strong> | 退回 [模块一（00–04）](/selection/thirteen-lessons) · [模块二&amp;三（05–12）](/selection/traits-and-experience) | 顾客本来就不想要，或生意天花板被上游锁死，花钱砸广告纯打水漂 |
+| <strong>🔴 没复购 / 每单亏钱 / 启动超 30 万 / 🔴 踩合规红线</strong> | <strong>❌ 绝救不活！直接刹车</strong> | 退回 [模块四（13–19）](/selection/seven-moats) · [交互计算器](/product-selection) | 违背算账和法律底线，硬干不是烧光启动金就是被平台封店罚款 |
 
 ---
 
-## 四、≤30 万小团队五道硬刹车护栏（防爆冷气阀）
+## 四、≤30 万小团队的五道硬刹车（不管谁吹牛，先过这五条）
 
-学习大品牌爆品案例时，最危险的是忽视资本体量差异而盲目照搬重私模、大代言与亏本冲量。本专栏全线内置以下五道硬刹车，任何方案与之冲突一律无条件服从：
+看大品牌案例最容易上头——人家背后有几千万融资，砸重金开私模、请顶流代言、亏本冲销量撑得住，咱们 30 万以内的小团队照抄必死。所以全专栏锁死了这五道硬刹车，任何好点子只要撞上，一律喊停：
 
-1. <strong>冷启动资金红线（<code>StartupCap ≤ 30 万</code>）</strong>：首批 MOQ 货款 + 轻开模检测证照 + 60 天种草费 + 周转垫资总额死守 30 万以内，超线即封顶 52 分劝退。
-2. <strong>全口径真净利红线（<code>UE_LTV12m &gt; 0</code>）</strong>：算账强制扣除 <strong>8% 税费/拍摄/基础运营刚性摊销</strong> 与类目真实退货损耗，且月赚 10 万所需大盘市占率必须 <code>≤ 15%</code>。
-3. <strong>V6 必复购与 V7 增速门控</strong>：02 复购分 <code>&lt; 45</code>（消耗周期 &gt; 200 天的一次性猎奇玩具）直接封顶 55 分；近两年品类复合增速 <code>≤ 2%</code> 亮 V7 黄牌封顶 60 分，萎缩老品类严禁硬怼正面战场。
-4. <strong>18 制度壁垒防注水铁律</strong>：无监管/无门槛办证绝不等于有制度壁垒（最高 62 分）；任何医疗暗示、裸极限词、点名拉踩具体商标直接触发合规熔断（封顶 49 分）。
-5. <strong>三不碰硬底线</strong>：不碰概念添加功效智商税、不碰开光风水类玄学品、不碰单单重 1v1 人工改图/对接的低客单非标小定制。
+1. <strong>冷启动总钱袋绝不超 30 万（<code>StartupCap ≤ 30 万</code>）</strong>：第一批货款 + 轻开模/质检办证 + 60 天种草推广费 + 压在路上的周转钱，加起来死守 30 万以内。超了直接劝退（系统最高封顶 52 分）。
+2. <strong>扣完所有隐形账还能赚真钱（<code>UE_LTV12m &gt; 0</code>）</strong>：算利润时绝不能只用“售价减进价”，必须强制扣掉 <strong>8% 税费/拍摄/基础运营摊销</strong> 和这个类目真实的退货损耗；同时，你想月赚 10 万所需要占到的大盘份额必须 <strong>≤ 15%</strong>（别指望一个小透明去抢下整个行业一半生意）。想把公司总账算明白，可以顺手对照 [最小盈利模型](/strategy/profit-model) 和 [杜邦财务](/strategy/finance-and-control)。
+3. <strong>必须有真复购，且行业不能正在萎缩（V6 与 V7 硬门控）</strong>：用完 200 天以上才换一次的一锤子新奇特玩具（02 复购分 <code>&lt; 45</code>），系统直接红牌封顶 55 分；近两年整个品类年增速 <strong>≤ 2%</strong> 的老迈萎缩行业，系统亮黄牌封顶 60 分，千万别往里硬挤。
+4. <strong>别把“不用办证”当优势，更别碰违规宣传（18 合规红线）</strong>：卖普通毛巾不用办特证，说明隔壁老王明天也能抄你，根本不算护城河（最高只给 62 分）；任何暗示治病、乱吹“全网第一/唯一”、点名拉踩某大牌的玩法，直接熔断封顶 49 分。
+5. <strong>三类坑人货坚决不碰</strong>：不碰加一丁点概念成分吹神效的智商税；不碰开光转运类玄学货；不碰 20–50 块钱还得客服一对一反复改图核稿的非标小定制（越爆单、人工亏得越惨）。
 
 ---
 
-## 五、按你的实战诉求选择最快切入路径
+## 五、你是哪种情况？直接挑最快的一条路走
 
-- <strong>我要 0→1 筛赛道、测立项、排致命伤（创始人 / 选品负责人）</strong>：按顺序精读上半场 4 篇：[模块一（00–04）](/selection/thirteen-lessons) → [模块二&amp;三（05–12）](/selection/traits-and-experience) → [模块四（13–19）](/selection/seven-moats) → [模块五（20–23）](/selection/macro-and-pricing)，随后打开 [站内 23 要素交互计算器](/product-selection) 跑一遍 V2.0 双轨压测。
-- <strong>底盘已过关，我要把单品改造成高溢价爆品（产品总监 / 品牌主理人）</strong>：直接进入下半场进攻：[爆品总纲与痛点战](/selection/blockbuster-ccppr) → [价值锚与尖叫公式](/selection/value-anchor-scream) → [视觉穿越与 MOT](/selection/visual-crossing-mot) → [131 表达与 PK 营销](/selection/expression-131-pk) → [热启动与融合总控](/selection/hot-launch-fusion)，配合 [完整生产工作台](https://xuanpin.junday.net) 一键生成改造方案。
-- <strong>我要优化直播间组货、周期定价或做跨板块联动</strong>：精读 [直播电商选品组货](/selection/live-commerce-selection) 与 [周期定价策略](/selection/consumption-cycles)，并联动站内四大支柱：[战略研究（/strategy/）](/strategy/) 锁盈利模型、[内容科学（/content-science）](/content-science) 与 [内容知识库（/content/）](/content/) 跑投流放量、[品牌研究（/brand/）](/brand/) 沉淀长期心智、[AI 研究（/guide/）](/guide/) 提速竞品差评调研。
+- <strong>我想从 0 开始找赛道、挑产品、别亏本（老板 / 选品负责人）</strong>：老老实实顺着读完上半场 4 篇：[模块一（00–04）](/selection/thirteen-lessons) → [模块二&amp;三（05–12）](/selection/traits-and-experience) → [模块四（13–19）](/selection/seven-moats) → [模块五（20–23）](/selection/macro-and-pricing)，读完马上打开 [23 要素交互计算器](/product-selection) 把你的备选货拉进去算一遍账。
+- <strong>产品底盘已经过关，我想把它改造成高毛利爆品（产品负责人 / 品牌主理人）</strong>：直接进下半场：[爆品总纲与痛点战](/selection/blockbuster-ccppr) → [价值锚与尖叫公式](/selection/value-anchor-scream) → [视觉穿越与 MOT](/selection/visual-crossing-mot) → [131 表达与 PK 营销](/selection/expression-131-pk) → [热启动与融合总控](/selection/hot-launch-fusion)，再配合 [生产工作台](https://xuanpin.junday.net) 跑出落地脚本。
+- <strong>我想搞定直播间排品、周期定价，或者打通全站打法</strong>：直接看 [直播电商选品](/selection/live-commerce-selection) 和 [消费周期定价](/selection/consumption-cycles)；再顺手联动站内另外四大板块——去 [战略研究](/strategy/) 算盈利大账、去 [内容科学](/content-science) 学怎么拍爆款视频、去 [品牌研究](/brand/) 学把爆品沉淀成长期心智、去 [AI 研究](/guide/) 用 AI 帮你快速扒竞品差评。
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
+<a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">
-  <div style="color:var(--vp-c-text-3);">当前位置：选品与爆品双段闭环终极总览</div>
+  <div style="color:var(--vp-c-text-3);">当前位置：选品与爆品作战总地图</div>
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
     <a href="/product-selection" style="color:#C88A2E;font-weight:600;text-decoration:none;">23 要素交互计算器</a>
     <span style="color:var(--vp-c-divider);">|</span>
-    <a href="/selection/thirteen-lessons" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：模块一 · 概率本质、4P 上下限与基础 5 级梯队（00–04）→</a>
+    <a href="/selection/thirteen-lessons" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：模块一 · 买单概率、4P 赚钱账与 5 级好卖榜（00–04）→</a>
   </div>
 </div>

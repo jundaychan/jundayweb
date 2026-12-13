@@ -1326,3 +1326,239 @@ html.dark .jd-concept-figure figcaption,
     gap: 8px;
   }
 }
+
+/* ============================================================
+   12. 全站双向概念链接网卡片（.jd-backlinks · 日/夜刊自适应）
+   ============================================================ */
+.jd-backlinks {
+  margin: 40px 0 24px;
+  padding: 22px 24px 24px;
+  border-radius: 16px;
+  border: 1px solid rgba(28, 29, 32, 0.10);
+  background: #FBF9F5;
+  box-shadow: 0 12px 32px -22px rgba(28, 29, 32, 0.16);
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.jd-backlinks-head {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(28, 29, 32, 0.08);
+}
+
+.jd-backlinks-kicker {
+  font-family: var(--jd-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #B84A39;
+}
+
+.vp-doc .jd-backlinks-title,
+.jd-backlinks-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-family: var(--jd-font-serif);
+  font-size: 20px !important;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  color: var(--vp-c-text-1);
+}
+
+.jd-backlinks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.jd-backlinks-grid--single,
+.jd-backlinks-grid:has(> .jd-backlinks-col:only-child) {
+  grid-template-columns: 1fr;
+}
+
+.jd-backlinks-col {
+  min-width: 0;
+  padding: 15px 16px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(28, 29, 32, 0.08);
+  background: #FFFFFF;
+}
+
+.jd-backlinks-col-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--vp-c-text-2);
+}
+
+.jd-backlinks-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 7px;
+  border-radius: 999px;
+  background: rgba(184, 74, 57, 0.09);
+  color: #B84A39;
+  font-family: var(--jd-font-mono);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.jd-backlinks-chips {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vp-doc .jd-backlink-chip,
+.jd-backlink-chip {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid rgba(28, 29, 32, 0.09) !important;
+  border-bottom: 1px solid rgba(28, 29, 32, 0.09) !important;
+  background: #FBF9F5;
+  color: var(--vp-c-text-1) !important;
+  text-decoration: none !important;
+  line-height: 1.45;
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.vp-doc .jd-backlink-chip:hover,
+.jd-backlink-chip:hover {
+  transform: translateY(-1px);
+  border-color: #B84A39 !important;
+  border-bottom-color: #B84A39 !important;
+  background: #FFFFFF;
+  box-shadow: 0 8px 20px -14px rgba(184, 74, 57, 0.45);
+}
+
+.jd-backlink-pillar {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  margin-top: 1px;
+  border-radius: 999px;
+  background: rgba(184, 74, 57, 0.08);
+  color: #B84A39;
+  font-family: var(--jd-font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.jd-backlink-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  overflow-wrap: break-word;
+}
+
+.jd-backlink-chip:hover .jd-backlink-name {
+  color: #B84A39;
+}
+
+/* 夜刊（Dark Mode）适配 */
+html.dark .jd-backlinks,
+[data-theme="dark"] .jd-backlinks {
+  border-color: rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.72);
+}
+
+html.dark .jd-backlinks-head,
+[data-theme="dark"] .jd-backlinks-head {
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+html.dark .jd-backlinks-kicker,
+[data-theme="dark"] .jd-backlinks-kicker {
+  color: #D9624F;
+}
+
+html.dark .jd-backlinks-col,
+[data-theme="dark"] .jd-backlinks-col {
+  border-color: rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+html.dark .jd-backlinks-count,
+[data-theme="dark"] .jd-backlinks-count {
+  background: rgba(217, 98, 79, 0.16);
+  color: #D9624F;
+}
+
+html.dark .vp-doc .jd-backlink-chip,
+html.dark .jd-backlink-chip,
+[data-theme="dark"] .jd-backlink-chip {
+  border-color: rgba(255, 255, 255, 0.09) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.09) !important;
+  background: rgba(255, 255, 255, 0.03);
+  color: #F3EFE6 !important;
+}
+
+html.dark .vp-doc .jd-backlink-chip:hover,
+html.dark .jd-backlink-chip:hover,
+[data-theme="dark"] .jd-backlink-chip:hover {
+  border-color: #D9624F !important;
+  border-bottom-color: #D9624F !important;
+  background: rgba(217, 98, 79, 0.08);
+  box-shadow: 0 10px 26px -16px rgba(0, 0, 0, 0.8);
+}
+
+html.dark .jd-backlink-pillar,
+[data-theme="dark"] .jd-backlink-pillar {
+  background: rgba(217, 98, 79, 0.16);
+  color: #D9624F;
+}
+
+html.dark .jd-backlink-name,
+[data-theme="dark"] .jd-backlink-name {
+  color: #F3EFE6;
+}
+
+html.dark .jd-backlink-chip:hover .jd-backlink-name,
+[data-theme="dark"] .jd-backlink-chip:hover .jd-backlink-name {
+  color: #F0806E;
+}
+
+@media (max-width: 768px) {
+  .jd-backlinks {
+    margin: 28px 0 18px;
+    padding: 16px 14px 18px;
+    border-radius: 14px;
+  }
+
+  .jd-backlinks-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .jd-backlinks-col {
+    padding: 13px 12px;
+  }
+
+  .vp-doc .jd-backlink-chip,
+  .jd-backlink-chip {
+    padding: 8px 10px;
+  }
+}

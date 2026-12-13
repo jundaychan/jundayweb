@@ -34,9 +34,9 @@ def find_wrangler() -> str:
     found = shutil.which("wrangler")
     if found:
         return found
-    fallback = "/Users/junday/code/product-selection/node_modules/.bin/wrangler"
-    if os.path.isfile(fallback):
-        return fallback
+    local_bin = Path.cwd() / "node_modules" / ".bin" / "wrangler"
+    if local_bin.is_file():
+        return str(local_bin)
     raise RuntimeError("未找到 wrangler 可执行文件，请安装 wrangler 或设置 JUNDAY_WRANGLER_BIN")
 
 

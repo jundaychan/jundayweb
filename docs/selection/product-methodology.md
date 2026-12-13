@@ -1,13 +1,13 @@
 ---
-title: 爆品产品定义方法论：从一款「脖子不会酸的颈枕」拆透 0→1 创新
-description: 以一款实现物理支撑突破的百元级颈枕为全流程样本，系统拆解 0→1 爆品产品定义五步法：真痛点物理结构创新、品类生命周期定人群、购用分离破同质内卷、显隐使用场景与媒介匹配、溢价分级与双品牌定价防线。
+title: 爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆
+description: 手把手拿一款“午休睡完脖子不酸的颈枕”当实战样本，用大白话讲透从 0 到 1 定义高毛利爆品的五步法：倒推真痛点改物理结构、看风口切人群、把自用改成送礼躲开比价、挑办公室显眼场景配媒介、以及主副双品牌定价防线。
 ---
 
-# 爆品产品定义方法论：从一款「脖子不会酸的颈枕」拆透 0→1 创新
+# 爆品产品定义方法论：把 20 块颈枕改成 100 多块还卖爆的 5 步法
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
-  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒核心结论</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>做爆品最忌讳停留在“换色改壳”的浅层微调，真正的 0→1 创新是把“物理结构破局”与“消费关系重构”连成一条完整闭环。</strong> 哪怕一款货架均价只有 10–30 元的传统 U 型颈枕，只要先抓准“支撑 7–8 斤头部重量不歪不酸”的硬核痛点，再通过<strong>生命周期人群切分、购用分离（礼赠社交绑定）、显性场景卡位（办公室而非差旅）、长短媒介匹配及双品牌定价防线</strong>，就能打破公模低价绞杀，站稳百元以上高溢价价格带。</div>
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>做爆品最怕的偷懒，就是拿工厂公模换个网红配色就想卖高价——顾客又不是傻子，很快就把你卷回原形。</strong> 哪怕是电商货架上 10–30 块钱烂大街的 U 型颈枕，只要按这五步重做一遍：<strong>① 解决“撑住 7–8 斤大脑袋、睡醒脖子不酸”的真物理痛点；② 盯准刚需换代客和首购客；③ 把“自己买”变成“情侣互送表达体贴”逃开比价；④ 死磕同事都看得见的办公室午休场景；⑤ 搭好主副双品牌防线</strong>——照样能稳稳卖到 100 多块，毛利翻好几倍！</div>
 </div>
 
 <figure class="jd-concept-figure">
@@ -15,206 +15,245 @@ description: 以一款实现物理支撑突破的百元级颈枕为全流程样�
     <img src="https://cdn.junday.net/concepts/sel-product-definition.webp" alt="爆品产品定义 5 步法：从真痛点到物理结构创新：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
   </a>
   <figcaption>
-    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 爆品产品定义 5 步法：从真痛点到物理结构创新</strong> — 从底层的物理支撑痛点出发，依次穿透产品三层次、生命周期人群、购用分离、显性场景与溢价定价，把低价标品升级为高毛利爆品。</span>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 爆品产品定义 5 步法</strong> — 从“托住 7–8 斤大脑袋”的真实物理结构切入，一步步串起人群、送礼关系、显眼场景和高毛利定价防线。</span>
     <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/sel-product-definition.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
   </figcaption>
 </figure>
 
 ---
 
-## 一、破题样本：为什么传统软颈枕越睡脖子越酸？
+## 一、先看这个身边的痛点：为什么 20 块的软颈枕越睡脖子越酸？
 
-在电商平台搜索 U 型颈枕，主力成交价格常年死死钉在 10–30 元之间，充斥着记忆棉、粒子填充等高度同质化的公模产品。然而在真实办公室午休场景里，几乎所有买过软颈枕的人都有同一个隐秘痛点：<strong>睡醒后脖子依然发僵酸痛</strong>。
+打开淘宝搜 U 型颈枕，满屏都是 10–30 块钱的记忆棉、小粒子公模货，长得几乎一模一样。可你在办公室随便问问买过的人，大家都有句大实话：<strong>“套着睡午觉，醒来脖子照样又酸又僵！”</strong>
 
-回到人体工程学的第一性原理看，答案简单到令人吃惊：成年人的头部重达 <strong>7–8 斤（约等于一个大西瓜的重量）</strong>。传统软绵绵的颈枕根本无法托住这个重量，入睡后头部依然前倾或侧歪，全靠颈椎与颈部肌肉硬扛。
+为什么？拿物理常识一想就懂：<strong>一个成年人的脑袋重 7–8 斤，差不多等于一颗大西瓜！</strong>那些软绵绵的普通颈枕根本托不住这颗大西瓜，人一睡着脑袋照样往前栽、往边上歪，全靠脖子肌肉硬撑着，怎么可能不酸？
 
-一款真正具备爆品基因的创新颈枕，没有去卷更花哨的印花或更便宜的拉链，而是直接重构物理结构：引入轻量环保的 <strong>EPR 支撑材料</strong>，做成<strong>三点立体硬核承托结构</strong>，实现“睡时脖子不会歪、睡后脖子不会酸”的体感跃迁，并顺势打进百元级高溢价区间。
+一款真正能卖到百元以上的爆品颈枕，没去卷印花布套，也没去抠 1 块钱拉链成本，而是直接改了物理结构：用轻巧环保的 <strong>EPR 支撑材料</strong>做成<strong>三点立体硬承托</strong>，真的做到“睡着脑袋不歪、醒来脖子不酸”！
 
-围绕这个完整实战样本，下面拆透消费品从 0→1 定义爆品的五个标准动作——每一步都与 [23 要素量化体检系统](/product-selection) 中的体验、壁垒与定价指标一一咬合。
+下面，我们就顺着这款百元颈枕，一步步拆开 0→1 定义爆品的五个落地动作，每一步都和 [23 要素选品计算器](/product-selection) 严丝合缝。
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-  <svg viewBox="0 0 840 310" role="img" aria-label="爆品产品定义五步闭环与溢价跃迁模型" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <text x="420" y="24" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2" font-family="var(--jd-font-mono),monospace">5-STEP PRODUCT DEFINITION · 从 10-30 元公模跃迁至百元爆品闭环</text>
+  <svg viewBox="0 0 840 310" role="img" aria-label="从 20 块普通颈枕升级到百元爆品的五步闭环" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="420" y="24" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="2" font-family="var(--jd-font-mono),monospace">5-STEP PRODUCT DEFINITION · 20 块通货颈枕升级百元爆品的五步实操</text>
     <rect x="20" y="44" width="146" height="156" rx="12" fill="rgba(184,74,57,0.10)" stroke="#B84A39" stroke-width="1.2" stroke-opacity="0.65" />
-    <text x="34" y="67" fill="#B84A39" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 01</text>
-    <text x="34" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">真痛点与物理结构</text>
-    <text x="34" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 性能→功能→利益</text>
-    <text x="34" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 核心/形式/附加三层</text>
-    <text x="34" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 7-8斤承托结构创新</text>
+    <text x="34" y="67" fill="#B84A39" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">第 1 步</text>
+    <text x="34" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">抓真痛点改结构</text>
+    <text x="34" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 把参数翻译成人话</text>
+    <text x="34" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 核心效用大于颜值</text>
+    <text x="34" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 撑住 7-8 斤大脑袋</text>
     <text x="34" y="182" fill="#B84A39" font-size="11" font-weight="600">对应要素 #10 #12</text>
     <path d="M170 122 L182 122" stroke="#B84A39" stroke-width="1.8" />
     <polygon points="180,117 187,122 180,127" fill="#B84A39" />
     <rect x="189" y="44" width="146" height="156" rx="12" fill="rgba(200,138,46,0.11)" stroke="#C88A2E" stroke-width="1.2" stroke-opacity="0.65" />
-    <text x="203" y="67" fill="#C88A2E" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 02</text>
-    <text x="203" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">周期定位与购买者</text>
-    <text x="203" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 品类四阶段判读</text>
-    <text x="203" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 首购新客 vs 换代客</text>
-    <text x="203" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 降低成长期试错门槛</text>
+    <text x="203" y="67" fill="#C88A2E" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">第 2 步</text>
+    <text x="203" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">看阶段切准人群</text>
+    <text x="203" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 行业走到哪一步</text>
+    <text x="203" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 赚新客还是换代客</text>
+    <text x="203" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 降低首购试错门槛</text>
     <text x="203" y="182" fill="#C88A2E" font-size="11" font-weight="600">对应要素 #09 #22</text>
     <path d="M339 122 L351 122" stroke="#C88A2E" stroke-width="1.8" />
     <polygon points="349,117 356,122 349,127" fill="#C88A2E" />
     <rect x="358" y="44" width="146" height="156" rx="12" fill="rgba(47,111,91,0.10)" stroke="#2F6F5B" stroke-width="1.2" stroke-opacity="0.65" />
-    <text x="372" y="67" fill="#2F6F5B" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 03</text>
-    <text x="372" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">购用分离破内卷</text>
-    <text x="372" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 自用易陷低价绞杀</text>
-    <text x="372" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 礼赠绑定社交关系</text>
-    <text x="372" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 抬升迁移与解释成本</text>
+    <text x="372" y="67" fill="#2F6F5B" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">第 3 步</text>
+    <text x="372" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">改送礼躲开比价</text>
+    <text x="372" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 自用天天被人比低价</text>
+    <text x="372" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 情侣互送不差几十块</text>
+    <text x="372" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 变成表达体贴的礼物</text>
     <text x="372" y="182" fill="#2F6F5B" font-size="11" font-weight="600">对应要素 #14 #20</text>
     <path d="M508 122 L520 122" stroke="#2F6F5B" stroke-width="1.8" />
     <polygon points="518,117 525,122 518,127" fill="#2F6F5B" />
     <rect x="527" y="44" width="146" height="156" rx="12" fill="rgba(184,74,57,0.08)" stroke="#B84A39" stroke-width="1.2" stroke-opacity="0.6" />
-    <text x="541" y="67" fill="#B84A39" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 04</text>
-    <text x="541" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">显性场景与影响者</text>
-    <text x="541" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 办公室显性围观势能</text>
-    <text x="541" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 避开差旅隐性比价</text>
-    <text x="541" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 复杂度定长/短媒介</text>
+    <text x="541" y="67" fill="#B84A39" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">第 4 步</text>
+    <text x="541" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">占办公室显眼场</text>
+    <text x="541" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 工位同事围观夸体贴</text>
+    <text x="541" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 避开出差没人看的场</text>
+    <text x="541" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 复杂结构先投长图文</text>
     <text x="541" y="182" fill="#B84A39" font-size="11" font-weight="600">对应要素 #11 #21</text>
     <path d="M677 122 L689 122" stroke="#B84A39" stroke-width="1.8" />
     <polygon points="687,117 694,122 687,127" fill="#B84A39" />
     <rect x="696" y="44" width="124" height="156" rx="12" fill="rgba(47,111,91,0.10)" stroke="#2F6F5B" stroke-width="1.2" stroke-opacity="0.65" />
-    <text x="708" y="67" fill="#2F6F5B" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">STEP 05</text>
-    <text x="708" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">溢价定价与防线</text>
-    <text x="708" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 购物/娱乐/社交</text>
-    <text x="708" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 复购摊销广告费</text>
-    <text x="708" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 主副双品牌卡位</text>
+    <text x="708" y="67" fill="#2F6F5B" font-size="10.5" font-weight="700" font-family="var(--jd-font-mono),monospace">第 5 步</text>
+    <text x="708" y="90" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">主副双牌锁利润</text>
+    <text x="708" y="114" fill="var(--vp-c-text-2)" font-size="11.5">· 主牌守百元高毛利</text>
+    <text x="708" y="133" fill="var(--vp-c-text-2)" font-size="11.5">· 卖换洗枕套拉复购</text>
+    <text x="708" y="152" fill="var(--vp-c-text-2)" font-size="11.5">· 副牌低价挡抄袭者</text>
     <text x="708" y="182" fill="#2F6F5B" font-size="11" font-weight="600">对应要素 #23</text>
     <rect x="20" y="218" width="800" height="74" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" />
-    <text x="420" y="241" text-anchor="middle" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">VALUE PREMIUM LADDER · 消费获益属性决定品牌溢价上限</text>
+    <text x="420" y="241" text-anchor="middle" fill="#B84A39" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">能卖多贵，看你的产品挂上了哪一层好处！</text>
     <rect x="40" y="254" width="236" height="28" rx="6" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="158" y="272" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5"><tspan font-weight="700">低溢价</tspan>：纯购物功能属性（高替代）</text>
+    <text x="158" y="272" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5"><tspan font-weight="700">卖低价</tspan>：只解决基本实用（随便被替代）</text>
     <rect x="302" y="254" width="236" height="28" rx="6" fill="rgba(200,138,46,0.14)" stroke="#C88A2E" stroke-opacity="0.55" />
-    <text x="420" y="272" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5"><tspan font-weight="700">中溢价</tspan>：叠加娱乐自我愉悦属性</text>
+    <text x="420" y="272" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5"><tspan font-weight="700">卖中价</tspan>：加上好玩好看让自己开心</text>
     <rect x="564" y="254" width="236" height="28" rx="6" fill="rgba(184,74,57,0.14)" stroke="#B84A39" stroke-opacity="0.6" />
-    <text x="682" y="272" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">高溢价：强社交标签与围观势能</text>
+    <text x="682" y="272" text-anchor="middle" fill="#B84A39" font-size="11.5" font-weight="700">卖高价：变成面子/体贴的社交货币</text>
   </svg>
 </div>
 
 ---
 
-## 二、第一步：穿透真痛点——商品传播三层与产品三层次
+## 二、第 1 步：从需求倒推，别把“工厂参数”当成“顾客好处”
 
-商业从生产观念、产品观念、推销观念演进到现代市场营销观念，背后只有一股不可逆的物理力量：<strong>社会供给过剩叠加互联网搜索透明化，个体消费者与商家形成 1:N 的绝对买方市场</strong>。不从用户端倒推的产品开发，本质都是在赌运气。
+现在东西多得卖不完，网上搜一下什么都能比价。不从顾客真实烦心事倒推、只顾着自己工厂能生产什么就硬卖，纯属拿真金白银赌运气。
 
-### 1. 商品传播三层级：别把“参数自嗨”当成“用户利益”
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ps-demand-vs-supply.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：需求倒推思维 vs 工厂供给思维对比图">
+    <img src="https://cdn.junday.net/concepts/ps-demand-vs-supply.webp" alt="需求倒推思维 vs 工厂供给思维对比图：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 需求倒推 vs 工厂供给思维</strong> — 先搞明白顾客到底痛在哪、需要什么结果，再去反推产品长相；千万别反过来先造好公模再找人忽悠。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ps-demand-vs-supply.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
-从工厂研发端到消费者钱包，一件商品要跨越三道翻译关：
+### 1. 千万别跟顾客扯工厂黑话：参数 → 功能 → 好处三层翻译
 
-- <strong>商品性能（工厂语言）</strong>：原材料、工艺、零部件与技术指标（如某型号芯片、某种高分子聚合物、某化学浓度）。
-- <strong>商品功能（产品语言）</strong>：组装完成后能够实现的客观作用总和。
-- <strong>用户利益（成交语言）</strong>：所有功能中，真正能说服陌生人 30 秒掏钱的核心结果承诺。
+一件货从工厂到顾客钱包，要过三道翻译关：
+- <strong>性能（工厂说的话）</strong>：什么型号材料、多少密度、什么化学浓度；
+- <strong>功能（说明书的话）</strong>：拼起来能干嘛用；
+- <strong>用户利益（让顾客掏钱的大白话）</strong>：30 秒听懂“买完我能爽在哪”！
 
-99% 的消费者都是专业门外汉。所谓的“成分党”并不真懂烟酰胺的分子透皮机制，所谓的“跑分党”也不靠算力数字判断拍照好坏——<strong>专业名词只是消费者用来给自己提供心理安慰的“信任状”</strong>，真正打开钱包的永远是直白利益（例如“怕上火，喝王老吉”或“午休睡完脖子不酸”）。
+实话讲，99% 的顾客都是门外汉！嘴上说“成分党”的人并不懂化学分子结构，喊“跑分党”的人买手机主要还是看拍人好不好看。<strong>专业名词只是给顾客找个放心下单的理由，真正让他掏钱的永远是直白的好处</strong>——比如“怕上火，喝王老吉”、“午休睡醒脖子不酸”（写卖点的方法详见 [USP 1+3+N](/content/elements/e08-usp) 和 [131 表达模型](/selection/expression-131-pk)）。
 
-### 2. 产品三层次拆解：戳破“颜值即正义”的常见幻觉
+### 2. 戳破“颜值即正义”的幻觉：产品要拆成三层看
 
-用现代营销学经典三层次模型，可以一键检验你的新品到底是在修内功还是只刷墙漆：
+拿营销课里经典的三层模型照一照，一眼看出你的货是在真解决问题，还是光刷墙漆：
 
-| 产品层次 | 核心定义 | 创新颈枕实战拆解 | 常见误区排雷 |
+| 哪一层 | 说人话啥意思 | 这款百元颈枕怎么做 | 老板常踩的坑 |
 | --- | --- | --- | --- |
-| <strong>核心产品</strong> | 用户购买的底层基本效用与核心利益 | <strong>强力承托 7–8 斤头部重量</strong>，午休睡醒颈椎不酸不歪 | 核心效用没解决，换再多花哨包装也撑不起复购 |
-| <strong>形式产品</strong> | 核心产品借以呈现的载体（结构、品牌、外观、便携度） | 三点立体支撑构造、EPR 轻量化材质、可拆洗时尚枕套 | <strong>误把颜值当核心产品</strong>：颜值只属形式层，是锦上添花而非起死回生药 |
-| <strong>附加产品</strong> | 随交易附带的服务与保障（物流、退换、质保、礼盒） | 包邮、无忧试用、礼赠定制卡片与替换枕套服务 | 附加服务不能替代核心产品缺位，但能压低首单试错心理 |
+| <strong>核心产品</strong> | 顾客花钱真正想买的结果 | <strong>稳稳托住 7–8 斤大脑袋</strong>，睡醒不歪不酸 | 脖子照样酸，包装印满金边也绝没复购 |
+| <strong>形式产品</strong> | 外表长相、结构、材质、牌子 | 三点立体承托结构、轻质 EPR 材料、可拆洗时尚布套 | <strong>把颜值当救命稻草</strong>：颜值只是加分项，救不了烂内核 |
+| <strong>附加产品</strong> | 附带的省心服务 | 包邮、试用不爽可退、送礼贺卡、可换洗枕套 | 服务补不了产品硬伤，但能让人敢买第一单 |
 
-<strong>深度辨析 · 为什么高价非实用茶器曾风靡一时？</strong> 表面看像“颜值即正义”，实则用三层次一拆便知：它的<strong>核心产品根本不是喝水，而是“茶桌社交面子”</strong>。招待贵客时拿出稀缺茶盏并讲述来历，其社交价值等同于聚会开一瓶高端白酒。若误以为是外观漂亮卖得好，照猫画虎去给日用自用标品硬加华丽外观、把价格拉高三倍，必然滞销。
+<strong>顺手解个惑：为啥有些贵得离谱、其实不好用的网红茶具也卖得动？</strong> 表面看像靠颜值，用三层一拆就穿帮：它卖的核心根本不是喝茶，而是<strong>“招待客人的茶桌大面子”</strong>！拿出来能聊半小时来历，跟饭局开瓶茅台一样。你要是看错重点，给自家擦桌子抹布、自用塑料杯搞个华丽外观涨价三倍，保管卖不出去。
 
 ---
 
-## 三、第二步：谁是购买者？——用「品类生命周期」切准人群
+## 三、第 2 步：谁掏钱买？按行业走到哪一步来挑人群
 
-传统用户画像只会罗列“25–35 岁、一二线、白领女性”，对产品定义几乎没有指导价值。高阶产品经理追问的是：<strong>在当前品类生命周期阶段，我们应该赚“首购新客”的钱，还是赚“换代老客”的钱？</strong>
+别再写“25–35 岁一二线城市白领女性”这种废话画像了，对做产品毫无帮助！真正有用的问题只有一句：<strong>按照现在这个品类走到的阶段（详见 [22 生命周期](/selection/macro-and-pricing)），我们该赚“第一次买的新客”的钱，还是赚“用坏了想换更好的老客”的钱？</strong>
 
-### 品类四阶段演进律（以智能手机格局为例）
+拿智能手机演进一看就懂：
+- <strong>刚冒头（导入期）</strong>：少数极客花高价尝鲜；
+- <strong>刚起飞（成长期）</strong>：大批新客第一次买，小米靠便宜高配迅速教育全民；
+- <strong>熟透了（成熟期）</strong>：人手一台，大家换机要更好的面子和体验，华为、OV 接住换代大潮赚中高端利润；
+- <strong>走下坡（衰退期）</strong>：老功能机直接被淘汰。
 
-| 生命周期阶段 | 需求与人群特征 | 价格与竞争规律 | 智能手机演进实证 |
-| --- | --- | --- | --- |
-| <strong>导入期</strong> | 极少数极客尝鲜，需求未被大众激发 | 供给稀缺、定价虚高、低配高价 | 早期运营商定制机享有高毛利 |
-| <strong>成长期</strong> | <strong>格局洗牌黄金窗</strong>：大批新用户涌入，品牌心智尚未固化 | <strong>低价高配走量</strong>，降低大众试错成本；需密集投放建认知 | 小米凭高性价比穿透均价，迅速教育海量首购用户 |
-| <strong>成熟期</strong> | 需求见顶，以<strong>更新换代</strong>为主，格局固化 | 均价回升，消费者转向舒适度、品质与社交标签 | 华为、OV 承接换代升级需求，夺取中高端利润池 |
-| <strong>衰退期</strong> | 出现更优平行替代品，需求萎缩 | 利润崩塌，中小品牌批量出清 | 传统功能机全面退场 |
+回头看颈枕：办公室里绝大部分人还在趴桌上压着胳膊午睡，用过颈枕的人不算多，买也多是花二三十块试错——说明颈枕正处在<strong>成长期早期</strong>。
 
-回到颈枕赛道：观察真实办公场景，绝大多数职场人仍习惯趴桌午休，真正养成 U 型颈枕使用习惯的人比例尚低，且货架成交以低价试错为主——这说明品类正处于<strong>成长期早期</strong>。
+这就摆出了两条清清楚楚的切入路：
+- <strong>切“被坑过的换代客”</strong>：买过 20 块软颈枕、睡得脖子生疼的人。你一讲“三点硬撑托住 7 斤脑袋”，他立刻点头秒懂，但目前人数还不够大；
+- <strong>切“从没买过的首购新客”</strong>：海量上班族，盘子大十倍，但他们没体会过软颈枕的痛，一看到一百多块就肉疼，极看重“值不值、拿出去体不体面”。
 
-此时摆在产品定义面前的战略分岔极为清晰：
-
-- <strong>切“换代用户”</strong>：已经买过 20 元软颈枕、饱受脖子酸痛折磨的人。对三点硬支撑痛点秒懂，说服成本低，但当下存量盘子较窄。
-- <strong>切“首购用户”</strong>：从未买过颈枕的庞大职场人群。盘子大得多，但缺乏痛点体感，极度在意价格门槛与外观体面度，说服成本高。
-
-判断错了生命周期与目标人群，定价与传播就会全盘错位：在成长期前期若只讲小众专业概念、定价过高，会被局限在窄众极客圈；若要通吃首购人群，则必须兼顾<strong>低门槛教育款与强社交礼赠场景</strong>。
+人群切错了，定价和广告全会打偏！所以既要讲透支撑痛点收割换代客，更要靠下面第 3 步打开大众大盘。
 
 ---
 
-## 四、第三步：谁是使用者？——用「购用分离」逃离低价绞杀
+## 四、第 3 步：谁拿来用？把「自己买」变成「送别人」，立刻逃出比价地狱！
 
-消费显性过程分两步：<strong>掏钱买单（购买）</strong>与<strong>实际使用（使用）</strong>。绝大多数日用品都是“购买使用统一（自用）”，但在极少数高毛利爆品上，购买者与使用者发生了<strong>分离（礼赠与社交馈赠）</strong>。
+买东西分两个动作：<strong>谁掏钱（购买者）</strong>和<strong>谁拿来用（使用者）</strong>。
 
-| 维度 | 购买使用统一（自用模型） | 购买使用分离（他用/礼赠模型） |
+平时买纸巾、买拖鞋，都是自己掏钱自己用（专业叫“购用统一”）；但在极少数暴利爆品上，掏钱的人和用的人不是同一个——也就是<strong>送礼</strong>（专业叫“购用分离”）！
+
+| 怎么比 | 自己买自己用（购用统一） | 买来送别人（购用分离） |
 | --- | --- | --- |
-| <strong>决策主导</strong> | 纯个人偏好 + 电商无限货架自由比价 | 综合评估自己面子与对方偏好，隐含强社交评价 |
-| <strong>价格敏感度</strong> | <strong>极高</strong>：信息透明下迅速陷入同质化性价比血战 | <strong>极低</strong>：谁也不会为了省 30 块钱在送礼时显得寒酸 |
-| <strong>竞争护城河</strong> | 极易被低价白牌抄袭替代，品牌干的是“卖货的活” | <strong>高迁移成本与解释成本</strong>（如求婚钻戒、节日礼盒），品牌干的是“绑定社交关系的活” |
+| <strong>心里咋盘算</strong> | 全网搜同款，谁便宜 5 块钱买谁 | 既怕自己没面子，又想让对方觉得自己贴心 |
+| <strong>对价格敏感吗</strong> | <strong>抠到骨子里！</strong>立刻被白牌卷成低价血海 | <strong>根本不敏感！</strong>谁会为了省 30 块钱在对象面前显得抠搜？ |
+| <strong>护城河在哪</strong> | 容易被公模半价抄死，干的是苦哈哈卖货的活 | <strong>绑定了感情和面子</strong>（就像送鲜花、送钻戒），别人极难替代 |
 
-<strong>颈枕破局关键一跃</strong>：货架上 10–30 元的颈枕清一色都是自用卖货逻辑。百元级创新颈枕若继续死磕“自己买来午休”，一旦公模跟进仿制，立刻陷入惨烈比价。唯有主动切换至<strong>「购用分离」</strong>，在四大显性社交关系（亲情、爱情、友情、商务）中锁死<strong>情侣/爱人互赠表达体贴关怀</strong>这一高频场景：
+<strong>这款百元颈枕最值钱的一跃</strong>：货架上 20 块的颈枕清一色都是“自己买来凑合用”。你要是也只打自用，同行仿出来卖 49 块你就傻眼了！
 
-- <strong>形式产品升级</strong>：外观去“老干部保健感”，强化年轻审美、情侣配色、IP 联名与姓名刺绣定制；
-- <strong>围观势能塑造</strong>：当女生在办公室拿出这款颈枕，同事问一句“男朋友送的？真体贴”，它就完成了从“护颈工具”到“情感社交货币”的物种跃迁。
-
----
-
-## 五、第四步：显隐场景分型与影响者（KOL）精准匹配
-
-明确了“谁买”与“谁用”，还必须倒推两件事：<strong>产品在哪里被看见（使用场景）</strong>，以及<strong>谁在掏钱前推了那关键一把（影响者 KOL）</strong>。
-
-### 1. 显性使用场景 vs 隐性使用场景
-
-演化心理学指出，驱动人类消费的两大终极动机是<strong>炫耀（获取社交关注）</strong>与<strong>自我愉悦（取悦内心）</strong>，由此分化出截然不同的两类场景：
-
-- <strong>显性使用场景（高可视化、强性格标签、围观势能）</strong>：如办公室工位、咖啡馆、通勤街拍。越多人围观并认出品牌代表的特质，用户越愿支付社交溢价——这也是为什么很多人舍得花大钱买新款手机与潮牌外衣，却不愿换一套更舒服的居家床品。
-- <strong>隐性使用场景（居家私密、弱社交传播、高替代性）</strong>：如卧室、独自出差机舱。没人围观，用户只认实际品质与性价比，品牌迁移门槛极低。
-
-<strong>场景裁决</strong>：对比颈枕的“办公室午休”与“出差旅行”两大场景，出差属典型隐性场景，且硬支撑结构在便携收纳体积上不占优势；<strong>办公室则是高频、多人围观的显性社交场</strong>。主攻办公室显性场景，才撑得起百元溢价与社交裂变。
-
-### 2. 影响者（KOL）分层与长短媒介适配律
-
-信息去中心化时代，三类影响者各司其职：<strong>大 V 名人</strong>提供调性背书（但过度接广导致带货转化衰减）、<strong>活跃垂直用户</strong>构成最高性价比种草基座、<strong>行业专家</strong>（如骨科/皮肤科专业人士）建立最硬信任背书。
-
-匹配投放媒介切忌盲目跟风，必须严守三条硬规则：
-
-1. <strong>按购用关系定受众双边平衡</strong>：自用只需打核心受众垂类号；<strong>购用分离必须同时教育购买者与使用者</strong>（如礼赠颈枕同时投放男性实用科技号与女性情感种草号，借“转发暗示”促成下单）。
-2. <strong>按投放目标分阶段排阵</strong>：造势期用大 V 产吸睛素材，转化期用垂类专业 KOL 吃精准 ROI，同时铺设类 UGC 搜索验证环境兜底。
-3. <strong>按「品牌力 × 产品复杂度」选长/短阅读媒介</strong>：
-   - <strong>新品牌 + 原理复杂/需讲清结构与成分的产品</strong>（如三点支撑颈枕、功效成分护肤）→ 优先选<strong>长阅读/深度图文媒介</strong>（小红书深度笔记、公众号深度图文、长测评视频），留足说服时长；
-   - <strong>成熟品牌 + 功能一眼看懂的标品</strong>（如大众彩妆色号展示）→ 直接打<strong>短视频与直播</strong>视觉冲击转化。
+反过来，直接切进<strong>「情侣/爱人互送表达体贴」</strong>的送礼场景：
+- <strong>改长相</strong>：扔掉土气的老干部保健风，做成高级年轻配色、情侣礼盒、还能免费绣上对方名字；
+- <strong>造名场面</strong>：女生在办公室午休拿出这只颈枕，旁边女同事一问：“呀，你男朋友送的？真体贴！”——瞬间从“几十块护颈工具”变成“百元级秀恩爱神器”！
 
 ---
 
-## 六、第五步：产品定价与双品牌竞争防线（23 要素 #23 · 🔴 生命线）
+## 五、第 4 步：在哪用、找谁推？占领办公室显眼场，别瞎投短视频
 
-麦肯锡基于 2,463 家企业的实证表明，<strong>价格每优化 1%，营业利润平均拉动 +11.1%</strong>，远超降本与增量的杠杆效应。定价从来不是“成本 × 倍率”那么简单，而是<strong>内在溢价能力</strong>与<strong>外在竞争约束</strong>的博弈平衡。
+### 1. 有人看的场合才能卖高价（显性场景 vs 隐性场景）
 
-### 1. 内在溢价分级：用户感知的三类消费获益
+说到底，人花钱就图两件事：<strong>让别人觉得我有面子/有品位（炫耀）</strong>，或者<strong>让自己开心（悦己）</strong>。所以使用场景分两类：
+- <strong>大家看得见的场合（显性场景）</strong>：办公室工位、咖啡馆、大街上。越多人围观认出来，顾客越舍得花钱——这就是为什么有人背几千块包、拿最新款手机，回家却睡着 100 块起球的旧床单；
+- <strong>关起门自己用的场合（隐性场景）</strong>：卧室里、独自坐飞机出差。没人看，大家就只算实用和便宜。
 
-- <strong>购物属性（低溢价）</strong>：只提供基础物理解决方案（普通电脑包、基础参数性价比手机），用户随时为便宜 10 元叛逃；
-- <strong>娱乐属性（中溢价）</strong>：附加情绪愉悦与审美认同（IP 联名、明星娱乐化心智），溢价显著抬升；
-- <strong>社交属性（高溢价）</strong>：成为圈层身份标签（高端旗舰机、顶奢包袋、社交礼赠爆品），价格弹性极低。
+<strong>一比就明白</strong>：坐飞机出差没人围观，而且硬支撑颈枕塞行李箱占地方，反而是短板；<strong>办公室午休每天都有几十个同事盯着看</strong>，既高频又有围观面子！死磕办公室显性场景，才撑得起百元高价。
 
-### 2. 外在硬约束：生命周期 × 复购率 × 竞争循环
+### 2. 找达人（KOL）和选平台的三条实在规矩
 
-- <strong>复购率决定加价率底线</strong>：高频复购品（日用生鲜、消耗品）靠多次复购摊薄获客费，允许低加价率跑量；<strong>低复购耐用品（颈枕、家电、美容仪）必须一次性在首单毛利中覆盖全部投放成本</strong>，否则卖一单亏一单。在 [23 要素系统](/product-selection) 的 V2.0 双轨方程中，这也是衡量单单 UE 真净利能否为正的生死闸门。
-- <strong>日用消费品三段竞争循环</strong>：<strong>差异化切入快速起量 → 抢在抄袭者涌入前形成规模成本领先 → 寻找下一轮差异化开启新周期</strong>。
+找达人种草，大 V 用来拉调性（接广告太多转化反而跌），垂直腰部博主最出单，骨科/医生类专业人士最让人放心。投广告守住三条硬规矩：
 
-### 3. 百元爆品的完整攻防方案：主副双品牌 + 高频耗材触点
+1. <strong>做送礼必须两边同时打</strong>：既要投男生爱看的科技实用号（教他买啥哄对象），也要投女生爱看的情感好物号（让她顺手转发给男朋友暗示下单）；
+2. <strong>分阶段花钱</strong>：刚上线用大 V 造声势，起量期靠垂类博主盯精准投产比，同时提前铺好搜索评测口碑（免得顾客一搜啥都没有，流失掉）；
+3. <strong>新牌子 + 结构复杂，先投长图文别急着硬砸 15 秒短视频！</strong>
+   - 三点支撑颈枕、硬核功效护肤这种需要讲清道理的新货，优先投<strong>小红书深度笔记、公众号长图文、深度测评视频</strong>，把道理讲透；
+   - 等牌子熟了，或者一眼看懂的彩妆色号、零食，再去猛投短视频和 [抖音直播转化](/content/growth/douyin-live-conversion)！
 
-面对 10–30 元公模围攻与成长期首购教育难题，最老道的操盘手不会只靠单一 SKU 孤军奋战，而是布下三道防线：
+---
 
-1. <strong>主品牌守百元内容溢价</strong>：依托三点硬支撑与“办公室礼赠社交”讲透价值，吃下内容渠道高毛利，承担市场教育与盈利重任；
-2. <strong>外壳与内芯分离，拉升低频复购触点</strong>：借鉴厨电定期寄送替换耗材思路，通过持续上新设计师联名/季节面料枕套，把一次性耐用品变成有高频互动触点的消费叠加品；
-3. <strong>副品牌低价卡位抢规模成本</strong>：在货架电商另设独立区隔的性价比副牌（类似小米与红米双轨协同），正面拦截公模白牌、迅速拉大供应链采购量摊低单件 EPR 模塑成本，同时把体验过基础款的首购用户自然向上导流至主品牌。
+## 六、第 5 步：怎么定价才不被抄死？主副双牌 + 换洗枕套防线
 
-> <strong>实操下一步</strong>：完成上述 5 步产品定义草图后，立刻前往 [23 要素量化体检计算器](/product-selection) 输入你的预计售价、出厂成本、预估退货率与投放 ROI，检验在当前定价下是否触发生命线熔断、冷启动 30 万资金水位是否安全。
+还记得我们在 [模块一](/selection/thirteen-lessons) 提到的麦肯锡铁律吗？<strong>价格往上提 1%，营业利润涨 11.1%！</strong>
+
+### 1. 能收多高溢价，看挂上了哪一层属性
+
+- <strong>纯实用工具（低溢价）</strong>：普通电脑包、基础参数货，贵 10 块钱顾客就跑；
+- <strong>好玩好看（中溢价）</strong>：联名 IP、高颜值设计，能多赚一截情绪钱；
+- <strong>社交面子（高溢价）</strong>：情侣体贴礼物、圈层身份标签，价格弹性极低。
+
+### 2. 低复购货必须第一单就把广告费赚回来！
+
+高频纸巾能靠老客买 10 次把广告费摊平；<strong>颈枕这种买一次用两年的低复购耐用品，第一单毛利必须直接覆盖全部投流和退货成本！</strong> 不然卖一单亏一单，直接被 [23 要素 V2.0 算账方程](/product-selection) 一票否决。
+
+### 3. 防同行抄袭的三道老道防线
+
+日用爆品永远逃不开三步循环：<strong>靠新点子起量 → 抢在抄袭者杀进来之前靠规模把成本压低 → 再找下一个新卖点</strong>。所以面对 10–30 块公模大军，老练的老板会布三道局：
+
+1. <strong>主品牌守百元高毛利</strong>：靠三点硬支撑 + 办公室情侣礼赠把故事讲透，稳稳吃下内容电商肥肉；
+2. <strong>枕芯和布套分开卖，硬造复购触点</strong>：像净水器卖滤芯一样，不停出好看的联名款、春夏冰丝/秋冬毛绒可换洗枕套，把两年买一次的耐用品变成常回购的 [叠加型好货](/selection/thirteen-lessons)；
+3. <strong>另起一个便宜副牌挡住白牌偷家</strong>：像小米配红米一样，在货架电商单独起个性价比副牌，既正面拦住抄袭白牌、把 EPR 原料采购量做大摊薄出厂成本，又把买过入门款的新客慢慢导流到高价主牌（配合 [银弹产品与升级](/brand/silver-bullet-and-upgrade) 更顺滑）。
+
+> <strong>马上动手算账</strong>：套完这 5 步，打开 [23 要素选品计算器](/product-selection)，把你的目标售价、出厂价、预估退货率和投流比填进去，看看这一单扣完所有隐形账还能剩多少真净利、30 万够不够起盘！
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
+<a class="jd-backlink-chip" href="/content/growth/douyin-live-conversion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">抖音兴趣电商与直播间销售转化模型全解</span></a>
+<a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
+<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
+<a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
+<a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
+<a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
+<a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
+<a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
+<a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
+<a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
+<a class="jd-backlink-chip" href="/selection/value-anchor-scream"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">产品核心战：价值锚、尖叫值公式与 10 级防抄护城河</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-    <a href="/selection/thirteen-lessons" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：选品微观全景十三讲</a>
+    <a href="/selection/macro-and-pricing" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：模块五 · 看懂大势风口与 6 个定价段位（20–23）</a>
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
     <a href="/selection/" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">知识库总览</a>
