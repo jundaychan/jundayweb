@@ -151,7 +151,7 @@ function scrollToSection(id: string) {
   el.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 
-/** 从页脚滚回 3D 联系区的「小人 + 右侧微信二维码同框」拼合完成位置 */
+/** 从页脚滚回 3D 联系区的「小海豹 + 右侧微信二维码同框」拼合完成位置 */
 function scrollToConnectMorph(e?: Event) {
   e?.preventDefault()
   sideDrawerOpen.value = false
@@ -1509,7 +1509,7 @@ onUnmounted(() => {
       </div>
 
       <!-- ========================================================
-           压轴互动幕：微信二维码散开拼成 3D 方块小人联系区（独立 sticky 舞台）
+           压轴互动幕：微信二维码散开拼成 3D 像素小海豹联系区（独立 sticky 舞台）
            ======================================================== -->
       <WechatVoxelContact
         id="connect"
@@ -1537,7 +1537,7 @@ onUnmounted(() => {
               一起做<br />有<em>复利</em>的事。
             </h2>
 
-            <!-- 160px 物理磁吸赤陶大圆按钮：点击滚回 3D 小人与微信二维码同框位置 -->
+            <!-- 160px 物理磁吸赤陶大圆按钮：点击滚回 3D 小海豹与微信二维码同框位置 -->
             <div class="footer-cta-orb">
               <MagneticCircle
                 tag="button"

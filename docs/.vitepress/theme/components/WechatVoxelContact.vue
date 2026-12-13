@@ -60,34 +60,86 @@ const QR_MATRIX = {
 
 type Vec3Tuple = [number, number, number]
 
-interface ShapeSpec {
-  name: string
-  parent: string | null
-  pivot: Vec3Tuple
-  tilt: number
-  c: Vec3Tuple
-  h: Vec3Tuple
-  r: number
-  isEye?: boolean
-  thin?: boolean
+type SealColorTag =
+  | 'back'
+  | 'spot'
+  | 'side'
+  | 'face'
+  | 'belly'
+  | 'muzzle'
+  | 'flipperTip'
+  | 'scarf'
+  | 'scarfDark'
+  | 'scarfLight'
+  | 'blush'
+  | 'eye'
+  | 'eyeGlint'
+  | 'nose'
+  | 'mouth'
+
+interface SealVoxel {
+  pos: Vec3Tuple
+  colorTag: SealColorTag
+  scale?: number
 }
 
-// 标志性 3D 像素方块小人结构（圆角体素化）
-const SHAPES: ShapeSpec[] = [
-  { name: 'body', parent: null, pivot: [0, 0, 0], tilt: 0, c: [0, 0, 0], h: [4.6, 3.1, 1.9], r: 1.5 },
-  { name: 'eyeL', parent: 'body', pivot: [-1.55, 0.75, 0], tilt: 0, c: [0, 0, 0], h: [0.42, 0.78, 0], r: 0.09, isEye: true, thin: true },
-  { name: 'eyeR', parent: 'body', pivot: [1.55, 0.75, 0], tilt: 0, c: [0, 0, 0], h: [0.42, 0.78, 0], r: 0.09, isEye: true, thin: true },
-  { name: 'armL', parent: null, pivot: [-4.9, 1.0, 0], tilt: -0.32, c: [0, -1.05, 0], h: [0.95, 1.5, 1.1], r: 0.85 },
-  { name: 'armR', parent: null, pivot: [4.9, 1.0, 0], tilt: 0.32, c: [0, -1.05, 0], h: [0.95, 1.5, 1.1], r: 0.85 },
-  { name: 'footL', parent: null, pivot: [-2.0, -2.75, 0], tilt: 0, c: [0, -0.55, 0], h: [1.25, 0.6, 1.25], r: 0.55 },
-  { name: 'footR', parent: null, pivot: [2.0, -2.75, 0], tilt: 0, c: [0, -0.55, 0], h: [1.25, 0.6, 1.25], r: 0.55 },
-]
+interface SealPartSpec {
+  name: 'body' | 'head' | 'eyeL' | 'eyeR' | 'flipperL' | 'flipperR' | 'tail'
+  parent: SealPartSpec['name'] | null
+  pivot: Vec3Tuple
+  worldPivot: Vec3Tuple
+  vox: SealVoxel[]
+  worldPivotVec?: ThreeTypes.Vector3
+  mesh?: ThreeTypes.InstancedMesh
+}
+
+// 日刊暖米纸 (#F9F7F2) & 夜刊深曜石黑 (#0E0F11) 双主题高辨识度珍珠海豹配色
+const SEAL_PALETTE: Record<'day' | 'night', Record<SealColorTag, number>> = {
+  day: {
+    back: 0x8a9cab,       // 高级珍珠海豹银灰蓝（与暖米纸冷暖撞色清晰立体）
+    spot: 0x748798,       // 背部淡淡海豹花斑
+    side: 0xb1bec8,       // 温润浅银灰侧身
+    face: 0xcdd5dd,       // 柔和珍珠灰脸颊
+    belly: 0xeff1f3,      // 珠光奶白圆肚皮
+    muzzle: 0xf7f8fa,     // 奶白鼓鼓小嘴吻
+    flipperTip: 0x738697, // 前鳍与尾鳍层次银灰蓝边缘
+    scarf: 0xba4837,      // Junday 赤陶红小围巾
+    scarfDark: 0x993526,  // 围巾针织暗纹
+    scarfLight: 0xcf5c48, // 围巾暖赤陶亮面
+    blush: 0xf3a0ab,      // 娇嫩樱花蜜桃粉小腮红（与赤陶红围巾鲜明区分）
+    eye: 0x14171e,        // 水汪汪乌黑大眼睛
+    eyeGlint: 0xffffff,   // 眼睛右上角纯净高光白点
+    nose: 0x1b1e26,       // 乌黑立体小鼻头
+    mouth: 0x949eaa,      // 柔和呆萌小嘴窝
+  },
+  night: {
+    back: 0x9db0c0,       // 夜刊月光珍珠海豹银灰蓝
+    spot: 0x8296a8,       // 背部淡斑
+    side: 0xc3cfd9,       // 温润亮银灰侧身
+    face: 0xd9e1e8,       // 清透浅灰脸颊
+    belly: 0xf3f5f7,      // 柔和月光奶白肚皮
+    muzzle: 0xfafbfc,     // 亮润奶白小嘴吻
+    flipperTip: 0x8397a9, // 鳍尖层次色
+    scarf: 0xce5b47,      // 夜刊提亮 Junday 赤陶红小围巾
+    scarfDark: 0xa94030,  // 围巾暗纹
+    scarfLight: 0xe0705b, // 围巾亮面
+    blush: 0xf6acb6,      // 娇嫩蜜桃粉腮红
+    eye: 0x101318,        // 深邃乌黑亮眼
+    eyeGlint: 0xffffff,   // 灵动高光白点
+    nose: 0x171a22,       // 乌黑立体小鼻头
+    mouth: 0x9aa4b0,      // 柔和呆萌小嘴窝
+  },
+}
 
 const FOV = 30
 const CAM = 100
 const FLIGHT = 0.42
-const BOT_W = 13.4
-const BOT_H = 7.0
+const SEAL_W = 21.8
+const SEAL_H = 13.6
+const BASE_ROT_X = 0.14
+const BASE_ROT_Y = 0.62
+const HEAD_REST_Y = -0.26
+const HEAD_REST_Z = -0.045
 
 const sectionRef = ref<HTMLElement | null>(null)
 const pinRef = ref<HTMLElement | null>(null)
@@ -138,74 +190,331 @@ function waitImage(img: HTMLImageElement): Promise<void> {
   })
 }
 
-// 圆角方块有符号距离函数（SDF）
-function boxDist(p: Vec3Tuple, c: Vec3Tuple, h: Vec3Tuple, r: number): number {
-  const qx = Math.abs(p[0] - c[0]) - (h[0] - r)
-  const qy = Math.abs(p[1] - c[1]) - (h[1] - r)
-  const qz = Math.abs(p[2] - c[2]) - (h[2] - r)
-  return (
-    Math.hypot(Math.max(qx, 0), Math.max(qy, 0), Math.max(qz, 0)) +
-    Math.min(Math.max(qx, qy, qz), 0) -
-    r
-  )
-}
+// 构建圆润呆萌 3D 像素小海豹（整数体素精雕 + 外表面壳层抽取 + 分部位骨骼关节）
+function buildSealModel(): { cell: number; parts: SealPartSpec[]; minY: number } {
+  type GridEntry = { x: number; y: number; z: number; colorTag: SealColorTag }
+  const keyOf = (x: number, y: number, z: number) => `${x},${y},${z}`
+  const setVox = (map: Map<string, GridEntry>, x: number, y: number, z: number, colorTag: SealColorTag) => {
+    map.set(keyOf(x, y, z), { x, y, z, colorTag })
+  }
 
-function voxelize(c: Vec3Tuple, h: Vec3Tuple, r: number, thin: boolean | undefined, cell: number): Vec3Tuple[] {
-  const out: Vec3Tuple[] = []
-  const [cx, cy, cz] = c
-  const [hx, hy, hz] = h
-  for (let i = Math.floor((cx - hx) / cell); i < Math.ceil((cx + hx) / cell); i++) {
-    for (let j = Math.floor((cy - hy) / cell); j < Math.ceil((cy + hy) / cell); j++) {
-      for (let k = Math.floor((cz - hz) / cell); k < Math.ceil((cz + hz) / cell); k++) {
-        const p: Vec3Tuple = [(i + 0.5) * cell, (j + 0.5) * cell, (k + 0.5) * cell]
-        const d = boxDist(p, c, h, r)
-        if (d <= (thin ? 0 : cell * 0.3) && d > -cell * 1.05) out.push(p)
+  const dirs: Vec3Tuple[] = [
+    [1, 0, 0],
+    [-1, 0, 0],
+    [0, 1, 0],
+    [0, -1, 0],
+    [0, 0, 1],
+    [0, 0, -1],
+  ]
+
+  function shellize(solidMap: Map<string, GridEntry>): SealVoxel[] {
+    const out: SealVoxel[] = []
+    for (const v of solidMap.values()) {
+      for (const [dx, dy, dz] of dirs) {
+        if (!solidMap.has(keyOf(v.x + dx, v.y + dy, v.z + dz))) {
+          out.push({ pos: [v.x, v.y, v.z], colorTag: v.colorTag })
+          break
+        }
+      }
+    }
+    return out
+  }
+
+  // 1. 圆滚滚水滴身躯（前胸饱满昂首，后背弧线顺滑收向尾根，底部平稳贴地）
+  const bodySolid = new Map<string, GridEntry>()
+  for (let z = -9; z <= 5; z++) {
+    const t = clamp((4.5 - z) / 13.5, 0, 1)
+    const cy = 0.85 - 2.35 * Math.pow(t, 1.12) + 0.95 * Math.pow(Math.max(0, t - 0.62) / 0.38, 2)
+    const midSwell = Math.sin(Math.min(1, t * 1.15) * Math.PI) * 0.55
+    const rx = (5.2 + midSwell) * Math.pow(1 - 0.68 * Math.pow(t, 1.45), 0.72)
+    const ry = 4.45 * Math.pow(1 - 0.62 * Math.pow(t, 1.32), 0.76)
+
+    for (let x = -6; x <= 6; x++) {
+      for (let y = -4; y <= 6; y++) {
+        const floorY = z < -5 || z > 3 ? -3 : -4
+        if (y < floorY) continue
+        let zCap = 0
+        if (z > 3.2) zCap = (z - 3.2) / 2.2
+        if (z < -7.8) zCap = (-7.8 - z) / 2.0
+        const dx = x / Math.max(0.9, rx)
+        const dy = (y - cy) / Math.max(0.9, ry)
+        if (dx * dx + dy * dy + zCap * zCap <= 1.0) {
+          const relY = (y - cy) / Math.max(0.9, ry)
+          let tag: SealColorTag = 'back'
+          if (relY < -0.22 || (z >= 1 && relY < 0.25 && Math.abs(x) <= 3)) {
+            tag = 'belly'
+          } else if (relY < 0.24) {
+            tag = 'side'
+          } else {
+            const isSpot =
+              (x === -2 && z === -2) ||
+              (x === -3 && z === -2) ||
+              (x === 2 && z === -4) ||
+              (x === 3 && z === -4) ||
+              (x === -1 && z === -6) ||
+              (x === 1 && z === -1)
+            tag = isSpot ? 'spot' : 'back'
+          }
+          setVox(bodySolid, x, y, z, tag)
+        }
       }
     }
   }
-  return out
-}
 
-interface VoxelPart extends ShapeSpec {
-  vox: Vec3Tuple[]
-  cos: number
-  sin: number
-  pivotVec?: ThreeTypes.Vector3
-  colorObj?: ThreeTypes.Color
-  mesh?: ThreeTypes.InstancedMesh
-}
-
-function buildModel(cell: number): { cell: number; parts: VoxelPart[] } {
-  const parts: VoxelPart[] = SHAPES.map((s) => {
-    const c: Vec3Tuple = [s.c[0], s.c[1], s.c[2]]
-    const h: Vec3Tuple = [s.h[0], s.h[1], s.h[2]]
-    let r = s.r
-    if (s.thin) {
-      h[2] = cell * 0.5 - 0.01
-      c[2] = (Math.floor(1.9 / cell) + 0.5) * cell
-      r = Math.min(r, h[0], h[1], h[2])
+  // 后颈圆润承托过渡，保证头背流线顺滑
+  for (let x = -4; x <= 4; x++) {
+    for (let y = 1; y <= 4; y++) {
+      for (let z = -2; z <= 3; z++) {
+        const dx = x / 4.4
+        const dy = (y - 1.5) / 3.0
+        const dz = (z - 1.0) / 3.1
+        if (dx * dx + dy * dy + dz * dz <= 1.0) {
+          setVox(bodySolid, x, y, z, y >= 2 ? 'back' : 'side')
+        }
+      }
     }
-    return {
-      ...s,
-      c,
-      h,
-      r,
-      vox: voxelize(c, h, r, s.thin, cell),
-      cos: Math.cos(s.tilt),
-      sin: Math.sin(s.tilt),
-    }
-  })
-  return { cell, parts }
-}
-
-function chooseModel(count: number) {
-  let coarse = buildModel(1.2)
-  for (let i = 8; i <= 24; i++) {
-    const model = buildModel(i / 20)
-    if (model.parts.reduce((sum, p) => sum + p.vox.length, 0) <= count) return model
-    coarse = model
   }
-  return coarse
+
+  // Junday 赤陶红小围巾（斜绕脖颈一圈，位置略低不遮脸颊，右前胸服帖垂下一小截围巾尾）
+  for (let x = -5; x <= 5; x++) {
+    for (let y = 0; y <= 3; y++) {
+      for (let z = -1; z <= 6; z++) {
+        const targetY = 1.95 - (z - 2.2) * 0.22
+        if (Math.abs(y - targetY) > 0.78) continue
+        const dx = x / 4.75
+        const dz = (z - 2.4) / 3.95
+        const r2 = dx * dx + dz * dz
+        if (r2 >= 0.66 && r2 <= 1.18) {
+          const mod = (((x + y * 2 + z) % 3) + 3) % 3
+          const tex: SealColorTag = mod === 0 ? 'scarfDark' : (x + z) % 2 === 0 ? 'scarf' : 'scarfLight'
+          setVox(bodySolid, x, y, z, tex)
+        }
+      }
+    }
+  }
+  const scarfTail: [number, number, number, SealColorTag][] = [
+    [2, 1, 6, 'scarfLight'],
+    [3, 1, 5, 'scarf'],
+    [2, 0, 6, 'scarf'],
+    [3, 0, 6, 'scarfDark'],
+    [3, 0, 5, 'scarf'],
+    [2, -1, 6, 'scarfDark'],
+    [3, -1, 6, 'scarfLight'],
+    [2, -1, 5, 'scarf'],
+    [2, -2, 5, 'scarf'],
+    [3, -2, 5, 'scarfDark'],
+    [3, -2, 4, 'scarfLight'],
+  ]
+  for (const [x, y, z, tag] of scarfTail) setVox(bodySolid, x, y, z, tag)
+
+  // 2. 圆滚滚大萌脑袋（相对 headPivot）
+  const headSolid = new Map<string, GridEntry>()
+  for (let x = -5; x <= 5; x++) {
+    for (let y = -3; y <= 4; y++) {
+      for (let z = -4; z <= 4; z++) {
+        const dx = x / 5.2
+        const dy = (y - 0.35) / 3.95
+        const dz = z / 4.2
+        if (dx * dx + dy * dy + dz * dz <= 1.0) {
+          let tag: SealColorTag = 'back'
+          if (y >= 2) tag = 'back'
+          else if (z >= 1 && y <= 1 && Math.abs(x) <= 4) tag = 'face'
+          else if (y >= -1) tag = 'side'
+          else tag = z > 0 ? 'belly' : 'side'
+          setVox(headSolid, x, y, z, tag)
+        }
+      }
+    }
+  }
+
+  // 鼓鼓奶白色小吻部 + 立体乌黑小鼻头 + 软萌微点小嘴窝
+  const muzzleVoxels: [number, number, number, SealColorTag][] = [
+    [-2, -2, 4, 'muzzle'],
+    [-1, -2, 4, 'muzzle'],
+    [0, -2, 4, 'muzzle'],
+    [1, -2, 4, 'muzzle'],
+    [2, -2, 4, 'muzzle'],
+    [-2, -1, 4, 'muzzle'],
+    [-1, -1, 4, 'muzzle'],
+    [0, -1, 4, 'muzzle'],
+    [1, -1, 4, 'muzzle'],
+    [2, -1, 4, 'muzzle'],
+    [-1, 0, 4, 'muzzle'],
+    [0, 0, 4, 'muzzle'],
+    [1, 0, 4, 'muzzle'],
+    [-2, -1, 5, 'muzzle'],
+    [-1, -1, 5, 'muzzle'],
+    [0, -1, 5, 'muzzle'],
+    [1, -1, 5, 'muzzle'],
+    [2, -1, 5, 'muzzle'],
+    [-1, -2, 5, 'muzzle'],
+    [0, -2, 5, 'muzzle'],
+    [1, -2, 5, 'muzzle'],
+    [0, 0, 5, 'nose'],
+  ]
+  for (const [x, y, z, tag] of muzzleVoxels) setVox(headSolid, x, y, z, tag)
+
+  // 两眼外侧下方点缀精致娇嫩的蜜桃粉小腮红（远离围巾，轮廓独立清晰）
+  setVox(headSolid, -4, -1, 3, 'blush')
+  setVox(headSolid, 4, -1, 3, 'blush')
+
+  // 挖出眼睛表层格，确保独立眨眼关节背后仍有实心脸颊不露缝
+  const eyeMask: Vec3Tuple[] = [
+    [-3, 0, 4],
+    [-2, 0, 4],
+    [-3, 1, 4],
+    [-2, 1, 4],
+    [2, 0, 4],
+    [3, 0, 4],
+    [2, 1, 4],
+    [3, 1, 4],
+  ]
+  for (const [x, y, z] of eyeMask) headSolid.delete(keyOf(x, y, z))
+
+  // 3. 对称水汪汪大眼睛（完整 2x2 乌黑圆润眼球 + 右上角前表面镶嵌 1 颗精致纯白小高光点！）
+  const eyeLocalVox: SealVoxel[] = [
+    { pos: [-0.5, -0.5, 0], colorTag: 'eye' },
+    { pos: [0.5, -0.5, 0], colorTag: 'eye' },
+    { pos: [-0.5, 0.5, 0], colorTag: 'eye' },
+    { pos: [0.5, 0.5, 0], colorTag: 'eye' },
+    { pos: [0.34, 0.34, 0.44], colorTag: 'eyeGlint', scale: 0.48 },
+  ]
+
+  // 4. 一对标志性扁圆小前鳍
+  const buildFlipper = (dir: -1 | 1): SealVoxel[] => {
+    const map = new Map<string, GridEntry>()
+    const cells: [number, number, number, SealColorTag][] = [
+      [0, 0, 1, 'side'],
+      [0, 0, 0, 'side'],
+      [0, 0, -1, 'side'],
+      [0, -1, 1, 'belly'],
+      [0, -1, 0, 'belly'],
+      [0, -1, -1, 'side'],
+      [1, 0, 1, 'back'],
+      [1, 0, 0, 'back'],
+      [1, 0, -1, 'back'],
+      [1, -1, 1, 'side'],
+      [1, -1, 0, 'side'],
+      [1, -1, -1, 'side'],
+      [1, -1, -2, 'side'],
+      [2, 0, 0, 'back'],
+      [2, 0, -1, 'back'],
+      [2, -1, 0, 'back'],
+      [2, -1, -1, 'back'],
+      [2, -1, -2, 'flipperTip'],
+      [3, -1, 0, 'flipperTip'],
+      [3, -1, -1, 'flipperTip'],
+      [3, -1, -2, 'flipperTip'],
+      [3, -1, -3, 'flipperTip'],
+      [4, -1, -1, 'flipperTip'],
+      [4, -1, -2, 'flipperTip'],
+    ]
+    for (const [dx, dy, dz, tag] of cells) setVox(map, dx * dir, dy, dz, tag)
+    return shellize(map)
+  }
+
+  // 5. 标志性上翘分叉小尾鳍（对称扇形双叶）
+  const tailMap = new Map<string, GridEntry>()
+  const tailCells: [number, number, number, SealColorTag][] = [
+    [-1, 0, 0, 'back'],
+    [0, 0, 0, 'back'],
+    [1, 0, 0, 'back'],
+    [-1, -1, 0, 'side'],
+    [0, -1, 0, 'side'],
+    [1, -1, 0, 'side'],
+    [-1, 0, -1, 'back'],
+    [0, 0, -1, 'back'],
+    [1, 0, -1, 'back'],
+    [-1, 1, -1, 'back'],
+    [0, 1, -1, 'back'],
+    [1, 1, -1, 'back'],
+    [0, 1, -2, 'back'],
+    // 左分叉尾叶
+    [-1, 2, -2, 'back'],
+    [-2, 2, -2, 'back'],
+    [-2, 1, -2, 'side'],
+    [-2, 3, -2, 'flipperTip'],
+    [-3, 3, -2, 'flipperTip'],
+    [-2, 2, -3, 'flipperTip'],
+    [-3, 2, -3, 'flipperTip'],
+    [-3, 3, -3, 'flipperTip'],
+    [-4, 3, -3, 'flipperTip'],
+    [-3, 4, -3, 'flipperTip'],
+    [-4, 4, -3, 'flipperTip'],
+    [-4, 3, -4, 'flipperTip'],
+    [-3, 3, -4, 'flipperTip'],
+    // 右分叉尾叶
+    [1, 2, -2, 'back'],
+    [2, 2, -2, 'back'],
+    [2, 1, -2, 'side'],
+    [2, 3, -2, 'flipperTip'],
+    [3, 3, -2, 'flipperTip'],
+    [2, 2, -3, 'flipperTip'],
+    [3, 2, -3, 'flipperTip'],
+    [3, 3, -3, 'flipperTip'],
+    [4, 3, -3, 'flipperTip'],
+    [3, 4, -3, 'flipperTip'],
+    [4, 4, -3, 'flipperTip'],
+    [4, 3, -4, 'flipperTip'],
+    [3, 3, -4, 'flipperTip'],
+  ]
+  for (const [x, y, z, tag] of tailCells) setVox(tailMap, x, y, z, tag)
+
+  // 整体居中偏移（让小海豹视觉几何中心精准落在舞台原点）
+  const centerOffset: Vec3Tuple = [0, 1.5, -1.6]
+  const bodyVox = shellize(bodySolid).map((v) => ({
+    pos: [v.pos[0] - centerOffset[0], v.pos[1] - centerOffset[1], v.pos[2] - centerOffset[2]] as Vec3Tuple,
+    colorTag: v.colorTag,
+  }))
+  const headVox = shellize(headSolid)
+  // 在奶白吻部正面精致点缀一颗小巧微笑嘴窝 + 两侧俏皮微胡须点
+  headVox.push(
+    { pos: [0, -1.05, 5.42], colorTag: 'mouth', scale: 0.42 },
+    { pos: [-2.15, -1.0, 5.32], colorTag: 'mouth', scale: 0.28 },
+    { pos: [2.15, -1.0, 5.32], colorTag: 'mouth', scale: 0.28 }
+  )
+  const flipLVox = buildFlipper(-1)
+  const flipRVox = buildFlipper(1)
+  const tailVox = shellize(tailMap)
+
+  const headPivot: Vec3Tuple = [0 - centerOffset[0], 4.2 - centerOffset[1], 3.0 - centerOffset[2]]
+  const eyeLPivot: Vec3Tuple = [-2.5, 0.5, 4.08]
+  const eyeRPivot: Vec3Tuple = [2.5, 0.5, 4.08]
+  const flipLPivot: Vec3Tuple = [-4.6 - centerOffset[0], -2.2 - centerOffset[1], 1.5 - centerOffset[2]]
+  const flipRPivot: Vec3Tuple = [4.6 - centerOffset[0], -2.2 - centerOffset[1], 1.5 - centerOffset[2]]
+  const tailPivot: Vec3Tuple = [0 - centerOffset[0], -0.8 - centerOffset[1], -7.8 - centerOffset[2]]
+
+  const parts: SealPartSpec[] = [
+    { name: 'body', parent: null, pivot: [0, 0, 0], worldPivot: [0, 0, 0], vox: bodyVox },
+    { name: 'head', parent: 'body', pivot: headPivot, worldPivot: [...headPivot], vox: headVox },
+    {
+      name: 'eyeL',
+      parent: 'head',
+      pivot: eyeLPivot,
+      worldPivot: [headPivot[0] + eyeLPivot[0], headPivot[1] + eyeLPivot[1], headPivot[2] + eyeLPivot[2]],
+      vox: eyeLocalVox.map((v) => ({ pos: [...v.pos] as Vec3Tuple, colorTag: v.colorTag, scale: v.scale })),
+    },
+    {
+      name: 'eyeR',
+      parent: 'head',
+      pivot: eyeRPivot,
+      worldPivot: [headPivot[0] + eyeRPivot[0], headPivot[1] + eyeRPivot[1], headPivot[2] + eyeRPivot[2]],
+      vox: eyeLocalVox.map((v) => ({ pos: [...v.pos] as Vec3Tuple, colorTag: v.colorTag, scale: v.scale })),
+    },
+    { name: 'flipperL', parent: 'body', pivot: flipLPivot, worldPivot: [...flipLPivot], vox: flipLVox },
+    { name: 'flipperR', parent: 'body', pivot: flipRPivot, worldPivot: [...flipRPivot], vox: flipRVox },
+    { name: 'tail', parent: 'body', pivot: tailPivot, worldPivot: [...tailPivot], vox: tailVox },
+  ]
+
+  let minY = Infinity
+  for (const part of parts) {
+    for (const v of part.vox) {
+      const wy = part.worldPivot[1] + v.pos[1]
+      if (wy < minY) minY = wy
+    }
+  }
+
+  return { cell: 1, parts, minY }
 }
 
 async function initVoxelStage() {
@@ -275,27 +584,29 @@ async function initVoxelStage() {
   }
 
   const rand = mulberry32(20261127)
-  const { cell, parts } = chooseModel(cells.length)
+  const { cell, parts, minY } = buildSealModel()
 
   interface TargetInfo {
-    part: VoxelPart
+    part: SealPartSpec
     i: number
     at: Vec3Tuple
+    colorTag: SealColorTag
+    scale: number
   }
 
   const targets: TargetInfo[] = []
   for (const part of parts) {
-    const cs = part.cos
-    const sn = part.sin
     part.vox.forEach((v, i) => {
       targets.push({
         part,
         i,
         at: [
-          part.pivot[0] + v[0] * cs - v[1] * sn,
-          part.pivot[1] + v[0] * sn + v[1] * cs,
-          part.pivot[2] + v[2],
+          part.worldPivot[0] + v.pos[0],
+          part.worldPivot[1] + v.pos[1],
+          part.worldPivot[2] + v.pos[2],
         ],
+        colorTag: v.colorTag,
+        scale: v.scale ?? 1,
       })
     })
   }
@@ -337,15 +648,15 @@ async function initVoxelStage() {
     }
   })
 
-  // 场景、相机与柔和商业杂志布光
+  // 场景、相机与柔和三点潮玩手办布光（主暖光 + 浅冷补光 + 轮廓背光）
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(FOV, 1, 1, 600)
   camera.position.z = CAM
 
   const rig = new THREE.Group()
-  const bot = new THREE.Group()
+  const seal = new THREE.Group()
   scene.add(rig)
-  rig.add(bot)
+  rig.add(seal)
 
   renderer.setClearColor(0x000000, 0)
   renderer.toneMapping = THREE.NeutralToneMapping
@@ -355,43 +666,44 @@ async function initVoxelStage() {
   scene.environment = envRT.texture
   pmrem.dispose()
 
-  const hemiLight = new THREE.HemisphereLight(0xfffdf9, 0xd4c9bc, 1.12)
+  const hemiLight = new THREE.HemisphereLight(0xfffcf7, 0xc9d2dc, 1.08)
   scene.add(hemiLight)
-  const keyLight = new THREE.DirectionalLight(0xffffff, 2.02)
-  keyLight.position.set(-5, 8, 10)
+  const keyLight = new THREE.DirectionalLight(0xfff9f1, 1.92)
+  keyLight.position.set(-7, 11, 13)
   scene.add(keyLight)
-  const rimLight = new THREE.DirectionalLight(0xffe1d4, 0.35)
-  rimLight.position.set(7, -4, -6)
+  const fillLight = new THREE.DirectionalLight(0xdce9f7, 0.72)
+  fillLight.position.set(10, 3, 8)
+  scene.add(fillLight)
+  const rimLight = new THREE.DirectionalLight(0xfff1e8, 0.56)
+  rimLight.position.set(-8, 7, -12)
   scene.add(rimLight)
 
-  // Junday 品牌赤陶珊瑚色 + 深墨黑方块眼睛 + 原码微信绿起点
+  // 原码微信绿起点 + 双主题逐体素色板缓存
   const QR_GREEN = new THREE.Color(0x0aa66b)
-  const DAY_CORAL = new THREE.Color(0xe26e50)
-  const NIGHT_CORAL = new THREE.Color(0xeb7d5e)
-  const DAY_EYE = new THREE.Color(0x1f1a17)
-  const NIGHT_EYE = new THREE.Color(0x151210)
-  const activeCoral = new THREE.Color().copy(props.isNight ? NIGHT_CORAL : DAY_CORAL)
-  const activeEye = new THREE.Color().copy(props.isNight ? NIGHT_EYE : DAY_EYE)
+  const paletteColors = {} as Record<SealColorTag, ThreeTypes.Color>
+  const colorTags = Object.keys(SEAL_PALETTE.day) as SealColorTag[]
+  for (const tag of colorTags) {
+    paletteColors[tag] = new THREE.Color(SEAL_PALETTE[props.isNight ? 'night' : 'day'][tag])
+  }
 
-  const geo = new RoundedBoxGeometry(1, 1, 1, 3, 0.16)
+  // 精致倒角体素方块（模拟盲盒潮玩瓷釉手办倒角高光）
+  const geo = new RoundedBoxGeometry(1, 1, 1, 3, 0.22)
   const mat = new THREE.MeshPhysicalMaterial({
-    roughness: 0.36,
-    clearcoat: 0.52,
-    clearcoatRoughness: 0.24,
-    envMapIntensity: 0.55,
+    roughness: 0.32,
+    metalness: 0.02,
+    clearcoat: 0.58,
+    clearcoatRoughness: 0.22,
+    envMapIntensity: 0.62,
   })
 
   const meshes: ThreeTypes.InstancedMesh[] = []
-  const joints: Record<string, ThreeTypes.Group> = {}
+  const joints: Record<SealPartSpec['name'], ThreeTypes.Group> = {} as Record<SealPartSpec['name'], ThreeTypes.Group>
 
   for (const part of parts) {
-    part.pivotVec = new THREE.Vector3(...part.pivot)
-    part.colorObj = new THREE.Color().copy(part.isEye ? activeEye : activeCoral)
+    part.worldPivotVec = new THREE.Vector3(...part.worldPivot)
     const joint = new THREE.Group()
-    joint.position.copy(part.pivotVec)
-    joint.rotation.z = part.tilt
-    joint.userData.tilt = part.tilt
-    ;(part.parent ? joints[part.parent] : bot).add(joint)
+    joint.position.set(...part.pivot)
+    ;(part.parent ? joints[part.parent] : seal).add(joint)
     joints[part.name] = joint
 
     part.mesh = new THREE.InstancedMesh(geo, mat, part.vox.length)
@@ -402,7 +714,7 @@ async function initVoxelStage() {
     meshes.push(part.mesh)
   }
 
-  // 多余二维码像素方块：飞入小人身体中心温和收敛
+  // 多余二维码像素方块：飞入小海豹身体中心温和收敛
   const spare = particles.filter((d) => !d.target)
   let spareMesh: ThreeTypes.InstancedMesh | null = null
   if (spare.length) {
@@ -410,27 +722,27 @@ async function initVoxelStage() {
     spareMesh.frustumCulled = false
     spareMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage)
     spareMesh.visible = false
-    bot.add(spareMesh)
+    seal.add(spareMesh)
     meshes.push(spareMesh)
     spare.forEach((d, i) => {
       d.spare = i
-      d.to = [(rand() - 0.5) * 5, (rand() - 0.3) * 4, 0]
+      d.to = [(rand() - 0.5) * 4.5, (rand() - 0.5) * 3.5, (rand() - 0.5) * 5]
     })
   }
   for (const d of particles) {
     d.mesh = d.target ? d.target.part.mesh : spareMesh || undefined
   }
 
-  // 脚下柔和接地影子
+  // 肚皮下方柔和地面接触阴影
   const blob = document.createElement('canvas')
   blob.width = 128
   blob.height = 128
   const bctx = blob.getContext('2d')
   if (bctx) {
     const grad = bctx.createRadialGradient(64, 64, 0, 64, 64, 64)
-    grad.addColorStop(0, 'rgba(0,0,0,1)')
-    grad.addColorStop(0.5, 'rgba(0,0,0,0.36)')
-    grad.addColorStop(1, 'rgba(0,0,0,0)')
+    grad.addColorStop(0, 'rgba(18,22,28,1)')
+    grad.addColorStop(0.52, 'rgba(18,22,28,0.34)')
+    grad.addColorStop(1, 'rgba(18,22,28,0)')
     bctx.fillStyle = grad
     bctx.fillRect(0, 0, 128, 128)
   }
@@ -445,8 +757,8 @@ async function initVoxelStage() {
   })
   const shadow = new THREE.Mesh(shadowGeo, shadowMat)
   shadow.rotation.x = -Math.PI / 2
-  shadow.position.y = -3.95
-  bot.add(shadow)
+  shadow.position.set(0, minY - 0.55, -0.4)
+  seal.add(shadow)
 
   let W = 0
   let H = 0
@@ -463,32 +775,37 @@ async function initVoxelStage() {
   let baseY = 0
   let tipsOn = false
   let dirty = true
-  let shadowMaxOpacity = 0.24
+  let shadowMaxOpacity = 0.22
 
   applyThemeLighting = (night: boolean) => {
-    activeCoral.copy(night ? NIGHT_CORAL : DAY_CORAL)
-    activeEye.copy(night ? NIGHT_EYE : DAY_EYE)
-    for (const part of parts) {
-      part.colorObj?.copy(part.isEye ? activeEye : activeCoral)
+    const pal = SEAL_PALETTE[night ? 'night' : 'day']
+    for (const tag of colorTags) {
+      paletteColors[tag].setHex(pal[tag])
     }
     if (night) {
-      hemiLight.color.setHex(0xfff5ec)
-      hemiLight.groundColor.setHex(0x3a322e)
-      hemiLight.intensity = 1.24
-      keyLight.color.setHex(0xfff6ef)
-      keyLight.intensity = 2.15
-      rimLight.intensity = 0.62
-      mat.envMapIntensity = 0.68
-      shadowMaxOpacity = 0.42
-    } else {
-      hemiLight.color.setHex(0xfffdf9)
-      hemiLight.groundColor.setHex(0xd4c9bc)
-      hemiLight.intensity = 1.12
-      keyLight.color.setHex(0xffffff)
+      hemiLight.color.setHex(0xf3f7ff)
+      hemiLight.groundColor.setHex(0x2d333d)
+      hemiLight.intensity = 1.18
+      keyLight.color.setHex(0xfff5ec)
       keyLight.intensity = 2.02
-      rimLight.intensity = 0.35
-      mat.envMapIntensity = 0.55
-      shadowMaxOpacity = 0.24
+      fillLight.color.setHex(0xcbe0f7)
+      fillLight.intensity = 0.82
+      rimLight.color.setHex(0xd8e8ff)
+      rimLight.intensity = 0.92
+      mat.envMapIntensity = 0.72
+      shadowMaxOpacity = 0.45
+    } else {
+      hemiLight.color.setHex(0xfffcf7)
+      hemiLight.groundColor.setHex(0xc7d1dc)
+      hemiLight.intensity = 1.06
+      keyLight.color.setHex(0xfff9f1)
+      keyLight.intensity = 1.92
+      fillLight.color.setHex(0xd8e6f5)
+      fillLight.intensity = 0.72
+      rimLight.color.setHex(0xfff0e6)
+      rimLight.intensity = 0.54
+      mat.envMapIntensity = 0.58
+      shadowMaxOpacity = 0.22
     }
     dirty = true
   }
@@ -514,34 +831,34 @@ async function initVoxelStage() {
       S1 = clamp(((H - textBottom - 40) * 0.46) / Math.max(1, cardH), 0.68, 0.88)
       P1 = { x: W / 2, y: H - 22 - (cardH * S1) / 2 }
       const gap = P1.y - (cardH * S1) / 2 - textBottom - 20
-      size = clamp(Math.min(gap * 1.12, W * 0.66), 140, 260)
+      size = clamp(Math.min(gap * 1.24, W * 0.74), 165, 285)
       MX = W / 2
-      MY = textBottom + 14 + gap / 2
+      MY = textBottom + 16 + gap / 2
     } else {
       const avail = Math.max(260, H - copyBottom - 36)
       P0 = {
         x: W / 2,
         y: Math.min(copyBottom + 32 + cardH / 2, H - 56 - cardH / 2),
       }
-      size = clamp(Math.min(avail * 0.96, W * 0.285), 210, 410)
+      size = clamp(Math.min(avail * 1.05, W * 0.32), 230, 445)
       S1 = clamp((avail * 0.78) / Math.max(1, cardH), 0.72, 0.98)
-      MX = W / 2 - Math.min(W * 0.165, 250)
-      MY = copyBottom + 10 + avail / 2
-      P1 = { x: W / 2 + Math.min(W * 0.175, 270), y: MY - 2 }
+      MX = W / 2 - Math.min(W * 0.175, 265)
+      MY = copyBottom + 14 + avail / 2
+      P1 = { x: W / 2 + Math.min(W * 0.18, 275), y: MY - 2 }
     }
 
     baseY = H / 2 - MY
-    bot.position.set(MX - W / 2, baseY, 0)
-    bot.scale.setScalar(size / BOT_W)
+    seal.position.set(MX - W / 2, baseY, 0)
+    seal.scale.setScalar(size / SEAL_W)
 
-    // 对话气泡位置（安全钳制在舞台内，杜绝溢出）
+    // 对话气泡位置（稳稳落在小海豹圆脑袋右上方，杜绝遮挡与溢出）
     const bubbleW = bubble.offsetWidth || 156
     const bubbleH = bubble.offsetHeight || 64
-    const headTop = MY - ((size * BOT_H) / BOT_W) / 2
+    const headTop = MY - ((size * SEAL_H) / SEAL_W) / 2
     const bubbleX = mobile
-      ? clamp(MX + size * 0.12, 16, Math.max(16, W - bubbleW - 16))
-      : clamp(MX + size * 0.14, 16, Math.max(16, W - bubbleW - 24))
-    const bubbleY = clamp(headTop - bubbleH - 12, textBottom + 4, H - bubbleH - 16)
+      ? clamp(MX + size * 0.14, 16, Math.max(16, W - bubbleW - 16))
+      : clamp(MX + size * 0.18, 16, Math.max(16, W - bubbleW - 24))
+    const bubbleY = clamp(headTop - bubbleH - 4, textBottom + 4, H - bubbleH - 16)
     bubble.style.transform = `translate3d(${Math.round(bubbleX)}px,${Math.round(bubbleY)}px,0)`
 
     // 桌面端右侧滚屏指引空间
@@ -570,9 +887,9 @@ async function initVoxelStage() {
   const C = new THREE.Color()
 
   function place(qVal: number, imgCx: number, imgCy: number, ms: number) {
-    const bx = bot.position.x
-    const by = bot.position.y
-    const u = bot.scale.x
+    const bx = seal.position.x
+    const by = seal.position.y
+    const u = seal.scale.x
     if (u <= 0) return
 
     const offX = imgCx - W / 2
@@ -593,26 +910,21 @@ async function initVoxelStage() {
         d.arc * s + u * to[2] * e
       )
 
-      P.sub(bot.position).divideScalar(u)
+      P.sub(seal.position).divideScalar(u)
       const part = d.target?.part
-      if (part && part.pivotVec) {
-        P.sub(part.pivotVec)
-        if (part.tilt) {
-          const x = P.x * part.cos + P.y * part.sin
-          const y = P.y * part.cos - P.x * part.sin
-          P.x = x
-          P.y = y
-        }
+      if (part && part.worldPivotVec) {
+        P.sub(part.worldPivotVec)
       }
 
       Q.setFromAxisAngle(d.axis, d.spin * s)
-      const k = part ? cell * 0.96 : 0
+      const k = part ? cell * 0.96 * (d.target?.scale ?? 1) : 0
       S.set(lerp(tile, k, e), lerp(tile, k, e), lerp(tile * 0.4, k, e))
       M.compose(P, Q, S)
 
       const at = d.target ? d.target.i : d.spare
       d.mesh.setMatrixAt(at, M)
-      C.copy(QR_GREEN).lerp(part?.colorObj ?? activeCoral, smooth(0.15, 0.85, e))
+      const destColor = d.target ? paletteColors[d.target.colorTag] : paletteColors.back
+      C.copy(QR_GREEN).lerp(destColor, smooth(0.15, 0.85, e))
       d.mesh.setColorAt(at, C)
     }
 
@@ -643,6 +955,7 @@ async function initVoxelStage() {
   }
 
   function idle(dt: number) {
+    const pose = smooth(0.24, 0.88, q)
     const a = smooth(0.84, 0.98, q)
     const t = time
     px += (pointer.x - px) * (1 - Math.exp(-dt * 6))
@@ -651,40 +964,63 @@ async function initVoxelStage() {
     let hop = 0
     let squash = 0
     let stretch = 0
-    let armUp = 0
+    let flap = 0
     if (jumpAt >= 0) {
-      const j = (t - jumpAt) / 0.95
+      const j = (t - jumpAt) / 0.92
       if (j >= 1) jumpAt = -1
       else if (j < 0.14) squash = Math.sin((Math.PI * j) / 0.14)
       else if (j < 0.66) {
         hop = Math.sin((Math.PI * (j - 0.14)) / 0.52)
-        stretch = armUp = hop
+        stretch = hop
+        flap = Math.sin((Math.PI * 3 * (j - 0.14)) / 0.52)
       } else {
-        squash = Math.sin((Math.PI * (j - 0.66)) / 0.34) * 0.7
+        squash = Math.sin((Math.PI * (j - 0.66)) / 0.34) * 0.65
       }
     }
 
-    bot.position.y = baseY + hop * 2.6 * bot.scale.x * a
-    bot.rotation.set(-py * 0.14 * a, px * 0.3 * a, 0)
-
-    const br = Math.sin(t * 2.1) * a
-    joints.body.scale.set(
-      (1 - 0.012 * br) * (1 + 0.14 * squash - 0.04 * stretch),
-      (1 + 0.03 * br) * (1 - 0.2 * squash + 0.1 * stretch),
-      1 - 0.012 * br
+    // 整体从正对二维码优雅旋入 3/4 黄金手办视角，同时支持鼠标柔顺追视
+    seal.position.y = baseY + hop * 2.8 * seal.scale.x * a
+    seal.rotation.set(
+      BASE_ROT_X * pose - py * 0.11 * a,
+      BASE_ROT_Y * pose + px * 0.24 * a,
+      0
     )
-    joints.body.position.y = 0.06 * br
-    joints.armL.rotation.z =
-      joints.armL.userData.tilt - 0.07 * Math.sin(t * 2.1 + 0.6) * a - 1.3 * armUp
-    joints.armR.rotation.z =
-      joints.armR.userData.tilt + 0.07 * Math.sin(t * 2.1 + 0.6) * a + 1.3 * armUp
 
-    const bp = t % 3.6
-    const blink = bp < 0.16 ? 1 - 0.9 * Math.sin((Math.PI * bp) / 0.16) : 1
+    // 柔和呼吸起伏与蹦跳 Q 弹挤压拉伸
+    const br = Math.sin(t * 2.2) * a
+    joints.body.scale.set(
+      (1 - 0.012 * br) * (1 + 0.11 * squash - 0.04 * stretch),
+      (1 + 0.026 * br) * (1 - 0.16 * squash + 0.08 * stretch),
+      (1 - 0.01 * br) * (1 + 0.06 * squash)
+    )
+    joints.body.position.y = 0.08 * br
+
+    // 圆脑袋微微转回看观众 + 轻歪头卖萌 + 鼠标灵敏追视
+    joints.head.rotation.set(
+      (-0.04 * Math.sin(t * 1.4) - 0.16 * stretch - py * 0.12) * a,
+      HEAD_REST_Y * pose + (0.04 * Math.sin(t * 1.1) + px * 0.2) * a,
+      HEAD_REST_Z * pose + 0.03 * Math.sin(t * 1.6) * a
+    )
+
+    // 标志性前鳍：呼吸轻摆 + 点击蹦跳欢快拍鳍
+    const finWave = Math.sin(t * 2.2 + 0.7) * 0.09 * a
+    joints.flipperL.rotation.z = -finWave - 0.42 * flap * a
+    joints.flipperL.rotation.y = 0.06 * Math.sin(t * 2.2) * a
+    joints.flipperR.rotation.z = finWave + 0.42 * flap * a
+    joints.flipperR.rotation.y = -0.06 * Math.sin(t * 2.2) * a
+
+    // 标志性分叉上翘小尾鳍：轻轻欢快摇摆
+    joints.tail.rotation.y = Math.sin(t * 3.1) * 0.13 * a + 0.24 * flap * a
+    joints.tail.rotation.x = Math.sin(t * 2.2 + 0.4) * 0.07 * a + 0.16 * stretch * a
+
+    // 水汪汪大眼睛自然眨眼（高光白像素随眼睑同频闭合睁开）
+    const bp = t % 3.8
+    const blink = bp < 0.15 ? 1 - 0.9 * Math.sin((Math.PI * bp) / 0.15) : 1
     joints.eyeL.scale.y = joints.eyeR.scale.y = lerp(1, blink, a)
 
-    shadowMat.opacity = shadowMaxOpacity * a * (1 - 0.7 * hop)
-    shadow.scale.set(BOT_W * 1.1 * (1 - 0.25 * hop), BOT_H * 0.5 * (1 - 0.25 * hop), 1)
+    // 地面椭圆接触阴影
+    shadowMat.opacity = shadowMaxOpacity * a * (1 - 0.68 * hop)
+    shadow.scale.set(14.8 * (1 - 0.22 * hop), 19.6 * (1 - 0.22 * hop), 1)
   }
 
   function frame(now: number) {
@@ -781,7 +1117,7 @@ async function initVoxelStage() {
     const r = pin.getBoundingClientRect()
     const dx = e.clientX - r.left - MX
     const dy = e.clientY - r.top - MY
-    if (Math.abs(dx) < size / 2 && Math.abs(dy) < ((size * BOT_H) / BOT_W) / 2 + 28) {
+    if (Math.abs(dx) < size / 2 && Math.abs(dy) < ((size * SEAL_H) / SEAL_W) / 2 + 28) {
       jumpAt = time
     }
   }
@@ -927,7 +1263,7 @@ onUnmounted(() => {
           <p class="dn">
             <i></i>
             <strong>继续往下滑</strong>
-            <em>拼成小人，二维码回到旁边</em>
+            <em>拼成小海豹，二维码回到旁边</em>
           </p>
         </div>
       </div>
@@ -943,7 +1279,7 @@ onUnmounted(() => {
 
       <div ref="barRef" class="ct-tips" aria-hidden="true">
         <span class="up"><i></i><b>上滑</b>恢复二维码</span>
-        <span class="dn"><i></i><b>下滑</b>拼成小人，二维码回到旁边</span>
+        <span class="dn"><i></i><b>下滑</b>拼成小海豹，二维码回到旁边</span>
       </div>
     </div>
   </section>
@@ -951,7 +1287,7 @@ onUnmounted(() => {
 
 <style scoped>
 /* ============================================================
-   Junday Journal · 3D 二维码散开拼成方块小人联系区
+   Junday Journal · 3D 二维码散开拼成像素小海豹联系区
    支持日刊暖米纸（#F9F7F2）与夜刊深曜石黑（#0E0F11）双主题
    ============================================================ */
 .voxel-contact {
