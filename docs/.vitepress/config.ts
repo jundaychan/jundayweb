@@ -91,7 +91,19 @@ export default defineConfig({
           },
         ],
       },
-      { text: '战略研究', link: '/min-profit-model', target: '_self' },
+      {
+        text: '战略研究',
+        activeMatch: '^/strategy',
+        items: [
+          { text: '战略研究总览', link: '/strategy/', target: '_self' },
+          { text: '企业最小盈利模型互动页', link: '/min-profit-model', target: '_self' },
+          { text: '战略规划全流程', link: '/strategy/strategic-planning', target: '_self' },
+          { text: '激励与分钱体系', link: '/strategy/incentive-system', target: '_self' },
+          { text: '股权设计与合伙人', link: '/strategy/equity-and-partners', target: '_self' },
+          { text: '29 大经营框架图谱', link: '/strategy/frameworks-atlas', target: '_self' },
+          { text: '老板经营避坑 30 条', link: '/strategy/anti-pitfalls-checklist', target: '_self' },
+        ],
+      },
       {
         text: '选品与爆品',
         items: [
@@ -503,6 +515,53 @@ export default defineConfig({
         },
       ],
 
+      // === 战略研究与组织治理体系（19 篇全量侧边栏） ===
+      '/strategy/': [
+        {
+          text: '总览与盈利底座',
+          collapsed: false,
+          items: [
+            { text: '战略研究总览', link: '/strategy/' },
+            { text: '企业最小盈利模型深解', link: '/strategy/profit-model' },
+            { text: '战略规划全流程', link: '/strategy/strategic-planning' },
+          ],
+        },
+        {
+          text: '决策、财务与组织进化',
+          collapsed: false,
+          items: [
+            { text: '变革与决策', link: '/strategy/decision-and-change' },
+            { text: '财务与经营控制', link: '/strategy/finance-and-control' },
+            { text: '组织架构演化', link: '/strategy/org-evolution' },
+            { text: '领导力与老板修炼', link: '/strategy/leadership-mindset' },
+            { text: '29 大经营框架图谱', link: '/strategy/frameworks-atlas' },
+          ],
+        },
+        {
+          text: '分钱激励与治理机制',
+          collapsed: false,
+          items: [
+            { text: '激励体系总览', link: '/strategy/incentive-system' },
+            { text: '分钱模式横向对比', link: '/strategy/profit-sharing-comparison' },
+            { text: '股权设计与合伙人', link: '/strategy/equity-and-partners' },
+            { text: '绩效管理体系', link: '/strategy/performance-system' },
+            { text: '用人选人留人全链条', link: '/strategy/talent-lifecycle' },
+            { text: '文化心智与沟通会议', link: '/strategy/culture-and-communication' },
+          ],
+        },
+        {
+          text: '关键岗位手册与复盘',
+          collapsed: false,
+          items: [
+            { text: '小红书运营团队指南', link: '/strategy/xhs-team-playbook' },
+            { text: '客服团队管理指南', link: '/strategy/cs-team-playbook' },
+            { text: '30 大核心经营概念词典', link: '/strategy/concepts-glossary' },
+            { text: '8 大经典实战案例复盘', link: '/strategy/cases-compendium' },
+            { text: '老板避坑 30 条红线', link: '/strategy/anti-pitfalls-checklist' },
+          ],
+        },
+      ],
+
       // === 内容营销科学体系（47 篇全量侧边栏） ===
       '/content/': [
         {
@@ -607,8 +666,10 @@ export default defineConfig({
       provider: 'local',
       options: {
         _render(src, env, md) {
-          // 排除受密码保护的 /content/ 私享文档，防止经公开搜索索引泄露正文
-          if (env.relativePath.startsWith('content/')) return ''
+          // 排除受密码保护的 /content/ 与 /strategy/ 私享文档，防止经公开搜索索引泄露正文
+          if (env.relativePath.startsWith('content/') || env.relativePath.startsWith('strategy/')) {
+            return ''
+          }
           const html = md.render(src, env)
           if (env.frontmatter?.search === false) return ''
           return html

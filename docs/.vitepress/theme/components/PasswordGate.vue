@@ -36,6 +36,14 @@ const inputRef = ref<HTMLInputElement | null>(null)
 
 const sectionCopy = computed(() => {
   const normalized = normalizeRoutePath(props.targetPath || '/content/')
+  if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · STRATEGY & OPERATING OS',
+      title: '战略研究与经营操作系统 · 私享访问',
+      subtitle:
+        '19 篇战略与组织治理手册、29 大经营框架图谱及企业最小盈利模型互动页仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/product-selection')) {
     return {
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION OS',
@@ -225,7 +233,7 @@ onMounted(() => {
           {{ submitting ? '验证中...' : '解锁进入' }}
         </button>
 
-        <p class="jd-gate-hint">解锁一次，30 天内畅通选品与内容营销全部私享板块</p>
+        <p class="jd-gate-hint">解锁一次，30 天内畅通战略研究、选品与内容科学全部私享板块</p>
       </form>
 
       <div class="jd-gate-footer">

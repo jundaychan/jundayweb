@@ -24,3 +24,19 @@
 /content/*
   Cache-Control: private, no-store, no-cache, must-revalidate
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/strategy
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/strategy/*
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/min-profit-model
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/min-profit-model*
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex

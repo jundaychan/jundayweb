@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Functions 全局边缘安全中间件
  * 1. 全站防爬虫：下发 X-Robots-Tag 响应头，并主动拦截已知搜索/AI 爬虫 UA（放行 /robots.txt）
- * 2. 边缘真鉴权：对选品（/product-selection*）与内容营销（/content-science*、/content* 及对应 VitePress chunk）
+ * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model* 及对应 VitePress chunk）、选品（/product-selection*）与内容营销（/content-science*、/content* 及对应 VitePress chunk）
  *    实施 HttpOnly Cookie 边缘门控，未解锁直接返回 401 与 Junday Journal 小海豹解锁页，绝不泄露正文。
  */
 
@@ -127,11 +127,29 @@ function isProtectedAssetPath(normalizedPath: string): boolean {
     normalizedPath.startsWith('/assets/content_') ||
     normalizedPath.startsWith('/assets/content-') ||
     normalizedPath.startsWith('/assets/chunks/content_') ||
-    normalizedPath.startsWith('/assets/chunks/content-')
+    normalizedPath.startsWith('/assets/chunks/content-') ||
+    normalizedPath.startsWith('/assets/strategy_') ||
+    normalizedPath.startsWith('/assets/strategy-') ||
+    normalizedPath.startsWith('/assets/chunks/strategy_') ||
+    normalizedPath.startsWith('/assets/chunks/strategy-')
   )
 }
 
 function isProtectedPagePath(normalizedPath: string): boolean {
+  if (
+    normalizedPath === '/strategy' ||
+    normalizedPath === '/strategy.html' ||
+    normalizedPath.startsWith('/strategy/')
+  ) {
+    return true
+  }
+  if (
+    normalizedPath === '/min-profit-model' ||
+    normalizedPath === '/min-profit-model.html' ||
+    normalizedPath.startsWith('/min-profit-model/')
+  ) {
+    return true
+  }
   if (
     normalizedPath === '/product-selection' ||
     normalizedPath === '/product-selection.html' ||
@@ -230,6 +248,14 @@ function getSectionCopy(targetPath: string): {
   subtitle: string
 } {
   const normalized = normalizePath(targetPath.split('?')[0].split('#')[0])
+  if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · STRATEGY & OPERATING OS',
+      title: '战略研究与经营操作系统 · 私享访问',
+      subtitle:
+        '19 篇战略与组织治理手册、29 大经营框架图谱及企业最小盈利模型互动页仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/product-selection')) {
     return {
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION OS',
@@ -847,7 +873,7 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
         <span id="gateSubmitLabel">解锁进入</span>
       </button>
 
-      <p class="gate-hint">解锁一次，30 天内畅通选品与内容营销全部私享板块</p>
+      <p class="gate-hint">解锁一次，30 天内畅通战略研究、选品与内容科学全部私享板块</p>
     </form>
 
     <div class="gate-footer">

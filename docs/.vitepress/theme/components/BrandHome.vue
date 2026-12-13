@@ -1832,6 +1832,27 @@ onUnmounted(() => {
                 <span class="mono-label side-pillar-kicker">02 · 战略研究</span>
                 <div class="side-asset-links">
                   <a href="/min-profit-model" class="side-asset-chip">企业最小盈利模型 ↗</a>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/strategy/')"
+                  >
+                    19 篇战略研究知识库 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/strategy/frameworks-atlas')"
+                  >
+                    29 大经营框架图谱 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/strategy/incentive-system')"
+                  >
+                    激励与分钱体系 ↗
+                  </button>
                 </div>
               </div>
 

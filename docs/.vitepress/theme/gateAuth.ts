@@ -43,7 +43,14 @@ export function normalizeRoutePath(rawPath: string): string {
 
 export function isProtectedContentRoute(rawPath: string): boolean {
   const p = normalizeRoutePath(rawPath)
-  return p === '/content' || p === '/content.html' || p.startsWith('/content/')
+  return (
+    p === '/content' ||
+    p === '/content.html' ||
+    p.startsWith('/content/') ||
+    p === '/strategy' ||
+    p === '/strategy.html' ||
+    p.startsWith('/strategy/')
+  )
 }
 
 export function isAnyProtectedRoute(rawPath: string): boolean {
@@ -55,6 +62,12 @@ export function isAnyProtectedRoute(rawPath: string): boolean {
     p === '/content-science' ||
     p === '/content-science.html' ||
     p.startsWith('/content-science/') ||
+    p === '/strategy' ||
+    p === '/strategy.html' ||
+    p.startsWith('/strategy/') ||
+    p === '/min-profit-model' ||
+    p === '/min-profit-model.html' ||
+    p.startsWith('/min-profit-model/') ||
     p === '/product-selection' ||
     p === '/product-selection.html' ||
     p.startsWith('/product-selection/')
