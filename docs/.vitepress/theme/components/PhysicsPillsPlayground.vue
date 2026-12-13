@@ -611,7 +611,7 @@ onUnmounted(() => {
       <!-- 背景装饰水印 -->
       <div class="stage-watermark" aria-hidden="true">
         <span>{{ zeroGravity ? 'ZERO GRAVITY' : 'PLAY WITH JUNDAY' }}</span>
-        <small>{{ zeroGravity ? 'DRAG & FLING IN ORBIT' : '14 BRAND TAGS · LIVE 2D PHYSICS' }}</small>
+        <small>{{ zeroGravity ? 'DRAG & FLING IN ORBIT' : `${physicsPills.length} BRAND TAGS · LIVE 2D PHYSICS` }}</small>
       </div>
 
       <!-- 14 枚物理重力胶囊 -->

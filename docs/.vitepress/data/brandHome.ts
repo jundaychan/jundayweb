@@ -39,7 +39,7 @@ export interface PillarItem {
   keywords: string[]
 }
 
-export type WorkVisualId = 'guide' | 'mpm' | 'workflow' | 'brand'
+export type WorkVisualId = 'guide' | 'xuanpin' | 'mpm' | 'workflow' | 'brand'
 
 export interface WorkItem {
   index: string
@@ -53,7 +53,10 @@ export interface WorkItem {
   /** 站内或外部链接；为空时点击展示项目说明抽屉 */
   href?: string
   external?: boolean
+  openInNewTab?: boolean
   ctaText: string
+  secondaryHref?: string
+  secondaryCtaText?: string
   detailParagraphs?: string[]
 }
 
@@ -225,10 +228,10 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 03',
-    value: 2,
+    value: 3,
     suffix: '',
     label: '个已上线公开专题',
-    note: '独立文档站 + 交互盈利模型计算器',
+    note: 'AI 商业指南 + 选品量化体检 + 盈利模型',
   },
   {
     code: 'METRIC 04',
@@ -288,6 +291,23 @@ export const selectedWorks: WorkItem[] = [
   },
   {
     index: '02',
+    title: '《消费品选品量化体检系统》',
+    category: '23 维基本面图谱 · V2.0 数学引擎',
+    status: '在线交互',
+    year: '2026',
+    visualId: 'xuanpin',
+    summary:
+      '把一线消费品实战方法论拆解为 23 个量化要素与双轨数学方程：输入价格、成本、复购与市场拥挤度，0 秒算出单单真净利、冷启动 30 万资金水位与生命线熔断结论，用算法替代拍脑袋选品。',
+    tags: ['23 要素图谱', 'V2.0 数学引擎', '30 万冷启动测算'],
+    href: '/product-selection',
+    external: false,
+    openInNewTab: true,
+    ctaText: '打开专题页',
+    secondaryHref: 'https://xuanpin.junday.net',
+    secondaryCtaText: '完整工作台',
+  },
+  {
+    index: '03',
     title: '《企业最小盈利模型分析》交互学习页',
     category: '商业方法论工具',
     status: '在线交互',
@@ -298,10 +318,11 @@ export const selectedWorks: WorkItem[] = [
     tags: ['交互计算器', '帕累托分级', '商业建模'],
     href: '/min-profit-model',
     external: false,
+    openInNewTab: true,
     ctaText: '打开专题页',
   },
   {
-    index: '03',
+    index: '04',
     title: 'AI × 内容营销工程化实践',
     category: '方法论与工作流',
     status: '体系沉淀',
@@ -318,7 +339,7 @@ export const selectedWorks: WorkItem[] = [
     ],
   },
   {
-    index: '04',
+    index: '05',
     title: '一人公司与独立品牌实验',
     category: '持续构建中',
     status: '长期实验',
@@ -501,16 +522,16 @@ export const shockManifestoSegments: { text: string; emphasize?: boolean }[] = [
 export const physicsPills: PhysicsPillItem[] = [
   { id: 'content-marketing', label: '内容营销', style: 'terracotta' },
   { id: 'ai-agent', label: 'AI Agent', style: 'obsidian' },
+  { id: 'product-selection', label: '23要素选品', style: 'charcoal-accent' },
   { id: 'mpm', label: '最小盈利模型', style: 'paper' },
   { id: 'brand-compound', label: '品牌复利', style: 'glow' },
-  { id: 'vibe-coding', label: 'Vibe Coding', style: 'charcoal-accent' },
+  { id: 'vibe-coding', label: 'Vibe Coding', style: 'mono-dark' },
   { id: 'solo-company', label: '一人公司', style: 'ochre' },
   { id: 'growth-flywheel', label: '增长飞轮', style: 'pine' },
   { id: 'aesthetic', label: '独立审美', style: 'serif-paper' },
-  { id: 'llm-stack', label: 'Claude / Gemini', style: 'mono-dark' },
+  { id: 'llm-stack', label: 'Claude / Gemini', style: 'obsidian' },
   { id: 'automation', label: '自动化工作流', style: 'kraft' },
-  { id: 'business-insight', label: '商业洞察', style: 'terracotta' },
-  { id: 'evergreen', label: '长效内容', style: 'obsidian' },
+  { id: 'evergreen', label: '长效内容', style: 'terracotta' },
   { id: 'unit-econ', label: '单位经济', style: 'paper' },
   { id: 'junday-net', label: 'junday.net', style: 'brand-hero' },
 ]

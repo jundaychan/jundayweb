@@ -145,6 +145,11 @@ function openWorkDetail(work: WorkItem) {
   activeWork.value = work
 }
 
+function openWorkByVisual(visualId: WorkItem['visualId']) {
+  const found = selectedWorks.find((w) => w.visualId === visualId)
+  if (found) openWorkDetail(found)
+}
+
 function closeReader() {
   activeEssayId.value = null
   activeWork.value = null
@@ -918,6 +923,15 @@ onUnmounted(() => {
                     <span aria-hidden="true">↗</span>
                   </a>
                   <a
+                    href="/product-selection"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-ghost"
+                  >
+                    <span>选品量化体检</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
                     href="/min-profit-model"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -1126,9 +1140,10 @@ onUnmounted(() => {
               <template v-if="work.href">
                 <a
                   :href="work.href"
-                  :target="work.href.startsWith('/min-profit-model') ? '_blank' : undefined"
-                  :rel="work.href.startsWith('/min-profit-model') ? 'noopener noreferrer' : undefined"
+                  :target="work.openInNewTab ? '_blank' : undefined"
+                  :rel="work.openInNewTab ? 'noopener noreferrer' : undefined"
                   class="gallery-link-wrap"
+                  :class="{ 'has-secondary': Boolean(work.secondaryHref) }"
                 >
                   <div class="gallery-index-col">
                     <span class="gallery-idx-num">{{ work.index }}</span>
@@ -1156,6 +1171,16 @@ onUnmounted(() => {
                       <span class="cta-arrow" aria-hidden="true">↗</span>
                     </span>
                   </div>
+                </a>
+                <a
+                  v-if="work.secondaryHref"
+                  :href="work.secondaryHref"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="gallery-secondary-link"
+                >
+                  <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
+                  <span aria-hidden="true">↗</span>
                 </a>
               </template>
 
@@ -1216,8 +1241,8 @@ onUnmounted(() => {
                   <a
                     v-if="work.href"
                     :href="work.href"
-                    :target="work.href.startsWith('/min-profit-model') ? '_blank' : undefined"
-                    :rel="work.href.startsWith('/min-profit-model') ? 'noopener noreferrer' : undefined"
+                    :target="work.openInNewTab ? '_blank' : undefined"
+                    :rel="work.openInNewTab ? 'noopener noreferrer' : undefined"
                     class="mobile-gallery-cta"
                   >
                     {{ work.ctaText }} <span aria-hidden="true">↗</span>
@@ -1230,6 +1255,15 @@ onUnmounted(() => {
                   >
                     {{ work.ctaText }} <span aria-hidden="true">→</span>
                   </button>
+                  <a
+                    v-if="work.secondaryHref"
+                    :href="work.secondaryHref"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mobile-gallery-secondary"
+                  >
+                    {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
+                  </a>
                 </div>
               </div>
             </article>
@@ -1321,7 +1355,35 @@ onUnmounted(() => {
                   </svg>
                   <span>AI 商业指南</span>
                 </a>
-                ，并打造了帮助创业者先算清高 ROI 原点的交互工具
+                ，并打造了用 23 维双轨方程做消费品决策的
+                <a
+                  href="/product-selection"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-badge"
+                >
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                    <rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
+                    <rect x="9" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
+                    <rect x="2.2" y="9" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M9.4 11.4 10.9 12.9 13.8 9.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>选品量化体检</span>
+                </a>
+                （完整生产版运行于
+                <a
+                  href="https://xuanpin.junday.net"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-badge"
+                >
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="5.6" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M2.6 8h10.8M8 2.4c1.6 1.5 2.4 3.4 2.4 5.6S9.6 12.1 8 13.6C6.4 12.1 5.6 10.2 5.6 8S6.4 3.9 8 2.4Z" stroke="currentColor" stroke-width="1.15" />
+                  </svg>
+                  <span>xuanpin.junday.net</span>
+                </a>
+                ），以及帮助创业者先算清高 ROI 原点的交互工具
                 <a
                   href="/min-profit-model"
                   target="_blank"
@@ -1351,7 +1413,7 @@ onUnmounted(() => {
                 <button
                   type="button"
                   class="inline-badge"
-                  @click="openWorkDetail(selectedWorks[2])"
+                  @click="openWorkByVisual('workflow')"
                 >
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <circle cx="4" cy="8" r="2" stroke="currentColor" stroke-width="1.3" />
@@ -1365,7 +1427,7 @@ onUnmounted(() => {
                 <button
                   type="button"
                   class="inline-badge"
-                  @click="openWorkDetail(selectedWorks[3])"
+                  @click="openWorkByVisual('brand')"
                 >
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M8 2.2 13 5v6l-5 2.8L3 11V5l5-2.8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
@@ -1481,6 +1543,16 @@ onUnmounted(() => {
 
             <a href="/guide/" class="footer-pill-btn">
               <span>《AI 商业指南》</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="/product-selection"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-pill-btn"
+            >
+              <span>选品量化体检</span>
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -1642,6 +1714,14 @@ onUnmounted(() => {
               <span class="mono-label">FEATURED DESTINATIONS</span>
               <div class="side-asset-links">
                 <a href="/guide/" class="side-asset-chip">《AI 商业指南》文档站 ↗</a>
+                <a
+                  href="/product-selection"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="side-asset-chip"
+                >
+                  消费品选品量化体检 ↗
+                </a>
                 <a
                   href="/min-profit-model"
                   target="_blank"
@@ -3112,6 +3192,37 @@ onUnmounted(() => {
   transform: translate(3px, -3px);
 }
 
+.gallery-link-wrap.has-secondary {
+  padding-bottom: clamp(40px, 4.8vh, 52px);
+}
+
+.gallery-secondary-link {
+  position: absolute;
+  right: 12px;
+  bottom: 14px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(232, 107, 79, 0.36);
+  background: rgba(232, 107, 79, 0.12);
+  color: #f3a28e;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.gallery-secondary-link:hover {
+  background: rgba(232, 107, 79, 0.26);
+  border-color: rgba(255, 140, 112, 0.72);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
 /* 移动端暗黑画廊直出卡片 */
 .mobile-works-grid {
   display: none;
@@ -3160,6 +3271,11 @@ onUnmounted(() => {
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid rgba(244, 241, 234, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .mobile-gallery-cta {
@@ -3174,6 +3290,21 @@ onUnmounted(() => {
   border: none;
   padding: 0;
   cursor: pointer;
+}
+
+.mobile-gallery-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(232, 107, 79, 0.36);
+  background: rgba(232, 107, 79, 0.12);
+  color: #f3a28e;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-decoration: none;
 }
 
 /* 桌面端 400×290 速度驱动 3D 倾角浮卡 + 光泽扫过 + EXPLORE ↗ 光标 */

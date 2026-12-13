@@ -166,6 +166,7 @@ export default defineConfig({
           {
             text: '商业方法论专题',
             items: [
+              { text: '消费品选品量化体检（互动页）', link: '/product-selection.html', target: '_blank' },
               { text: '企业最小盈利模型分析（互动页）', link: '/min-profit-model.html', target: '_blank' },
             ],
           },

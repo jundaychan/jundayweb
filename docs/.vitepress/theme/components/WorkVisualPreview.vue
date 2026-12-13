@@ -29,6 +29,20 @@ const paretoBars = [
   { tier: 'C', pct: '6%', height: '16%', cls: 'is-c' },
 ]
 
+const xuanpinUeSteps = [
+  { label: '售价 P', val: '¥128', left: '0%', width: '100%', cls: 'is-rev' },
+  { label: '税费+投流', val: '-¥54', left: '57%', width: '43%', cls: 'is-cost' },
+  { label: '成本+履约', val: '-¥34', left: '31%', width: '26%', cls: 'is-cost' },
+  { label: '首单真净利', val: '¥39.6', left: '0%', width: '31%', cls: 'is-net' },
+]
+
+const xuanpinGates = [
+  { code: 'V1', label: '主干替代', pass: true },
+  { code: 'V4', label: '合规防注水', pass: true },
+  { code: 'V5', label: '定价带', pass: true },
+  { code: 'V6', label: '复购红线', pass: true },
+]
+
 const wfInputs = [
   { k: 'INPUT 01', v: '信源雷达' },
   { k: 'INPUT 02', v: '一线实证' },
@@ -87,7 +101,68 @@ const brandCells = [
       </div>
     </div>
 
-    <!-- 02. 《企业最小盈利模型分析》：S/A/B/C 帕累托柱状图 + 经营毛利仪表盘 -->
+    <!-- 02. 《消费品选品量化体检系统》：暗黑 4:3 微缩 V2.0 双轨仪表盘 -->
+    <div v-else-if="visualId === 'xuanpin'" class="xp-board">
+      <div class="xp-head">
+        <div>
+          <div class="xp-kicker">23 FACTORS · V2.0 ENGINE</div>
+          <div class="xp-title">消费品选品量化体检仪表盘</div>
+        </div>
+        <div class="xp-dial">
+          <div class="xp-grades">
+            <span class="xp-g-s">S</span>
+            <span class="xp-g-sep">/</span>
+            <span class="xp-g-d">D</span>
+          </div>
+          <span class="xp-score">86.1 · PASS</span>
+        </div>
+      </div>
+
+      <div class="xp-body-grid">
+        <!-- 左：微型单单真净利 UE 瀑布 -->
+        <div class="xp-panel">
+          <div class="xp-panel-k">UE 瀑布 · 单单真净利</div>
+          <div class="xp-wf-list">
+            <div v-for="step in xuanpinUeSteps" :key="step.label" class="xp-wf-row">
+              <span class="xp-wf-lbl">{{ step.label }}</span>
+              <span class="xp-wf-track">
+                <i
+                  class="xp-wf-bar"
+                  :class="step.cls"
+                  :style="{ left: step.left, width: step.width }"
+                ></i>
+              </span>
+              <span class="xp-wf-val" :class="step.cls">{{ step.val }}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右：30 万冷启动水位 + 生命线熔断指示 -->
+        <div class="xp-panel">
+          <div class="xp-panel-k">冷启动 30 万资金水位</div>
+          <div class="xp-cap-row">
+            <strong>¥18.0万</strong>
+            <span>/ 30万上限</span>
+          </div>
+          <div class="xp-meter">
+            <div class="xp-meter-fill" style="width: 60%"></div>
+            <span class="xp-meter-redline"></span>
+          </div>
+          <div class="xp-ltv-chip">
+            <span>12月 LTV 净利</span>
+            <strong>¥189.0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="xp-foot">
+        <span v-for="gate in xuanpinGates" :key="gate.code" class="xp-gate-pill">
+          <i></i>{{ gate.code }} {{ gate.label }}
+        </span>
+      </div>
+    </div>
+
+    <!-- 03. 《企业最小盈利模型分析》：S/A/B/C 帕累托柱状图 + 经营毛利仪表盘 -->
     <div v-else-if="visualId === 'mpm'" class="mpm-board">
       <div class="mpm-head">
         <div>
@@ -222,6 +297,10 @@ const brandCells = [
 
 .vis-guide {
   background: linear-gradient(145deg, #ebe6dc 0%, #ded7ca 100%);
+}
+
+.vis-xuanpin {
+  background: linear-gradient(145deg, #121418 0%, #1d1817 100%);
 }
 
 .vis-mpm {
@@ -405,7 +484,289 @@ const brandCells = [
   border-radius: 99px;
 }
 
-/* --- 02: 最小盈利模型 --- */
+/* --- 02: 消费品选品量化体检系统（暗黑 4:3 微缩仪表盘） --- */
+.xp-board {
+  width: 100%;
+  height: 100%;
+  background: #121418;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 10px;
+  padding: 11px 12px;
+  color: #f5f2eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.is-compact .xp-board {
+  padding: 9px 10px;
+  gap: 5px;
+}
+
+.is-compact .xp-title {
+  font-size: 10px;
+}
+
+.is-compact .xp-panel {
+  padding: 5px 7px;
+}
+
+.is-compact .xp-wf-list {
+  gap: 3px;
+}
+
+.is-compact .xp-cap-row strong {
+  font-size: 11.5px;
+}
+
+.is-compact .xp-meter {
+  margin: 3px 0 5px;
+}
+
+.is-compact .xp-foot {
+  padding-top: 4px;
+}
+
+.xp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.xp-kicker {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.5px;
+  letter-spacing: 0.12em;
+  color: #e07058;
+  font-weight: 700;
+}
+
+.xp-title {
+  font-size: 11px;
+  font-weight: 700;
+  color: #faf7f0;
+  margin-top: 2px;
+}
+
+.xp-dial {
+  text-align: right;
+  background: rgba(70, 184, 141, 0.14);
+  border: 1px solid rgba(70, 184, 141, 0.36);
+  border-radius: 7px;
+  padding: 3px 7px;
+  flex-shrink: 0;
+}
+
+.xp-grades {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.xp-g-s {
+  color: #6ce0b5;
+}
+
+.xp-g-sep {
+  color: rgba(245, 242, 235, 0.35);
+  margin: 0 2px;
+}
+
+.xp-g-d {
+  color: #eb6565;
+}
+
+.xp-score {
+  display: block;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.5px;
+  color: #9de8cb;
+  margin-top: 1px;
+}
+
+.xp-body-grid {
+  display: grid;
+  grid-template-columns: 1.18fr 0.88fr;
+  gap: 8px;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.xp-panel {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 7px;
+  padding: 7px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.xp-panel-k {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  letter-spacing: 0.06em;
+  color: rgba(245, 242, 235, 0.62);
+  margin-bottom: 5px;
+}
+
+.xp-wf-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.xp-wf-row {
+  display: grid;
+  grid-template-columns: 44px 1fr 28px;
+  align-items: center;
+  gap: 4px;
+  font-size: 7.5px;
+}
+
+.xp-wf-lbl {
+  color: rgba(245, 242, 235, 0.72);
+  white-space: nowrap;
+}
+
+.xp-wf-track {
+  position: relative;
+  height: 7px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.xp-wf-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 3px;
+}
+
+.xp-wf-bar.is-rev {
+  background: rgba(245, 242, 235, 0.55);
+}
+
+.xp-wf-bar.is-cost {
+  background: #d9644a;
+}
+
+.xp-wf-bar.is-net {
+  background: #46b88d;
+}
+
+.xp-wf-val {
+  text-align: right;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.5px;
+  color: rgba(245, 242, 235, 0.8);
+}
+
+.xp-wf-val.is-net {
+  color: #6ce0b5;
+  font-weight: 700;
+}
+
+.xp-cap-row {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.xp-cap-row strong {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 13px;
+  color: #6ce0b5;
+}
+
+.xp-cap-row span {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  color: rgba(245, 242, 235, 0.55);
+}
+
+.xp-meter {
+  position: relative;
+  height: 7px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  margin: 5px 0 7px;
+}
+
+.xp-meter-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #46b88d, #e8ae42);
+}
+
+.xp-meter-redline {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 78%;
+  width: 1.5px;
+  background: #eb6565;
+}
+
+.xp-ltv-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(224, 112, 88, 0.14);
+  border: 1px solid rgba(224, 112, 88, 0.3);
+  border-radius: 5px;
+  padding: 4px 6px;
+}
+
+.xp-ltv-chip span {
+  font-size: 7px;
+  color: rgba(245, 242, 235, 0.72);
+}
+
+.xp-ltv-chip strong {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 9px;
+  color: #f3a28e;
+}
+
+.xp-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.xp-gate-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  color: rgba(245, 242, 235, 0.76);
+  white-space: nowrap;
+}
+
+.xp-gate-pill i {
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background: #46b88d;
+  box-shadow: 0 0 6px rgba(70, 184, 141, 0.7);
+}
+
+/* --- 03: 最小盈利模型 --- */
 .mpm-board {
   width: 100%;
   height: 100%;
