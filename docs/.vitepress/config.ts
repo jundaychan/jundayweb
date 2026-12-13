@@ -6,6 +6,9 @@ export default defineConfig({
   description: '面向企业创始人的 AI 概念普及与实践指南',
 
   head: [
+    ['meta', { name: 'robots', content: 'noindex, nofollow, noarchive, nosnippet, noimageindex' }],
+    ['meta', { name: 'googlebot', content: 'noindex, nofollow, noarchive, nosnippet, noimageindex' }],
+    ['meta', { name: 'baiduspider', content: 'noindex, nofollow' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'author', content: 'Junday' }],

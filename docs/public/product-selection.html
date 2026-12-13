@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="baiduspider" content="noindex, nofollow" />
   <title>消费品选品量化体检系统 · Product Selection OS | Junday</title>
   <meta name="description" content="23 维消费品商业基本面图谱、V2.0 双轨精确数学方程与生命线一票否决机制：0ms 实时测算单单真净利、冷启动 30 万资金水位与市占率红线。" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -2059,7 +2062,16 @@
       <div class="container">
         <div class="hero-meta-bar">
           <span>JUNDAY.NET · COMMERCIAL METHODOLOGY SERIES NO. 02</span>
-          <a href="/" class="back-home-pill">← 返回 junday.net 首页</a>
+          <div style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button type="button" id="gateLockBtn" class="back-home-pill" style="cursor:pointer;" aria-label="锁定并退出私享访问">
+              <svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true">
+                <rect x="4" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.6" />
+                <path d="M7 9V6.8a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span>锁定退出</span>
+            </button>
+            <a href="/" class="back-home-pill">← 返回 junday.net 首页</a>
+          </div>
         </div>
 
         <nav class="page-toc-bar" aria-label="页面章节索引">
@@ -3461,6 +3473,150 @@
     renderFactors();
     bindV1ScenarioTabs();
     bindScrollSpy();
+
+    // ============================================================
+    // 边缘鉴权同步 + 本地静态预览兜底门控（不含任何明文密码）
+    // ============================================================
+    (function initGateGuard() {
+      var EXPECTED_HASH = "c57a6d4b7e81be4d7882f75ce1cc623bf75abfdb31237bef4da43a6253d957dc";
+      var FALLBACK_TOKEN = "ebd8c51e4970c97055786c400a64071ac4b99675f4cdef226c6ceecdc77b2902";
+      var FALLBACK_KEY = "junday_gate_fallback_v1";
+
+      function hasFallbackUnlock() {
+        try {
+          return sessionStorage.getItem(FALLBACK_KEY) === FALLBACK_TOKEN || localStorage.getItem(FALLBACK_KEY) === FALLBACK_TOKEN;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function clearFallbackUnlock() {
+        try {
+          sessionStorage.removeItem(FALLBACK_KEY);
+          localStorage.removeItem(FALLBACK_KEY);
+        } catch (e) {}
+      }
+
+      function saveFallbackUnlock() {
+        try {
+          sessionStorage.setItem(FALLBACK_KEY, FALLBACK_TOKEN);
+          localStorage.setItem(FALLBACK_KEY, FALLBACK_TOKEN);
+        } catch (e) {}
+      }
+
+      async function sha256Hex(str) {
+        var bytes = new TextEncoder().encode(str);
+        var digest = await crypto.subtle.digest("SHA-256", bytes);
+        return Array.from(new Uint8Array(digest)).map(function (b) {
+          return b.toString(16).padStart(2, "0");
+        }).join("");
+      }
+
+      function mountLocalGateOverlay() {
+        if (document.getElementById("jdLocalGateOverlay")) return;
+        var overlay = document.createElement("div");
+        overlay.id = "jdLocalGateOverlay";
+        overlay.setAttribute("role", "dialog");
+        overlay.setAttribute("aria-modal", "true");
+        overlay.style.cssText =
+          "position:fixed;inset:0;z-index:99999;background:var(--bg-page);color:var(--ink);display:flex;align-items:center;justify-content:center;padding:24px 16px;";
+        overlay.innerHTML =
+          '<div style="width:100%;max-width:430px;background:var(--bg-surface);border:1px solid var(--border-soft);border-radius:20px;padding:34px 28px 26px;box-shadow:0 24px 60px -24px rgba(0,0,0,.22);text-align:center;">' +
+            '<div style="display:inline-flex;margin-bottom:14px;">' +
+              '<svg viewBox="0 0 64 64" width="58" height="58" fill="none" aria-hidden="true">' +
+                '<circle cx="32" cy="32" r="30" fill="#171614" />' +
+                '<g transform="translate(32 32) scale(1.04) translate(-32 -32)">' +
+                  '<path d="M13.8 34.0C16.6 33.1 19.8 35.0 21.8 37.8C24.8 37.5 27.3 36.4 29.2 34.7C25.5 33.3 23.1 30.0 23.1 25.8C23.1 19.6 27.4 15.1 34.1 15.1C42.3 15.1 48.3 22.0 48.3 31.6C48.3 42.7 40.9 49.5 30.1 49.5C21.5 49.5 16.4 46.2 15.8 41.3C13.6 39.4 12.4 36.1 13.8 34.0Z" fill="#F9F7F2" />' +
+                  '<path d="M40.6 32.6C43.3 33.2 45.6 35.4 46.7 39.0C45.0 40.2 42.9 40.5 41.2 39.7C40.7 37.6 40.3 35.1 40.6 32.6Z" fill="#983526" />' +
+                  '<path d="M27.4 31.4C32.3 33.5 38.8 33.4 44.2 30.5C45.1 32.5 45.3 34.6 44.7 36.4C38.8 39.2 31.8 38.9 26.3 36.3C26.4 34.5 26.8 32.8 27.4 31.4Z" fill="#B84A39" />' +
+                  '<circle cx="33.1" cy="22.9" r="2.4" fill="#171614" />' +
+                  '<circle cx="33.85" cy="22.1" r="0.78" fill="#F9F7F2" />' +
+                  '<ellipse cx="27.3" cy="25.7" rx="1.95" ry="1.42" fill="#171614" />' +
+                '</g>' +
+              '</svg>' +
+            '</div>' +
+            '<div style="font-family:var(--font-mono);font-size:11px;font-weight:600;color:var(--accent);letter-spacing:.06em;margin-bottom:10px;">PRIVATE ACCESS · PRODUCT SELECTION OS</div>' +
+            '<h2 style="margin:0 0 8px;font-family:var(--font-serif);font-size:23px;color:var(--ink);">选品量化体检系统 · 私享访问</h2>' +
+            '<p style="margin:0 0 20px;font-size:13.5px;line-height:1.6;color:var(--ink-secondary);">请输入私享访问密码解锁进入。</p>' +
+            '<form id="jdLocalGateForm" style="display:flex;flex-direction:column;gap:12px;text-align:left;">' +
+              '<input id="jdLocalGateInput" type="password" placeholder="请输入访问密码" autocomplete="current-password" required style="height:46px;padding:0 14px;border-radius:11px;border:1px solid var(--border-strong);background:var(--bg-subtle);color:var(--ink);font-family:var(--font-mono);font-size:15px;outline:none;" />' +
+              '<div id="jdLocalGateErr" style="display:none;color:#B83A2D;font-size:13px;font-weight:500;"></div>' +
+              '<button type="submit" style="height:46px;border:none;border-radius:11px;background:var(--accent);color:#fff;font-size:15px;font-weight:600;cursor:pointer;">解锁进入</button>' +
+            '</form>' +
+            '<div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border-soft);display:flex;justify-content:space-between;font-size:13px;">' +
+              '<a href="/" style="color:var(--ink-secondary);text-decoration:none;">← 返回首页</a>' +
+              '<a href="/#connect" style="color:var(--accent);text-decoration:none;">联系 Junday →</a>' +
+            '</div>' +
+          '</div>';
+        document.body.appendChild(overlay);
+        document.body.style.overflow = "hidden";
+        var form = document.getElementById("jdLocalGateForm");
+        var input = document.getElementById("jdLocalGateInput");
+        var err = document.getElementById("jdLocalGateErr");
+        if (input) input.focus();
+        if (form && input) {
+          form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+            var h = await sha256Hex(input.value || "");
+            if (h === EXPECTED_HASH) {
+              saveFallbackUnlock();
+              overlay.remove();
+              document.body.style.overflow = "";
+            } else if (err) {
+              err.textContent = "访问密码不正确，请重试";
+              err.style.display = "block";
+              input.focus();
+              input.select();
+            }
+          });
+        }
+      }
+
+      async function verifyAccess() {
+        try {
+          var res = await fetch("/_gate/status", {
+            method: "GET",
+            credentials: "same-origin",
+            cache: "no-store",
+            headers: { Accept: "application/json" }
+          });
+          var ct = (res.headers.get("content-type") || "").toLowerCase();
+          if (res.ok && ct.includes("application/json")) {
+            var data = await res.json();
+            if (data && data.edge === true) {
+              if (!data.unlocked) {
+                document.documentElement.style.visibility = "hidden";
+                window.location.reload();
+              }
+              return;
+            }
+          }
+        } catch (e) {}
+        if (!hasFallbackUnlock()) {
+          mountLocalGateOverlay();
+        }
+      }
+
+      var lockBtn = document.getElementById("gateLockBtn");
+      if (lockBtn) {
+        lockBtn.addEventListener("click", async function () {
+          clearFallbackUnlock();
+          try {
+            await fetch("/_gate/logout", {
+              method: "POST",
+              credentials: "same-origin",
+              headers: { Accept: "application/json", "X-Requested-With": "fetch" }
+            });
+          } catch (e) {}
+          window.location.reload();
+        });
+      }
+
+      verifyAccess();
+      window.addEventListener("pageshow", function (ev) {
+        if (ev.persisted) verifyAccess();
+      });
+    })();
   </script>
 </body>
 </html>

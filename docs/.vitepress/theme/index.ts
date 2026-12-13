@@ -1,11 +1,44 @@
 import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 import Layout from './Layout.vue'
+import {
+  checkGateStatus,
+  gateState,
+  isProtectedContentRoute,
+  sanitizeInternalPath,
+} from './gateAuth'
 import './style.css'
 
 const theme: Theme = {
   extends: DefaultTheme,
   Layout,
+  enhanceApp({ router }) {
+    if (typeof window === 'undefined') return
+
+    const prevHook = router.onBeforeRouteChange
+    router.onBeforeRouteChange = async (to: string) => {
+      if (prevHook) {
+        const prevResult = await prevHook(to)
+        if (prevResult === false) return false
+      }
+
+      if (!isProtectedContentRoute(to)) {
+        gateState.modalOpen = false
+        return true
+      }
+
+      const status = await checkGateStatus()
+      if (status.unlocked) {
+        gateState.modalOpen = false
+        return true
+      }
+
+      // 拦截未授权的 SPA 导航，避免 VitePress 预取被边缘 401 阻断的 /assets/content_*.js
+      gateState.pendingPath = sanitizeInternalPath(to, '/content/')
+      gateState.modalOpen = true
+      return false
+    }
+  },
 }
 
 export default theme
