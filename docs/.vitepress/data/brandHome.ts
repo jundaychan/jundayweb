@@ -97,6 +97,26 @@ export interface TopicItem {
   description: string
 }
 
+export type PhysicsPillStyle =
+  | 'terracotta'
+  | 'obsidian'
+  | 'paper'
+  | 'glow'
+  | 'charcoal-accent'
+  | 'ochre'
+  | 'pine'
+  | 'serif-paper'
+  | 'mono-dark'
+  | 'kraft'
+  | 'brand-hero'
+
+export interface PhysicsPillItem {
+  id: string
+  label: string
+  sub?: string
+  style: PhysicsPillStyle
+}
+
 export const brandMeta: BrandMeta = {
   brandName: 'Junday',
   domain: 'junday.net',
@@ -458,4 +478,39 @@ export const collaborationTopics: TopicItem[] = [
     title: '个人与企业品牌共建',
     description: '围绕最小盈利模型、品牌表达定位与数字化独立门户建设，碰撞长期复利方案。',
   },
+]
+
+export const v3PreloaderWords: string[] = [
+  'CONTENT MARKETING',
+  'APPLIED AI',
+  'BRAND COMPOUNDING',
+  'JUNDAY',
+]
+
+export const shockManifestoSegments: { text: string; emphasize?: boolean }[] = [
+  { text: '流量会枯竭，' },
+  { text: '算法会改写，' },
+  { text: '模型会被抄袭。' },
+  { text: '唯有把 AI 锻造成', emphasize: false },
+  { text: '内容引擎，', emphasize: true },
+  { text: '把审美与最小盈利模型', emphasize: false },
+  { text: '沉淀为品牌，', emphasize: true },
+  { text: '才能穿越周期。', emphasize: true },
+]
+
+export const physicsPills: PhysicsPillItem[] = [
+  { id: 'content-marketing', label: '内容营销', style: 'terracotta' },
+  { id: 'ai-agent', label: 'AI Agent', style: 'obsidian' },
+  { id: 'mpm', label: '最小盈利模型', style: 'paper' },
+  { id: 'brand-compound', label: '品牌复利', style: 'glow' },
+  { id: 'vibe-coding', label: 'Vibe Coding', style: 'charcoal-accent' },
+  { id: 'solo-company', label: '一人公司', style: 'ochre' },
+  { id: 'growth-flywheel', label: '增长飞轮', style: 'pine' },
+  { id: 'aesthetic', label: '独立审美', style: 'serif-paper' },
+  { id: 'llm-stack', label: 'Claude / Gemini', style: 'mono-dark' },
+  { id: 'automation', label: '自动化工作流', style: 'kraft' },
+  { id: 'business-insight', label: '商业洞察', style: 'terracotta' },
+  { id: 'evergreen', label: '长效内容', style: 'obsidian' },
+  { id: 'unit-econ', label: '单位经济', style: 'paper' },
+  { id: 'junday-net', label: 'junday.net', style: 'brand-hero' },
 ]

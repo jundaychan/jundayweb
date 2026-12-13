@@ -11,6 +11,7 @@ import {
   marqueeText,
   statMetrics,
   toolStackGroups,
+  shockManifestoSegments,
   type EssayItem,
   type WorkItem,
 } from '../../data/brandHome'
@@ -20,20 +21,26 @@ import AmbientBranchCanvas from './AmbientBranchCanvas.vue'
 import MagneticCircle from './MagneticCircle.vue'
 import WorkVisualPreview from './WorkVisualPreview.vue'
 import MinimapScrubber, { type ScrubberChapter } from './MinimapScrubber.vue'
+import SpotlightCursor from './SpotlightCursor.vue'
+import PhysicsPillsPlayground from './PhysicsPillsPlayground.vue'
 
 /* ============================================================
-   基础状态：双主题（日刊暖纸默认 / 夜刊深黑）、抽屉与交互
+   基础状态：双主题（日刊高对比暖白 / 夜刊深曜石黑）、幕布情绪、抽屉
    ============================================================ */
-const THEME_KEY = 'junday_editorial_theme_v2'
+const THEME_KEY = 'junday_editorial_theme_v3'
 const isNight = ref(false)
 const preloaderRef = ref<InstanceType<typeof PreloaderCurtain> | null>(null)
 const readerPanelRef = ref<HTMLElement | null>(null)
+
+const heroRevealed = ref(true)
+const heroImpactKey = ref(0)
 
 const activeEssayId = ref<string | null>(null)
 const activeWork = ref<WorkItem | null>(null)
 const sideDrawerOpen = ref(false)
 const showFloatingBurger = ref(false)
 const activeSection = ref('top')
+const activeMood = ref<'paper' | 'terracotta' | 'obsidian'>('paper')
 
 // Toast 提示
 const toastVisible = ref(false)
@@ -58,21 +65,34 @@ function toggleTheme() {
   }
 }
 
+function handlePreloaderReveal() {
+  heroRevealed.value = false
+  heroImpactKey.value++
+  if (typeof window !== 'undefined') {
+    requestAnimationFrame(() => {
+      heroRevealed.value = true
+    })
+  } else {
+    heroRevealed.value = true
+  }
+}
+
 const navLinks = [
-  { id: 'pillars', label: '主张' },
+  { id: 'manifesto', label: '宣言' },
   { id: 'works', label: '作品' },
   { id: 'essays', label: '思考' },
-  { id: 'about', label: '关于' },
+  { id: 'about', label: '游乐场' },
   { id: 'connect', label: '连接' },
 ]
 
 const scrubberChapters: ScrubberChapter[] = [
   { id: 'top', label: '00 封面' },
-  { id: 'pillars', label: '01 主张' },
-  { id: 'works', label: '02 作品' },
-  { id: 'essays', label: '03 思考' },
-  { id: 'about', label: '04 关于' },
-  { id: 'connect', label: '05 连接' },
+  { id: 'manifesto', label: '01 宣言' },
+  { id: 'pillars', label: '02 主张' },
+  { id: 'works', label: '03 画廊' },
+  { id: 'essays', label: '04 思考' },
+  { id: 'about', label: '05 游乐场' },
+  { id: 'connect', label: '06 连接' },
 ]
 
 const activeEssay = computed<EssayItem | null>(() => {
@@ -98,6 +118,10 @@ const nextEssay = computed(() => {
 })
 
 const isReaderOpen = computed(() => Boolean(activeEssay.value || activeWork.value))
+
+const isNavDark = computed(() => {
+  return isNight.value || activeMood.value === 'obsidian' || activeMood.value === 'terracotta'
+})
 
 function scrollToSection(id: string) {
   sideDrawerOpen.value = false
@@ -128,6 +152,7 @@ function closeReader() {
 
 function replayPreloader() {
   sideDrawerOpen.value = false
+  heroRevealed.value = false
   preloaderRef.value?.replay()
 }
 
@@ -143,7 +168,7 @@ async function copyEmail() {
 }
 
 /* ============================================================
-   要素 #9：身份标签「字符矩阵解密切换动画」（Scramble Text Morph）
+   身份标签「字符矩阵解密切换动画」（Scramble Text Morph）
    ============================================================ */
 const SCRAMBLE_GLYPHS = '▄▪/|?○◈%◆░▒'
 const roleIndex = ref(0)
@@ -163,7 +188,7 @@ function runScrambleTo(targetText: string) {
   if (scrambleRaf !== null) cancelAnimationFrame(scrambleRaf)
 
   const start = performance.now()
-  const duration = 680
+  const duration = 640
   const chars = Array.from(targetText)
 
   const frame = (now: number) => {
@@ -174,7 +199,7 @@ function runScrambleTo(targetText: string) {
       if (i < revealed || chars[i] === ' ') {
         out += chars[i]
       } else {
-        const glyphIdx = Math.floor((now * 0.035 + i * 7.3) % SCRAMBLE_GLYPHS.length)
+        const glyphIdx = Math.floor((now * 0.038 + i * 7.3) % SCRAMBLE_GLYPHS.length)
         out += SCRAMBLE_GLYPHS[glyphIdx]
       }
     }
@@ -195,13 +220,13 @@ function triggerNextRole() {
 }
 
 /* ============================================================
-   要素 #2：首屏底部 200px 级速度感应跑马灯（Giant Velocity Marquee）
+   首屏底部巨型速度感应跑马灯（Giant Velocity Marquee）
    ============================================================ */
 const marqueeTrackRef = ref<HTMLElement | null>(null)
 const marqueeOffset = ref(0)
 const marqueeHovered = ref(false)
 let marqueeRaf: number | null = null
-let marqueeDirection = -1 // -1 向左流，1 向右反向流
+let marqueeDirection = -1
 let scrollVelocity = 0
 let lastScrollY = 0
 let lastMarqueeTime = 0
@@ -211,11 +236,10 @@ function stepMarquee(now: number) {
   const dt = Math.min(40, now - lastMarqueeTime)
   lastMarqueeTime = now
 
-  // 悬停微减速，滚动时叠加速度冲量
-  const hoverFactor = marqueeHovered.value ? 0.35 : 1
-  const baseSpeed = 0.055 * marqueeDirection * hoverFactor
-  const boost = scrollVelocity * 0.12
-  scrollVelocity *= 0.92
+  const hoverFactor = marqueeHovered.value ? 0.3 : 1
+  const baseSpeed = 0.068 * marqueeDirection * hoverFactor
+  const boost = scrollVelocity * 0.16
+  scrollVelocity *= 0.91
   if (Math.abs(scrollVelocity) < 0.01) scrollVelocity = 0
 
   marqueeOffset.value += (baseSpeed + boost) * dt
@@ -235,13 +259,65 @@ function stepMarquee(now: number) {
 }
 
 /* ============================================================
-   要素 #5：代表作品悬停跟随浮现画册卡 + 圆形「查看 ↗」光标
+   第二幕：赤陶宣言屏「苹果级逐词滚动点亮」+ 双向撕裂视差大字带
+   ============================================================ */
+const manifestoRef = ref<HTMLElement | null>(null)
+const manifestoProgress = ref(0.45)
+const reducedMotion = ref(false)
+
+function updateManifestoScroll() {
+  if (!manifestoRef.value || typeof window === 'undefined') return
+  if (reducedMotion.value) {
+    manifestoProgress.value = 1
+    return
+  }
+  const rect = manifestoRef.value.getBoundingClientRect()
+  const vh = window.innerHeight
+  // 当宣言区顶部进入视口 86% 处开始点亮，滚至区块中心偏上时完成全部点亮
+  const start = vh * 0.86
+  const end = -rect.height * 0.18
+  const raw = (start - rect.top) / Math.max(1, start - end)
+  manifestoProgress.value = Math.min(1, Math.max(0, raw))
+}
+
+function getManifestoSegmentStyle(index: number) {
+  if (reducedMotion.value) {
+    return { opacity: '1', transform: 'translate3d(0, 0, 0)' }
+  }
+  const total = shockManifestoSegments.length
+  // 每个词组按序平滑点亮，彼此有轻微重叠让点亮如光波流过
+  const segStart = (index / total) * 0.72
+  const segSpan = 0.24
+  const lit = Math.min(1, Math.max(0, (manifestoProgress.value - segStart) / segSpan))
+  const opacity = 0.22 + lit * 0.78
+  const lift = (1 - lit) * 6
+  return {
+    opacity: opacity.toFixed(3),
+    transform: `translate3d(0, ${lift.toFixed(1)}px, 0)`,
+  }
+}
+
+const kineticTopTransform = computed(() => {
+  if (reducedMotion.value) return 'translate3d(0, 0, 0)'
+  const shift = -manifestoProgress.value * 210
+  return `translate3d(${shift.toFixed(1)}px, 0, 0)`
+})
+
+const kineticBottomTransform = computed(() => {
+  if (reducedMotion.value) return 'translate3d(0, 0, 0)'
+  const shift = manifestoProgress.value * 210 - 190
+  return `translate3d(${shift.toFixed(1)}px, 0, 0)`
+})
+
+/* ============================================================
+   第三幕：暗黑画廊「3D 速度倾角浮卡」+ 光泽扫过 + EXPLORE ↗ 光标
    ============================================================ */
 const hoverCardEnabled = ref(false)
 const hoverCardVisible = ref(false)
 const hoveredWorkIndex = ref(0)
 const cardPos = ref({ x: 0, y: 0 })
 const cursorPos = ref({ x: 0, y: 0 })
+const cardTilt = ref({ rx: 0, ry: 0, rz: 0, sheenX: 50 })
 
 const hoverState = {
   tx: 0,
@@ -250,20 +326,44 @@ const hoverState = {
   cy: 0,
   bx: 0,
   by: 0,
+  lastMx: 0,
+  lastMy: 0,
+  vx: 0,
+  vy: 0,
+  rx: 0,
+  ry: 0,
+  rz: 0,
 }
 let hoverRaf: number | null = null
 
 function startHoverLoop() {
   if (hoverRaf !== null) return
   const tick = () => {
-    // 预览画册卡与中心「查看 ↗」圆形光标采用双层 lerp 阻尼
-    hoverState.cx += (hoverState.tx - hoverState.cx) * 0.13
-    hoverState.cy += (hoverState.ty - hoverState.cy) * 0.13
-    hoverState.bx += (hoverState.tx - hoverState.bx) * 0.095
-    hoverState.by += (hoverState.ty - hoverState.by) * 0.095
+    hoverState.cx += (hoverState.tx - hoverState.cx) * 0.14
+    hoverState.cy += (hoverState.ty - hoverState.cy) * 0.14
+    hoverState.bx += (hoverState.tx - hoverState.bx) * 0.1
+    hoverState.by += (hoverState.ty - hoverState.by) * 0.1
+
+    // 速度阻尼衰减并映射到 3D 透视倾角（甩动时明显倾斜，停下弹性回正）
+    const targetRy = Math.max(-20, Math.min(20, hoverState.vx * 0.85))
+    const targetRx = Math.max(-13, Math.min(13, -hoverState.vy * 0.55))
+    const targetRz = Math.max(-9, Math.min(9, hoverState.vx * 0.28))
+
+    hoverState.rx += (targetRx - hoverState.rx) * 0.16
+    hoverState.ry += (targetRy - hoverState.ry) * 0.16
+    hoverState.rz += (targetRz - hoverState.rz) * 0.16
+
+    hoverState.vx *= 0.84
+    hoverState.vy *= 0.84
 
     cardPos.value = { x: hoverState.cx, y: hoverState.cy }
     cursorPos.value = { x: hoverState.bx, y: hoverState.by }
+    cardTilt.value = {
+      rx: hoverState.rx,
+      ry: hoverState.ry,
+      rz: hoverState.rz,
+      sheenX: 50 + hoverState.ry * 2.6,
+    }
 
     if (hoverCardVisible.value) {
       hoverRaf = requestAnimationFrame(tick)
@@ -276,11 +376,11 @@ function startHoverLoop() {
 
 function clampCardPosition(clientX: number, clientY: number) {
   if (typeof window === 'undefined') return { x: clientX, y: clientY }
-  const halfW = 190
-  const halfH = 145
+  const halfW = 212
+  const halfH = 156
   return {
-    x: Math.min(window.innerWidth - halfW - 12, Math.max(halfW + 12, clientX)),
-    y: Math.min(window.innerHeight - halfH - 12, Math.max(halfH + 12, clientY)),
+    x: Math.min(window.innerWidth - halfW - 14, Math.max(halfW + 14, clientX)),
+    y: Math.min(window.innerHeight - halfH - 14, Math.max(halfH + 14, clientY)),
   }
 }
 
@@ -293,6 +393,10 @@ function handleWorkEnter(idx: number, e: MouseEvent) {
     hoverState.cy = pos.y
     hoverState.bx = pos.x
     hoverState.by = pos.y
+    hoverState.lastMx = e.clientX
+    hoverState.lastMy = e.clientY
+    hoverState.vx = 0
+    hoverState.vy = 0
     cardPos.value = { x: pos.x, y: pos.y }
     cursorPos.value = { x: pos.x, y: pos.y }
   }
@@ -304,6 +408,13 @@ function handleWorkEnter(idx: number, e: MouseEvent) {
 
 function handleWorkMove(e: MouseEvent) {
   if (!hoverCardEnabled.value) return
+  const dx = e.clientX - hoverState.lastMx
+  const dy = e.clientY - hoverState.lastMy
+  hoverState.lastMx = e.clientX
+  hoverState.lastMy = e.clientY
+  hoverState.vx = Math.max(-42, Math.min(42, hoverState.vx * 0.35 + dx * 0.65))
+  hoverState.vy = Math.max(-36, Math.min(36, hoverState.vy * 0.35 + dy * 0.65))
+
   const pos = clampCardPosition(e.clientX, e.clientY)
   hoverState.tx = pos.x
   hoverState.ty = pos.y
@@ -315,10 +426,12 @@ function handleWorkMove(e: MouseEvent) {
 
 function handleWorkListLeave() {
   hoverCardVisible.value = false
+  hoverState.vx = 0
+  hoverState.vy = 0
 }
 
 /* ============================================================
-   要素 #6：右侧 SVG 弧形深炭黑全屏侧拉抽屉路径动画
+   右侧 SVG 弧形深炭黑全屏侧拉抽屉路径动画
    ============================================================ */
 const drawerCurvePath = ref('M100 0 L100 100 Q0 50 100 0')
 let drawerCurveRaf: number | null = null
@@ -332,7 +445,6 @@ function animateDrawerCurve(opening: boolean) {
   const step = (now: number) => {
     const t = Math.min(1, (now - start) / duration)
     const ease = 1 - Math.pow(1 - t, 3)
-    // 打开时左侧边缘从向外弯曲的弧线拉平为直线
     const bend = opening ? (1 - ease) * 95 : ease * 95
     drawerCurvePath.value = `M100 0 L100 100 L${bend.toFixed(1)} 100 Q0 50 ${bend.toFixed(1)} 0 Z`
     if (t < 1) {
@@ -352,10 +464,10 @@ watch(sideDrawerOpen, (open) => {
 })
 
 /* ============================================================
-   要素 #7：弧形过渡深炭黑电影感页脚 + 实时 GMT+8 时钟 + 手写签名描边
+   第五幕：弧形过渡深炭黑电影感页脚 + 实时 GMT+8 时钟 + 手写签名
    ============================================================ */
 const footerRef = ref<HTMLElement | null>(null)
-const footerArcCurve = ref('M0 0 Q720 110 1440 0 L1440 120 L0 120 Z')
+const footerArcCurve = ref('M0 0 Q720 115 1440 0 L1440 120 L0 120 Z')
 const signatureDrawn = ref(false)
 const localTimeStr = ref('00:00:00')
 let clockTimer: number | null = null
@@ -383,7 +495,6 @@ function updateFooterArc() {
   if (!footerRef.value || typeof window === 'undefined') return
   const rect = footerRef.value.getBoundingClientRect()
   const vh = window.innerHeight
-  // 页脚进入视口时，弧度从深凹平滑展平
   const progress = Math.min(1, Math.max(0, (vh - rect.top) / (vh * 0.85)))
   const sag = Math.round(115 * (1 - progress * 0.78))
   footerArcCurve.value = `M0 0 Q720 ${sag} 1440 0 L1440 120 L0 120 Z`
@@ -404,8 +515,7 @@ function runMetricsCountUp() {
   if (metricsAnimated) return
   metricsAnimated = true
   if (typeof window === 'undefined') return
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  if (reduced) {
+  if (reducedMotion.value) {
     metricDisplayValues.value = statMetrics.map((m) => m.value ?? 0)
     return
   }
@@ -428,8 +538,31 @@ function runMetricsCountUp() {
 }
 
 /* ============================================================
-   全局滚动监听、键盘快捷键与锁定滚动
+   全局滚动监听、情绪幕布感知、键盘快捷键与锁定滚动
    ============================================================ */
+function updateMoodAndSection() {
+  if (typeof window === 'undefined') return
+  const sectionIds = ['top', 'manifesto', 'pillars', 'works', 'essays', 'about', 'connect']
+  const offsets = sectionIds
+    .map((id) => {
+      const el = document.getElementById(id)
+      return el ? { id, top: el.getBoundingClientRect().top } : null
+    })
+    .filter((x): x is { id: string; top: number } => x !== null)
+
+  const current = offsets.filter((x) => x.top <= 160).pop()
+  if (current) {
+    activeSection.value = current.id
+    if (current.id === 'manifesto') {
+      activeMood.value = 'terracotta'
+    } else if (current.id === 'works' || current.id === 'connect') {
+      activeMood.value = 'obsidian'
+    } else {
+      activeMood.value = 'paper'
+    }
+  }
+}
+
 function handleScroll() {
   if (typeof window === 'undefined') return
   const y = window.scrollY
@@ -438,26 +571,12 @@ function handleScroll() {
 
   if (Math.abs(delta) > 0.5) {
     marqueeDirection = delta > 0 ? -1 : 1
-    scrollVelocity = Math.max(-24, Math.min(24, -delta * 0.45))
+    scrollVelocity = Math.max(-28, Math.min(28, -delta * 0.5))
   }
 
-  // 滚出首屏后弹性弹出右上角磁性圆球汉堡按钮
   showFloatingBurger.value = y > 320
-
-  // 当前高亮章节
-  const sectionIds = ['top', 'pillars', 'works', 'essays', 'about', 'connect']
-  const offsets = sectionIds
-    .map((id) => {
-      const el = document.getElementById(id)
-      return el ? { id, top: el.getBoundingClientRect().top } : null
-    })
-    .filter((x): x is { id: string; top: number } => x !== null)
-
-  const current = offsets.filter((x) => x.top <= 220).pop()
-  if (current) {
-    activeSection.value = current.id
-  }
-
+  updateManifestoScroll()
+  updateMoodAndSection()
   updateFooterArc()
 }
 
@@ -492,8 +611,8 @@ function updateDeviceCapabilities() {
 
 onMounted(() => {
   if (typeof window === 'undefined') return
+  reducedMotion.value = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-  // 读取主题偏好（默认日刊暖纸 #F9F7F2）
   try {
     const saved = window.localStorage.getItem(THEME_KEY)
     if (saved === 'night') isNight.value = true
@@ -501,14 +620,14 @@ onMounted(() => {
     // 忽略
   }
 
-  // 异步注入杂志衬线字体（不阻塞首屏渲染）
+  // 异步注入杂志衬线字体
   const fontId = 'junday-editorial-fonts'
   if (typeof document !== 'undefined' && !document.getElementById(fontId)) {
     const link = document.createElement('link')
     link.id = fontId
     link.rel = 'stylesheet'
     link.href =
-      'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700&display=swap'
+      'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap'
     document.head.appendChild(link)
   }
 
@@ -516,18 +635,14 @@ onMounted(() => {
   updateGmt8Clock()
   clockTimer = window.setInterval(updateGmt8Clock, 1000)
 
-  // 字符矩阵解密周期轮播（3.2s）
   scrambleInterval = window.setInterval(() => {
     triggerNextRole()
-  }, 3200)
+  }, 3000)
 
-  // 跑马灯物理循环
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  if (!reduced) {
+  if (!reducedMotion.value) {
     marqueeRaf = requestAnimationFrame(stepMarquee)
   }
 
-  // 滚入数字计数统计条观察器
   if ('IntersectionObserver' in window && metricsRef.value) {
     metricsIo = new IntersectionObserver(
       (entries) => {
@@ -572,16 +687,26 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div class="editorial-root" :class="{ 'is-night': isNight }">
-    <!-- 要素 #1：开场多语言/品牌黑幕弧形预加载 -->
-    <PreloaderCurtain ref="preloaderRef" />
+  <div
+    class="editorial-root"
+    :class="[{ 'is-night': isNight }, `mood-${activeMood}`]"
+  >
+    <!-- V3 #1：电影级 0→100% 狂飙开场 + 双开门弹性掀开幕布 -->
+    <PreloaderCurtain ref="preloaderRef" @reveal="handlePreloaderReveal" />
 
-    <!-- 要素 #11（下）：全局纸张胶片微噪点纹理层 -->
+    <!-- V3 #1：桌面端全局反色聚光灯光标（mix-blend-mode: difference） -->
+    <SpotlightCursor />
+
+    <!-- 全局胶片微噪点纹理层 -->
     <div class="film-grain-overlay" aria-hidden="true"></div>
 
-    <!-- 要素 #8：顶部悬浮玻璃药丸导航栏（Floating Glass Pill Nav） -->
+    <!-- 顶部悬浮玻璃药丸导航栏（自动适配四幕情绪色） -->
     <header class="floating-pill-header">
-      <nav class="glass-pill-nav" aria-label="主导航">
+      <nav
+        class="glass-pill-nav"
+        :class="{ 'is-dark-surface': isNavDark }"
+        aria-label="主导航"
+      >
         <a
           href="#top"
           class="pill-logo"
@@ -675,7 +800,7 @@ onUnmounted(() => {
       </nav>
     </header>
 
-    <!-- 要素 #6（上）：滚动触发的右上角「磁性圆球汉堡菜单」 -->
+    <!-- 滚动触发的右上角磁性圆球汉堡按钮 -->
     <div
       class="floating-burger-wrap"
       :class="{ 'is-shown': showFloatingBurger || sideDrawerOpen }"
@@ -693,18 +818,18 @@ onUnmounted(() => {
       </MagneticCircle>
     </div>
 
-    <!-- 要素 #13：Rauno 风格极简右侧视觉刻度进度尺 -->
+    <!-- 右侧徕卡式刻度阅读进度尺 -->
     <MinimapScrubber :chapters="scrubberChapters" @jump="scrollToSection" />
 
     <main id="top" class="editorial-main">
       <!-- ========================================================
-           首屏 Hero：点阵流体波纹 + 贴边经纬地球 + 字符解密 + 速度跑马灯
+           第一幕：100vh 电影宽银幕视觉核爆首屏 + 3D 拓扑神经网络雕塑
            ======================================================== -->
       <section class="hero-section">
-        <!-- 要素 #10：交互式点阵流体波纹 Canvas -->
+        <!-- 3D 交互拓扑曲面 / 引力粒子流场雕塑 -->
         <DotWaveCanvas :is-night="isNight" />
 
-        <!-- 要素 #3：贴边「坐标 + 缓转经纬地球」胶囊（桌面端左侧贴边，精算宽度绝不遮挡正文） -->
+        <!-- 贴边经纬地球坐标胶囊 -->
         <div class="located-badge" aria-label="Based in China">
           <div class="located-copy">
             <span class="located-k">Based in</span>
@@ -722,101 +847,112 @@ onUnmounted(() => {
         </div>
 
         <div class="container hero-container">
-          <!-- 杂志封面眉标行 -->
+          <!-- 顶部杂志眉标 -->
           <div class="issue-bar">
             <span class="mono-label">{{ brandMeta.eyebrow }}</span>
-            <span class="mono-label issue-edition">{{ brandMeta.issueLabel }}</span>
+            <span class="mono-label issue-edition">{{ brandMeta.issueLabel }} · V3</span>
           </div>
 
-          <div class="hero-grid">
-            <div class="hero-primary">
-              <h1 class="hero-headline">
-                用 AI 重构内容营销，<br class="desktop-br" />做有<em class="headline-accent">复利</em>的个人与商业品牌。
-              </h1>
-
-              <!-- 要素 #9：字符矩阵解密切换身份句 -->
-              <p class="hero-scramble-sentence">
-                我是 <strong>Junday</strong>，一位长期深耕
-                <button
-                  type="button"
-                  class="scramble-chip"
-                  title="点击或悬停切换领域标签"
-                  @mouseenter="triggerNextRole"
-                  @click="triggerNextRole"
-                >
-                  <span class="scramble-dot" aria-hidden="true"></span>
-                  <span class="scramble-text">{{ scrambleDisplay }}</span>
-                </button>
-                的实践者。
-              </p>
-
-              <p class="hero-lead">
-                长期实践于 AI 工程落地、内容营销体系与品牌增长模型的交叉地带——不追逐转瞬即逝的流量噪音，专注把前沿技术与底层商业逻辑，打磨成可复制的增长系统。
-              </p>
-
-              <div class="hero-actions">
-                <a
-                  href="#works"
-                  class="btn-primary"
-                  @click.prevent="scrollToSection('works')"
-                >
-                  <span>探索代表作品</span>
-                  <span aria-hidden="true">↓</span>
-                </a>
-                <a href="/guide/" class="btn-secondary">
-                  <span>进入 AI 商业指南</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-                <a
-                  href="/min-profit-model"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn-ghost"
-                >
-                  <span>最小盈利模型</span>
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-
-              <div class="hero-footnote">
-                <span class="footnote-item">
-                  <span class="footnote-k">LOCATION</span>
-                  <span class="footnote-v">China · GMT+8</span>
-                </span>
-                <span class="footnote-sep" aria-hidden="true">/</span>
-                <span class="footnote-item">
-                  <span class="footnote-k">FOCUS</span>
-                  <span class="footnote-v">内容营销 · Applied AI · 品牌复利</span>
-                </span>
-              </div>
+          <!-- 巨型横跨全屏撞击排版 -->
+          <div
+            :key="heroImpactKey"
+            class="hero-impact-stage"
+            :class="{ 'is-revealed': heroRevealed }"
+          >
+            <div class="hero-kicker-row">
+              <span class="hero-live-pill">
+                <span class="live-dot"></span>
+                <span>INTERACTIVE 3D FIELD · 移动或点击触发赤陶脉冲</span>
+              </span>
             </div>
 
-            <!-- 右侧：当期焦点 / NOW 杂志卡片 -->
-            <aside class="now-card" aria-label="当期焦点">
-              <div class="now-header">
-                <span class="now-status">
-                  <span class="status-dot" aria-hidden="true"></span>
-                  <span class="mono-label">{{ nowFocus.label }}</span>
-                </span>
-                <span class="mono-label muted">{{ nowFocus.edition }}</span>
+            <h1 class="hero-giant-headline" data-cursor="giant">
+              <span class="headline-line line-top">
+                <span class="hl-solid">用 AI 重构</span>
+                <span class="hl-en-tag">APPLIED AI</span>
+              </span>
+              <span class="headline-line line-mid">
+                <span class="hl-solid">内容营销，</span>
+                <span class="hl-outline">BRAND</span>
+              </span>
+              <span class="headline-line line-bottom">
+                <span class="hl-solid">做有</span>
+                <em class="hl-terracotta">复利</em>
+                <span class="hl-solid">的品牌。</span>
+              </span>
+            </h1>
+
+            <!-- 底部电影字幕信息带：左身份解密 + CTA，右紧凑 NOW 胶囊 -->
+            <div class="hero-lower-band">
+              <div class="hero-sub-col">
+                <p class="hero-scramble-sentence">
+                  我是 <strong>Junday</strong>，深耕
+                  <button
+                    type="button"
+                    class="scramble-chip"
+                    title="点击或悬停切换领域标签"
+                    @mouseenter="triggerNextRole"
+                    @click="triggerNextRole"
+                  >
+                    <span class="scramble-dot" aria-hidden="true"></span>
+                    <span class="scramble-text">{{ scrambleDisplay }}</span>
+                  </button>
+                  的长期主义构建者。
+                </p>
+
+                <p class="hero-lead">
+                  长期实践于 AI 工程落地、内容营销体系与品牌增长模型的交叉地带——不追逐转瞬即逝的流量噪音，专注把前沿技术与底层商业逻辑，打磨成可复制的增长系统。
+                </p>
+
+                <div class="hero-actions">
+                  <a
+                    href="#works"
+                    class="btn-primary"
+                    @click.prevent="scrollToSection('works')"
+                  >
+                    <span>进入暗黑作品画廊</span>
+                    <span aria-hidden="true">↓</span>
+                  </a>
+                  <a href="/guide/" class="btn-secondary">
+                    <span>AI 商业指南</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    href="/min-profit-model"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-ghost"
+                  >
+                    <span>最小盈利模型</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
 
-              <p class="now-summary">{{ nowFocus.summary }}</p>
-
-              <ol class="now-list">
-                <li v-for="item in nowFocus.items" :key="item.code" class="now-item">
-                  <div class="now-item-top">
+              <!-- 紧凑悬浮当期焦点卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
+              <aside class="now-compact-card" aria-label="当期焦点">
+                <div class="now-compact-head">
+                  <span class="now-status">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span class="mono-label">{{ nowFocus.label }}</span>
+                  </span>
+                  <span class="mono-label muted">{{ nowFocus.edition }}</span>
+                </div>
+                <ol class="now-compact-list">
+                  <li v-for="item in nowFocus.items" :key="item.code" class="now-compact-item">
                     <span class="mono-code">{{ item.code }}</span>
-                    <h2 class="now-item-title">{{ item.title }}</h2>
-                  </div>
-                  <p class="now-item-detail">{{ item.detail }}</p>
-                </li>
-              </ol>
-            </aside>
+                    <div>
+                      <strong>{{ item.title }}</strong>
+                      <span>{{ item.detail }}</span>
+                    </div>
+                  </li>
+                </ol>
+              </aside>
+            </div>
           </div>
         </div>
 
-        <!-- 要素 #2：首屏底部 200px 级速度感应跑马灯 -->
+        <!-- 巨型双质感速度感应跑马灯 -->
         <div
           class="velocity-marquee"
           aria-hidden="true"
@@ -829,13 +965,110 @@ onUnmounted(() => {
             :style="{ transform: `translate3d(${marqueeOffset.toFixed(1)}px, 0, 0)` }"
           >
             <div class="marquee-segment">
-              <span>{{ marqueeText }}</span>
-              <span>{{ marqueeText }}</span>
+              <span class="mq-solid">{{ marqueeText }}</span>
+              <span class="mq-stroke">{{ marqueeText }}</span>
             </div>
             <div class="marquee-segment">
-              <span>{{ marqueeText }}</span>
-              <span>{{ marqueeText }}</span>
+              <span class="mq-solid">{{ marqueeText }}</span>
+              <span class="mq-stroke">{{ marqueeText }}</span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================
+           第二幕：炽烈赤陶红全屏宣言屏（逐词滚动点亮 + 双向撕裂视差）
+           ======================================================== -->
+      <section
+        id="manifesto"
+        ref="manifestoRef"
+        class="shock-manifesto-section"
+        aria-label="核心宣言"
+      >
+        <div class="shock-bg-grid" aria-hidden="true"></div>
+        <div class="container shock-container">
+          <div class="shock-eyebrow-row">
+            <span class="shock-badge">ACT 02 · SHOCK MANIFESTO</span>
+            <span class="shock-scroll-hint">
+              SCROLL PROGRESS · {{ String(Math.round(manifestoProgress * 100)).padStart(2, '0') }}%
+            </span>
+          </div>
+
+          <p class="shock-statement" data-cursor="giant">
+            <span
+              v-for="(seg, idx) in shockManifestoSegments"
+              :key="idx"
+              class="shock-segment"
+              :class="{ 'is-emph': seg.emphasize }"
+              :style="getManifestoSegmentStyle(idx)"
+            >
+              {{ seg.text }}
+            </span>
+          </p>
+
+          <div class="shock-footnote">
+            <span>// NO SHORT-TERM TRAFFIC NOISE</span>
+            <span>// ONLY COMPOUNDING BRAND ASSETS</span>
+          </div>
+        </div>
+
+        <!-- 左右反向撕裂错位视差大字带 -->
+        <div class="kinetic-ribbons" aria-hidden="true">
+          <div class="kinetic-row is-outline" :style="{ transform: kineticTopTransform }">
+            <span>AI ENGINE · CONTENT COMPOUNDING · HIGH ROI · AI ENGINE · CONTENT COMPOUNDING ·</span>
+          </div>
+          <div class="kinetic-row is-solid" :style="{ transform: kineticBottomTransform }">
+            <span>BRAND ARCHITECTURE · APPLIED AI · JUNDAY.NET · BRAND ARCHITECTURE · APPLIED AI ·</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 核心主张三支柱 + 150px 磁性大圆球 + 数字计数条 -->
+      <section id="pillars" class="editorial-section pillars-act-section">
+        <div class="container">
+          <div class="manifesto-banner">
+            <div class="manifesto-copy">
+              <p class="mono-label accent-label">SECTION 01 · THREE PILLARS OF COMPOUNDING</p>
+              <h2 class="section-title" data-cursor="giant">三条不可动摇的底层主张</h2>
+              <p class="manifesto-lead">
+                技术周期每十八个月刷新一次，但<strong>信任积累</strong>、<strong>效率杠杆</strong>与<strong>盈利模型</strong>的底层规律始终不变。
+              </p>
+            </div>
+
+            <div class="manifesto-cta-wrap">
+              <MagneticCircle
+                :size="150"
+                variant="dark"
+                aria-label="跳到物理标签游乐场与关于我"
+                @click="scrollToSection('about')"
+              >
+                <span class="mc-en">PLAYGROUND</span>
+                <span class="mc-cn">互动游乐场 ↓</span>
+              </MagneticCircle>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <article
+              v-for="pillar in editorialPillars"
+              :key="pillar.number"
+              class="pillar-column"
+            >
+              <div class="pillar-top">
+                <span class="pillar-num">{{ pillar.number }}</span>
+                <span class="mono-label muted">{{ pillar.enLabel }}</span>
+              </div>
+
+              <h3 class="pillar-title">{{ pillar.title }}</h3>
+              <p class="pillar-thesis">{{ pillar.thesis }}</p>
+              <p class="pillar-desc">{{ pillar.description }}</p>
+
+              <ul class="keyword-list">
+                <li v-for="kw in pillar.keywords" :key="kw" class="keyword-chip">
+                  {{ kw }}
+                </li>
+              </ul>
+            </article>
           </div>
         </div>
       </section>
@@ -860,212 +1093,166 @@ onUnmounted(() => {
       </section>
 
       <!-- ========================================================
-           中段内容包裹层：嵌入 Anthony Fu 风格背景边缘「水墨分形枝桠」
+           第三幕：深邃暗黑画廊级「3D 速度倾角浮卡」代表作品区 (#111214)
+           ======================================================== -->
+      <section id="works" class="dark-gallery-section">
+        <div class="container">
+          <div class="gallery-head">
+            <div>
+              <p class="mono-label gallery-kicker">ACT 03 · SELECTED WORKS & PUBLIC ASSETS</p>
+              <h2 class="gallery-title" data-cursor="giant">暗黑画廊 · 代表作品</h2>
+            </div>
+            <p class="gallery-note">
+              悬停任意作品行并快速移动鼠标，感受 3D 速度倾角画册浮卡与实时光泽；点击直达专题或深度方法论。
+            </p>
+          </div>
+
+          <!-- 桌面端：大压迫感暗黑画廊列表 -->
+          <div
+            class="gallery-catalog desktop-works-catalog"
+            data-cursor="hide"
+            @mouseleave="handleWorkListLeave"
+            @mousemove="handleWorkMove"
+          >
+            <div
+              v-for="(work, idx) in selectedWorks"
+              :key="work.index"
+              class="gallery-row"
+              :class="{ 'is-hovered': hoverCardVisible && hoveredWorkIndex === idx }"
+              @mouseenter="handleWorkEnter(idx, $event)"
+            >
+              <span class="gallery-shimmer" aria-hidden="true"></span>
+
+              <template v-if="work.href">
+                <a
+                  :href="work.href"
+                  :target="work.href.startsWith('/min-profit-model') ? '_blank' : undefined"
+                  :rel="work.href.startsWith('/min-profit-model') ? 'noopener noreferrer' : undefined"
+                  class="gallery-link-wrap"
+                >
+                  <div class="gallery-index-col">
+                    <span class="gallery-idx-num">{{ work.index }}</span>
+                    <span class="gallery-status-pill">{{ work.status }}</span>
+                  </div>
+
+                  <div class="gallery-title-col">
+                    <h3 class="gallery-work-title">{{ work.title }}</h3>
+                    <p class="gallery-work-summary">{{ work.summary }}</p>
+                  </div>
+
+                  <div class="gallery-meta-col">
+                    <span class="gallery-cat">{{ work.category }}</span>
+                    <div class="gallery-tags">
+                      <span v-for="tag in work.tags" :key="tag" class="gallery-tag">
+                        {{ tag }}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="gallery-action-col">
+                    <span class="gallery-year">{{ work.year }}</span>
+                    <span class="gallery-cta">
+                      {{ work.ctaText }}
+                      <span class="cta-arrow" aria-hidden="true">↗</span>
+                    </span>
+                  </div>
+                </a>
+              </template>
+
+              <template v-else>
+                <button
+                  type="button"
+                  class="gallery-link-wrap is-button"
+                  @click="openWorkDetail(work)"
+                >
+                  <div class="gallery-index-col">
+                    <span class="gallery-idx-num">{{ work.index }}</span>
+                    <span class="gallery-status-pill">{{ work.status }}</span>
+                  </div>
+
+                  <div class="gallery-title-col">
+                    <h3 class="gallery-work-title">{{ work.title }}</h3>
+                    <p class="gallery-work-summary">{{ work.summary }}</p>
+                  </div>
+
+                  <div class="gallery-meta-col">
+                    <span class="gallery-cat">{{ work.category }}</span>
+                    <div class="gallery-tags">
+                      <span v-for="tag in work.tags" :key="tag" class="gallery-tag">
+                        {{ tag }}
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="gallery-action-col">
+                    <span class="gallery-year">{{ work.year }}</span>
+                    <span class="gallery-cta">
+                      {{ work.ctaText }}
+                      <span class="cta-arrow" aria-hidden="true">→</span>
+                    </span>
+                  </div>
+                </button>
+              </template>
+            </div>
+          </div>
+
+          <!-- 移动端 / 触屏：直出 4:3 暗黑画廊质感作品卡片 -->
+          <div class="mobile-works-grid">
+            <article v-for="work in selectedWorks" :key="work.index" class="mobile-gallery-card">
+              <div class="mobile-work-preview">
+                <WorkVisualPreview :visual-id="work.visualId" compact />
+              </div>
+              <div class="mobile-work-body">
+                <div class="mobile-work-meta">
+                  <span class="mono-label gallery-kicker">{{ work.index }} · {{ work.category }}</span>
+                  <span class="mono-label gallery-muted">{{ work.year }}</span>
+                </div>
+                <h3 class="mobile-gallery-title">{{ work.title }}</h3>
+                <p class="mobile-gallery-summary">{{ work.summary }}</p>
+                <div class="gallery-tags">
+                  <span v-for="tag in work.tags" :key="tag" class="gallery-tag">{{ tag }}</span>
+                </div>
+                <div class="mobile-work-foot">
+                  <a
+                    v-if="work.href"
+                    :href="work.href"
+                    :target="work.href.startsWith('/min-profit-model') ? '_blank' : undefined"
+                    :rel="work.href.startsWith('/min-profit-model') ? 'noopener noreferrer' : undefined"
+                    class="mobile-gallery-cta"
+                  >
+                    {{ work.ctaText }} <span aria-hidden="true">↗</span>
+                  </a>
+                  <button
+                    v-else
+                    type="button"
+                    class="mobile-gallery-cta is-btn"
+                    @click="openWorkDetail(work)"
+                  >
+                    {{ work.ctaText }} <span aria-hidden="true">→</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================
+           第四幕：暖米白杂志深度专栏 + 物理重力品牌标签游乐场 + 关于与工具栈
            ======================================================== -->
       <div class="ambient-mid-wrapper">
         <AmbientBranchCanvas :is-night="isNight" />
 
-        <!-- SECTION 01：核心主张 + 要素 #4 150px 磁性大圆球 CTA -->
-        <section id="pillars" class="editorial-section">
-          <div class="container">
-            <div class="manifesto-banner">
-              <div class="manifesto-copy">
-                <p class="mono-label accent-label">SECTION 01 · EDITORIAL MANIFESTO</p>
-                <h2 class="section-title">核心主张</h2>
-                <p class="manifesto-lead">
-                  技术周期每十八个月刷新一次，但<strong>信任积累</strong>、<strong>效率杠杆</strong>与<strong>盈利模型</strong>的底层规律始终不变。
-                </p>
-              </div>
-
-              <!-- 要素 #4：Dennis 经典 150px 磁性大圆球 CTA -->
-              <div class="manifesto-cta-wrap">
-                <MagneticCircle
-                  :size="150"
-                  variant="dark"
-                  aria-label="了解更多关于 Junday"
-                  @click="scrollToSection('about')"
-                >
-                  <span class="mc-en">ABOUT ME</span>
-                  <span class="mc-cn">关于我 ↓</span>
-                </MagneticCircle>
-              </div>
-            </div>
-
-            <div class="pillars-grid">
-              <article
-                v-for="pillar in editorialPillars"
-                :key="pillar.number"
-                class="pillar-column"
-              >
-                <div class="pillar-top">
-                  <span class="pillar-num">{{ pillar.number }}</span>
-                  <span class="mono-label muted">{{ pillar.enLabel }}</span>
-                </div>
-
-                <h3 class="pillar-title">{{ pillar.title }}</h3>
-                <p class="pillar-thesis">{{ pillar.thesis }}</p>
-                <p class="pillar-desc">{{ pillar.description }}</p>
-
-                <ul class="keyword-list">
-                  <li v-for="kw in pillar.keywords" :key="kw" class="keyword-chip">
-                    {{ kw }}
-                  </li>
-                </ul>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <!-- SECTION 02：代表作品与公开资产（要素 #5 悬停画册浮卡 + 移动端直出卡片） -->
-        <section id="works" class="editorial-section section-tinted">
-          <div class="container">
-            <div class="section-head">
-              <div>
-                <p class="mono-label accent-label">SECTION 02 · SELECTED WORKS & PUBLIC ASSETS</p>
-                <h2 class="section-title">代表作品与公开资产</h2>
-              </div>
-              <p class="section-note">
-                悬停任意作品行预览微缩画册视觉，点击直达线上专题或展开深度方法论。
-              </p>
-            </div>
-
-            <!-- 桌面端：极简杂志高对比编目行（悬停唤起 4:3 画册浮卡 + 赤陶光标） -->
-            <div
-              class="catalog-list desktop-works-catalog"
-              @mouseleave="handleWorkListLeave"
-              @mousemove="handleWorkMove"
-            >
-              <div
-                v-for="(work, idx) in selectedWorks"
-                :key="work.index"
-                class="catalog-row"
-                :class="{ 'is-hovered': hoverCardVisible && hoveredWorkIndex === idx }"
-                @mouseenter="handleWorkEnter(idx, $event)"
-              >
-                <template v-if="work.href">
-                  <a
-                    :href="work.href"
-                    :target="work.href.startsWith('/min-profit-model') ? '_blank' : undefined"
-                    :rel="work.href.startsWith('/min-profit-model') ? 'noopener noreferrer' : undefined"
-                    class="catalog-link-wrap"
-                  >
-                    <div class="catalog-index">
-                      <span class="serif-index">{{ work.index }}</span>
-                      <span class="mono-status">{{ work.status }}</span>
-                    </div>
-
-                    <div class="catalog-title-col">
-                      <h3 class="catalog-title">{{ work.title }}</h3>
-                      <p class="catalog-sub-inline">{{ work.summary }}</p>
-                    </div>
-
-                    <div class="catalog-meta-col">
-                      <span class="mono-cat">{{ work.category }}</span>
-                      <div class="tag-row">
-                        <span v-for="tag in work.tags" :key="tag" class="subtle-tag">
-                          {{ tag }}
-                        </span>
-                      </div>
-                    </div>
-
-                    <div class="catalog-year-col">
-                      <span class="mono-year">{{ work.year }}</span>
-                      <span class="catalog-cta">
-                        {{ work.ctaText }}
-                        <span class="cta-arrow" aria-hidden="true">↗</span>
-                      </span>
-                    </div>
-                  </a>
-                </template>
-
-                <template v-else>
-                  <button
-                    type="button"
-                    class="catalog-link-wrap is-button"
-                    @click="openWorkDetail(work)"
-                  >
-                    <div class="catalog-index">
-                      <span class="serif-index">{{ work.index }}</span>
-                      <span class="mono-status">{{ work.status }}</span>
-                    </div>
-
-                    <div class="catalog-title-col">
-                      <h3 class="catalog-title">{{ work.title }}</h3>
-                      <p class="catalog-sub-inline">{{ work.summary }}</p>
-                    </div>
-
-                    <div class="catalog-meta-col">
-                      <span class="mono-cat">{{ work.category }}</span>
-                      <div class="tag-row">
-                        <span v-for="tag in work.tags" :key="tag" class="subtle-tag">
-                          {{ tag }}
-                        </span>
-                      </div>
-                    </div>
-
-                    <div class="catalog-year-col">
-                      <span class="mono-year">{{ work.year }}</span>
-                      <span class="catalog-cta">
-                        {{ work.ctaText }}
-                        <span class="cta-arrow" aria-hidden="true">→</span>
-                      </span>
-                    </div>
-                  </button>
-                </template>
-              </div>
-            </div>
-
-            <!-- 移动端 / 触屏：直出 4:3 微缩视觉封面卡片网格 -->
-            <div class="mobile-works-grid">
-              <article v-for="work in selectedWorks" :key="work.index" class="mobile-work-card">
-                <div class="mobile-work-preview">
-                  <WorkVisualPreview :visual-id="work.visualId" compact />
-                </div>
-                <div class="mobile-work-body">
-                  <div class="mobile-work-meta">
-                    <span class="mono-label accent-label">{{ work.index }} · {{ work.category }}</span>
-                    <span class="mono-label muted">{{ work.year }}</span>
-                  </div>
-                  <h3 class="mobile-work-title">{{ work.title }}</h3>
-                  <p class="mobile-work-summary">{{ work.summary }}</p>
-                  <div class="tag-row">
-                    <span v-for="tag in work.tags" :key="tag" class="subtle-tag">{{ tag }}</span>
-                  </div>
-                  <div class="mobile-work-foot">
-                    <a
-                      v-if="work.href"
-                      :href="work.href"
-                      :target="work.href.startsWith('/min-profit-model') ? '_blank' : undefined"
-                      :rel="work.href.startsWith('/min-profit-model') ? 'noopener noreferrer' : undefined"
-                      class="mobile-work-cta"
-                    >
-                      {{ work.ctaText }} <span aria-hidden="true">↗</span>
-                    </a>
-                    <button
-                      v-else
-                      type="button"
-                      class="mobile-work-cta is-btn"
-                      @click="openWorkDetail(work)"
-                    >
-                      {{ work.ctaText }} <span aria-hidden="true">→</span>
-                    </button>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <!-- SECTION 03：精选思考（杂志目录 + 页内毛玻璃抽屉全文阅读） -->
+        <!-- 精选思考：杂志目录 + 毛玻璃抽屉全文阅读 -->
         <section id="essays" class="editorial-section">
           <div class="container">
             <div class="section-head">
               <div>
-                <p class="mono-label accent-label">SECTION 03 · ESSAYS & NOTES</p>
-                <h2 class="section-title">精选思考</h2>
+                <p class="mono-label accent-label">ACT 04 · ESSAYS & DEEP NOTES</p>
+                <h2 class="section-title" data-cursor="giant">精选深度思考</h2>
               </div>
               <p class="section-note">
-                写给一线创始人与独立创作者的商业观察笔记。点击任意篇目即可在页内展开全文阅读。
+                写给一线创始人与独立创作者的商业观察笔记。点击任意篇目展开右侧毛玻璃全文抽屉。
               </p>
             </div>
 
@@ -1084,6 +1271,7 @@ onUnmounted(() => {
                     <span class="essay-issue">{{ essay.issue }}</span>
                     <span class="mono-label muted">{{ essay.category }}</span>
                     <span class="essay-meta-sub">{{ essay.date }} · {{ essay.readTime }}</span>
+                    <span class="essay-read-meter" aria-hidden="true"><i></i></span>
                   </div>
 
                   <div class="essay-content-col">
@@ -1103,20 +1291,23 @@ onUnmounted(() => {
           </div>
         </section>
 
-        <!-- SECTION 04：关于 Junday / 我在构建什么（要素 #12 Anthony Fu 内嵌图标徽章 + AI 工具栈） -->
+        <!-- 关于 Junday + 可拖拽物理重力标签游乐场 + 工具栈 -->
         <section id="about" class="editorial-section section-tinted">
           <div class="container">
             <div class="section-head">
               <div>
-                <p class="mono-label accent-label">SECTION 04 · ABOUT & BUILDING</p>
-                <h2 class="section-title">关于 Junday 与我正在构建的事</h2>
+                <p class="mono-label accent-label">SECTION 04 · ABOUT, PLAYGROUND & STACK</p>
+                <h2 class="section-title" data-cursor="giant">关于 Junday 与武器库</h2>
               </div>
               <p class="section-note">
-                高密度自述与个人 AI × 内容工程工具栈，把隐性经验沉淀为可公开验证的长期复利。
+                把我的核心关注坐标做成了一个真实重力物理舞台——滚到这里时，试着抓住标签甩出去！
               </p>
             </div>
 
-            <!-- 要素 #12：Anthony Fu 风格正文内嵌带图标微型品牌徽章 -->
+            <!-- V3 #4：可拖拽物理重力品牌标签游乐场 -->
+            <PhysicsPillsPlayground />
+
+            <!-- Anthony Fu 风格正文内嵌带图标微型品牌徽章自述 -->
             <div class="antfu-bio-box">
               <p class="bio-paragraph">
                 你好，我是 <strong>Junday</strong>。过去几年我一直专注在商业内容与前沿技术的交界处，试图回答一个朴素的问题：<em>如何让小团队与超级个体，在流量红利消退后依然拥有持续增长的复利引擎？</em>
@@ -1197,7 +1388,7 @@ onUnmounted(() => {
               </p>
             </div>
 
-            <!-- 我的 AI × 内容工具栈 -->
+            <!-- AI × 内容工具栈 -->
             <div class="stack-header">
               <span class="mono-label accent-label">TOOLKIT · MY AI × CONTENT STACK</span>
               <span class="mono-label muted">日常高频运转的生产力底座</span>
@@ -1235,31 +1426,30 @@ onUnmounted(() => {
     </main>
 
     <!-- ========================================================
-         要素 #7：弧形过渡深炭黑电影感页脚（Curved Dark Footer）
+         第五幕：弧形过渡深炭黑电影感页脚 + 160px 磁吸赤陶大圆按钮
          ======================================================== -->
     <footer id="connect" ref="footerRef" class="curved-dark-footer">
-      <!-- 顶部随滚动动态展平的 SVG 下凹圆弧过渡 -->
       <div class="footer-arc-wrap" aria-hidden="true">
         <svg class="footer-arc-svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
-          <path :d="footerArcCurve" fill="#1C1D20" />
+          <path :d="footerArcCurve" fill="#121316" />
         </svg>
       </div>
 
       <div class="footer-body">
         <div class="container">
-          <p class="mono-label footer-kicker">SECTION 05 · LET'S BUILD COMPOUNDING THINGS</p>
+          <p class="mono-label footer-kicker">ACT 05 · LET'S BUILD COMPOUNDING THINGS</p>
 
           <div class="footer-hero-row">
-            <h2 class="footer-giant-title">
+            <h2 class="footer-giant-title" data-cursor="giant">
               一起做<br />有<em>复利</em>的事。
             </h2>
 
-            <!-- 150px 磁性大圆球联系按钮 -->
+            <!-- 160px 物理磁吸赤陶大圆按钮 -->
             <div class="footer-cta-orb">
               <MagneticCircle
                 tag="a"
                 :href="`mailto:${brandMeta.email}`"
-                :size="150"
+                :size="160"
                 variant="footer"
                 aria-label="发送邮件给 Junday"
                 @click.prevent="copyEmail"
@@ -1272,7 +1462,6 @@ onUnmounted(() => {
 
           <div class="footer-divider"></div>
 
-          <!-- 交互式联系胶囊 + 快捷直达 -->
           <div class="footer-capsules-row">
             <button type="button" class="footer-pill-btn is-primary" @click="copyEmail">
               <span class="pill-dot"></span>
@@ -1306,7 +1495,6 @@ onUnmounted(() => {
             </a>
           </div>
 
-          <!-- 底部元信息 + 实时 GMT+8 时钟 + Junday 手写体 SVG 签名描边 -->
           <div class="footer-meta-bar">
             <div class="footer-meta-col">
               <span class="footer-meta-k">EDITION</span>
@@ -1318,7 +1506,6 @@ onUnmounted(() => {
               <span class="footer-meta-v is-clock">{{ localTimeStr }}</span>
             </div>
 
-            <!-- Junday 手写体 SVG 签名描边绘制动画 -->
             <div class="footer-signature-col">
               <span class="footer-meta-k">SIGNED BY</span>
               <svg
@@ -1342,7 +1529,7 @@ onUnmounted(() => {
                   class="sig-accent"
                   d="M18 14 C30 11, 44 10, 56 12"
                   fill="none"
-                  stroke="#d9644a"
+                  stroke="#e05d42"
                   stroke-width="1.8"
                   stroke-linecap="round"
                 />
@@ -1363,14 +1550,14 @@ onUnmounted(() => {
     </footer>
 
     <!-- ========================================================
-         要素 #5（浮层）：桌面端鼠标跟随 4:3 画册浮卡 + 赤陶「查看 ↗」光标
-         （始终参与 SSR，避免 VitePress .lean.js 裁剪动态挂载静态块）
+         第三幕（浮层）：桌面端 400×290 速度驱动 3D 倾角画册浮卡 + EXPLORE ↗ 光标
+         （始终参与 SSR，避免 VitePress .lean.js 裁剪静态块）
          ======================================================== -->
     <div
       class="hover-preview-card"
       :class="{ 'is-enabled': hoverCardEnabled, 'is-visible': hoverCardEnabled && hoverCardVisible }"
       :style="{
-        transform: `translate3d(${cardPos.x.toFixed(1)}px, ${cardPos.y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${hoverCardVisible ? 1 : 0.72})`,
+        transform: `translate3d(${cardPos.x.toFixed(1)}px, ${cardPos.y.toFixed(1)}px, 0) translate(-50%, -50%) perspective(920px) rotateX(${cardTilt.rx.toFixed(2)}deg) rotateY(${cardTilt.ry.toFixed(2)}deg) rotateZ(${cardTilt.rz.toFixed(2)}deg) scale(${hoverCardVisible ? 1 : 0.72})`,
       }"
       aria-hidden="true"
     >
@@ -1382,21 +1569,28 @@ onUnmounted(() => {
           <WorkVisualPreview :visual-id="work.visualId" />
         </div>
       </div>
+      <!-- 动态光泽扫过层 -->
+      <div
+        class="hover-card-sheen"
+        :style="{
+          background: `linear-gradient(115deg, transparent ${Math.max(0, cardTilt.sheenX - 28).toFixed(0)}%, rgba(255,255,255,0.22) ${cardTilt.sheenX.toFixed(0)}%, transparent ${Math.min(100, cardTilt.sheenX + 28).toFixed(0)}%)`,
+        }"
+      ></div>
     </div>
 
     <div
       class="hover-preview-cursor"
       :class="{ 'is-enabled': hoverCardEnabled, 'is-visible': hoverCardEnabled && hoverCardVisible }"
       :style="{
-        transform: `translate3d(${cursorPos.x.toFixed(1)}px, ${cursorPos.y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${hoverCardVisible ? 1 : 0.3})`,
+        transform: `translate3d(${cursorPos.x.toFixed(1)}px, ${cursorPos.y.toFixed(1)}px, 0) translate(-50%, -50%) scale(${hoverCardVisible ? 1 : 0.28})`,
       }"
       aria-hidden="true"
     >
-      <span>查看 ↗</span>
+      <span>EXPLORE ↗</span>
     </div>
 
     <!-- ========================================================
-         要素 #6（下）：SVG 弧形深炭黑全屏侧拉导航抽屉
+         SVG 弧形深炭黑全屏侧拉导航抽屉
          ======================================================== -->
     <Transition name="side-drawer">
       <div
@@ -1414,7 +1608,7 @@ onUnmounted(() => {
             preserveAspectRatio="none"
             aria-hidden="true"
           >
-            <path :d="drawerCurvePath" fill="#1C1D20" />
+            <path :d="drawerCurvePath" fill="#121316" />
           </svg>
 
           <div class="side-drawer-panel">
@@ -1484,7 +1678,7 @@ onUnmounted(() => {
     </Transition>
 
     <!-- ========================================================
-         页内毛玻璃阅读抽屉（文章全文 & 作品方法论说明）
+         页内毛玻璃阅读抽屉（3 篇原创深度短文 & 作品方法论说明）
          ======================================================== -->
     <Transition name="drawer-fade">
       <div
@@ -1516,7 +1710,6 @@ onUnmounted(() => {
             </button>
           </div>
 
-          <!-- 文章全文阅读 -->
           <div v-if="activeEssay" class="reader-scroll">
             <article class="reader-article">
               <header class="reader-header">
@@ -1571,7 +1764,6 @@ onUnmounted(() => {
             </article>
           </div>
 
-          <!-- 作品方法论说明 -->
           <div v-else-if="activeWork" class="reader-scroll">
             <article class="reader-article">
               <header class="reader-header">
@@ -1587,10 +1779,7 @@ onUnmounted(() => {
               </div>
 
               <div class="reader-body">
-                <p
-                  v-for="(para, idx) in activeWork.detailParagraphs"
-                  :key="idx"
-                >
+                <p v-for="(para, idx) in activeWork.detailParagraphs" :key="idx">
                   {{ para }}
                 </p>
               </div>
@@ -1615,7 +1804,7 @@ onUnmounted(() => {
       </div>
     </Transition>
 
-    <!-- 精致 Toast 提示 -->
+    <!-- Toast 提示 -->
     <Transition name="toast-pop">
       <div v-if="toastVisible" class="copy-toast" role="status" aria-live="polite">
         <span class="toast-dot" aria-hidden="true"></span>
@@ -1627,120 +1816,107 @@ onUnmounted(() => {
 
 <style scoped>
 /* ============================================================
-   双主题色彩与排版设计令牌
-   默认日刊暖纸 (#F9F7F2) + 一键夜刊深黑 (#141517)
+   V3 先锋视觉冲击版设计令牌（高对比暖白纸刊 + 夜刊深曜石黑）
    ============================================================ */
 .editorial-root {
-  --paper: #f9f7f2;
-  --paper-soft: #f2efe8;
-  --paper-elevated: #fdfbf7;
-  --ink: #171614;
-  --ink-secondary: #534f49;
+  --paper: #f7f4ec;
+  --paper-soft: #efeae0;
+  --paper-elevated: #fffdf8;
+  --ink: #121210;
+  --ink-secondary: #4e4a44;
   --ink-muted: #787269;
-  --accent: #b84a39;
-  --accent-deep: #96392b;
-  --accent-soft: rgba(184, 74, 57, 0.1);
-  --rule: rgba(23, 22, 20, 0.12);
-  --rule-strong: rgba(23, 22, 20, 0.24);
-  --pill-bg: rgba(249, 247, 242, 0.78);
-  --pill-border: rgba(23, 22, 20, 0.12);
-  --pill-shadow: 0 10px 32px rgba(23, 22, 20, 0.08);
-  --badge-bg: rgba(23, 22, 20, 0.055);
-  --badge-border: rgba(23, 22, 20, 0.13);
-  --marquee-color: rgba(23, 22, 20, 0.11);
-
-  --font-display: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', Georgia, serif;
-  --font-serif: 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong',
-    'Noto Serif CJK SC', Georgia, serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
-    'Noto Sans SC', 'Helvetica Neue', sans-serif;
-  --font-mono: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Monaco, Consolas, monospace;
+  --accent: #c44530;
+  --accent-deep: #9c311f;
+  --accent-soft: rgba(196, 69, 48, 0.11);
+  --rule: rgba(18, 18, 16, 0.12);
+  --rule-strong: rgba(18, 18, 16, 0.24);
+  --pill-bg: rgba(247, 244, 236, 0.8);
+  --pill-border: rgba(18, 18, 16, 0.13);
+  --pill-shadow: 0 12px 34px rgba(18, 18, 16, 0.09);
+  --badge-bg: rgba(18, 18, 16, 0.055);
+  --badge-border: rgba(18, 18, 16, 0.14);
+  --marquee-color: rgba(18, 18, 16, 0.12);
+  --font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   position: relative;
   min-height: 100vh;
-  background-color: var(--paper);
+  background: var(--paper);
   color: var(--ink);
   font-family: var(--font-sans);
-  line-height: 1.72;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  transition: background-color 0.35s ease, color 0.35s ease;
+  transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 .editorial-root.is-night {
-  --paper: #141517;
-  --paper-soft: #1a1b1f;
-  --paper-elevated: #1e2025;
-  --ink: #f3efe7;
-  --ink-secondary: #b9b3a9;
-  --ink-muted: #8b857c;
-  --accent: #d96b52;
-  --accent-deep: #e8846c;
-  --accent-soft: rgba(217, 107, 82, 0.16);
-  --rule: rgba(243, 239, 231, 0.12);
-  --rule-strong: rgba(243, 239, 231, 0.24);
-  --pill-bg: rgba(24, 25, 29, 0.78);
-  --pill-border: rgba(243, 239, 231, 0.14);
-  --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
-  --badge-bg: rgba(243, 239, 231, 0.08);
-  --badge-border: rgba(243, 239, 231, 0.16);
-  --marquee-color: rgba(243, 239, 231, 0.1);
+  --paper: #0e0f11;
+  --paper-soft: #15171a;
+  --paper-elevated: #1a1c20;
+  --ink: #f5f2ea;
+  --ink-secondary: #b9b3a7;
+  --ink-muted: #8b857b;
+  --accent: #e06145;
+  --accent-deep: #f27c61;
+  --accent-soft: rgba(224, 97, 69, 0.18);
+  --rule: rgba(245, 242, 234, 0.12);
+  --rule-strong: rgba(245, 242, 234, 0.24);
+  --pill-bg: rgba(18, 19, 22, 0.8);
+  --pill-border: rgba(245, 242, 234, 0.14);
+  --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
+  --badge-bg: rgba(245, 242, 234, 0.08);
+  --badge-border: rgba(245, 242, 234, 0.16);
+  --marquee-color: rgba(245, 242, 234, 0.11);
 }
 
-.editorial-root *,
-.editorial-root *::before,
-.editorial-root *::after {
+.editorial-root * {
   box-sizing: border-box;
 }
 
-.editorial-root :focus {
-  outline: none;
-}
-
-.editorial-root :focus-visible {
-  outline: 1.5px solid var(--accent);
-  outline-offset: 2px;
-}
-
-/* 纸张胶片微噪点层 */
 .film-grain-overlay {
   position: fixed;
   inset: 0;
-  pointer-events: none;
   z-index: 90;
+  pointer-events: none;
   opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.editorial-root.is-night .film-grain-overlay {
+  opacity: 0.05;
 }
 
 .container {
-  max-width: 1180px;
+  width: 100%;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 0 32px;
+  padding: 0 clamp(18px, 3.6vw, 48px);
 }
 
 .mono-label {
   font-family: var(--font-mono);
   font-size: 11px;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   line-height: 1.4;
 }
 
-.muted {
+.mono-label.muted {
   color: var(--ink-muted);
 }
 
-.accent-label {
+.mono-label.accent-label {
   color: var(--accent);
+  font-weight: 600;
 }
 
 /* ============================================================
-   要素 #8：顶部悬浮玻璃药丸导航栏（Floating Glass Pill Nav）
+   顶部悬浮玻璃药丸导航栏（自动适配情绪幕布明暗）
    ============================================================ */
 .floating-pill-header {
   position: fixed;
-  top: 18px;
+  top: 16px;
   left: 0;
   right: 0;
   z-index: 60;
@@ -1751,20 +1927,28 @@ onUnmounted(() => {
 }
 
 .glass-pill-nav {
-  pointer-events: auto;
+  pointer-events: all;
+  width: 100%;
+  max-width: 900px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
-  padding: 7px 9px 7px 10px;
+  gap: 14px;
+  padding: 7px 10px 7px 12px;
   border-radius: 999px;
   background: var(--pill-bg);
   border: 1px solid var(--pill-border);
   box-shadow: var(--pill-shadow);
-  backdrop-filter: blur(14px) saturate(140%);
-  -webkit-backdrop-filter: blur(14px) saturate(140%);
-  max-width: 100%;
-  transition: background-color 0.3s ease, border-color 0.3s ease;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+.glass-pill-nav.is-dark-surface {
+  background: rgba(16, 17, 20, 0.78);
+  border-color: rgba(247, 244, 236, 0.16);
+  color: #f5f2ea;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
 }
 
 .pill-logo {
@@ -1772,9 +1956,9 @@ onUnmounted(() => {
   align-items: center;
   gap: 9px;
   text-decoration: none;
-  color: var(--ink);
-  padding-right: 6px;
-  flex-shrink: 0;
+  color: inherit;
+  padding: 4px 8px 4px 4px;
+  border-radius: 999px;
 }
 
 .logo-orb {
@@ -1786,36 +1970,45 @@ onUnmounted(() => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.glass-pill-nav.is-dark-surface .logo-orb {
+  background: #e05d42;
+  color: #ffffff;
 }
 
 .pill-logo:hover .logo-orb {
   transform: rotate(-10deg) scale(1.06);
   background: var(--accent);
-  color: #fdfbf7;
+  color: #fff;
 }
 
 .logo-text {
-  font-family: var(--font-display);
+  font-family: var(--font-serif);
   font-size: 20px;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.01em;
   line-height: 1;
 }
 
 .pill-links {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
 }
 
 .pill-link {
-  padding: 6px 12px;
-  border-radius: 999px;
-  font-size: 13.5px;
-  color: var(--ink-secondary);
   text-decoration: none;
+  color: var(--ink-secondary);
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 7px 12px;
+  border-radius: 999px;
   transition: color 0.2s ease, background-color 0.2s ease;
-  white-space: nowrap;
+}
+
+.glass-pill-nav.is-dark-surface .pill-link {
+  color: rgba(245, 242, 234, 0.76);
 }
 
 .pill-link:hover,
@@ -1824,252 +2017,355 @@ onUnmounted(() => {
   background: var(--badge-bg);
 }
 
+.glass-pill-nav.is-dark-surface .pill-link:hover,
+.glass-pill-nav.is-dark-surface .pill-link.is-active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
 .pill-guide-link {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  margin-left: 4px;
-  padding: 6px 13px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--accent);
-  background: var(--accent-soft);
+  margin-left: 6px;
   text-decoration: none;
-  white-space: nowrap;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(196, 69, 48, 0.28);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.glass-pill-nav.is-dark-surface .pill-guide-link {
+  background: rgba(224, 93, 66, 0.22);
+  border-color: rgba(224, 93, 66, 0.45);
+  color: #ffd0c4;
 }
 
 .pill-guide-link:hover {
   background: var(--accent);
-  color: #fdfbf7;
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 .pill-actions {
   display: flex;
   align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
+  gap: 8px;
 }
 
 .theme-switch-btn {
-  appearance: none;
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 12px;
+  height: 32px;
+  padding: 0 12px;
   border-radius: 999px;
   border: 1px solid var(--rule);
   background: transparent;
-  color: var(--ink);
-  font-size: 12.5px;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 500;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.glass-pill-nav.is-dark-surface .theme-switch-btn {
+  border-color: rgba(245, 242, 234, 0.2);
 }
 
 .theme-switch-btn:hover {
+  border-color: var(--accent);
   background: var(--badge-bg);
-  border-color: var(--rule-strong);
 }
 
 .pill-mobile-menu {
   display: none;
-  appearance: none;
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   border: 1px solid var(--rule);
   background: transparent;
+  color: inherit;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  gap: 4px;
+  gap: 5px;
   cursor: pointer;
   padding: 0;
 }
 
 .pill-mobile-menu span {
-  width: 13px;
+  display: block;
+  width: 14px;
   height: 1.5px;
-  background: var(--ink);
+  background: currentColor;
   border-radius: 2px;
 }
 
-/* ============================================================
-   要素 #6（上）：右上角磁性圆球汉堡按钮
-   ============================================================ */
+/* 浮动磁性圆球汉堡菜单 */
 .floating-burger-wrap {
   position: fixed;
-  top: 20px;
-  right: 24px;
-  z-index: 85;
-  transform: scale(0.3);
+  top: 18px;
+  right: 22px;
+  z-index: 80;
   opacity: 0;
+  transform: scale(0.45);
   pointer-events: none;
-  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+  transition: opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1), transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .floating-burger-wrap.is-shown {
-  transform: scale(1);
   opacity: 1;
-  pointer-events: auto;
+  transform: scale(1);
+  pointer-events: all;
 }
 
 .burger-bars {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  width: 20px;
+  width: 22px;
 }
 
 .burger-bars i {
   display: block;
   width: 100%;
-  height: 1.5px;
+  height: 1.6px;
   background: currentColor;
   border-radius: 2px;
   transition: transform 0.3s ease;
 }
 
 .burger-bars.is-open i:first-child {
-  transform: translateY(3.75px) rotate(45deg);
+  transform: translateY(3.8px) rotate(45deg);
 }
 
 .burger-bars.is-open i:last-child {
-  transform: translateY(-3.75px) rotate(-45deg);
+  transform: translateY(-3.8px) rotate(-45deg);
 }
 
 /* ============================================================
-   首屏 Hero（点阵波浪 + 贴边经纬地球 + 字符解密 + 跑马灯）
+   第一幕：100vh 电影宽银幕视觉核爆首屏
    ============================================================ */
 .hero-section {
   position: relative;
   min-height: 100vh;
-  padding: 112px 0 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  padding-top: 86px;
   overflow: hidden;
   border-bottom: 1px solid var(--rule);
 }
 
-.hero-container {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  padding-bottom: 24px;
-}
-
-/* 要素 #3：贴边「坐标 + 缓转经纬地球」胶囊（宽度 ~130px，1440px 下距正文左缘留 32px 安全净空） */
 .located-badge {
   position: absolute;
   left: 0;
-  top: 52%;
-  transform: translateY(-50%);
-  z-index: 5;
-  display: flex;
+  top: 43%;
+  z-index: 6;
+  display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 8px 9px 8px 16px;
-  background: #1c1d20;
-  color: #f4f1ea;
+  padding: 7px 10px 7px 14px;
   border-radius: 0 999px 999px 0;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: #141518;
+  color: #f4f1ea;
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-left: none;
-  cursor: default;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.24);
 }
 
 .located-copy {
   display: flex;
   flex-direction: column;
-  line-height: 1.2;
+  line-height: 1.15;
 }
 
 .located-k {
   font-family: var(--font-mono);
-  font-size: 8.5px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: rgba(244, 241, 234, 0.58);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: rgba(244, 241, 234, 0.62);
 }
 
 .located-v {
   font-size: 12px;
-  font-weight: 500;
-  color: #f4f1ea;
+  font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
 .globe-orb {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.1);
-  color: #f4f1ea;
   display: flex;
   align-items: center;
   justify-content: center;
+  color: #e8775e;
 }
 
 .globe-svg {
-  animation: globe-spin 16s linear infinite;
+  animation: globeSpin 18s linear infinite;
 }
 
-.located-badge:hover .globe-svg {
-  animation-duration: 5s;
+@keyframes globeSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
-@keyframes globe-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.hero-container {
+  position: relative;
+  z-index: 3;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 12px;
+  padding-bottom: 16px;
 }
 
 .issue-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
-  padding-bottom: 16px;
-  margin-bottom: 42px;
+  gap: 12px;
+  padding-bottom: 14px;
   border-bottom: 1px solid var(--rule);
+  margin-bottom: clamp(18px, 2.8vh, 30px);
   color: var(--ink-muted);
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(300px, 0.78fr);
-  gap: 48px;
-  align-items: start;
+.hero-impact-stage {
+  opacity: 0;
+  transform: scale(1.14) translate3d(0, 26px, 0);
+  transform-origin: left center;
+  transition:
+    transform 0.88s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.52s ease;
 }
 
-.hero-headline {
+.hero-impact-stage.is-revealed {
+  opacity: 1;
+  transform: scale(1) translate3d(0, 0, 0);
+}
+
+.hero-kicker-row {
+  margin-bottom: 16px;
+}
+
+.hero-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--pill-bg);
+  border: 1px solid var(--rule-strong);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+  backdrop-filter: blur(8px);
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px rgba(196, 69, 48, 0.8);
+  animation: pulseDot 2s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.38); opacity: 0.65; }
+}
+
+/* 破格巨型撞击标题 */
+.hero-giant-headline {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(36px, 4.7vw, 60px);
-  font-weight: 600;
-  line-height: 1.18;
-  letter-spacing: -0.025em;
+  font-size: clamp(48px, 7.6vw, 118px);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
   color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 0.8vh, 10px);
 }
 
-.headline-accent {
+.headline-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: clamp(10px, 1.8vw, 24px);
+}
+
+.line-mid {
+  padding-left: clamp(0px, 4.5vw, 72px);
+}
+
+.line-bottom {
+  padding-left: clamp(0px, 1.5vw, 22px);
+}
+
+.hl-en-tag {
+  font-family: var(--font-mono);
+  font-size: clamp(11px, 1.15vw, 15px);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  padding: 5px 12px;
+  border: 1px solid rgba(196, 69, 48, 0.42);
+  border-radius: 999px;
+  align-self: center;
+  background: var(--pill-bg);
+}
+
+.hl-outline {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(46px, 7.2vw, 112px);
+  letter-spacing: 0.02em;
+  color: transparent;
+  -webkit-text-stroke: 1.6px var(--ink);
+  opacity: 0.72;
+}
+
+.hl-terracotta {
   font-style: italic;
   color: var(--accent);
-  font-weight: 600;
-  padding: 0 3px;
+  padding: 0 0.06em;
+  text-shadow: 0 12px 34px rgba(196, 69, 48, 0.22);
 }
 
-/* 要素 #9：字符矩阵解密身份句 */
+/* 首屏下半部：左侧身份解密 + CTA，右侧紧凑 NOW 卡 */
+.hero-lower-band {
+  margin-top: clamp(24px, 3.6vh, 42px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(290px, 390px);
+  gap: clamp(22px, 3.4vw, 48px);
+  align-items: end;
+}
+
 .hero-scramble-sentence {
-  margin: 24px 0 0;
-  font-size: clamp(16px, 1.65vw, 19px);
-  line-height: 1.7;
+  margin: 0 0 12px;
+  font-size: clamp(16px, 1.45vw, 20px);
+  line-height: 1.6;
   color: var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
 }
 
 .scramble-chip {
@@ -2077,25 +2373,24 @@ onUnmounted(() => {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin: 0 4px;
-  padding: 2px 12px 3px;
+  padding: 4px 13px;
   border-radius: 999px;
-  border: 1px solid var(--accent);
+  border: 1px solid rgba(196, 69, 48, 0.42);
   background: var(--accent-soft);
   color: var(--accent);
   font-family: var(--font-mono);
-  font-size: 0.9em;
+  font-size: 0.88em;
   font-weight: 600;
-  vertical-align: baseline;
   cursor: pointer;
-  min-width: 142px;
+  min-width: 138px;
   justify-content: center;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .scramble-chip:hover {
   background: var(--accent);
-  color: #fdfbf7;
+  color: #ffffff;
+  transform: translateY(-1px);
 }
 
 .scramble-dot {
@@ -2103,23 +2398,21 @@ onUnmounted(() => {
   height: 6px;
   border-radius: 50%;
   background: currentColor;
-  flex-shrink: 0;
 }
 
 .hero-lead {
-  margin: 16px 0 0;
-  max-width: 620px;
-  font-size: 16px;
-  line-height: 1.85;
+  margin: 0;
+  max-width: 580px;
+  font-size: 15.5px;
+  line-height: 1.78;
   color: var(--ink-secondary);
 }
 
 .hero-actions {
-  margin-top: 30px;
+  margin-top: 22px;
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  align-items: center;
+  gap: 10px;
 }
 
 .btn-primary,
@@ -2128,25 +2421,27 @@ onUnmounted(() => {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 22px;
+  height: 44px;
+  padding: 0 20px;
   border-radius: 999px;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: none;
   cursor: pointer;
-  transition: transform 0.22s ease, background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.24s ease, border-color 0.24s ease, color 0.24s ease, box-shadow 0.24s ease;
 }
 
 .btn-primary {
   background: var(--ink);
   color: var(--paper);
   border: 1px solid var(--ink);
+  box-shadow: 0 12px 26px rgba(18, 18, 16, 0.18);
 }
 
 .btn-primary:hover {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fdfbf7;
+  color: #ffffff;
   transform: translateY(-2px);
 }
 
@@ -2165,63 +2460,32 @@ onUnmounted(() => {
 .btn-ghost {
   background: transparent;
   color: var(--ink-secondary);
-  border: 1px solid transparent;
-  padding-left: 12px;
-  padding-right: 12px;
+  border: 1px solid var(--rule);
 }
 
 .btn-ghost:hover {
-  color: var(--accent);
+  color: var(--ink);
+  border-color: var(--ink);
+  transform: translateY(-2px);
 }
 
-.hero-footnote {
-  margin-top: 34px;
-  padding-top: 18px;
-  border-top: 1px solid var(--rule);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 18px;
-  font-size: 12.5px;
-}
-
-.footnote-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.footnote-k {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.12em;
-  color: var(--accent);
-}
-
-.footnote-v {
-  color: var(--ink-secondary);
-}
-
-.footnote-sep {
-  color: var(--rule-strong);
-}
-
-/* 当期焦点 NOW 卡片 */
-.now-card {
-  background: var(--pill-bg);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--rule);
+/* 紧凑悬浮 NOW 当期焦点卡 */
+.now-compact-card {
   border-radius: 16px;
-  padding: 24px 24px 20px;
-  box-shadow: 0 18px 42px rgba(23, 22, 20, 0.06);
+  padding: 16px 18px;
+  background: var(--pill-bg);
+  border: 1px solid var(--rule-strong);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 18px 42px rgba(18, 18, 16, 0.08);
 }
 
-.now-header {
+.now-compact-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: 14px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -2229,6 +2493,7 @@ onUnmounted(() => {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  color: var(--ink);
 }
 
 .status-dot {
@@ -2236,68 +2501,55 @@ onUnmounted(() => {
   height: 7px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 4px var(--accent-soft);
 }
 
-.now-summary {
-  margin: 14px 0 18px;
-  font-size: 13.5px;
-  line-height: 1.7;
-  color: var(--ink-secondary);
-}
-
-.now-list {
-  list-style: none;
+.now-compact-list {
   margin: 0;
   padding: 0;
+  list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 9px;
 }
 
-.now-item {
-  padding-top: 12px;
-  border-top: 1px dashed var(--rule);
-}
-
-.now-item-top {
-  display: flex;
+.now-compact-item {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  gap: 8px;
   align-items: baseline;
-  gap: 10px;
 }
 
 .mono-code {
   font-family: var(--font-mono);
   font-size: 11px;
+  font-weight: 700;
   color: var(--accent);
 }
 
-.now-item-title {
-  margin: 0;
-  font-size: 14.5px;
-  font-weight: 600;
+.now-compact-item strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
   color: var(--ink);
 }
 
-.now-item-detail {
-  margin: 4px 0 0;
-  font-size: 13px;
-  line-height: 1.65;
-  color: var(--ink-muted);
+.now-compact-item span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+  margin-top: 2px;
 }
 
-/* ============================================================
-   要素 #2：首屏底部 200px 级速度感应跑马灯
-   ============================================================ */
+/* 首屏底部巨型速度感应跑马灯 */
 .velocity-marquee {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   width: 100%;
   overflow: hidden;
-  padding: 10px 0 18px;
-  margin-top: 12px;
-  user-select: none;
   border-top: 1px solid var(--rule);
+  padding: 8px 0 12px;
+  user-select: none;
 }
 
 .marquee-track {
@@ -2308,176 +2560,212 @@ onUnmounted(() => {
 
 .marquee-segment {
   display: flex;
-  flex-shrink: 0;
-}
-
-.marquee-segment span {
-  font-family: var(--font-display);
-  font-size: clamp(64px, 11vw, 178px);
+  align-items: center;
+  gap: 42px;
+  padding-right: 42px;
+  font-family: var(--font-serif);
+  font-size: clamp(66px, 10.5vw, 154px);
   line-height: 0.94;
   letter-spacing: -0.02em;
   white-space: nowrap;
-  padding-right: 0.3em;
+}
+
+.mq-solid {
   color: var(--marquee-color);
-  transition: color 0.3s ease;
 }
 
-.velocity-marquee:hover .marquee-segment span {
-  color: var(--accent-soft);
-}
-
-/* ============================================================
-   滚入数字计数统计条
-   ============================================================ */
-.metrics-strip {
-  background: var(--paper-soft);
-  border-bottom: 1px solid var(--rule);
-  padding: 40px 0;
-}
-
-.metrics-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.metric-cell {
-  padding-left: 20px;
-  border-left: 1px solid var(--rule);
-}
-
-.metric-cell:first-child {
-  padding-left: 0;
-  border-left: none;
-}
-
-.metric-number {
-  margin-top: 8px;
-  font-family: var(--font-display);
-  font-size: clamp(40px, 4.4vw, 58px);
-  line-height: 1;
-  color: var(--ink);
-  letter-spacing: -0.02em;
-}
-
-.metric-suffix {
-  color: var(--accent);
-  font-size: 0.72em;
-  margin-left: 2px;
-}
-
-.metric-label {
-  margin-top: 8px;
-  font-size: 14.5px;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.metric-note {
-  margin: 4px 0 0;
-  font-size: 12.5px;
-  color: var(--ink-muted);
+.mq-stroke {
+  color: transparent;
+  -webkit-text-stroke: 1.3px var(--marquee-color);
 }
 
 /* ============================================================
-   中段包裹层 + 通用章节样式
+   第二幕：炽烈赤陶红全屏宣言屏（Shock Manifesto）
    ============================================================ */
-.ambient-mid-wrapper {
+.shock-manifesto-section {
   position: relative;
+  background: linear-gradient(155deg, #c64731 0%, #b33c29 52%, #972e1e 100%);
+  color: #fff9f5;
+  padding: clamp(78px, 10vh, 118px) 0 clamp(44px, 6vh, 72px);
   overflow: hidden;
 }
 
-.editorial-section {
+.shock-bg-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.14;
+  background-image:
+    linear-gradient(rgba(255, 249, 245, 0.25) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 249, 245, 0.25) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.shock-container {
   position: relative;
-  z-index: 1;
-  padding: 96px 0;
-  border-bottom: 1px solid var(--rule);
-  scroll-margin-top: 76px;
+  z-index: 2;
 }
 
-.curved-dark-footer {
-  scroll-margin-top: 64px;
-}
-
-.section-tinted {
-  background: rgba(242, 239, 232, 0.56);
-}
-
-.is-night .section-tinted {
-  background: rgba(26, 27, 31, 0.65);
-}
-
-.section-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 28px;
-  margin-bottom: 48px;
-}
-
-.section-title {
-  margin: 8px 0 0;
-  font-family: var(--font-serif);
-  font-size: clamp(28px, 3.2vw, 40px);
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-
-.section-note {
-  margin: 0;
-  max-width: 420px;
-  font-size: 14.5px;
-  line-height: 1.7;
-  color: var(--ink-secondary);
-}
-
-/* SECTION 01：核心主张 + 磁性大圆球 */
-.manifesto-banner {
+.shock-eyebrow-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 36px;
-  margin-bottom: 54px;
+  gap: 12px;
+  margin-bottom: clamp(32px, 5vh, 56px);
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 249, 245, 0.24);
 }
 
-.manifesto-copy {
-  max-width: 720px;
+.shock-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(18, 18, 16, 0.26);
+  border: 1px solid rgba(255, 249, 245, 0.3);
+}
+
+.shock-scroll-hint {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: rgba(255, 249, 245, 0.72);
+}
+
+.shock-statement {
+  margin: 0;
+  max-width: 1120px;
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 4.7vw, 66px);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+}
+
+.shock-segment {
+  display: inline;
+  will-change: opacity, transform;
+  transition: opacity 0.14s linear, transform 0.18s ease-out;
+}
+
+.shock-segment.is-emph {
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+  text-decoration-color: rgba(255, 249, 245, 0.52);
+}
+
+.shock-footnote {
+  margin-top: clamp(26px, 3.6vh, 42px);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  color: rgba(255, 249, 245, 0.72);
+}
+
+/* 双向撕裂视差大字带 */
+.kinetic-ribbons {
+  position: relative;
+  z-index: 2;
+  margin-top: clamp(28px, 4vh, 46px);
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 249, 245, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: hidden;
+  user-select: none;
+}
+
+.kinetic-row {
+  white-space: nowrap;
+  font-family: var(--font-serif);
+  font-size: clamp(44px, 7.2vw, 108px);
+  line-height: 0.96;
+  letter-spacing: -0.01em;
+  will-change: transform;
+}
+
+.kinetic-row.is-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 249, 245, 0.62);
+}
+
+.kinetic-row.is-solid {
+  color: rgba(255, 249, 245, 0.92);
+  font-style: italic;
+}
+
+/* ============================================================
+   核心主张三支柱 + 数字统计条
+   ============================================================ */
+.editorial-section {
+  position: relative;
+  z-index: 2;
+  padding: clamp(72px, 9.5vh, 122px) 0;
+}
+
+.section-tinted {
+  background: var(--paper-soft);
+  border-top: 1px solid var(--rule);
+}
+
+.manifesto-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  padding-bottom: 42px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-title {
+  margin: 10px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 4.4vw, 58px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--ink);
 }
 
 .manifesto-lead {
   margin: 16px 0 0;
-  font-size: clamp(17px, 1.9vw, 22px);
-  line-height: 1.65;
+  max-width: 640px;
+  font-size: 16.5px;
+  line-height: 1.8;
   color: var(--ink-secondary);
 }
 
 .manifesto-lead strong {
   color: var(--ink);
-  font-weight: 600;
-}
-
-.manifesto-cta-wrap {
-  flex-shrink: 0;
+  font-weight: 700;
 }
 
 .mc-en {
   font-family: var(--font-mono);
   font-size: 10px;
   letter-spacing: 0.14em;
-  opacity: 0.72;
+  opacity: 0.74;
 }
 
 .mc-cn {
-  font-size: 15px;
+  font-size: 14.5px;
   font-weight: 600;
 }
 
 .pillars-grid {
+  margin-top: 44px;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 32px;
+  gap: 28px;
 }
 
 .pillar-column {
@@ -2487,12 +2775,13 @@ onUnmounted(() => {
   border: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
 }
 
 .pillar-column:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
   border-color: var(--accent);
+  box-shadow: 0 22px 46px rgba(18, 18, 16, 0.08);
 }
 
 .pillar-top {
@@ -2504,42 +2793,43 @@ onUnmounted(() => {
 }
 
 .pillar-num {
-  font-family: var(--font-display);
-  font-size: 36px;
-  line-height: 1;
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-style: italic;
   color: var(--accent);
+  line-height: 1;
 }
 
 .pillar-title {
-  margin: 20px 0 6px;
+  margin: 18px 0 6px;
   font-family: var(--font-serif);
-  font-size: 24px;
-  font-weight: 600;
+  font-size: 26px;
+  font-weight: 700;
   color: var(--ink);
 }
 
 .pillar-thesis {
-  margin: 0;
+  margin: 0 0 12px;
   font-size: 14px;
   font-weight: 600;
   color: var(--accent);
 }
 
 .pillar-desc {
-  margin: 12px 0 22px;
+  margin: 0 0 20px;
   font-size: 14.5px;
-  line-height: 1.8;
+  line-height: 1.76;
   color: var(--ink-secondary);
   flex: 1;
 }
 
 .keyword-list {
-  list-style: none;
   margin: 0;
   padding: 0;
+  list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .keyword-chip {
@@ -2548,240 +2838,301 @@ onUnmounted(() => {
   padding: 4px 10px;
   border-radius: 999px;
   background: var(--badge-bg);
+  border: 1px solid var(--badge-border);
   color: var(--ink-secondary);
-  border: 1px solid var(--rule);
+}
+
+/* 数字计数条 */
+.metrics-strip {
+  border-top: 1px solid var(--rule);
+  background: var(--paper-soft);
+  padding: 44px 0;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.metric-cell {
+  padding-left: 18px;
+  border-left: 1px solid var(--rule-strong);
+}
+
+.metric-number {
+  margin: 8px 0 4px;
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 4.4vw, 60px);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.metric-suffix {
+  color: var(--accent);
+}
+
+.metric-label {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.metric-note {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.5;
 }
 
 /* ============================================================
-   SECTION 02：代表作品编目行 + 要素 #5 悬停画册浮卡
+   第三幕：暗黑画廊级「3D 速度倾角浮卡」代表作品区 (#111214)
    ============================================================ */
-.catalog-list {
-  border-top: 1px solid var(--rule-strong);
+.dark-gallery-section {
+  position: relative;
+  background: #111214;
+  color: #f4f1ea;
+  padding: clamp(86px, 11vh, 140px) 0;
+  overflow: hidden;
 }
 
-.catalog-row {
-  border-bottom: 1px solid var(--rule);
-  transition: background-color 0.25s ease, opacity 0.25s ease;
+.gallery-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid rgba(244, 241, 234, 0.14);
 }
 
-.catalog-link-wrap {
+.gallery-kicker {
+  color: #e86b4f;
+  font-weight: 600;
+}
+
+.gallery-muted {
+  color: rgba(244, 241, 234, 0.5);
+}
+
+.gallery-title {
+  margin: 10px 0 0;
+  font-family: var(--font-serif);
+  font-size: clamp(36px, 5.2vw, 68px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  color: #faf7f0;
+}
+
+.gallery-note {
+  margin: 0;
+  max-width: 390px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: rgba(244, 241, 234, 0.65);
+}
+
+.gallery-catalog {
+  margin-top: 10px;
+}
+
+.gallery-row {
+  position: relative;
+  border-bottom: 1px solid rgba(244, 241, 234, 0.12);
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.gallery-shimmer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(224, 93, 66, 0.18) 0%,
+    rgba(224, 93, 66, 0.06) 45%,
+    transparent 100%
+  );
+  transform: translate3d(-102%, 0, 0);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.gallery-row:hover .gallery-shimmer,
+.gallery-row.is-hovered .gallery-shimmer {
+  transform: translate3d(0, 0, 0);
+}
+
+.gallery-row:hover,
+.gallery-row.is-hovered {
+  border-bottom-color: rgba(232, 107, 79, 0.55);
+}
+
+.gallery-link-wrap {
+  position: relative;
+  z-index: 1;
   width: 100%;
   display: grid;
-  grid-template-columns: 96px minmax(0, 1.45fr) minmax(0, 0.95fr) 140px;
+  grid-template-columns: 112px minmax(0, 1.85fr) minmax(0, 1fr) 148px;
   gap: 24px;
   align-items: center;
-  padding: 34px 18px;
+  padding: clamp(28px, 3.6vh, 42px) 12px;
   text-decoration: none;
   color: inherit;
   background: transparent;
   border: none;
   text-align: left;
   cursor: pointer;
-  transition: padding-left 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.catalog-row:hover .catalog-link-wrap {
-  padding-left: 28px;
-  background: var(--badge-bg);
+.gallery-row:hover .gallery-link-wrap,
+.gallery-row.is-hovered .gallery-link-wrap {
+  transform: translate3d(18px, 0, 0);
 }
 
-.catalog-index {
+.gallery-index-col {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 8px;
 }
 
-.serif-index {
-  font-family: var(--font-display);
-  font-size: 38px;
+.gallery-idx-num {
+  font-family: var(--font-serif);
+  font-size: 36px;
+  font-style: italic;
   line-height: 1;
-  color: var(--accent);
+  color: rgba(244, 241, 234, 0.42);
+  transition: color 0.25s ease;
 }
 
-.mono-status {
+.gallery-row:hover .gallery-idx-num,
+.gallery-row.is-hovered .gallery-idx-num {
+  color: #e86b4f;
+}
+
+.gallery-status-pill {
+  display: inline-block;
+  width: fit-content;
   font-family: var(--font-mono);
   font-size: 10px;
-  letter-spacing: 0.1em;
-  color: var(--ink-muted);
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(244, 241, 234, 0.08);
+  color: rgba(244, 241, 234, 0.7);
 }
 
-.catalog-title {
+.gallery-work-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(22px, 2.4vw, 31px);
-  font-weight: 600;
-  line-height: 1.25;
-  color: var(--ink);
-  transition: color 0.22s ease;
+  font-size: clamp(28px, 3.8vw, 56px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #faf7f0;
+  transition: color 0.25s ease;
 }
 
-.catalog-row:hover .catalog-title {
-  color: var(--accent);
+.gallery-row:hover .gallery-work-title,
+.gallery-row.is-hovered .gallery-work-title {
+  color: #ffffff;
 }
 
-.catalog-sub-inline {
-  margin: 8px 0 0;
-  font-size: 13.5px;
+.gallery-work-summary {
+  margin: 10px 0 0;
+  font-size: 14px;
   line-height: 1.65;
-  color: var(--ink-secondary);
+  color: rgba(244, 241, 234, 0.62);
+  max-width: 560px;
 }
 
-.catalog-meta-col {
+.gallery-meta-col {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.mono-cat {
+.gallery-cat {
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.1em;
-  color: var(--ink-muted);
-  text-transform: uppercase;
+  color: #e86b4f;
 }
 
-.tag-row {
+.gallery-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.subtle-tag {
-  font-size: 11.5px;
-  padding: 3px 9px;
-  border-radius: 6px;
-  background: var(--badge-bg);
-  color: var(--ink-secondary);
-  border: 1px solid var(--rule);
+.gallery-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(244, 241, 234, 0.07);
+  border: 1px solid rgba(244, 241, 234, 0.14);
+  color: rgba(244, 241, 234, 0.76);
 }
 
-.catalog-year-col {
+.gallery-action-col {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
   gap: 10px;
 }
 
-.mono-year {
+.gallery-year {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: var(--ink-muted);
+  color: rgba(244, 241, 234, 0.5);
 }
 
-.catalog-cta {
+.gallery-cta {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 13.5px;
-  font-weight: 500;
-  color: var(--ink);
-  transition: color 0.2s ease, transform 0.2s ease;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f4f1ea;
+  transition: color 0.25s ease;
 }
 
-.catalog-row:hover .catalog-cta {
-  color: var(--accent);
+.gallery-row:hover .gallery-cta {
+  color: #ff8c70;
 }
 
 .cta-arrow {
   display: inline-block;
-  transition: transform 0.25s ease;
+  transition: transform 0.24s ease;
 }
 
-.catalog-row:hover .cta-arrow,
-.essay-trigger:hover .cta-arrow {
-  transform: translateX(4px);
+.gallery-row:hover .cta-arrow {
+  transform: translate(3px, -3px);
 }
 
-/* 桌面端悬停跟随 4:3 画册预览卡 + 赤陶圆形「查看 ↗」光标 */
-.hover-preview-card {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 368px;
-  height: 276px;
-  border-radius: 14px;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 72;
-  opacity: 0;
-  visibility: hidden;
-  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.28);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  will-change: transform, opacity;
-  transition: opacity 0.28s ease, visibility 0.28s ease;
-}
-
-.hover-preview-card.is-enabled.is-visible {
-  opacity: 1;
-  visibility: visible;
-}
-
-.hover-preview-reel {
-  width: 100%;
-  height: 100%;
-  transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
-}
-
-.hover-preview-slide {
-  width: 100%;
-  height: 100%;
-  flex-shrink: 0;
-}
-
-.hover-preview-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 68px;
-  height: 68px;
-  border-radius: 50%;
-  background: rgba(184, 74, 57, 0.92);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
-  color: #fdfbf7;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  pointer-events: none;
-  z-index: 75;
-  opacity: 0;
-  visibility: hidden;
-  box-shadow: 0 12px 28px rgba(184, 74, 57, 0.42);
-  will-change: transform, opacity;
-  transition: opacity 0.22s ease, visibility 0.22s ease;
-}
-
-.hover-preview-cursor.is-enabled.is-visible {
-  opacity: 1;
-  visibility: visible;
-}
-
-/* 移动端直出作品封面卡片网格（默认桌面隐藏） */
+/* 移动端暗黑画廊直出卡片 */
 .mobile-works-grid {
   display: none;
-  grid-template-columns: 1fr;
+  margin-top: 28px;
   gap: 20px;
 }
 
-.mobile-work-card {
-  background: var(--paper-elevated);
-  border: 1px solid var(--rule);
+.mobile-gallery-card {
   border-radius: 16px;
   overflow: hidden;
+  background: #181a1e;
+  border: 1px solid rgba(244, 241, 234, 0.12);
 }
 
 .mobile-work-preview {
-  aspect-ratio: 4 / 3;
   width: 100%;
-  border-bottom: 1px solid var(--rule);
+  aspect-ratio: 4 / 3;
 }
 
 .mobile-work-body {
-  padding: 18px 18px 20px;
+  padding: 18px;
 }
 
 .mobile-work-meta {
@@ -2791,34 +3142,33 @@ onUnmounted(() => {
   margin-bottom: 8px;
 }
 
-.mobile-work-title {
-  margin: 0;
+.mobile-gallery-title {
+  margin: 0 0 8px;
   font-family: var(--font-serif);
-  font-size: 20px;
-  line-height: 1.3;
-  color: var(--ink);
+  font-size: 22px;
+  color: #faf7f0;
 }
 
-.mobile-work-summary {
-  margin: 8px 0 12px;
+.mobile-gallery-summary {
+  margin: 0 0 14px;
   font-size: 13.5px;
-  line-height: 1.68;
-  color: var(--ink-secondary);
+  line-height: 1.65;
+  color: rgba(244, 241, 234, 0.68);
 }
 
 .mobile-work-foot {
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid var(--rule);
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(244, 241, 234, 0.1);
 }
 
-.mobile-work-cta {
+.mobile-gallery-cta {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 13.5px;
+  color: #ff8c70;
+  font-size: 14px;
   font-weight: 600;
-  color: var(--accent);
   text-decoration: none;
   background: transparent;
   border: none;
@@ -2826,117 +3176,239 @@ onUnmounted(() => {
   cursor: pointer;
 }
 
+/* 桌面端 400×290 速度驱动 3D 倾角浮卡 + 光泽扫过 + EXPLORE ↗ 光标 */
+.hover-preview-card {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 400px;
+  height: 290px;
+  border-radius: 16px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 88;
+  opacity: 0;
+  box-shadow:
+    0 34px 72px rgba(0, 0, 0, 0.56),
+    0 0 0 1px rgba(255, 255, 255, 0.16);
+  will-change: transform, opacity;
+  transition: opacity 0.24s ease;
+}
+
+.hover-preview-card.is-enabled {
+  display: block;
+}
+
+.hover-preview-card.is-visible {
+  opacity: 1;
+}
+
+.hover-preview-reel {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.46s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.hover-preview-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.hover-card-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.hover-preview-cursor {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: #d84b32;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 89;
+  opacity: 0;
+  box-shadow: 0 16px 36px rgba(216, 75, 50, 0.48);
+  will-change: transform, opacity;
+  transition: opacity 0.2s ease;
+}
+
+.hover-preview-cursor.is-enabled {
+  display: flex;
+}
+
+.hover-preview-cursor.is-visible {
+  opacity: 1;
+}
+
 /* ============================================================
-   SECTION 03：精选思考
+   第四幕：深度专栏 + 物理游乐场 + 关于与工具栈
    ============================================================ */
+.ambient-mid-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 28px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-note {
+  margin: 0;
+  max-width: 390px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--ink-secondary);
+}
+
+/* 3 篇原创深度短文卡片（强化立体微抬与阅读时长进度条） */
 .essays-list {
+  margin-top: 28px;
   display: flex;
   flex-direction: column;
-  border-top: 1px solid var(--rule-strong);
+  gap: 16px;
 }
 
 .essay-card {
-  border-bottom: 1px solid var(--rule);
+  border-radius: 16px;
+  background: var(--paper-elevated);
+  border: 1px solid var(--rule);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.essay-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 20px 44px rgba(18, 18, 16, 0.08);
 }
 
 .essay-trigger {
   width: 100%;
   display: grid;
-  grid-template-columns: 190px minmax(0, 1fr) 120px;
+  grid-template-columns: 180px minmax(0, 1fr) 118px;
   gap: 24px;
   align-items: center;
-  padding: 30px 16px;
+  padding: 26px 28px;
+  text-align: left;
   background: transparent;
   border: none;
-  text-align: left;
-  cursor: pointer;
   color: inherit;
-  transition: background-color 0.22s ease, padding-left 0.28s ease;
-}
-
-.essay-trigger:hover {
-  background: var(--badge-bg);
-  padding-left: 24px;
+  cursor: pointer;
 }
 
 .essay-meta-col {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 5px;
 }
 
 .essay-issue {
-  font-family: var(--font-display);
-  font-size: 28px;
-  line-height: 1;
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-style: italic;
   color: var(--accent);
+  line-height: 1;
 }
 
 .essay-meta-sub {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--ink-muted);
 }
 
-.essay-title {
-  margin: 0;
-  font-family: var(--font-serif);
-  font-size: clamp(20px, 2.2vw, 26px);
-  font-weight: 600;
-  line-height: 1.32;
-  color: var(--ink);
-  transition: color 0.2s ease;
+.essay-read-meter {
+  margin-top: 6px;
+  display: block;
+  width: 84px;
+  height: 3px;
+  border-radius: 99px;
+  background: var(--rule);
+  overflow: hidden;
 }
 
-.essay-trigger:hover .essay-title {
-  color: var(--accent);
+.essay-read-meter i {
+  display: block;
+  width: 34%;
+  height: 100%;
+  background: var(--accent);
+  border-radius: 99px;
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.essay-card:hover .essay-read-meter i {
+  width: 100%;
+}
+
+.essay-title {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink);
 }
 
 .essay-excerpt {
-  margin: 8px 0 0;
-  font-size: 14px;
+  margin: 0;
+  font-size: 14.5px;
   line-height: 1.72;
   color: var(--ink-secondary);
 }
 
 .essay-action-col {
-  text-align: right;
+  display: flex;
+  justify-content: flex-end;
 }
 
 .read-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 13.5px;
-  font-weight: 500;
+  font-size: 14px;
+  font-weight: 600;
   color: var(--accent);
 }
 
-/* ============================================================
-   SECTION 04：要素 #12 Anthony Fu 内嵌图标徽章 + 工具栈 + 合作方向
-   ============================================================ */
+/* Anthony Fu 风格自述卡片 */
 .antfu-bio-box {
+  margin-top: 40px;
+  padding: clamp(24px, 3.6vw, 40px);
+  border-radius: 18px;
   background: var(--paper-elevated);
   border: 1px solid var(--rule);
-  border-radius: 18px;
-  padding: 36px 40px;
-  margin-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
 
 .bio-paragraph {
-  margin: 0 0 18px;
-  font-size: clamp(16px, 1.55vw, 18.5px);
-  line-height: 1.95;
+  margin: 0;
+  font-size: clamp(16px, 1.45vw, 19px);
+  line-height: 1.9;
   color: var(--ink-secondary);
-}
-
-.bio-paragraph:last-child {
-  margin-bottom: 0;
 }
 
 .bio-paragraph strong {
   color: var(--ink);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .bio-paragraph em {
@@ -2945,29 +3417,22 @@ onUnmounted(() => {
 }
 
 .inline-badge {
-  appearance: none;
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  margin: 0 4px;
-  padding: 2px 9px 2px 7px;
+  padding: 2px 10px 2px 8px;
+  margin: 0 3px;
   border-radius: 7px;
-  border: 1px solid var(--badge-border);
   background: var(--badge-bg);
+  border: 1px solid var(--badge-border);
   color: var(--ink);
-  font-family: var(--font-sans);
-  font-size: 0.86em;
-  font-weight: 500;
+  font-size: 0.88em;
+  font-weight: 600;
   line-height: 1.45;
   text-decoration: none;
-  vertical-align: 1px;
+  vertical-align: baseline;
   cursor: pointer;
   transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
-}
-
-.inline-badge svg {
-  color: var(--accent);
-  flex-shrink: 0;
 }
 
 .inline-badge:hover {
@@ -2979,38 +3444,35 @@ onUnmounted(() => {
 
 .stack-header,
 .topics-header {
+  margin-top: 50px;
+  margin-bottom: 18px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 18px;
   gap: 12px;
-}
-
-.topics-header {
-  margin-top: 48px;
 }
 
 .stack-grid,
 .topics-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 20px;
 }
 
 .stack-card,
 .topic-card {
+  padding: 24px;
+  border-radius: 16px;
   background: var(--paper-elevated);
   border: 1px solid var(--rule);
-  border-radius: 14px;
-  padding: 24px;
 }
 
 .stack-title,
 .topic-title {
-  margin: 8px 0 4px;
+  margin: 10px 0 6px;
   font-family: var(--font-serif);
-  font-size: 19px;
-  font-weight: 600;
+  font-size: 21px;
+  font-weight: 700;
   color: var(--ink);
 }
 
@@ -3018,18 +3480,18 @@ onUnmounted(() => {
 .topic-desc {
   margin: 0;
   font-size: 13.5px;
-  line-height: 1.68;
+  line-height: 1.65;
   color: var(--ink-secondary);
 }
 
 .stack-items {
-  list-style: none;
   margin: 18px 0 0;
-  padding: 14px 0 0;
+  padding: 16px 0 0;
   border-top: 1px solid var(--rule);
+  list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 11px;
+  gap: 12px;
 }
 
 .stack-item {
@@ -3039,7 +3501,7 @@ onUnmounted(() => {
 }
 
 .stack-item-name {
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--ink);
 }
@@ -3050,24 +3512,21 @@ onUnmounted(() => {
 }
 
 /* ============================================================
-   要素 #7：弧形过渡深炭黑电影感页脚（Curved Dark Footer）
+   第五幕：弧形过渡深炭黑电影感页脚
    ============================================================ */
 .curved-dark-footer {
   position: relative;
+  background: #121316;
   color: #f4f1ea;
-  background: transparent;
+  margin-top: -1px;
 }
 
 .footer-arc-wrap {
   width: 100%;
-  height: 92px;
+  height: clamp(56px, 8vw, 118px);
+  background: var(--paper-soft);
   overflow: hidden;
   line-height: 0;
-  background: var(--paper-soft);
-}
-
-.is-night .footer-arc-wrap {
-  background: #1a1b1f;
 }
 
 .footer-arc-svg {
@@ -3077,45 +3536,40 @@ onUnmounted(() => {
 }
 
 .footer-body {
-  background: #1c1d20;
-  padding: 56px 0 44px;
+  padding: clamp(44px, 7vh, 84px) 0 clamp(44px, 6vh, 64px);
 }
 
 .footer-kicker {
-  color: #d96b52;
+  color: #e86b4f;
   margin: 0 0 18px;
 }
 
 .footer-hero-row {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: center;
   gap: 32px;
 }
 
 .footer-giant-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(44px, 6.8vw, 88px);
-  font-weight: 600;
-  line-height: 1.08;
-  letter-spacing: -0.025em;
-  color: #f6f3ec;
+  font-size: clamp(44px, 7vw, 102px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  color: #faf7f0;
 }
 
 .footer-giant-title em {
-  color: #d96b52;
   font-style: italic;
-}
-
-.footer-cta-orb {
-  flex-shrink: 0;
+  color: #e86b4f;
 }
 
 .footer-divider {
   height: 1px;
   background: rgba(244, 241, 234, 0.14);
-  margin: 44px 0 32px;
+  margin: 44px 0 30px;
 }
 
 .footer-capsules-row {
@@ -3125,54 +3579,64 @@ onUnmounted(() => {
 }
 
 .footer-pill-btn {
-  appearance: none;
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 13px 22px;
+  height: 46px;
+  padding: 0 20px;
   border-radius: 999px;
-  border: 1px solid rgba(244, 241, 234, 0.22);
-  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(244, 241, 234, 0.2);
+  background: rgba(244, 241, 234, 0.04);
   color: #f4f1ea;
   font-size: 14px;
+  font-weight: 500;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+  transition: background-color 0.24s ease, border-color 0.24s ease, transform 0.24s ease;
 }
 
 .footer-pill-btn:hover {
-  background: #b84a39;
-  border-color: #b84a39;
-  color: #fff;
+  border-color: #e86b4f;
+  background: rgba(232, 107, 79, 0.16);
   transform: translateY(-2px);
+}
+
+.footer-pill-btn.is-primary {
+  background: #f4f1ea;
+  color: #121316;
+  border-color: #f4f1ea;
+  font-weight: 600;
+}
+
+.footer-pill-btn.is-primary:hover {
+  background: #e86b4f;
+  border-color: #e86b4f;
+  color: #ffffff;
 }
 
 .pill-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #d96b52;
+  background: #c44530;
 }
 
-.footer-pill-btn:hover .pill-dot {
-  background: #fff;
+.footer-pill-btn.is-primary:hover .pill-dot {
+  background: #ffffff;
 }
 
 .pill-hint {
   font-family: var(--font-mono);
   font-size: 10.5px;
-  padding: 2px 7px;
-  border-radius: 999px;
-  background: rgba(244, 241, 234, 0.12);
-  color: rgba(244, 241, 234, 0.85);
+  opacity: 0.68;
 }
 
 .footer-meta-bar {
-  margin-top: 56px;
-  padding-top: 24px;
+  margin-top: 46px;
+  padding-top: 26px;
   border-top: 1px solid rgba(244, 241, 234, 0.1);
   display: grid;
-  grid-template-columns: 1.1fr 1fr 1.1fr auto;
+  grid-template-columns: 1.2fr 0.9fr 1.2fr auto;
   gap: 24px;
   align-items: end;
 }
@@ -3187,8 +3651,8 @@ onUnmounted(() => {
 .footer-meta-k {
   font-family: var(--font-mono);
   font-size: 10px;
-  letter-spacing: 0.12em;
-  color: rgba(244, 241, 234, 0.48);
+  letter-spacing: 0.14em;
+  color: rgba(244, 241, 234, 0.45);
 }
 
 .footer-meta-v {
@@ -3198,24 +3662,23 @@ onUnmounted(() => {
 
 .footer-meta-v.is-clock {
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   letter-spacing: 0.08em;
-  color: #f4f1ea;
 }
 
 .signature-svg {
   display: block;
-  overflow: visible;
 }
 
 .sig-stroke {
-  stroke-dasharray: 540;
-  stroke-dashoffset: 540;
-  transition: stroke-dashoffset 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+  stroke-dasharray: 480;
+  stroke-dashoffset: 480;
+  transition: stroke-dashoffset 1.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .sig-accent {
-  stroke-dasharray: 60;
-  stroke-dashoffset: 60;
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
   transition: stroke-dashoffset 0.7s ease 1.1s;
 }
 
@@ -3226,54 +3689,54 @@ onUnmounted(() => {
 
 .footer-meta-actions {
   display: flex;
+  align-items: center;
   gap: 10px;
-  flex-wrap: wrap;
 }
 
 .footer-mini-btn {
   appearance: none;
-  padding: 8px 13px;
-  border-radius: 999px;
-  border: 1px solid rgba(244, 241, 234, 0.18);
+  border: 1px solid rgba(244, 241, 234, 0.2);
   background: transparent;
-  color: rgba(244, 241, 234, 0.8);
-  font-size: 12px;
+  color: rgba(244, 241, 234, 0.82);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  padding: 8px 14px;
+  border-radius: 999px;
   cursor: pointer;
   transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
 }
 
 .footer-mini-btn:hover {
-  border-color: #d96b52;
-  color: #fff;
-  background: rgba(217, 107, 82, 0.15);
+  border-color: #e86b4f;
+  color: #ffffff;
+  background: rgba(232, 107, 79, 0.16);
 }
 
 /* ============================================================
-   要素 #6（下）：SVG 弧形深炭黑全屏侧拉抽屉
+   右侧 SVG 弧形深炭黑全屏侧拉抽屉 & 毛玻璃全文阅读抽屉
    ============================================================ */
 .side-drawer-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 80;
-  background: rgba(12, 12, 14, 0.56);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  z-index: 140;
+  background: rgba(10, 10, 12, 0.54);
+  backdrop-filter: blur(4px);
   display: flex;
   justify-content: flex-end;
 }
 
 .side-drawer-shell {
   position: relative;
-  width: min(500px, 100vw);
+  width: min(520px, 92vw);
   height: 100%;
   display: flex;
 }
 
 .side-drawer-curve {
   position: absolute;
-  left: -88px;
   top: 0;
-  width: 90px;
+  left: -86px;
+  width: 88px;
   height: 100%;
   pointer-events: none;
 }
@@ -3281,9 +3744,9 @@ onUnmounted(() => {
 .side-drawer-panel {
   width: 100%;
   height: 100%;
-  background: #1c1d20;
+  background: #121316;
   color: #f4f1ea;
-  padding: 32px 36px 28px;
+  padding: 28px clamp(24px, 4vw, 44px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -3294,21 +3757,19 @@ onUnmounted(() => {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 6px 68px 22px 0;
+  padding-bottom: 18px;
   border-bottom: 1px solid rgba(244, 241, 234, 0.14);
-  color: rgba(244, 241, 234, 0.58);
+  color: rgba(244, 241, 234, 0.56);
 }
 
 .side-drawer-close {
-  display: none;
-  appearance: none;
-  padding: 6px 12px;
-  border-radius: 999px;
   border: 1px solid rgba(244, 241, 234, 0.22);
   background: transparent;
   color: #f4f1ea;
   font-family: var(--font-mono);
   font-size: 11px;
+  padding: 6px 12px;
+  border-radius: 999px;
   cursor: pointer;
 }
 
@@ -3322,227 +3783,194 @@ onUnmounted(() => {
 .side-nav-item {
   display: flex;
   align-items: baseline;
-  gap: 18px;
-  padding: 8px 0;
+  gap: 16px;
+  padding: 10px 0;
   text-decoration: none;
-  color: rgba(244, 241, 234, 0.86);
+  color: rgba(244, 241, 234, 0.78);
+  border-bottom: 1px solid rgba(244, 241, 234, 0.08);
   transition: color 0.2s ease, transform 0.25s ease;
 }
 
 .side-nav-item:hover,
 .side-nav-item.is-active {
-  color: #d96b52;
+  color: #ffffff;
   transform: translateX(8px);
 }
 
 .side-nav-idx {
   font-family: var(--font-mono);
   font-size: 12px;
-  color: rgba(244, 241, 234, 0.42);
+  color: #e86b4f;
 }
 
 .side-nav-label {
   font-family: var(--font-serif);
-  font-size: clamp(32px, 5vw, 44px);
-  line-height: 1.15;
+  font-size: 36px;
+  line-height: 1.1;
 }
 
 .side-drawer-assets {
-  padding-top: 18px;
-  border-top: 1px solid rgba(244, 241, 234, 0.14);
-}
-
-.side-drawer-assets .mono-label {
-  color: rgba(244, 241, 234, 0.48);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: rgba(244, 241, 234, 0.55);
 }
 
 .side-asset-links {
-  margin-top: 12px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
 .side-asset-chip {
-  padding: 7px 13px;
-  border-radius: 999px;
-  border: 1px solid rgba(244, 241, 234, 0.2);
+  text-decoration: none;
   color: #f4f1ea;
   font-size: 13px;
-  text-decoration: none;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-}
-
-.side-asset-chip:hover {
-  background: #b84a39;
-  border-color: #b84a39;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(244, 241, 234, 0.08);
+  border: 1px solid rgba(244, 241, 234, 0.16);
 }
 
 .side-drawer-foot {
   margin-top: 24px;
   padding-top: 18px;
-  border-top: 1px solid rgba(244, 241, 234, 0.14);
+  border-top: 1px solid rgba(244, 241, 234, 0.12);
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
 .side-util-btn {
-  appearance: none;
+  border: 1px solid rgba(244, 241, 234, 0.2);
+  background: transparent;
+  color: rgba(244, 241, 234, 0.85);
+  font-size: 12.5px;
   padding: 7px 12px;
-  border-radius: 8px;
-  border: 1px solid rgba(244, 241, 234, 0.16);
-  background: rgba(255, 255, 255, 0.04);
-  color: rgba(244, 241, 234, 0.82);
-  font-size: 12px;
+  border-radius: 999px;
   cursor: pointer;
 }
 
-.side-util-btn:hover {
-  border-color: #d96b52;
-  color: #fff;
-}
-
-.side-drawer-enter-active,
-.side-drawer-leave-active {
-  transition: opacity 0.32s ease;
-}
-
-.side-drawer-enter-active .side-drawer-shell,
-.side-drawer-leave-active .side-drawer-shell {
-  transition: transform 0.44s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.side-drawer-enter-from,
-.side-drawer-leave-to {
-  opacity: 0;
-}
-
-.side-drawer-enter-from .side-drawer-shell,
-.side-drawer-leave-to .side-drawer-shell {
-  transform: translateX(100%);
-}
-
-/* ============================================================
-   页内毛玻璃文章/作品阅读抽屉
-   ============================================================ */
+/* 毛玻璃阅读抽屉 */
 .reader-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 95;
-  background: rgba(15, 14, 13, 0.56);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  z-index: 160;
+  background: rgba(12, 12, 14, 0.52);
+  backdrop-filter: blur(8px);
   display: flex;
   justify-content: flex-end;
 }
 
 .reader-panel {
-  width: min(720px, 100vw);
+  width: min(760px, 100vw);
   height: 100%;
   background: var(--paper-elevated);
   color: var(--ink);
+  border-left: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
-  box-shadow: -24px 0 60px rgba(0, 0, 0, 0.26);
-  border-left: 1px solid var(--rule);
+  outline: none;
+  box-shadow: -24px 0 64px rgba(0, 0, 0, 0.22);
 }
 
 .reader-topbar {
-  padding: 18px 28px;
+  padding: 18px clamp(20px, 4vw, 40px);
   border-bottom: 1px solid var(--rule);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-shrink: 0;
+  gap: 16px;
 }
 
 .reader-close {
-  appearance: none;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 12px;
-  border-radius: 999px;
   border: 1px solid var(--rule-strong);
   background: transparent;
   color: var(--ink);
   font-size: 13px;
+  font-weight: 600;
+  padding: 6px 13px;
+  border-radius: 999px;
   cursor: pointer;
-}
-
-.reader-close:hover {
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 .close-key {
   font-family: var(--font-mono);
   font-size: 10px;
-  color: var(--ink-muted);
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: var(--badge-bg);
 }
 
 .reader-scroll {
   flex: 1;
   overflow-y: auto;
-  padding: 36px 36px 56px;
+  padding: clamp(24px, 4vw, 46px);
+}
+
+.reader-article {
+  max-width: 620px;
+  margin: 0 auto;
 }
 
 .reader-title {
-  margin: 12px 0 10px;
+  margin: 10px 0 12px;
   font-family: var(--font-serif);
-  font-size: clamp(24px, 3vw, 34px);
-  line-height: 1.25;
-  color: var(--ink);
+  font-size: clamp(26px, 3.4vw, 38px);
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 .reader-subtitle {
   margin: 0;
   font-size: 16px;
-  line-height: 1.72;
+  line-height: 1.75;
   color: var(--ink-secondary);
 }
 
 .reader-quote {
   margin: 26px 0;
-  padding: 18px 22px;
+  padding: 16px 20px;
   border-left: 3px solid var(--accent);
   background: var(--accent-soft);
   border-radius: 0 10px 10px 0;
   font-family: var(--font-serif);
-  font-size: 18px;
-  line-height: 1.6;
+  font-size: 19px;
+  line-height: 1.65;
   color: var(--ink);
 }
 
 .reader-work-visual {
   margin: 24px 0;
+  width: 100%;
   aspect-ratio: 4 / 3;
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
   border: 1px solid var(--rule);
 }
 
 .reader-body {
-  margin-top: 24px;
-  font-size: 15.5px;
+  font-size: 16px;
   line-height: 1.9;
   color: var(--ink-secondary);
 }
 
 .reader-h3 {
-  margin: 28px 0 10px;
+  margin: 28px 0 12px;
   font-family: var(--font-serif);
-  font-size: 20px;
+  font-size: 21px;
   color: var(--ink);
 }
 
 .reader-body p {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
 }
 
 .reader-footer {
-  margin-top: 36px;
+  margin-top: 38px;
   padding-top: 24px;
   border-top: 1px solid var(--rule);
 }
@@ -3550,29 +3978,24 @@ onUnmounted(() => {
 .reader-nav-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 14px;
 }
 
 .reader-switch {
-  appearance: none;
-  background: var(--badge-bg);
-  border: 1px solid var(--rule);
-  border-radius: 10px;
-  padding: 14px 16px;
   text-align: left;
-  cursor: pointer;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
   display: flex;
   flex-direction: column;
   gap: 5px;
-  color: var(--ink);
+  cursor: pointer;
 }
 
 .reader-switch.is-right {
   text-align: right;
-}
-
-.reader-switch:hover {
-  border-color: var(--accent);
 }
 
 .switch-title {
@@ -3587,55 +4010,51 @@ onUnmounted(() => {
   gap: 12px;
 }
 
-.drawer-fade-enter-active,
-.drawer-fade-leave-active {
-  transition: opacity 0.28s ease;
-}
-
-.drawer-fade-enter-active .reader-panel,
-.drawer-fade-leave-active .reader-panel {
-  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.drawer-fade-enter-from,
-.drawer-fade-leave-to {
-  opacity: 0;
-}
-
-.drawer-fade-enter-from .reader-panel,
-.drawer-fade-leave-to .reader-panel {
-  transform: translateX(48px);
-}
-
 /* Toast */
 .copy-toast {
   position: fixed;
-  bottom: 28px;
+  bottom: 26px;
   left: 50%;
   transform: translateX(-50%);
-  z-index: 120;
+  z-index: 220;
   display: inline-flex;
   align-items: center;
   gap: 10px;
   padding: 11px 20px;
   border-radius: 999px;
-  background: #1c1d20;
-  color: #f4f1ea;
+  background: #141518;
+  color: #f7f4ec;
   border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.34);
   font-size: 13.5px;
+  font-weight: 500;
 }
 
 .toast-dot {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #d96b52;
+  background: #e86b4f;
+}
+
+/* 抽屉与 Toast 过渡 */
+.side-drawer-enter-active,
+.side-drawer-leave-active,
+.drawer-fade-enter-active,
+.drawer-fade-leave-active {
+  transition: opacity 0.28s ease;
+}
+
+.side-drawer-enter-from,
+.side-drawer-leave-to,
+.drawer-fade-enter-from,
+.drawer-fade-leave-to {
+  opacity: 0;
 }
 
 .toast-pop-enter-active,
 .toast-pop-leave-active {
-  transition: opacity 0.24s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 0.24s ease, transform 0.24s ease;
 }
 
 .toast-pop-enter-from,
@@ -3645,18 +4064,22 @@ onUnmounted(() => {
 }
 
 /* ============================================================
-   响应式适配（平板 & 手机 390x844 零横向溢出）
+   响应式断点适配（确保 390px 零横向溢出）
    ============================================================ */
-@media (max-width: 1380px) {
+@media (max-width: 1180px) {
   .located-badge {
     display: none;
   }
+
+  .gallery-link-wrap {
+    grid-template-columns: 84px minmax(0, 1.6fr) minmax(0, 1fr) 118px;
+    gap: 16px;
+  }
 }
 
-@media (max-width: 1024px) {
-  .hero-grid {
+@media (max-width: 980px) {
+  .hero-lower-band {
     grid-template-columns: 1fr;
-    gap: 32px;
   }
 
   .pillars-grid,
@@ -3669,40 +4092,30 @@ onUnmounted(() => {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .metric-cell:nth-child(3) {
-    padding-left: 0;
-    border-left: none;
-  }
-
-  .catalog-link-wrap {
-    grid-template-columns: 74px minmax(0, 1fr) 120px;
-  }
-
-  .catalog-meta-col {
-    display: none;
+  .manifesto-banner,
+  .section-head,
+  .gallery-head,
+  .footer-hero-row {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .footer-meta-bar {
     grid-template-columns: 1fr 1fr;
   }
+
+  .essay-trigger {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 22px;
+  }
+
+  .essay-action-col {
+    justify-content: flex-start;
+  }
 }
 
 @media (max-width: 767px) {
-  .container {
-    padding: 0 20px;
-  }
-
-  .floating-pill-header {
-    top: 12px;
-    padding: 0 12px;
-  }
-
-  .glass-pill-nav {
-    width: 100%;
-    gap: 8px;
-    padding: 6px 8px;
-  }
-
   .pill-links {
     display: none;
   }
@@ -3711,125 +4124,104 @@ onUnmounted(() => {
     display: inline-flex;
   }
 
+  .theme-label {
+    display: none;
+  }
+
+  .theme-switch-btn {
+    padding: 0 9px;
+  }
+
   .floating-burger-wrap {
     display: none;
   }
 
   .hero-section {
     min-height: auto;
-    padding-top: 86px;
+    padding-top: 78px;
+  }
+
+  .hero-sub-col {
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: var(--pill-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--rule);
+  }
+
+  .shock-segment.is-emph {
+    white-space: normal;
   }
 
   .issue-bar {
     flex-direction: column;
     align-items: flex-start;
     gap: 4px;
-    margin-bottom: 24px;
   }
 
-  .desktop-br {
-    display: none;
+  .hero-giant-headline {
+    font-size: clamp(38px, 11.4vw, 56px);
   }
 
-  .scramble-chip {
-    min-width: 126px;
-    margin: 4px 2px;
+  .hl-outline {
+    font-size: clamp(34px, 10vw, 50px);
+  }
+
+  .line-mid,
+  .line-bottom {
+    padding-left: 0;
   }
 
   .hero-actions {
-    gap: 10px;
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .btn-primary,
-  .btn-secondary {
-    padding: 10px 18px;
-    font-size: 13.5px;
+  .btn-secondary,
+  .btn-ghost {
+    justify-content: center;
   }
 
-  .marquee-segment span {
-    font-size: clamp(46px, 13vw, 72px);
-  }
-
-  .editorial-section {
-    padding: 64px 0;
-  }
-
-  .section-head,
-  .manifesto-banner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    margin-bottom: 32px;
-  }
-
-  /* 移动端切换到直出微缩画册卡片网格，关闭桌面编目浮卡 */
   .desktop-works-catalog {
     display: none;
   }
 
   .mobile-works-grid {
     display: grid;
-  }
-
-  .essay-trigger {
     grid-template-columns: 1fr;
-    gap: 12px;
-    padding: 22px 6px;
   }
 
-  .essay-trigger:hover {
-    padding-left: 10px;
-  }
-
-  .essay-action-col {
-    text-align: left;
-  }
-
-  .antfu-bio-box {
-    padding: 24px 20px;
-  }
-
-  .footer-arc-wrap {
-    height: 48px;
-  }
-
-  .footer-hero-row {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 24px;
+  .metrics-grid {
+    grid-template-columns: 1fr;
   }
 
   .footer-meta-bar {
     grid-template-columns: 1fr;
-    gap: 20px;
   }
 
-  .reader-scroll {
-    padding: 24px 20px 44px;
+  .footer-meta-actions {
+    flex-wrap: wrap;
   }
 
   .reader-nav-row {
     grid-template-columns: 1fr;
   }
-
-  .side-drawer-panel {
-    padding: 24px 22px;
-  }
-
-  .side-drawer-top {
-    padding: 0 0 18px;
-  }
-
-  .side-drawer-close {
-    display: inline-flex;
-  }
 }
 
-/* 无障碍：偏好减少动效时禁用循环动画 */
 @media (prefers-reduced-motion: reduce) {
-  .globe-svg {
+  .globe-svg,
+  .live-dot {
     animation: none;
   }
+
+  .hero-impact-stage {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
   .sig-stroke,
   .sig-accent {
     stroke-dashoffset: 0;
