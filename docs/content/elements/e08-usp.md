@@ -311,6 +311,9 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
+<a class="jd-backlink-chip" href="/consumer/involvement-and-risk"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费介入度与感知风险：为什么顾客嫌你贵，却又不敢买便宜货</span></a>
+<a class="jd-backlink-chip" href="/consumer/schema-and-expectation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">心理图式、格式塔、符号学与消费预期偏差 · 掌控人脑的「翻译器」</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
 <a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
@@ -320,9 +323,6 @@ description: 脚本五要素第四关：1+3+N 凳子结构图、从物理卖点�
 <a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
 <a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
 <a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
 </div>
 </div>
 </div>

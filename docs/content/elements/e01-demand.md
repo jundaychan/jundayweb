@@ -510,6 +510,8 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
+<a class="jd-backlink-chip" href="/consumer/motivation-and-emotion"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">动机与情绪：顾客嘴上说要性价比，到底是什么让他真正掏钱</span></a>
 <a class="jd-backlink-chip" href="/brand/case-popmart-and-blindbox"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜泡泡玛特、潮玩盲盒与情绪价值商业模式</span></a>
 <a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
 <a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
@@ -520,8 +522,6 @@ description: 全局四要素之首：从人群×场景×卡点公式、问题/�
 <a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
 <a class="jd-backlink-chip" href="/content/elements/global-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">全局四要素总览：需求 · 人群 · 类型 · 特征</span></a>
-<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
 </div>
 </div>
 </div>

@@ -123,7 +123,7 @@ function handlePreloaderReveal() {
 
 const drawerSectionLinks = [
   { id: 'manifesto', label: '愿景与五大能力' },
-  { id: 'works', label: '五大核心支柱' },
+  { id: 'works', label: '六大核心支柱' },
   { id: 'essays', label: '精选深度思考' },
   { id: 'about', label: '关于与武器库' },
   { id: 'connect', label: '微信联系' },
@@ -803,6 +803,13 @@ onUnmounted(() => {
             战略研究
           </a>
           <a href="/product-selection" class="pill-link">选品与爆品</a>
+          <a
+            href="/consumer/"
+            class="pill-link"
+            @click.prevent="navigateSecondary('/consumer/')"
+          >
+            消费者研究
+          </a>
           <a href="/content-science" class="pill-link">内容科学</a>
           <a
             href="/brand/"
@@ -969,7 +976,7 @@ onUnmounted(() => {
                 </p>
 
                 <p class="hero-lead">
-                  用 <strong>AI 实战研究</strong>、<strong>商业战略模型</strong>、<strong>消费品选品量化引擎</strong>、<strong>内容营销科学</strong> 与 <strong>品牌资产体系</strong>，把爆品创新变成穿越周期的长期复利。
+                  用 <strong>AI 实战研究</strong>、<strong>商业战略模型</strong>、<strong>选品量化引擎</strong>、<strong>循证消费者科学</strong>、<strong>内容营销科学</strong> 与 <strong>品牌资产体系</strong>，把爆品创新变成穿越周期的长期复利。
                 </p>
 
                 <div class="hero-actions">
@@ -978,7 +985,7 @@ onUnmounted(() => {
                     class="btn-primary"
                     @click.prevent="scrollToSection('works')"
                   >
-                    <span>五大核心支柱</span>
+                    <span>六大核心支柱</span>
                     <span aria-hidden="true">↓</span>
                   </a>
                   <a
@@ -1000,8 +1007,8 @@ onUnmounted(() => {
                 </div>
               </div>
 
-              <!-- 紧凑悬浮五大核心支柱直达卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
-              <aside class="now-compact-card" aria-label="五大核心支柱">
+              <!-- 紧凑悬浮六大核心支柱直达卡（绝不遮挡 3D 拓扑雕塑主舞台） -->
+              <aside class="now-compact-card" aria-label="六大核心支柱">
                 <div class="now-compact-head">
                   <span class="now-status">
                     <span class="status-dot" aria-hidden="true"></span>
@@ -1132,11 +1139,11 @@ onUnmounted(() => {
               <MagneticCircle
                 :size="150"
                 variant="dark"
-                aria-label="进入五大核心支柱实战系统"
+                aria-label="进入六大核心支柱实战系统"
                 @click="scrollToSection('works')"
               >
-                <span class="mc-en">FIVE PILLARS</span>
-                <span class="mc-cn">五大核心支柱 ↓</span>
+                <span class="mc-en">SIX PILLARS</span>
+                <span class="mc-cn">六大核心支柱 ↓</span>
               </MagneticCircle>
             </div>
           </div>
@@ -1224,22 +1231,22 @@ onUnmounted(() => {
       </section>
 
       <!-- ========================================================
-           第三幕：深邃暗黑画廊级「五大核心支柱」实战系统与 3D 倾角浮卡 (#111214)
+           第三幕：深邃暗黑画廊级「六大核心支柱」实战系统与 3D 倾角浮卡 (#111214)
            ======================================================== -->
       <section id="works" class="dark-gallery-section">
         <div class="container">
           <div class="gallery-head">
             <div>
-              <p class="mono-label gallery-kicker">ACT 03 · FIVE CORE PILLARS &amp; SYSTEMS</p>
-              <h2 class="gallery-title" data-cursor="giant">五大核心支柱 · 实战系统</h2>
+              <p class="mono-label gallery-kicker">ACT 03 · SIX CORE PILLARS &amp; SYSTEMS</p>
+              <h2 class="gallery-title" data-cursor="giant">六大核心支柱 · 实战系统</h2>
             </div>
             <p class="gallery-note">
-              全站资产清晰归类为 AI 研究、战略研究、选品与爆品、内容科学、品牌研究五大核心支柱。悬停任意系统行预览 3D 倾角画册浮卡，或按支柱快速筛选。
+              全站资产清晰归类为 AI 研究、战略研究、选品与爆品、消费者研究、内容科学、品牌研究六大核心支柱。悬停任意系统行预览 3D 倾角画册浮卡，或按支柱快速筛选。
             </p>
           </div>
 
-          <!-- 五大核心支柱交互筛选胶囊条 -->
-          <div class="gallery-filter-bar" role="tablist" aria-label="按五大核心支柱筛选">
+          <!-- 六大核心支柱交互筛选胶囊条 -->
+          <div class="gallery-filter-bar" role="tablist" aria-label="按六大核心支柱筛选">
             <button
               v-for="tab in pillarFilterTabs"
               :key="tab.id"
@@ -1662,14 +1669,26 @@ onUnmounted(() => {
                 ）。
               </p>
               <p class="bio-paragraph">
-                在 <strong>04 内容科学</strong> 专栏，我通过
+                在 <strong>04 消费者研究</strong> 专栏，我搭建了
+                <button
+                  type="button"
+                  class="inline-badge"
+                  @click="navigateSecondary('/consumer/')"
+                >
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="6" r="2.6" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M3.2 13.4c.7-2.4 2.5-3.6 4.8-3.6s4.1 1.2 4.8 3.6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+                  </svg>
+                  <span>心理×定性×定量研究体系</span>
+                </button>
+                12 篇全链路手册与全球循证信源库；在 <strong>05 内容科学</strong> 专栏，我通过
                 <a href="/content-science" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M8 2.2 13 5v6l-5 2.8L3 11V5l5-2.8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
                   </svg>
                   <span>14 要素内容科学</span>
                 </a>
-                与 51 篇图文手册建立可拆解、可测新的科学表达产能；在 <strong>05 品牌研究</strong> 专栏，我沉淀了
+                与 51 篇图文手册建立可拆解、可测新的科学表达产能；在 <strong>06 品牌研究</strong> 专栏，我沉淀了
                 <button
                   type="button"
                   class="inline-badge"
@@ -1825,11 +1844,20 @@ onUnmounted(() => {
               <span aria-hidden="true">↗</span>
             </a>
 
+            <button
+              type="button"
+              class="footer-pill-btn"
+              @click="navigateSecondary('/consumer/')"
+            >
+              <span>04 消费者研究</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+
             <a
               href="/content-science"
               class="footer-pill-btn"
             >
-              <span>04 内容科学</span>
+              <span>05 内容科学</span>
               <span aria-hidden="true">↗</span>
             </a>
 
@@ -1838,7 +1866,7 @@ onUnmounted(() => {
               class="footer-pill-btn"
               @click="navigateSecondary('/brand/')"
             >
-              <span>05 品牌研究</span>
+              <span>06 品牌研究</span>
               <span aria-hidden="true">↗</span>
             </button>
           </div>
@@ -2054,7 +2082,41 @@ onUnmounted(() => {
               </div>
 
               <div class="side-pillar-group">
-                <span class="mono-label side-pillar-kicker">04 · 内容科学</span>
+                <span class="mono-label side-pillar-kicker">04 · 消费者研究</span>
+                <div class="side-asset-links">
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/consumer/')"
+                  >
+                    消费者研究总纲（12 篇）↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/consumer/qual-quant-validation')"
+                  >
+                    15 概念定性×定量总表 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/consumer/involvement-and-risk')"
+                  >
+                    介入度与感知风险 ↗
+                  </button>
+                  <button
+                    type="button"
+                    class="side-asset-chip is-btn"
+                    @click="navigateSecondary('/consumer/decision-path-and-segmentation')"
+                  >
+                    7 段决策路径与细分 ↗
+                  </button>
+                </div>
+              </div>
+
+              <div class="side-pillar-group">
+                <span class="mono-label side-pillar-kicker">05 · 内容科学</span>
                 <div class="side-asset-links">
                   <a href="/content-science" class="side-asset-chip">交互总控台 ↗</a>
                   <button
@@ -2082,7 +2144,7 @@ onUnmounted(() => {
               </div>
 
               <div class="side-pillar-group">
-                <span class="mono-label side-pillar-kicker">05 · 品牌研究</span>
+                <span class="mono-label side-pillar-kicker">06 · 品牌研究</span>
                 <div class="side-asset-links">
                   <button
                     type="button"
@@ -2383,13 +2445,13 @@ onUnmounted(() => {
 
 .glass-pill-nav {
   pointer-events: all;
-  width: min(980px, calc(100vw - 32px));
-  max-width: 980px;
+  width: min(1080px, calc(100vw - 24px));
+  max-width: 1080px;
   height: 54px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
   padding: 0 10px 0 12px;
   border-radius: 999px;
   background: var(--pill-bg);
@@ -2461,11 +2523,25 @@ onUnmounted(() => {
   color: var(--ink-secondary);
   font-size: 13.5px;
   font-weight: 500;
-  padding: 0 12px;
+  padding: 0 10px;
   border-radius: 999px;
   white-space: nowrap;
   flex-shrink: 0;
   transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+@media (max-width: 1120px) and (min-width: 861px) {
+  .glass-pill-nav {
+    gap: 6px;
+    padding: 0 8px 0 10px;
+  }
+  .pill-links {
+    gap: 1px;
+  }
+  .pill-link {
+    font-size: 13px;
+    padding: 0 8px;
+  }
 }
 
 .glass-pill-nav.is-dark-surface .pill-link {
@@ -2941,10 +3017,10 @@ onUnmounted(() => {
   transform: translateY(-2px);
 }
 
-/* 紧凑悬浮五大核心支柱直达卡 */
+/* 紧凑悬浮六大核心支柱直达卡 */
 .now-compact-card {
   border-radius: 16px;
-  padding: 13px 16px;
+  padding: 11px 15px;
   background: var(--pill-bg);
   border: 1px solid var(--rule-strong);
   backdrop-filter: blur(16px);
@@ -2956,8 +3032,8 @@ onUnmounted(() => {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: 8px;
-  margin-bottom: 8px;
+  padding-bottom: 7px;
+  margin-bottom: 6px;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -2981,7 +3057,7 @@ onUnmounted(() => {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 1px;
 }
 
 .now-compact-item {
@@ -2993,7 +3069,7 @@ onUnmounted(() => {
   grid-template-columns: 24px 1fr 16px;
   gap: 8px;
   align-items: start;
-  padding: 5px 8px;
+  padding: 4px 8px;
   margin: 0 -8px;
   border-radius: 10px;
   text-decoration: none;

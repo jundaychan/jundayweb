@@ -95,6 +95,19 @@ const brandCases = [
   { tag: '重服务', name: '多抓鱼 C2B2C', metric: '高粘会员' },
   { tag: '周期跃迁', name: '消费升降级带', metric: '银弹破圈' },
 ]
+
+const consumerTriad = [
+  { code: 'L1', title: '心理底层机制', desc: '五感·阈限·图式·介入度·心理账户', cls: 'is-red' },
+  { code: 'L2', title: '定性田野洞察', desc: '1000+ 差评挖矿 · 真实经历深访', cls: 'is-gold' },
+  { code: 'L3', title: '定量交叉证伪', desc: '72h 控制变量 A/B · 显著性防假象', cls: 'is-green' },
+]
+
+const consumerChecks = [
+  { name: '15 概念对照总表', val: 'PASS' },
+  { name: 'AI 72h 实测流', val: '≤¥3k' },
+  { name: '假门/定价检验', val: 'PSM+CBC' },
+  { name: '全球循证信源', val: '7 机构' },
+]
 </script>
 
 <template>
@@ -357,7 +370,59 @@ const brandCases = [
       </div>
     </div>
 
-    <!-- 05. 《品牌研究 · 长期资产与心智溢价体系》：暗黑 4:3 品牌资产微缩仪表盘 -->
+    <!-- 04. 《消费者研究 · 行为心理 × 定性 × 定量交叉验证》：暗黑 4:3 三层验证矩阵仪表盘 -->
+    <div v-else-if="visualId === 'consumer'" class="con-board">
+      <div class="con-head">
+        <div>
+          <div class="con-kicker">CONSUMER SCIENCE · TRIANGULATION OS</div>
+          <div class="con-title">心理机制 × 定性 × 定量交叉验证矩阵</div>
+        </div>
+        <div class="con-badge-box">
+          <div class="con-badge-top">12 篇 · 12 R2 图</div>
+          <span class="con-badge-sub">EVIDENCE · PRIVATE</span>
+        </div>
+      </div>
+
+      <div class="con-body-grid">
+        <!-- 左：心理机制 × 定性 × 定量三层矩阵 -->
+        <div class="con-panel">
+          <div class="con-panel-k">三层闭环矩阵 · TRIAD MATRIX</div>
+          <div class="con-triad-list">
+            <div v-for="row in consumerTriad" :key="row.code" class="con-triad-row" :class="row.cls">
+              <span class="con-triad-code">{{ row.code }}</span>
+              <div class="con-triad-copy">
+                <strong>{{ row.title }}</strong>
+                <span>{{ row.desc }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右：7 段路径与循证指标卡 -->
+        <div class="con-panel">
+          <div class="con-panel-k">循证验证指标 · SCIENTIFIC CHECKS</div>
+          <div class="con-check-grid">
+            <div v-for="ck in consumerChecks" :key="ck.name" class="con-check-cell">
+              <span class="con-check-name">{{ ck.name }}</span>
+              <strong class="con-check-val">{{ ck.val }}</strong>
+            </div>
+          </div>
+          <div class="con-eq-chip">
+            <span>戳穿问卷高估</span>
+            <strong>−20% BIAS</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="con-foot">
+        <span class="con-foot-pill"><i></i>4 大模块 12 篇</span>
+        <span class="con-foot-pill is-gold"><i></i>7 段决策路径</span>
+        <span class="con-foot-pill is-green"><i></i>72h 定量实验</span>
+        <span class="con-foot-lock">私享门控</span>
+      </div>
+    </div>
+
+    <!-- 06. 《品牌研究 · 长期资产与心智溢价体系》：暗黑 4:3 品牌资产微缩仪表盘 -->
     <div v-else class="br-board">
       <div class="br-head">
         <div>
@@ -472,6 +537,10 @@ const brandCases = [
 
 .vis-workflow {
   background: linear-gradient(145deg, #17191c 0%, #202329 100%);
+}
+
+.vis-consumer {
+  background: linear-gradient(145deg, #101518 0%, #15211d 55%, #1c1815 100%);
 }
 
 .vis-brand {
@@ -1887,6 +1956,274 @@ const brandCases = [
 .br-foot-pill.is-ivory i {
   background: #f3efe6;
   box-shadow: 0 0 6px rgba(243, 239, 230, 0.55);
+}
+
+/* --- 04: 消费者研究（暗黑 4:3 心理机制 × 定性 × 定量三层验证矩阵仪表盘） --- */
+.con-board {
+  width: 100%;
+  height: 100%;
+  background: #121517;
+  border: 1px solid rgba(243, 239, 230, 0.12);
+  border-radius: 10px;
+  padding: 11px 12px;
+  color: #f3efe6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.is-compact .con-board {
+  padding: 9px 10px;
+  gap: 5px;
+}
+
+.con-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.con-kicker {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7px;
+  letter-spacing: 0.11em;
+  color: #5cc094;
+  font-weight: 700;
+}
+
+.con-title {
+  font-size: 10.4px;
+  font-weight: 700;
+  color: #faf7f0;
+  margin-top: 2px;
+}
+
+.is-compact .con-title {
+  font-size: 9.6px;
+}
+
+.con-badge-box {
+  text-align: right;
+  background: rgba(72, 168, 126, 0.16);
+  border: 1px solid rgba(72, 168, 126, 0.42);
+  border-radius: 7px;
+  padding: 3px 7px;
+  flex-shrink: 0;
+}
+
+.con-badge-top {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.8px;
+  font-weight: 700;
+  color: #b7f2d6;
+  line-height: 1.2;
+}
+
+.con-badge-sub {
+  display: block;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.3px;
+  color: #f6d58f;
+  margin-top: 1px;
+}
+
+.con-body-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.94fr;
+  gap: 7px;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.con-panel {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(243, 239, 230, 0.09);
+  border-radius: 7px;
+  padding: 6px 7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.con-panel-k {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.6px;
+  letter-spacing: 0.05em;
+  color: rgba(243, 239, 230, 0.62);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.con-triad-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  justify-content: center;
+}
+
+.con-triad-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 5px;
+  border-radius: 5px;
+  background: rgba(243, 239, 230, 0.045);
+  border-left: 2.5px solid #d9624f;
+}
+
+.con-triad-row.is-gold {
+  border-left-color: #e5a93c;
+}
+
+.con-triad-row.is-green {
+  border-left-color: #48a87e;
+}
+
+.con-triad-code {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.2px;
+  font-weight: 800;
+  color: #ffd5cc;
+  flex-shrink: 0;
+}
+
+.con-triad-row.is-gold .con-triad-code {
+  color: #f6d58f;
+}
+
+.con-triad-row.is-green .con-triad-code {
+  color: #8ee5be;
+}
+
+.con-triad-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.con-triad-copy strong {
+  font-size: 7.6px;
+  color: #faf7f0;
+  line-height: 1.2;
+}
+
+.con-triad-copy span {
+  font-size: 6.1px;
+  color: rgba(243, 239, 230, 0.66);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.con-check-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.con-check-cell {
+  background: rgba(243, 239, 230, 0.045);
+  border: 1px solid rgba(243, 239, 230, 0.09);
+  border-radius: 5px;
+  padding: 4px 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.con-check-name {
+  font-size: 6.2px;
+  color: rgba(243, 239, 230, 0.68);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.con-check-val {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.4px;
+  color: #8ee5be;
+  font-weight: 700;
+}
+
+.con-eq-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(217, 98, 79, 0.14);
+  border: 1px solid rgba(217, 98, 79, 0.36);
+  border-radius: 5px;
+  padding: 3.5px 6px;
+}
+
+.con-eq-chip span {
+  font-size: 6.6px;
+  color: rgba(243, 239, 230, 0.76);
+}
+
+.con-eq-chip strong {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 7.8px;
+  color: #f8b3a5;
+}
+
+.con-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+.con-foot-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.6px;
+  color: rgba(243, 239, 230, 0.78);
+  white-space: nowrap;
+}
+
+.con-foot-pill i {
+  width: 4.5px;
+  height: 4.5px;
+  border-radius: 50%;
+  background: #d9624f;
+  box-shadow: 0 0 6px rgba(217, 98, 79, 0.7);
+}
+
+.con-foot-pill.is-gold i {
+  background: #e5a93c;
+  box-shadow: 0 0 6px rgba(229, 169, 60, 0.7);
+}
+
+.con-foot-pill.is-green i {
+  background: #48a87e;
+  box-shadow: 0 0 6px rgba(72, 168, 126, 0.7);
+}
+
+.con-foot-lock {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 6.5px;
+  padding: 1.5px 5px;
+  border-radius: 99px;
+  background: rgba(72, 168, 126, 0.16);
+  border: 1px solid rgba(72, 168, 126, 0.44);
+  color: #b7f2d6;
+  white-space: nowrap;
 }
 
 .br-foot-lock {

@@ -341,8 +341,8 @@
 .VPNavBar.has-sidebar .container {
   pointer-events: auto !important;
   position: relative !important;
-  width: min(980px, calc(100vw - 32px)) !important;
-  max-width: 980px !important;
+  width: min(1080px, calc(100vw - 24px)) !important;
+  max-width: 1080px !important;
   height: 54px !important;
   margin: 0 auto !important;
   padding: 0 10px 0 12px !important;
@@ -355,7 +355,7 @@
   display: flex !important;
   align-items: center !important;
   justify-content: space-between !important;
-  gap: 10px !important;
+  gap: 8px !important;
 }
 
 .dark .VPNavBar .container,
@@ -553,7 +553,7 @@
   font-size: 13.5px !important;
   font-weight: 500 !important;
   color: var(--vp-c-text-2) !important;
-  padding: 0 12px !important;
+  padding: 0 10px !important;
   border-radius: 999px !important;
   white-space: nowrap !important;
   flex-shrink: 0 !important;
@@ -584,11 +584,30 @@
   font-size: 13.5px !important;
   font-weight: 500 !important;
   color: var(--vp-c-text-2) !important;
-  padding: 0 10px 0 12px !important;
+  padding: 0 8px 0 10px !important;
   border-radius: 999px !important;
   white-space: nowrap !important;
   flex-shrink: 0 !important;
   transition: color 0.2s ease, background-color 0.2s ease !important;
+}
+
+@media (max-width: 1120px) and (min-width: 861px) {
+  .VPNavBar .container,
+  .VPNavBar.has-sidebar .container {
+    gap: 6px !important;
+    padding: 0 8px 0 10px !important;
+  }
+  .VPNavBarMenu {
+    gap: 1px !important;
+  }
+  .VPNavBarMenuLink {
+    font-size: 13px !important;
+    padding: 0 8px !important;
+  }
+  .VPNavBarMenuGroup .button {
+    font-size: 13px !important;
+    padding: 0 6px 0 8px !important;
+  }
 }
 
 .VPNavBarMenuGroup .button:hover {

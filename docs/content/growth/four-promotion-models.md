@@ -189,8 +189,10 @@ description: 深度拆解满减、加赠、抽奖、头彩四大基本促销形�
 </div>
 <div class="jd-backlinks-grid jd-backlinks-grid--single">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/cognitive-bias-and-mental-account"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（02）：心理账户、认知偏差与峰终体验</span></a>
+<a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
 <a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>

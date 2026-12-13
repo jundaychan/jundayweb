@@ -320,8 +320,13 @@ description: 系统拆解零售自营商品管理的 9 项底层经营指标（�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
+<a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
+<a class="jd-backlink-chip" href="/consumer/involvement-and-risk"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费介入度与感知风险：为什么顾客嫌你贵，却又不敢买便宜货</span></a>
+<a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
+<a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
 <a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
@@ -329,7 +334,6 @@ description: 系统拆解零售自营商品管理的 9 项底层经营指标（�
 <a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
 <a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
-<a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
 </div>
 </div>
 </div>

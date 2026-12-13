@@ -160,8 +160,10 @@ description: 深度剖析存量时代新客增量 vs 老客复购的成本分摊
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">11</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
+<a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>

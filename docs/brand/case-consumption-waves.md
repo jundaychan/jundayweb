@@ -152,8 +152,9 @@ description: 深度剖析消费升级与降级并存的底层真相：商品零�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/memory-and-retrieval"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">记忆与提取：为什么顾客刷到你 10 次，下单时还是忘了你</span></a>
 <a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
 <a class="jd-backlink-chip" href="/strategy/strategic-planning"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略规划全流程 · 从环境洞察到超级模型落地</span></a>
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>

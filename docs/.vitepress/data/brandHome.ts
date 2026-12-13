@@ -1,8 +1,8 @@
 /**
  * Junday 品牌官网（junday.net）内容配置文件
  *
- * 定位：以 AI 驱动的消费品创新公司（五种长期底层能力 × 五大核心支柱）
- * 五大核心支柱：01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学 · 05 品牌研究
+ * 定位：以 AI 驱动的消费品创新公司（五种长期底层能力 × 六大核心支柱）
+ * 六大核心支柱：01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 消费者研究 · 05 内容科学 · 06 品牌研究
  */
 
 export interface BrandMeta {
@@ -27,6 +27,7 @@ export type CorePillarId =
   | 'ai-research'
   | 'strategy'
   | 'selection'
+  | 'consumer'
   | 'content-science'
   | 'brand'
 
@@ -57,7 +58,14 @@ export interface PillarFilterTab {
   count: number
 }
 
-export type WorkVisualId = 'guide' | 'content-science' | 'xuanpin' | 'mpm' | 'workflow' | 'brand'
+export type WorkVisualId =
+  | 'guide'
+  | 'content-science'
+  | 'xuanpin'
+  | 'mpm'
+  | 'consumer'
+  | 'workflow'
+  | 'brand'
 
 export interface WorkItem {
   index: string
@@ -153,11 +161,11 @@ export interface PhysicsPillItem {
 export const brandMeta: BrandMeta = {
   brandName: 'Junday',
   domain: 'junday.net',
-  eyebrow: 'AI-DRIVEN CONSUMER INNOVATION · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究',
-  issueLabel: 'ISSUE 2026.12 · V5 EDITION',
+  eyebrow: 'AI-DRIVEN CONSUMER INNOVATION · AI 研究 × 战略研究 × 选品与爆品 × 消费者研究 × 内容科学 × 品牌研究',
+  issueLabel: 'ISSUE 2026.12 · V6 EDITION',
   heroTitle: '打造以 AI 驱动的消费品创新公司。',
   heroLead:
-    '用 AI 实战研究、商业战略模型、消费品选品量化引擎、内容营销科学工程与品牌资产体系，把爆品创新从偶然灵感变成穿越周期的长期复利。',
+    '用 AI 实战研究、商业战略模型、消费品选品量化引擎、循证消费者科学、内容营销工程与品牌资产体系，把爆品创新从偶然灵感变成穿越周期的长期复利。',
   githubUrl: 'https://github.com/jundaychan',
   githubHandle: 'github.com/jundaychan',
   email: 'hi@junday.net',
@@ -174,16 +182,16 @@ export const nowFocus: {
   summary: string
   items: NowItem[]
 } = {
-  label: 'CORE PILLARS / 五大核心支柱',
+  label: 'CORE PILLARS / 六大核心支柱',
   edition: '2026 · DEC',
   summary:
-    '全站资产统一收拢为五大核心支柱：AI 研究、战略研究、选品与爆品、内容科学与品牌研究，形成消费品创新完整闭环。',
+    '全站资产统一收拢为六大核心支柱：AI 研究、战略研究、选品与爆品、消费者研究、内容科学与品牌研究，形成消费品创新完整闭环。',
   items: [
     {
       code: '01',
       pillarId: 'ai-research',
       title: 'AI 研究',
-      detail: '61 篇最新《AI 商业指南》、旗舰模型对比、Skills + MCP 与多 Agent 企业体系。',
+      detail: '61 篇《AI 商业指南》、旗舰模型对比、Skills + MCP 与多 Agent 企业体系。',
       href: '/guide/',
       badge: '公开免密',
     },
@@ -200,12 +208,21 @@ export const nowFocus: {
       code: '03',
       pillarId: 'selection',
       title: '选品与爆品',
-      detail: '23 要素 V2.0 双轨体检、15 篇选品守门 × 爆品进攻双段知识库与 xuanpin 工作台。',
+      detail: '23 要素 V2.0 双轨体检、15 篇守门×进攻手册、科学定价四件套与工作台。',
       href: '/product-selection',
       badge: '私享引擎',
     },
     {
       code: '04',
+      pillarId: 'consumer',
+      title: '消费者研究',
+      detail: '12 篇行为心理×定性×定量交叉验证手册、15 概念对照总表与全球循证信源。',
+      href: '/consumer/',
+      badge: '私享新品',
+      useRouter: true,
+    },
+    {
+      code: '05',
       pillarId: 'content-science',
       title: '内容科学',
       detail: '14 要素总控台、51 篇全图文手册与投放/促销/抖音直播转化模型。',
@@ -213,12 +230,12 @@ export const nowFocus: {
       badge: '私享体系',
     },
     {
-      code: '05',
+      code: '06',
       pillarId: 'brand',
       title: '品牌研究',
       detail: '10 篇品牌资产与心智溢价手册、银弹产品延伸与四大经典案例拆解。',
       href: '/brand/',
-      badge: '私享新品',
+      badge: '私享体系',
       useRouter: true,
     },
   ],
@@ -239,9 +256,9 @@ export const longTermCapabilities: LongTermCapabilityItem[] = [
     enLabel: 'CAPABILITY 02 / DEEP CONSUMER INSIGHT',
     title: '比竞争对手更深入地理解消费者',
     description:
-      '从原始消费动机倒推决策树与显性/隐性痛点，看穿「用户嘴上说的」与「真实掏钱买的」之间鸿沟。',
-    pillarTag: '选品与爆品 × 内容科学',
-    targetPillar: 'all',
+      '用「心理底层机制 × 定性洞察 × 低成本定量证伪」三角闭环，看穿顾客「嘴上说的」与「真掏钱买的」之间 20% 鸿沟。',
+    pillarTag: '消费者研究',
+    targetPillar: 'consumer',
   },
   {
     number: '03',
@@ -274,18 +291,20 @@ export const longTermCapabilities: LongTermCapabilityItem[] = [
 ]
 
 export const pillarFilterTabs: PillarFilterTab[] = [
-  { id: 'all', label: '全部体系', count: 5 },
+  { id: 'all', label: '全部体系', count: 6 },
   { id: 'ai-research', code: '01', label: 'AI 研究', count: 1 },
   { id: 'strategy', code: '02', label: '战略研究', count: 1 },
   { id: 'selection', code: '03', label: '选品与爆品', count: 1 },
-  { id: 'content-science', code: '04', label: '内容科学', count: 1 },
-  { id: 'brand', code: '05', label: '品牌研究', count: 1 },
+  { id: 'consumer', code: '04', label: '消费者研究', count: 1 },
+  { id: 'content-science', code: '05', label: '内容科学', count: 1 },
+  { id: 'brand', code: '06', label: '品牌研究', count: 1 },
 ]
 
 export const preloaderGreetings: string[] = [
   'AI 研究',
   '战略研究',
   '选品与爆品',
+  '消费者研究',
   '内容科学',
   '品牌研究',
   'Junday',
@@ -295,12 +314,13 @@ export const scrambleRoles: string[] = [
   'AI 实战研究',
   '商业战略研究',
   '选品与爆品引擎',
+  '循证消费者研究',
   '内容营销科学',
   '品牌资产与溢价',
 ]
 
 export const marqueeText =
-  'Junday — AI-Driven Consumer Innovation · AI 研究 · 战略研究 · 选品与爆品 · 内容科学 · 品牌研究 —'
+  'Junday — AI-Driven Consumer Innovation · AI 研究 · 战略研究 · 选品与爆品 · 消费者研究 · 内容科学 · 品牌研究 —'
 
 export const statMetrics: StatMetricItem[] = [
   {
@@ -312,24 +332,24 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 02',
-    value: 5,
+    value: 6,
     suffix: '',
     label: '大核心研究支柱',
-    note: '01 AI 研究 · 02 战略研究 · 03 选品与爆品 · 04 内容科学 · 05 品牌研究',
+    note: '01 AI · 02 战略 · 03 选品 · 04 消费者 · 05 内容 · 06 品牌',
   },
   {
     code: 'METRIC 03',
-    value: 100,
+    value: 112,
     suffix: '',
     label: '张一图讲清概念图解',
-    note: '五大支柱全覆盖 · 暖米手绘商业信息图 · R2 全球加速',
+    note: '六大支柱全覆盖 · 暖米手绘商业信息图 · R2 全球加速',
   },
   {
     code: 'METRIC 04',
-    value: 160,
+    value: 172,
     suffix: '+',
     label: '篇全图文实战手册与工具',
-    note: '61 AI 研究 · 23 战略 · 15 选品 · 51 内容 · 10 品牌 + 3 互动引擎',
+    note: '61 AI · 23 战略 · 15 选品 · 12 消费者 · 51 内容 · 10 品牌 + 3 互动引擎',
   },
 ]
 
@@ -436,8 +456,31 @@ export const selectedWorks: WorkItem[] = [
   },
   {
     index: '04',
+    pillarId: 'consumer',
+    pillarBadge: '04 · 消费者研究',
+    title: '《消费者研究 · 行为心理 × 定性 × 定量交叉验证》',
+    category: '12 篇全链路手册 · 12 张新 R2 图 · 15 大概念实测总表',
+    status: '私享新品',
+    year: '2026.12',
+    visualId: 'consumer',
+    summary:
+      '承接公司底层能力 02「比竞争对手更深地理解消费者」：用大白话打通五感阈限、图式预期、学习记忆、介入度风险、心理账户与 7 段决策路径，配齐全球循证信源与 AI 72 小时低成本定量证伪流水线。',
+    tags: ['12 篇消费者手册', '心理×定性×定量', '全球循证信源库'],
+    href: '/consumer/',
+    external: false,
+    openInNewTab: false,
+    useRouter: true,
+    ctaText: '进入消费者研究专栏',
+    secondaryHref: '/consumer/qual-quant-validation',
+    secondaryCtaText: '15 概念定性×定量总表',
+    secondaryOpenInNewTab: false,
+    secondaryUseRouter: true,
+    privateAccess: true,
+  },
+  {
+    index: '05',
     pillarId: 'content-science',
-    pillarBadge: '04 · 内容科学',
+    pillarBadge: '05 · 内容科学',
     title: '《内容营销科学 · 14 要素拆解与投放放大体系》',
     category: '14 维内容要素 · 51 篇全图文知识库 · 投放与直播转化',
     status: '交互总控 + 手册',
@@ -457,9 +500,9 @@ export const selectedWorks: WorkItem[] = [
     privateAccess: true,
   },
   {
-    index: '05',
+    index: '06',
     pillarId: 'brand',
-    pillarBadge: '05 · 品牌研究',
+    pillarBadge: '06 · 品牌研究',
     title: '《品牌研究 · 长期资产与心智溢价体系》',
     category: '10 篇图文手册 · 10 张 R2 概念图 · 4 大消费品深度拆解',
     status: '私享密码保护',
@@ -629,6 +672,7 @@ export const v3PreloaderWords: string[] = [
   'AI RESEARCH',
   'STRATEGY',
   'PRODUCT SELECTION',
+  'CONSUMER SCIENCE',
   'CONTENT SCIENCE',
   'BRAND ASSETS',
   'JUNDAY',
@@ -649,14 +693,16 @@ export const physicsPills: PhysicsPillItem[] = [
   { id: 'pillar-ai-research', label: '01 AI 研究', style: 'obsidian' },
   { id: 'pillar-strategy', label: '02 战略研究', style: 'ochre' },
   { id: 'pillar-selection', label: '03 选品与爆品', style: 'charcoal-accent' },
-  { id: 'pillar-content-science', label: '04 内容科学', style: 'terracotta' },
-  { id: 'pillar-brand', label: '05 品牌研究', style: 'pine' },
-  { id: 'five-capabilities', label: '五种长期能力', style: 'glow' },
+  { id: 'pillar-consumer', label: '04 消费者研究', style: 'pine' },
+  { id: 'pillar-content-science', label: '05 内容科学', style: 'terracotta' },
+  { id: 'pillar-brand', label: '06 品牌研究', style: 'obsidian' },
+  { id: 'qual-quant', label: '定性 × 定量', style: 'glow' },
+  { id: 'five-capabilities', label: '五种长期能力', style: 'serif-paper' },
   { id: 'factors-23', label: '23 要素选品', style: 'paper' },
   { id: 'elements-14', label: '14 要素拆解', style: 'mono-dark' },
   { id: 'silver-bullet', label: '银弹品牌溢价', style: 'ochre' },
-  { id: 'mpm', label: '最小盈利模型', style: 'serif-paper' },
+  { id: 'mpm', label: '最小盈利模型', style: 'kraft' },
   { id: 'skills-mcp', label: 'Skills + MCP', style: 'obsidian' },
-  { id: 'multi-agent', label: '多 Agent 编排', style: 'kraft' },
+  { id: 'multi-agent', label: '多 Agent 编排', style: 'charcoal-accent' },
   { id: 'junday-net', label: 'junday.net', style: 'brand-hero' },
 ]

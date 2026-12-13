@@ -238,6 +238,8 @@ description: 大白话拆解消费品前 4 中 2 后 1 七道真护城河（13 �
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
+<a class="jd-backlink-chip" href="/consumer/memory-and-retrieval"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">记忆与提取：为什么顾客刷到你 10 次，下单时还是忘了你</span></a>
 <a class="jd-backlink-chip" href="/brand/case-duozhuayu-and-membership"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜多抓鱼 C2B2C 重服务与高粘性会员品牌</span></a>
 <a class="jd-backlink-chip" href="/brand/case-popmart-and-blindbox"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜泡泡玛特、潮玩盲盒与情绪价值商业模式</span></a>
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
@@ -248,8 +250,6 @@ description: 大白话拆解消费品前 4 中 2 后 1 七道真护城河（13 �
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
-<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
-<a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 </div>
 </div>
 </div>

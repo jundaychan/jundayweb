@@ -198,8 +198,10 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
+<a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 <a class="jd-backlink-chip" href="/brand/case-beauty-war"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜HFP × 新锐国货美妆的投放破局与复购拷问</span></a>
 </div>

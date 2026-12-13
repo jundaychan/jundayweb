@@ -3,7 +3,7 @@
  * build-backlinks.mjs — junday.net 全站确定性双向概念链接网构建器
  *
  * 功能：
- * 1. 扫描 docs/ 下 160 篇核心知识库文档 + 3 个独立互动引擎页，建立规范路由与支柱元数据；
+ * 1. 扫描 docs/ 下 172 篇核心知识库文档 + 3 个独立互动引擎页，建立规范路由与支柱元数据；
  * 2. 剥离既有 BACKLINKS 区块、代码块与底部机械上下篇导航条，精准提取正文真实概念内链；
  * 3. 构建全站双向图谱（正向出链 outbound + 反向引用 inbound），跨支柱优先排序；
  * 4. 严格遵循隐私边界：公开 AI 研究页不渲染指向私享 Markdown 文档的链接（防 401 预取与搜索泄露）；
@@ -18,6 +18,7 @@ const DOCS_DIR = path.join(ROOT, 'docs')
 
 const TARGET_DIRS = [
   'selection',
+  'consumer',
   'brand',
   'strategy',
   'content',
@@ -59,11 +60,12 @@ const STANDALONE_PAGES = [
 ]
 
 const PILLAR_ORDER = {
-  selection: 1,
-  brand: 2,
-  strategy: 3,
-  content: 4,
-  ai: 5,
+  consumer: 1,
+  selection: 2,
+  brand: 3,
+  strategy: 4,
+  content: 5,
+  ai: 6,
 }
 
 const MAX_OUTBOUND = 10
@@ -75,6 +77,9 @@ function getPillar(route) {
   }
   if (route === '/product-selection' || route.startsWith('/selection/')) {
     return { id: 'selection', label: '选品与爆品', isPrivate: true }
+  }
+  if (route.startsWith('/consumer/')) {
+    return { id: 'consumer', label: '消费者研究', isPrivate: true }
   }
   if (route === '/content-science' || route.startsWith('/content/')) {
     return { id: 'content', label: '内容科学', isPrivate: true }

@@ -270,6 +270,8 @@ description: 深度拆解企业最小盈利模型、点线面乘法引擎、产�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/cognitive-bias-and-mental-account"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（02）：心理账户、认知偏差与峰终体验</span></a>
+<a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
 <a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
@@ -280,8 +282,6 @@ description: 深度拆解企业最小盈利模型、点线面乘法引擎、产�
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
 <a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
-<a class="jd-backlink-chip" href="/strategy/concepts-glossary"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">30 大核心经营与管理概念词典：战略、财务、激励、组织与用人全解</span></a>
-<a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
 </div>
 </div>
 </div>

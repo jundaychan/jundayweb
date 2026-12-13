@@ -204,13 +204,13 @@
 
     .glass-pill-nav {
       pointer-events: all;
-      width: min(980px, calc(100vw - 32px));
-      max-width: 980px;
+      width: min(1080px, calc(100vw - 24px));
+      max-width: 1080px;
       height: 54px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       padding: 0 10px 0 12px;
       border-radius: 999px;
       background: var(--pill-bg);
@@ -312,11 +312,17 @@
       color: var(--ink-secondary);
       font-size: 13.5px;
       font-weight: 500;
-      padding: 0 13px;
+      padding: 0 10px;
       border-radius: 999px;
       white-space: nowrap;
       flex-shrink: 0;
       transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    @media (max-width: 1120px) and (min-width: 861px) {
+      .glass-pill-nav { gap: 6px; padding: 0 8px 0 10px; }
+      .pill-links { gap: 1px; }
+      .pill-link { font-size: 13px; padding: 0 8px; }
     }
 
     .pill-link:hover {
@@ -2201,6 +2207,7 @@
         <a href="/guide/" class="pill-link">AI 研究</a>
         <a href="/strategy/" class="pill-link">战略研究</a>
         <a href="/product-selection" class="pill-link">选品与爆品</a>
+        <a href="/consumer/" class="pill-link">消费者研究</a>
         <a href="/content-science" class="pill-link is-active" aria-current="page">内容科学</a>
         <a href="/brand/" class="pill-link">品牌研究</a>
       </div>
@@ -2225,6 +2232,7 @@
     <a href="/min-profit-model">战略研究 · 企业最小盈利模型</a>
     <a href="/product-selection">选品与爆品 · 量化体检系统</a>
     <a href="/selection/">选品与爆品 · 15 篇选品守门 × 爆品进攻双段知识库</a>
+    <a href="/consumer/">消费者研究 · 12 篇行为心理与定量验证</a>
     <a href="/content-science" class="is-active">内容科学 · 14 要素拆解体系</a>
     <a href="/brand/">品牌研究 · 10 篇资产手册</a>
     <button type="button" id="mobileGateLockBtn" class="mobile-drawer-lock">

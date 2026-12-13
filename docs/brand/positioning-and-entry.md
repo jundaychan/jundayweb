@@ -204,18 +204,18 @@ description: 深度拆解自有消费品牌定位三要素（复购率、相对�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
+<a class="jd-backlink-chip" href="/consumer/five-senses-perception"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">五感通道与感官乘数效应 · 从大脑生理机制到线上五感还原</span></a>
+<a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
+<a class="jd-backlink-chip" href="/consumer/memory-and-retrieval"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">记忆与提取：为什么顾客刷到你 10 次，下单时还是忘了你</span></a>
+<a class="jd-backlink-chip" href="/consumer/schema-and-expectation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">心理图式、格式塔、符号学与消费预期偏差 · 掌控人脑的「翻译器」</span></a>
+<a class="jd-backlink-chip" href="/consumer/self-and-identity"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（01）：自我认同、身份符号与圈层外显</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-cases"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">14 大爆品实战案例大白话速查库：30 万小团队能直接抄啥、千万别碰啥</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/new-consumer-criteria"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">新消费品牌选品硬标准：说人话教小团队怎么绕开巨头捡肥肉</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
 <a class="jd-backlink-chip" href="/selection/visual-crossing-mot"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">视觉穿透与产品 IP：购前 6 秒留住人，把名字配色做成防抄资产</span></a>
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
-<a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
-<a class="jd-backlink-chip" href="/strategy/strategic-planning"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略规划全流程 · 从环境洞察到超级模型落地</span></a>
-<a class="jd-backlink-chip" href="/content/growth/launch-media-kol"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品上市期媒体与 KOL 投放方法论：节奏、阶梯与转化闭环</span></a>
-<a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
-<a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
-<a class="jd-backlink-chip" href="/brand/case-beauty-war"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜HFP × 新锐国货美妆的投放破局与复购拷问</span></a>
 </div>
 </div>
 </div>

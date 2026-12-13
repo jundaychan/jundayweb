@@ -176,8 +176,10 @@ description: 彻底拆掉直播间玄学“网感”和被动招商思维，用�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
+<a class="jd-backlink-chip" href="/consumer/involvement-and-risk"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费介入度与感知风险：为什么顾客嫌你贵，却又不敢买便宜货</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
 <a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>

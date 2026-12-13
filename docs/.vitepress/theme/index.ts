@@ -28,7 +28,7 @@ const theme: Theme = {
   enhanceApp({ router }) {
     if (typeof window === 'undefined') return
 
-    // 避免 VitePress usePrefetch 在未解锁公开页对受边缘 401 保护的四大私享柱 chunk 发起投机预取产生控制台噪音
+    // 避免 VitePress usePrefetch 在未解锁公开页对受边缘 401 保护的五大私享柱 chunk 发起投机预取产生控制台噪音
     const head = document.head as HTMLHeadElement & { __jdPrefetchGuard?: boolean }
     if (head && !head.__jdPrefetchGuard) {
       head.__jdPrefetchGuard = true
@@ -38,7 +38,7 @@ const theme: Theme = {
           !gateState.unlocked &&
           node instanceof HTMLLinkElement &&
           node.rel === 'prefetch' &&
-          /\/assets\/(?:chunks\/)?(?:content|strategy|brand|selection)[_-]/i.test(
+          /\/assets\/(?:chunks\/)?(?:content|strategy|brand|selection|consumer)[_-]/i.test(
             node.getAttribute('href') || '',
           )
         ) {

@@ -36,6 +36,14 @@ const inputRef = ref<HTMLInputElement | null>(null)
 
 const sectionCopy = computed(() => {
   const normalized = normalizeRoutePath(props.targetPath || '/content/')
+  if (normalized.startsWith('/consumer')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · CONSUMER RESEARCH OS',
+      title: '消费者研究与科学验证体系 · 私享访问',
+      subtitle:
+        '12 篇消费者行为心理 × 定性洞察 × 定量交叉验证手册、15 大营销概念对照总表与全球循证信源库仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/brand')) {
     return {
       eyebrow: 'PRIVATE ACCESS · BRAND RESEARCH & ASSET OS',
@@ -49,7 +57,7 @@ const sectionCopy = computed(() => {
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
       title: '选品与爆品产品学知识库 · 私享访问',
       subtitle:
-        '6 篇职业商品人选品微观十三讲、颈枕产品定义方法论与直播组品策略仅向受邀读者开放，请输入访问密码解锁进入。',
+        '15 篇选品守门 × 爆品进攻双段知识库（23 要素体检、科学定价四件套与战略大单品 14 案例）仅向受邀读者开放，请输入访问密码解锁进入。',
     }
   }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
@@ -249,7 +257,7 @@ onMounted(() => {
           {{ submitting ? '验证中...' : '解锁进入' }}
         </button>
 
-        <p class="jd-gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、内容科学与品牌研究全部四大私享板块</p>
+        <p class="jd-gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、消费者研究、内容科学与品牌研究全部五大私享板块</p>
       </form>
 
       <div class="jd-gate-footer">

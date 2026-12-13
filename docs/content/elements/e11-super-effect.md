@@ -400,6 +400,8 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/involvement-and-risk"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费介入度与感知风险：为什么顾客嫌你贵，却又不敢买便宜货</span></a>
+<a class="jd-backlink-chip" href="/consumer/schema-and-expectation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">心理图式、格式塔、符号学与消费预期偏差 · 掌控人脑的「翻译器」</span></a>
 <a class="jd-backlink-chip" href="/selection/traits-and-experience"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块二&amp;三（05–12）：说人话排掉库存配件暗雷，把货做成顺手又爽的爆品</span></a>
 <a class="jd-backlink-chip" href="/selection/visual-crossing-mot"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">视觉穿透与产品 IP：购前 6 秒留住人，把名字配色做成防抄资产</span></a>
 <a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
@@ -410,8 +412,6 @@ description: 超级效果不是普通效果，而是一个看了就想买的 101
 <a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
 <a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
 </div>
 </div>
 </div>

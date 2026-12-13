@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Functions 全局边缘安全中间件
  * 1. 全站防爬虫：下发 X-Robots-Tag 响应头，并主动拦截已知搜索/AI 爬虫 UA（放行 /robots.txt）
- * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、内容科学（/content-science*、/content*）与品牌研究（/brand*）四大私享支柱及对应 VitePress chunk
+ * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、消费者研究（/consumer*）、内容科学（/content-science*、/content*）与品牌研究（/brand*）五大私享支柱及对应 VitePress chunk
  *    实施 HttpOnly Cookie 边缘门控，未解锁直接返回 401 与 Junday Journal 小海豹解锁页，绝不泄露正文。
  */
 
@@ -139,7 +139,11 @@ function isProtectedAssetPath(normalizedPath: string): boolean {
     normalizedPath.startsWith('/assets/selection_') ||
     normalizedPath.startsWith('/assets/selection-') ||
     normalizedPath.startsWith('/assets/chunks/selection_') ||
-    normalizedPath.startsWith('/assets/chunks/selection-')
+    normalizedPath.startsWith('/assets/chunks/selection-') ||
+    normalizedPath.startsWith('/assets/consumer_') ||
+    normalizedPath.startsWith('/assets/consumer-') ||
+    normalizedPath.startsWith('/assets/chunks/consumer_') ||
+    normalizedPath.startsWith('/assets/chunks/consumer-')
   )
 }
 
@@ -169,6 +173,13 @@ function isProtectedPagePath(normalizedPath: string): boolean {
     normalizedPath === '/selection' ||
     normalizedPath === '/selection.html' ||
     normalizedPath.startsWith('/selection/')
+  ) {
+    return true
+  }
+  if (
+    normalizedPath === '/consumer' ||
+    normalizedPath === '/consumer.html' ||
+    normalizedPath.startsWith('/consumer/')
   ) {
     return true
   }
@@ -270,6 +281,14 @@ function getSectionCopy(targetPath: string): {
   subtitle: string
 } {
   const normalized = normalizePath(targetPath.split('?')[0].split('#')[0])
+  if (normalized.startsWith('/consumer')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · CONSUMER RESEARCH OS',
+      title: '消费者研究与科学验证体系 · 私享访问',
+      subtitle:
+        '12 篇消费者行为心理 × 定性洞察 × 定量交叉验证手册、15 大营销概念对照总表与全球循证信源库仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/brand')) {
     return {
       eyebrow: 'PRIVATE ACCESS · BRAND RESEARCH & ASSET OS',
@@ -911,7 +930,7 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
         <span id="gateSubmitLabel">解锁进入</span>
       </button>
 
-      <p class="gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、内容科学与品牌研究全部四大私享板块</p>
+      <p class="gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、消费者研究、内容科学与品牌研究全部五大私享板块</p>
     </form>
 
     <div class="gate-footer">

@@ -298,11 +298,25 @@ description: 说人话的选品与爆品全攻略总览：先把「上半场守�
 
 ---
 
-## 五、你是哪种情况？直接挑最快的一条路走
+## 五、科学选品与消费品数据权威信源（让选品也告别拍脑袋）
 
-- <strong>我想从 0 开始找赛道、挑产品、别亏本（老板 / 选品负责人）</strong>：老老实实顺着读完上半场 4 篇：[模块一（00–04）](/selection/thirteen-lessons) → [模块二&amp;三（05–12）](/selection/traits-and-experience) → [模块四（13–19）](/selection/seven-moats) → [模块五（20–23）](/selection/macro-and-pricing)，读完马上打开 [23 要素交互计算器](/product-selection) 把你的备选货拉进去算一遍账。
+好选品绝不是刷两天短视频凭直觉赌爆款，而是<strong>「商业基本面体检（23 要素）× 消费品科学定量验证 × 全球循证数据基准」</strong>的组合拳。建议选品与产品团队在开模压货前，重点对接以下权威信源与定量方法：
+
+- <strong>先跑定量验证四件套，再下工厂大货单</strong>：针对新品找价格带、定最终标价、测每个卖点到底值多少钱、以及戳穿问卷虚高意愿，直接去[模块五 · 科学选品与定价定量验证四件套（Van Westendorp / Gabor-Granger / 联合分析 / 假门测试）](/selection/macro-and-pricing)按步骤实操，并与[消费者研究 · 定性 × 定量交叉验证系统](/consumer/qual-quant-validation)双向互证。
+- <strong>全球科学选品与消费品数据五大信源库</strong>：
+  1. <strong><a href="https://www.marketingscience.info/" target="_blank" rel="noopener noreferrer">Ehrenberg-Bass Institute ↗</a></strong>：用全球百万家庭购买面板讲清品类渗透率、复购规律与品牌增长真相，避免选品时把“小众高复购幻觉”当成大盘刚需。
+  2. <strong><a href="https://nielseniq.com/global/en/insights/" target="_blank" rel="noopener noreferrer">NielsenIQ ↗</a> &amp; <a href="https://www.kantar.com/inspiration" target="_blank" rel="noopener noreferrer">Kantar（凯度）↗</a></strong>：全球消费品零售监测与家庭购买面板权威，专门用来核查品类渗透率、消费分级趋势与细分赛道真实增速（给 22 品类生命周期和 V7 增速门控提供宏观坐标系）。
+  3. <strong><a href="https://conjointly.com/guides/" target="_blank" rel="noopener noreferrer">Conjointly 定价与产品实验文档 ↗</a></strong>：把 Van Westendorp 价格敏感度、Gabor-Granger 价格梯级、选择型联合分析（CBC）写成傻瓜式实操指南，小团队不用博士学位也能算清“加这个功能顾客到底肯多掏几块钱”。
+  4. <strong><a href="https://baymard.com/blog/" target="_blank" rel="noopener noreferrer">Baymard Institute ↗</a></strong>：用大规模真实电商可用性测试告诉你，商品规格、SKU 组合、尺寸展示和退货政策怎么设计才不会把想买的顾客吓跑。
+  5. <strong><a href="https://cxl.com/blog/" target="_blank" rel="noopener noreferrer">CXL (ConversionXL) ↗</a></strong>：用硬核统计学教你设计选品假门测试（Fake Door）与主图详情页 A/B 赛马，彻底避开“样本太少误判爆品”的假阳性坑。
+
+---
+
+## 六、你是哪种情况？直接挑最快的一条路走
+
+- <strong>我想从 0 开始找赛道、挑产品、别亏本（老板 / 选品负责人）</strong>：老老实实顺着读完上半场 4 篇：[模块一（00–04）](/selection/thirteen-lessons) → [模块二&amp;三（05–12）](/selection/traits-and-experience) → [模块四（13–19）](/selection/seven-moats) → [模块五（20–23 与科学定价四件套）](/selection/macro-and-pricing)，读完马上打开 [23 要素交互计算器](/product-selection) 把你的备选货拉进去算一遍账。
 - <strong>产品底盘已经过关，我想把它改造成高毛利爆品（产品负责人 / 品牌主理人）</strong>：直接进下半场：[爆品总纲与痛点战](/selection/blockbuster-ccppr) → [价值锚与尖叫公式](/selection/value-anchor-scream) → [视觉穿越与 MOT](/selection/visual-crossing-mot) → [131 表达与 PK 营销](/selection/expression-131-pk) → [热启动与融合总控](/selection/hot-launch-fusion)，再配合 [生产工作台](https://xuanpin.junday.net) 跑出落地脚本。
-- <strong>我想搞定直播间排品、周期定价，或者打通全站打法</strong>：直接看 [直播电商选品](/selection/live-commerce-selection) 和 [消费周期定价](/selection/consumption-cycles)；再顺手联动站内另外四大板块——去 [战略研究](/strategy/) 算盈利大账、去 [内容科学](/content-science) 学怎么拍爆款视频、去 [品牌研究](/brand/) 学把爆品沉淀成长期心智、去 [AI 研究](/guide/) 用 AI 帮你快速扒竞品差评。
+- <strong>我想搞定直播间排品、周期定价，或者打通全站打法</strong>：直接看 [直播电商选品](/selection/live-commerce-selection) 和 [消费周期定价](/selection/consumption-cycles)；再顺手联动站内另外五大支柱——去 [消费者研究](/consumer/) 吃透买单背后的活人心理与定量实验、去 [战略研究](/strategy/) 算盈利大账、去 [内容科学](/content-science) 学怎么拍爆款视频、去 [品牌研究](/brand/) 学把爆品沉淀成长期心智、去 [AI 研究](/guide/) 用 AI 帮你快速扒竞品差评。
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -319,16 +333,18 @@ description: 说人话的选品与爆品全攻略总览：先把「上半场守�
 <a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
 <a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
+<a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
+<a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
 <a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
-<a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
+<a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>

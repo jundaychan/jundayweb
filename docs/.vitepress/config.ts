@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'zh-CN',
   title: 'Junday',
-  description: '以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究',
+  description: '以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 消费者研究 × 内容科学 × 品牌研究',
 
   head: [
     ['meta', { name: 'robots', content: 'noindex, nofollow, noarchive, nosnippet, noimageindex' }],
@@ -12,18 +12,18 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
     ['meta', { name: 'author', content: 'Junday' }],
-    ['meta', { name: 'keywords', content: 'Junday, AI驱动消费品创新, AI研究, AI商业指南, 战略研究, 最小盈利模型, 选品与爆品, 消费品选品量化体检, 内容科学, 14要素内容营销, 品牌研究, 品牌资产与心智溢价' }],
+    ['meta', { name: 'keywords', content: 'Junday, AI驱动消费品创新, AI研究, AI商业指南, 战略研究, 最小盈利模型, 选品与爆品, 消费品选品量化体检, 消费者研究, 消费者行为学, 定性定量验证, 内容科学, 14要素内容营销, 品牌研究, 品牌资产与心智溢价' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Junday' }],
-    ['meta', { property: 'og:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究' }],
-    ['meta', { property: 'og:description', content: '打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，涵盖 AI 研究、战略研究、选品与爆品、内容科学、品牌研究五大核心专栏。' }],
+    ['meta', { property: 'og:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 消费者研究 × 内容科学 × 品牌研究' }],
+    ['meta', { property: 'og:description', content: '打造以 AI 驱动的消费品创新公司：以五种长期底层能力为护城河，涵盖 AI 研究、战略研究、选品与爆品、消费者研究、内容科学、品牌研究六大核心专栏。' }],
     ['meta', { property: 'og:url', content: 'https://junday.net/' }],
     ['meta', { property: 'og:image', content: 'https://junday.net/og-image.png' }],
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究' }],
-    ['meta', { name: 'twitter:description', content: '以 AI 驱动的消费品创新：AI 研究 × 战略研究 × 选品与爆品 × 内容科学 × 品牌研究五大核心专栏。' }],
+    ['meta', { name: 'twitter:title', content: 'Junday — 以 AI 驱动的消费品创新 · AI 研究 × 战略研究 × 选品与爆品 × 消费者研究 × 内容科学 × 品牌研究' }],
+    ['meta', { name: 'twitter:description', content: '以 AI 驱动的消费品创新：AI 研究 × 战略研究 × 选品与爆品 × 消费者研究 × 内容科学 × 品牌研究六大核心专栏。' }],
     ['meta', { name: 'twitter:image', content: 'https://junday.net/og-image.png' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
@@ -44,7 +44,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'Junday',
 
-    // 导航栏：全站锁死一致的「首页 + 五大核心专栏」悬浮玻璃药丸统一架构
+    // 导航栏：全站锁死一致的「首页 + 六大核心支柱」悬浮玻璃药丸统一架构
     nav: [
       { text: '首页', link: '/' },
       {
@@ -118,6 +118,44 @@ export default defineConfig({
           { text: '14 大经典案例库', link: '/selection/blockbuster-cases', target: '_self' },
           { text: '23 要素量化体检', link: '/product-selection', target: '_self' },
           { text: 'xuanpin 工作台 ↗', link: 'https://xuanpin.junday.net' },
+        ],
+      },
+      {
+        text: '消费者研究',
+        activeMatch: '^/consumer',
+        items: [
+          {
+            text: '总览与交叉验证',
+            items: [
+              { text: '消费者研究总纲', link: '/consumer/', target: '_self' },
+              { text: '定性 × 定量交叉验证系统', link: '/consumer/qual-quant-validation', target: '_self' },
+            ],
+          },
+          {
+            text: '五感与注意预期',
+            items: [
+              { text: '五感通道与感官乘数', link: '/consumer/five-senses-perception', target: '_self' },
+              { text: '感觉阈限与注意力突围', link: '/consumer/threshold-and-attention', target: '_self' },
+              { text: '图式、格式塔与预期偏差', link: '/consumer/schema-and-expectation', target: '_self' },
+            ],
+          },
+          {
+            text: '学习记忆与介入度风险',
+            items: [
+              { text: '学习与条件反射', link: '/consumer/learning-and-conditioning', target: '_self' },
+              { text: '记忆与提取线索', link: '/consumer/memory-and-retrieval', target: '_self' },
+              { text: '动机与情绪冲突', link: '/consumer/motivation-and-emotion', target: '_self' },
+              { text: '消费介入度与感知风险', link: '/consumer/involvement-and-risk', target: '_self' },
+            ],
+          },
+          {
+            text: '自我心理账户与决策路径',
+            items: [
+              { text: '自我概念与身份表达', link: '/consumer/self-and-identity', target: '_self' },
+              { text: '认知偏见与心理账户', link: '/consumer/cognitive-bias-and-mental-account', target: '_self' },
+              { text: '7 段决策路径与人群细分', link: '/consumer/decision-path-and-segmentation', target: '_self' },
+            ],
+          },
         ],
       },
       {
@@ -641,6 +679,46 @@ export default defineConfig({
         },
       ],
 
+      // === 消费者研究 · 心理机制 × 定性洞察 × 定量验证体系（4 分组 12 篇全量侧边栏） ===
+      '/consumer/': [
+        {
+          text: '分组一 · 总纲与科学验证（2 篇）',
+          collapsed: false,
+          items: [
+            { text: '消费者研究总纲', link: '/consumer/' },
+            { text: '定性 × 定量交叉验证系统', link: '/consumer/qual-quant-validation' },
+          ],
+        },
+        {
+          text: '分组二 · 感觉、注意与知觉（3 篇）',
+          collapsed: false,
+          items: [
+            { text: '五感通道与感官乘数', link: '/consumer/five-senses-perception' },
+            { text: '感觉阈限与注意力突围', link: '/consumer/threshold-and-attention' },
+            { text: '图式、格式塔与预期偏差', link: '/consumer/schema-and-expectation' },
+          ],
+        },
+        {
+          text: '分组三 · 学习、记忆与介入度风险（4 篇）',
+          collapsed: false,
+          items: [
+            { text: '学习与条件反射', link: '/consumer/learning-and-conditioning' },
+            { text: '记忆与提取线索', link: '/consumer/memory-and-retrieval' },
+            { text: '动机与情绪冲突', link: '/consumer/motivation-and-emotion' },
+            { text: '消费介入度与感知风险', link: '/consumer/involvement-and-risk' },
+          ],
+        },
+        {
+          text: '分组四 · 自我、心理账户与决策路径（3 篇）',
+          collapsed: false,
+          items: [
+            { text: '自我概念与身份表达', link: '/consumer/self-and-identity' },
+            { text: '认知偏见与心理账户', link: '/consumer/cognitive-bias-and-mental-account' },
+            { text: '7 段决策路径与人群细分', link: '/consumer/decision-path-and-segmentation' },
+          ],
+        },
+      ],
+
       // === 内容营销科学体系（51 篇全量侧边栏） ===
       '/content/': [
         {
@@ -781,12 +859,13 @@ export default defineConfig({
       provider: 'local',
       options: {
         _render(src, env, md) {
-          // 排除受密码保护的四大私享目录（/content/、/strategy/、/brand/、/selection/），防止经公开搜索索引泄露正文
+          // 排除受密码保护的五大私享目录（/content/、/strategy/、/brand/、/selection/、/consumer/），防止经公开搜索索引泄露正文
           if (
             env.relativePath.startsWith('content/') ||
             env.relativePath.startsWith('strategy/') ||
             env.relativePath.startsWith('brand/') ||
-            env.relativePath.startsWith('selection/')
+            env.relativePath.startsWith('selection/') ||
+            env.relativePath.startsWith('consumer/')
           ) {
             return ''
           }

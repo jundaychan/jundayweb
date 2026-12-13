@@ -55,7 +55,10 @@ export function isProtectedContentRoute(rawPath: string): boolean {
     p.startsWith('/brand/') ||
     p === '/selection' ||
     p === '/selection.html' ||
-    p.startsWith('/selection/')
+    p.startsWith('/selection/') ||
+    p === '/consumer' ||
+    p === '/consumer.html' ||
+    p.startsWith('/consumer/')
   )
 }
 
@@ -80,6 +83,9 @@ export function isAnyProtectedRoute(rawPath: string): boolean {
     p === '/selection' ||
     p === '/selection.html' ||
     p.startsWith('/selection/') ||
+    p === '/consumer' ||
+    p === '/consumer.html' ||
+    p.startsWith('/consumer/') ||
     p === '/brand' ||
     p === '/brand.html' ||
     p.startsWith('/brand/')

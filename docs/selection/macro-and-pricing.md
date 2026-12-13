@@ -214,7 +214,24 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 
 ---
 
-## 五、上半场守门（00–23）最后总检：过关就去造爆品！
+## 五、科学选品与定价定量验证四件套（告别拍脑袋定价与赌库存）
+
+懂了上面 6 个定价段位后，小团队最常卡壳的问题来了：<strong>「我知道该定在便宜带里卖稍贵，可具体标 79、99 还是 129？多加一个真丝面料或礼盒设计，顾客到底肯多掏 20 块还是只肯加 3 块？大货压下去之前怎么知道不是老板一厢情愿？」</strong>
+
+千万别在会议室里吵架拍脑袋，也别拿一句“你愿出多少钱买这个”去发粗糙问卷（详见[消费者研究 · 定性 × 定量交叉验证系统](/consumer/qual-quant-validation)——学术元分析早就证明，口头问卷付费意愿平均高估约 20%）。全球成熟消费品公司最常用的<strong>工业级科学验证四件套</strong>，小团队花几千块、一周内就能全套跑完：
+
+| 科学工具 | 大白话怎么干 | 最适合解决什么问题 | 小团队怎么低成本落地 |
+| --- | --- | --- | --- |
+| <strong>1. Van Westendorp 价格敏感度测试（PSM）</strong> | 绝对不问“你愿出多少钱”，而是给看产品概念后只问 4 个问题：<br/>① 便宜到<strong>怀疑是假货/劣质</strong>的价格？<br/>② 觉得<strong>很划算、捡到宝</strong>的价格？<br/>③ 觉得<strong>有点贵、但还会考虑</strong>的价格？<br/>④ <strong>贵到绝不可能买</strong>的价格？ | <strong>新品冷启动找心理价格带</strong>（直接画出“可接受价格区间”与“最优心理定价点”，避免标太低显廉价或标太高没人理） | 找 100–200 名目标真实买家填 4 题线上问卷，把 4 条累计百分比曲线画在同一张图上，看交叉点直接锁定合理价格区间 |
+| <strong>2. Gabor-Granger 价格梯级测试</strong> | 给具体报价（比如 99 元）问买不买；答买就往上跳一档（119 元）再问，答不买就往下跳一档（79 元）再问，直到测出每个人愿意掏钱的最高上限 | <strong>已有大致区间后精准定最终标价</strong>（直接跑出“不同定价下的销量曲线 × 总收入/总毛利最大化价格点”） | 跑完 PSM 锁定 69–139 元区间后，切出 5 个具体价格档（如 79/99/119/129/139），算清 <code>成交率 × 单单真净利</code> 哪个档总利润最厚 |
+| <strong>3. 选择型联合分析（Choice-Based Conjoint, CBC）</strong> | 不让用户给单一功能打分（因为人人都会勾选“全都要”），而是<strong>模拟真实货架</strong>：把你的产品和竞品随机拼成“材质 × 规格 × 卖点 × 价格”多组卡片，让用户每次必须 3 选 1 或选“都不买” | <strong>算清每个卖点到底值多少钱（部分价值效用）</strong>，彻底杜绝“老板觉得升级值 50 块，顾客只愿多加 3 块”的伪升级浪费 | 借 Conjointly 等工具做 8–10 组货架多选一卡片，直接算出各属性溢价贡献——发现某项高成本工艺只加 2 块钱支付意愿，开模前当场砍掉！ |
+| <strong>4. 假门测试（Fake Door / Painted Door Test）</strong> | <strong>开模压货前最硬核的真行为验证！</strong>货还没大批量生产，先做好逼真的主图、短视频和落地详情页，投 1,000–3,000 元精准小预算测真实点击、加购或“立即预订”按钮（点击后礼貌弹出：“新品首批打磨生产中，留资登记享早鸟 8 折与优先发货通知”） | <strong>用真手指投票戳穿问卷高估 20% 的水分！</strong>把嘴上说会买（宣称偏好）直接升级为真动作投票（显示偏好） | 平行跑 2–3 组不同卖点或不同价格档的假门页（遵循[科学验证四大防翻车红线](/consumer/qual-quant-validation)），点击率与预约留资率显著跑赢基准线，再给工厂打大货定金 |
+
+> <strong>小团队实战黄金顺序（省掉 80% 压货学费）</strong>：先用 <strong>Van Westendorp（PSM）</strong>摸出心理价格带 → 用 <strong>Gabor-Granger</strong> 或 <strong>联合分析（CBC）</strong>砍掉没人买单的伪升级功能、锁死最赚钱的卖点与标价 → 最后在给工厂打大货款前，花 2,000 元跑一轮<strong>假门测试（Fake Door）</strong>看真实点击与预约率。四关过完再开模备货，你的选品就从“赌博”正式升级成了“科学工程”。
+
+---
+
+## 六、上半场守门（00–23）最后总检：过关就去造爆品！
 
 到这里，上半场 23 个选品体检项全部用大白话过完了！掏出第一分模具费或备货金前，拿你的备选产品过完这 5 关：
 
@@ -236,9 +253,10 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
+<a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
 <a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
@@ -248,19 +266,20 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">11</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
+<a class="jd-backlink-chip" href="/consumer/cognitive-bias-and-mental-account"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（02）：心理账户、认知偏差与峰终体验</span></a>
+<a class="jd-backlink-chip" href="/consumer/involvement-and-risk"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费介入度与感知风险：为什么顾客嫌你贵，却又不敢买便宜货</span></a>
+<a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
+<a class="jd-backlink-chip" href="/consumer/schema-and-expectation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">心理图式、格式塔、符号学与消费预期偏差 · 掌控人脑的「翻译器」</span></a>
+<a class="jd-backlink-chip" href="/consumer/self-and-identity"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（01）：自我认同、身份符号与圈层外显</span></a>
+<a class="jd-backlink-chip" href="/consumer/threshold-and-attention"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">感觉阈限、韦伯定律与注意力突围 · 跨过大脑三道过滤闸门</span></a>
 <a class="jd-backlink-chip" href="/brand/case-consumption-waves"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜消费升级与降级并存周期的品牌跃迁机会</span></a>
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
 <a class="jd-backlink-chip" href="/strategy/strategic-planning"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略规划全流程 · 从环境洞察到超级模型落地</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
-<a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
-<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
-<a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
-<a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
-<a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
-<a class="jd-backlink-chip" href="/selection/value-anchor-scream"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">产品核心战：价值锚、尖叫值公式与 10 级防抄护城河</span></a>
 </div>
 </div>
 </div>
