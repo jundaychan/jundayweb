@@ -939,6 +939,11 @@ onUnmounted(() => {
                 <span class="live-dot"></span>
                 <span>INTERACTIVE 3D FIELD · 移动或点击触发赤陶脉冲</span>
               </span>
+              <a href="/methodology" class="hero-methodology-pill">
+                <span class="hero-meth-badge">公开免密</span>
+                <span>一页看透：7 步全景方法论</span>
+                <span aria-hidden="true">↗</span>
+              </a>
             </div>
 
             <h1 class="hero-giant-headline" data-cursor="giant">
@@ -2834,6 +2839,48 @@ onUnmounted(() => {
 
 .hero-kicker-row {
   margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-methodology-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 34px;
+  padding: 0 14px 0 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #B84A39 0%, #C96839 58%, #D9A03E 100%);
+  color: #FAF7F0;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid rgba(217, 160, 62, 0.55);
+  box-shadow: 0 8px 22px rgba(184, 74, 57, 0.24);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.hero-methodology-pill:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 28px rgba(184, 74, 57, 0.34);
+}
+
+.hero-meth-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: rgba(23, 22, 20, 0.22);
+  color: #FFF6E0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .hero-live-pill {
