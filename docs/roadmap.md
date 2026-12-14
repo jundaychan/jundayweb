@@ -741,8 +741,10 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
+<a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
 <a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
 <a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
 <a class="jd-backlink-chip" href="/guide/what-is-ai"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 AI：消费品与商业操盘手的底层认知课</span></a>

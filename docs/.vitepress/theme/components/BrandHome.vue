@@ -1629,6 +1629,16 @@ onUnmounted(() => {
                   </svg>
                   <span>AI 商业指南</span>
                 </a>
+                、拆解 Orca / T3 / Linear / Factory 的
+                <a href="/ai-org/" class="inline-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="4" r="2" stroke="currentColor" stroke-width="1.3" />
+                    <circle cx="3.5" cy="12" r="1.8" stroke="currentColor" stroke-width="1.3" />
+                    <circle cx="12.5" cy="12" r="1.8" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M6.8 5.6 4.5 10.4M9.2 5.6l2.3 4.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+                  </svg>
+                  <span>AI 组织与工具哲学</span>
+                </a>
                 与
                 <a href="/roadmap" class="inline-badge">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">

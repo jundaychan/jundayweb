@@ -870,9 +870,12 @@ RICE分数 = (Reach × Impact × Confidence) / Effort
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/agent-skills/recommended"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">热门 Skills 与开源模板推荐（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
+<a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
+<a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
 <a class="jd-backlink-chip" href="/models/text"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">文字与推理模型（2026.12）：国产四大主力与海外三大旗舰选型</span></a>
 <a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>

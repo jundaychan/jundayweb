@@ -240,9 +240,12 @@ description: Junday 消费者研究专栏总览：用大白话打通消费者行
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/ai-org/consumer-company-blueprint"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">落地消费品公司蓝图：20 人小团队怎么用这套工具哲学干出 200 人的战斗力？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
+<a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
 <a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
 </div>

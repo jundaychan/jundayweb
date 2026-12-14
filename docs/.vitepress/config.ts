@@ -49,8 +49,17 @@ export default defineConfig({
       { text: '首页', link: '/' },
       {
         text: 'AI 研究',
-        activeMatch: '^/(guide|roadmap|concepts|prompts|practice|ai100|aicode100|tools|models|agent-skills|mcp|rag|agent-guide|agent-harness|workflow|ai-landing|ecommerce|digest|sources|faq|consulting|about)',
+        activeMatch: '^/(guide|roadmap|concepts|prompts|practice|ai100|aicode100|tools|models|agent-skills|mcp|rag|agent-guide|agent-harness|workflow|ai-landing|ai-org|ecommerce|digest|sources|faq|consulting|about)',
         items: [
+          {
+            text: 'AI 组织与工具哲学（道）',
+            items: [
+              { text: '拆顶尖工具看懂公司管理', link: '/ai-org/' },
+              { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+              { text: 'AI 时代 6 条组织管理铁律', link: '/ai-org/six-org-principles' },
+              { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
+            ],
+          },
           {
             text: '路线与学会对话',
             items: [
@@ -192,6 +201,20 @@ export default defineConfig({
     sidebar: {
       // === 阶段一：学会对话 ===
       '/guide/': [
+        {
+          text: '公司级 AI 管理与工具哲学（8 篇）',
+          collapsed: false,
+          items: [
+            { text: '总纲：顶尖 AI 工具即组织哲学', link: '/ai-org/' },
+            { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+            { text: '拆解 T3 Code：中立调度台防绑死', link: '/ai-org/t3-control-plane' },
+            { text: '拆解 Linear：信息底座与审核瓶颈', link: '/ai-org/linear-context-and-review' },
+            { text: '拆解 Factory：外环归人、内环归 AI', link: '/ai-org/factory-outer-inner-loop' },
+            { text: '四大工具总对标与 6 条组织铁律', link: '/ai-org/six-org-principles' },
+            { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
+            { text: '管理者新职责与新 KPI 实操手册', link: '/ai-org/manager-playbook' },
+          ],
+        },
         {
           text: '入门指南',
           items: [
@@ -539,6 +562,20 @@ export default defineConfig({
       ],
       '/ai-landing/': [
         {
+          text: '公司级 AI 管理与工具哲学（8 篇）',
+          collapsed: false,
+          items: [
+            { text: '总纲：顶尖 AI 工具即组织哲学', link: '/ai-org/' },
+            { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+            { text: '拆解 T3 Code：中立调度台防绑死', link: '/ai-org/t3-control-plane' },
+            { text: '拆解 Linear：信息底座与审核瓶颈', link: '/ai-org/linear-context-and-review' },
+            { text: '拆解 Factory：外环归人、内环归 AI', link: '/ai-org/factory-outer-inner-loop' },
+            { text: '四大工具总对标与 6 条组织铁律', link: '/ai-org/six-org-principles' },
+            { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
+            { text: '管理者新职责与新 KPI 实操手册', link: '/ai-org/manager-playbook' },
+          ],
+        },
+        {
           text: '企业落地AI实战',
           items: [
             { text: '概览', link: '/ai-landing/index' },
@@ -555,6 +592,33 @@ export default defineConfig({
           items: [
             { text: 'AI Agent 是什么', link: '/concepts/agents' },
             { text: 'Agent Harness', link: '/agent-harness/index' },
+          ],
+        },
+      ],
+      '/ai-org/': [
+        {
+          text: '公司级 AI 管理与工具哲学（8 篇）',
+          collapsed: false,
+          items: [
+            { text: '总纲：顶尖 AI 工具即组织哲学', link: '/ai-org/' },
+            { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+            { text: '拆解 T3 Code：中立调度台防绑死', link: '/ai-org/t3-control-plane' },
+            { text: '拆解 Linear：信息底座与审核瓶颈', link: '/ai-org/linear-context-and-review' },
+            { text: '拆解 Factory：外环归人、内环归 AI', link: '/ai-org/factory-outer-inner-loop' },
+            { text: '四大工具总对标与 6 条组织铁律', link: '/ai-org/six-org-principles' },
+            { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
+            { text: '管理者新职责与新 KPI 实操手册', link: '/ai-org/manager-playbook' },
+          ],
+        },
+        {
+          text: '延伸阅读 · AI 研究实战体系',
+          collapsed: false,
+          items: [
+            { text: 'AI 商业指南首页', link: '/guide/' },
+            { text: '4 阶段学习路线', link: '/roadmap' },
+            { text: '企业落地 AI 实战', link: '/ai-landing/index' },
+            { text: 'Agent Harness 架构', link: '/agent-harness/index' },
+            { text: '电商 AI 实战', link: '/ecommerce/index' },
           ],
         },
       ],

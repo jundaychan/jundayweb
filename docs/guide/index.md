@@ -9,7 +9,10 @@ hero:
   tagline: 《AI 商业指南》· 2026 年 12 月全量焕新。面向消费品创始人、品牌主理人与业务操盘手：从对话基础到多 Agent 并发编排，200+ 核心概念、模型工具实测与可复用工程手册，全部开源免费。
   actions:
     - theme: brand
-      text: 开始 4 阶段学习路线 →
+      text: AI 组织与工具哲学（道）→
+      link: /ai-org/
+    - theme: alt
+      text: 4 阶段学习路线
       link: /roadmap
     - theme: alt
       text: 2026.12 模型选型矩阵
@@ -17,9 +20,6 @@ hero:
     - theme: alt
       text: 选品量化体检 ↗
       link: /product-selection
-    - theme: alt
-      text: 内容营销科学 ↗
-      link: /content-science
 
 features:
   - title: "4 阶段 × 6 步，跳出聊天框困局"
@@ -433,7 +433,7 @@ features:
     <div class="tldr-item tone-moss">
       <div class="tldr-kicker">03 / TAKEAWAY</div>
       <h3>看完立刻能拿走</h3>
-      <p>1 张 2026.12 角色模型抄作业表、4 阶段落地路线图、28 套即拿即用商业提示词，以及接入选品与内容科学的实操入口。</p>
+      <p>1 张 2026.12 角色模型抄作业表、4 阶段落地路线图、28 套即拿即用商业提示词，以及<a href="/ai-org/" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;border-bottom:1px solid var(--vp-c-brand-1);">8 篇《AI 组织与工具哲学》</a>——帮你从个人提效的「术」跃迁到拆解 Orca / T3 / Linear / Factory 的公司级「道」。</p>
     </div>
   </div>
   <figure class="jd-concept-figure">

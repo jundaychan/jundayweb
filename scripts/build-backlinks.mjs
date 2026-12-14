@@ -3,7 +3,7 @@
  * build-backlinks.mjs — junday.net 全站确定性双向概念链接网构建器
  *
  * 功能：
- * 1. 扫描 docs/ 下 172 篇核心知识库文档 + 3 个独立互动引擎页，建立规范路由与支柱元数据；
+ * 1. 扫描 docs/ 下 180 篇核心知识库文档 + 3 个独立互动引擎页，建立规范路由与支柱元数据；
  * 2. 剥离既有 BACKLINKS 区块、代码块与底部机械上下篇导航条，精准提取正文真实概念内链；
  * 3. 构建全站双向图谱（正向出链 outbound + 反向引用 inbound），跨支柱优先排序；
  * 4. 严格遵循隐私边界：公开 AI 研究页不渲染指向私享 Markdown 文档的链接（防 401 预取与搜索泄露）；
@@ -33,6 +33,7 @@ const TARGET_DIRS = [
   'agent-guide',
   'agent-harness',
   'ai-landing',
+  'ai-org',
   'ecommerce',
 ]
 
@@ -86,6 +87,9 @@ function getPillar(route) {
   }
   if (route.startsWith('/brand/')) {
     return { id: 'brand', label: '品牌研究', isPrivate: true }
+  }
+  if (route.startsWith('/ai-org/')) {
+    return { id: 'ai', label: 'AI 研究', isPrivate: false }
   }
   return { id: 'ai', label: 'AI 研究', isPrivate: false }
 }

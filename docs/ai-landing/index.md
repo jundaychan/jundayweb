@@ -1,6 +1,6 @@
 # 企业落地 AI 实战：从工具采购到真实 ROI
 
-> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：近 90% 的企业都在「买 AI」，但真正拿回可衡量利润的不到 10%——本系列剥离技术黑话与焦虑营销，结合 Anthropic、OpenAI、吴恩达 DeepLearning.AI 与全球标杆企业实录，给创始人一套 **选模型、用 Agent、算账单、设内部 FDE、避开 10 大死坑** 的落地手册。
+> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：近 90% 的企业都在「买 AI」，但真正拿回可衡量利润的不到 10%——本系列剥离技术黑话与焦虑营销，结合 Anthropic、OpenAI、吴恩达 DeepLearning.AI 与全球标杆企业实录，给创始人一套 **选模型、用 Agent、算账单、设内部 FDE、避开 10 大死坑** 的落地手册。如果你已经跑通单点提效，想从个人用工具的「术」进一步跃迁到拆解 Orca / T3 Code / Linear / Factory 的公司级组织管理之「道」，推荐直接精读重磅新专题 **[AI 组织与工具哲学（8 篇全解）](/ai-org/)**。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：为什么 95% 企业 AI 项目没有回报？">
@@ -41,6 +41,7 @@
 
 ## 下一步去哪
 
+- 跃迁公司级管理之「道」：[AI 组织与工具哲学：拆解 Orca / T3 / Linear / Factory 看懂公司管理](/ai-org/)
 - 按顺序开读第一篇：[Agent 篇：企业如何用好智能体](/ai-landing/agents)
 - 消费品与电商垂类直接看：[电商 AI 实战概览](/ecommerce/index)
 - 技术侧配套架构：[Agent Harness 实战系列](/agent-harness/index)
@@ -53,8 +54,9 @@
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-landing/agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 篇：企业如何用好 AI 智能体</span></a>
 <a class="jd-backlink-chip" href="/ai-landing/llm"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">大模型篇：选对组合、降级省钱与上下文工程</span></a>
 <a class="jd-backlink-chip" href="/ai-landing/productivity"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提效篇：真实数据与企业 AI 投资回报自算表</span></a>
@@ -66,10 +68,15 @@
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/agent-guide/production"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 上生产：监控、降本路由、沙箱与故障预案</span></a>
 <a class="jd-backlink-chip" href="/agent-harness/what"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 的 11 个核心组件与长程防失忆架构</span></a>
+<a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
+<a class="jd-backlink-chip" href="/ai-org/consumer-company-blueprint"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">落地消费品公司蓝图：20 人小团队怎么用这套工具哲学干出 200 人的战斗力？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
+<a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
 <a class="jd-backlink-chip" href="/ecommerce/management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">组织管理与智能体：把个人手感沉淀为公司数字资产</span></a>
 <a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
 </div>
