@@ -227,13 +227,13 @@ description: Junday 品牌研究专栏总览：解构消费品商业底层四流
 <a class="jd-backlink-chip" href="/content/growth/four-promotion-models"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">四种基本促销形式底层原理：如何放量且不伤品牌价格锚点</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/pyramid-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素金字塔 2.0</span></a>
 <a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
 <a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">

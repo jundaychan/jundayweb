@@ -14,6 +14,8 @@ hero:
     - theme: alt
       text: 7 步全景方法论 ↗
       link: /methodology
+      rel: external
+      target: _self
     - theme: alt
       text: 4 阶段学习路线
       link: /roadmap
@@ -46,6 +48,8 @@ features:
     details: "AI 研究提供工程与工具杠杆，与《选品量化体检》和《内容营销科学》深度咬合，打造以 AI 驱动的消费品创新公司。"
     link: /content-science
     linkText: 进入内容科学
+    rel: external
+    target: _self
 ---
 
 <style>
@@ -560,7 +564,7 @@ features:
     <p class="subtitle">学完 AI 技术选择后，立刻落到「全景方法论、选品、内容、盈利模型」四个直接决定现金流的战场</p>
   </div>
   <div style="margin:0 0 16px;">
-    <a href="/methodology" class="tool-portal-card" style="border-color:rgba(184,74,57,0.38);">
+    <a href="/methodology" rel="external" target="_self" class="tool-portal-card" style="border-color:rgba(184,74,57,0.38);">
       <div>
         <span class="tool-portal-kicker">MASTER PLAYBOOK · 公开免密 · 全站一页串联</span>
         <h3>从 0 到 10 亿：AI 驱动消费品创新的 7 步全景方法论</h3>
@@ -570,7 +574,7 @@ features:
     </a>
   </div>
   <div class="tools-matrix">
-    <a href="/product-selection" class="tool-portal-card">
+    <a href="/product-selection" rel="external" target="_self" class="tool-portal-card">
       <div>
         <span class="tool-portal-kicker">OS 01 · PRODUCT SELECTION</span>
         <h3>消费品选品量化体检</h3>
@@ -578,7 +582,7 @@ features:
       </div>
       <span class="tool-portal-cta">进入选品与爆品 ↗</span>
     </a>
-    <a href="/content-science" class="tool-portal-card">
+    <a href="/content-science" rel="external" target="_self" class="tool-portal-card">
       <div>
         <span class="tool-portal-kicker">OS 02 · CONTENT SCIENCE</span>
         <h3>内容营销科学 · 14 要素</h3>
@@ -586,7 +590,7 @@ features:
       </div>
       <span class="tool-portal-cta">进入内容科学 ↗</span>
     </a>
-    <a href="/min-profit-model" class="tool-portal-card">
+    <a href="/min-profit-model" rel="external" target="_self" class="tool-portal-card">
       <div>
         <span class="tool-portal-kicker">OS 03 · PROFIT MODEL</span>
         <h3>企业最小盈利模型</h3>

@@ -279,7 +279,7 @@ description: 40 条一线高阶反直觉内容技巧、跨品类搬运地图、�
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">78 条行业黑话与内部术语词典</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/production-sop"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容制作流程 SOP</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>

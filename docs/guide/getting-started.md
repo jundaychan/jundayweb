@@ -139,8 +139,8 @@ MIT 实证指出 **95% 的企业 AI 项目没有财务回报**，头号死因就
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/prompts/business"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">商业决策角色系统提示词（8 套完整高管大脑）</span></a>
 <a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
 <a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>

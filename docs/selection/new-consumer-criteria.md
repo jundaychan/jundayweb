@@ -162,7 +162,7 @@ description: 面向小预算消费品创业团队的大白话选品指南：怎�
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/traits-and-experience"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块二&amp;三（05–12）：说人话排掉库存配件暗雷，把货做成顺手又爽的爆品</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
 </div>
 </div>

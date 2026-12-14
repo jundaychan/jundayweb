@@ -189,7 +189,7 @@ description: 用大白话打通选品与爆品全链路总控：讲透上市前 
 <a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>
 <a class="jd-backlink-chip" href="/brand/private-domain-and-loyalty"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新锐品牌私域流量真相与电商客户忠诚度模型</span></a>
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
-<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
 <a class="jd-backlink-chip" href="/strategy/membership-economics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">会员制电商底层经济学：什么企业适合做付费会员？</span></a>
 </div>

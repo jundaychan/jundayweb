@@ -226,7 +226,7 @@ description: 把「一条爆款视频」拆成可命名、可统计、可单独�
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
 <a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/overview/quick-card"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">一页速查卡</span></a>
 <a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
 <a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>

@@ -169,10 +169,10 @@ description: 彻底拆掉直播间玄学“网感”和被动招商思维，用�
 <a class="jd-backlink-chip" href="/content/growth/douyin-live-conversion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">抖音兴趣电商与直播间销售转化模型全解</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
 <a class="jd-backlink-chip" href="/content/growth/four-promotion-models"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">四种基本促销形式底层原理：如何放量且不伤品牌价格锚点</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/brand/user-mindset-and-expectation"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">消费预期管理、用户兴奋度曲线与自传播动机</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">

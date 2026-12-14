@@ -172,7 +172,7 @@ description: 破除电商圈成本论迷思，深度拆解成本 21.6 元背后�
 <a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反常与双 4 分招牌动作设计</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/brand/user-mindset-and-expectation"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">消费预期管理、用户兴奋度曲线与自传播动机</span></a>
 </div>
 </div>

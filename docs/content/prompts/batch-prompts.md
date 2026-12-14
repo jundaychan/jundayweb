@@ -388,7 +388,7 @@ W ≥ 0.35                         → B
 <a class="jd-backlink-chip" href="/content/workflow/case-walkthrough"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">串起 14 要素拆一条 48 秒片</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/tools-methods"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">36 个内容方法与工具库</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 </div>

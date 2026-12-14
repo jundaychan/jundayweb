@@ -260,7 +260,7 @@ description: 用大白话讲透做爆品的底层顺序（CCPPR 五步法）：�
 <a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
 <a class="jd-backlink-chip" href="/brand/private-domain-and-loyalty"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新锐品牌私域流量真相与电商客户忠诚度模型</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
 <a class="jd-backlink-chip" href="/selection/traits-and-experience"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块二&amp;三（05–12）：说人话排掉库存配件暗雷，把货做成顺手又爽的爆品</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>

@@ -374,8 +374,8 @@ function renderChip(node) {
   const href = escapeHtml(node.route)
   const pillar = escapeHtml(node.pillar.label)
   const name = escapeHtml(node.title)
-  const targetAttr = node.isStandalone ? ' target="_self"' : ''
-  return `<a class="jd-backlink-chip" href="${href}"${targetAttr}><span class="jd-backlink-pillar">${pillar}</span><span class="jd-backlink-name">${name}</span></a>`
+  const standaloneAttrs = node.isStandalone ? ' rel="external" target="_self"' : ''
+  return `<a class="jd-backlink-chip" href="${href}"${standaloneAttrs}><span class="jd-backlink-pillar">${pillar}</span><span class="jd-backlink-name">${name}</span></a>`
 }
 
 function renderBacklinksBlock(outboundNodes, inboundNodes) {

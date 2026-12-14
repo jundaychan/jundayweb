@@ -221,7 +221,7 @@ description: 从商业底层“四流”（人流、信息流、物流、资金�
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
 <a class="jd-backlink-chip" href="/brand/case-popmart-and-blindbox"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜泡泡玛特、潮玩盲盒与情绪价值商业模式</span></a>
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/brand/case-consumption-waves"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜消费升级与降级并存周期的品牌跃迁机会</span></a>
 </div>
 </div>

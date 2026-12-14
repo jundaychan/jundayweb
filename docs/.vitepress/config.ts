@@ -105,7 +105,7 @@ export default defineConfig({
         activeMatch: '^/strategy',
         items: [
           { text: '战略研究总览', link: '/strategy/', target: '_self' },
-          { text: '企业最小盈利模型互动页', link: '/min-profit-model', target: '_self' },
+          { text: '企业最小盈利模型互动页', link: '/min-profit-model', target: '_self', rel: 'external' },
           { text: '战略规划全流程', link: '/strategy/strategic-planning', target: '_self' },
           { text: '激励与分钱体系', link: '/strategy/incentive-system', target: '_self' },
           { text: '股权设计与合伙人', link: '/strategy/equity-and-partners', target: '_self' },
@@ -125,7 +125,7 @@ export default defineConfig({
           { text: '颈枕产品定义方法论', link: '/selection/product-methodology', target: '_self' },
           { text: '战略大单品爆品锻造', link: '/selection/blockbuster-ccppr', target: '_self' },
           { text: '14 大经典案例库', link: '/selection/blockbuster-cases', target: '_self' },
-          { text: '23 要素量化体检', link: '/product-selection', target: '_self' },
+          { text: '23 要素量化体检', link: '/product-selection', target: '_self', rel: 'external' },
           { text: 'xuanpin 工作台 ↗', link: 'https://xuanpin.junday.net' },
         ],
       },
@@ -171,7 +171,7 @@ export default defineConfig({
         text: '内容科学',
         activeMatch: '^/content',
         items: [
-          { text: '交互总控台', link: '/content-science', target: '_self' },
+          { text: '交互总控台', link: '/content-science', target: '_self', rel: 'external' },
           { text: '完整 51 篇图文知识库', link: '/content/', target: '_self' },
           { text: '一页速查卡', link: '/content/overview/quick-card', target: '_self' },
           { text: '14 要素字典', link: '/content/overview/dictionary', target: '_self' },
@@ -705,7 +705,7 @@ export default defineConfig({
           text: '互动体检与总览',
           collapsed: false,
           items: [
-            { text: '↗ 23 要素选品量化体检互动页', link: '/product-selection', target: '_self' },
+            { text: '↗ 23 要素选品量化体检互动页', link: '/product-selection', target: '_self', rel: 'external' },
             { text: '选品与爆品双段闭环总览', link: '/selection/' },
           ],
         },

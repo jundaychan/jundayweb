@@ -254,7 +254,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 <a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/selection/visual-crossing-mot"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">视觉穿透与产品 IP：购前 6 秒留住人，把名字配色做成防抄资产</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
 </div>

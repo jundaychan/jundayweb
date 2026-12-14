@@ -48,6 +48,25 @@ function navigateSecondary(href: string) {
   void router.go(href)
 }
 
+const STANDALONE_STATIC_HREF_RE =
+  /^\/(methodology|product-selection|min-profit-model|content-science)(\.html)?\/?(?:[?#].*)?$/i
+
+function isStandaloneHref(href?: string): boolean {
+  return Boolean(href && STANDALONE_STATIC_HREF_RE.test(href.trim()))
+}
+
+function getLinkTarget(href?: string, openInNewTab?: boolean): string | undefined {
+  if (openInNewTab) return '_blank'
+  if (isStandaloneHref(href)) return '_self'
+  return undefined
+}
+
+function getLinkRel(href?: string, openInNewTab?: boolean): string | undefined {
+  if (openInNewTab) return 'noopener noreferrer'
+  if (isStandaloneHref(href)) return 'external'
+  return undefined
+}
+
 const activePillarFilter = ref<CorePillarId>('all')
 
 const filteredWorks = computed<WorkItem[]>(() => {
@@ -802,7 +821,7 @@ onUnmounted(() => {
           >
             战略研究
           </a>
-          <a href="/product-selection" class="pill-link">选品与爆品</a>
+          <a href="/product-selection" class="pill-link" rel="external" target="_self">选品与爆品</a>
           <a
             href="/consumer/"
             class="pill-link"
@@ -810,7 +829,7 @@ onUnmounted(() => {
           >
             消费者研究
           </a>
-          <a href="/content-science" class="pill-link">内容科学</a>
+          <a href="/content-science" class="pill-link" rel="external" target="_self">内容科学</a>
           <a
             href="/brand/"
             class="pill-link"
@@ -939,7 +958,7 @@ onUnmounted(() => {
                 <span class="live-dot"></span>
                 <span>INTERACTIVE 3D FIELD · 移动或点击触发赤陶脉冲</span>
               </span>
-              <a href="/methodology" class="hero-methodology-pill">
+              <a href="/methodology" class="hero-methodology-pill" rel="external" target="_self">
                 <span class="hero-meth-badge">公开免密</span>
                 <span>一页看透：7 步全景方法论</span>
                 <span aria-hidden="true">↗</span>
@@ -988,6 +1007,8 @@ onUnmounted(() => {
                   <a
                     href="/methodology"
                     class="btn-methodology-gold"
+                    rel="external"
+                    target="_self"
                   >
                     <span class="methodology-dot" aria-hidden="true"></span>
                     <span>一页看透：7 步全景方法论</span>
@@ -1047,7 +1068,13 @@ onUnmounted(() => {
                       </div>
                       <span class="now-compact-arrow" aria-hidden="true">↗</span>
                     </button>
-                    <a v-else :href="item.href" class="now-compact-link">
+                    <a
+                      v-else
+                      :href="item.href"
+                      :target="getLinkTarget(item.href)"
+                      :rel="getLinkRel(item.href)"
+                      class="now-compact-link"
+                    >
                       <span class="mono-code">{{ item.code }}</span>
                       <div class="now-compact-body">
                         <div class="now-compact-title-row">
@@ -1264,7 +1291,7 @@ onUnmounted(() => {
               <span class="gallery-master-kicker">MASTER PLAYBOOK · 公开免密</span>
               <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、180 篇手册与 121 张概念图串成一条不能颠倒的 7 步实战线。</span>
             </div>
-            <a href="/methodology" class="gallery-master-cta">
+            <a href="/methodology" class="gallery-master-cta" rel="external" target="_self">
               <span>一页看透：7 步全景方法论</span>
               <span aria-hidden="true">↗</span>
             </a>
@@ -1350,8 +1377,8 @@ onUnmounted(() => {
                 <a
                   v-else
                   :href="work.href"
-                  :target="work.openInNewTab ? '_blank' : undefined"
-                  :rel="work.openInNewTab ? 'noopener noreferrer' : undefined"
+                  :target="getLinkTarget(work.href, work.openInNewTab)"
+                  :rel="getLinkRel(work.href, work.openInNewTab)"
                   class="gallery-link-wrap"
                   :class="{ 'has-secondary': Boolean(work.secondaryHref || work.tertiaryHref) }"
                 >
@@ -1404,8 +1431,8 @@ onUnmounted(() => {
                     <a
                       v-else
                       :href="work.secondaryHref"
-                      :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
-                      :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      :target="getLinkTarget(work.secondaryHref, work.secondaryOpenInNewTab)"
+                      :rel="getLinkRel(work.secondaryHref, work.secondaryOpenInNewTab)"
                       class="gallery-secondary-link"
                     >
                       <span>{{ work.secondaryCtaText || '在线工作台' }}</span>
@@ -1425,8 +1452,8 @@ onUnmounted(() => {
                     <a
                       v-else
                       :href="work.tertiaryHref"
-                      :target="work.tertiaryOpenInNewTab ? '_blank' : undefined"
-                      :rel="work.tertiaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      :target="getLinkTarget(work.tertiaryHref, work.tertiaryOpenInNewTab)"
+                      :rel="getLinkRel(work.tertiaryHref, work.tertiaryOpenInNewTab)"
                       class="gallery-secondary-link"
                     >
                       <span>{{ work.tertiaryCtaText }}</span>
@@ -1511,8 +1538,8 @@ onUnmounted(() => {
                   <a
                     v-else-if="work.href"
                     :href="work.href"
-                    :target="work.openInNewTab ? '_blank' : undefined"
-                    :rel="work.openInNewTab ? 'noopener noreferrer' : undefined"
+                    :target="getLinkTarget(work.href, work.openInNewTab)"
+                    :rel="getLinkRel(work.href, work.openInNewTab)"
                     class="mobile-gallery-cta"
                   >
                     {{ work.ctaText }} <span aria-hidden="true">↗</span>
@@ -1537,8 +1564,8 @@ onUnmounted(() => {
                     <a
                       v-else
                       :href="work.secondaryHref"
-                      :target="work.secondaryOpenInNewTab ? '_blank' : undefined"
-                      :rel="work.secondaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      :target="getLinkTarget(work.secondaryHref, work.secondaryOpenInNewTab)"
+                      :rel="getLinkRel(work.secondaryHref, work.secondaryOpenInNewTab)"
                       class="mobile-gallery-secondary"
                     >
                       {{ work.secondaryCtaText || '在线工作台' }} <span aria-hidden="true">↗</span>
@@ -1556,8 +1583,8 @@ onUnmounted(() => {
                     <a
                       v-else
                       :href="work.tertiaryHref"
-                      :target="work.tertiaryOpenInNewTab ? '_blank' : undefined"
-                      :rel="work.tertiaryOpenInNewTab ? 'noopener noreferrer' : undefined"
+                      :target="getLinkTarget(work.tertiaryHref, work.tertiaryOpenInNewTab)"
+                      :rel="getLinkRel(work.tertiaryHref, work.tertiaryOpenInNewTab)"
                       class="mobile-gallery-secondary"
                     >
                       {{ work.tertiaryCtaText }} <span aria-hidden="true">↗</span>
@@ -1672,14 +1699,14 @@ onUnmounted(() => {
                   <span>4 阶段学习路线</span>
                 </a>
                 ；在 <strong>02 战略研究</strong> 专栏，我以
-                <a href="/min-profit-model" class="inline-badge">
+                <a href="/min-profit-model" class="inline-badge" rel="external" target="_self">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M2.5 12.5h11M4 10V7.2M7.3 10V4.5M10.6 10V6M13 10V8.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
                   </svg>
                   <span>企业最小盈利模型</span>
                 </a>
                 为首篇沉淀商业底层方法论；在 <strong>03 选品与爆品</strong> 专栏，我打造了 23 维双轨方程
-                <a href="/product-selection" class="inline-badge">
+                <a href="/product-selection" class="inline-badge" rel="external" target="_self">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
                     <rect x="9" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
@@ -1717,7 +1744,7 @@ onUnmounted(() => {
                   <span>心理×定性×定量研究体系</span>
                 </button>
                 12 篇全链路手册与全球循证信源库；在 <strong>05 内容科学</strong> 专栏，我通过
-                <a href="/content-science" class="inline-badge">
+                <a href="/content-science" class="inline-badge" rel="external" target="_self">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <path d="M8 2.2 13 5v6l-5 2.8L3 11V5l5-2.8Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" />
                   </svg>
@@ -1866,6 +1893,8 @@ onUnmounted(() => {
             <a
               href="/min-profit-model"
               class="footer-pill-btn"
+              rel="external"
+              target="_self"
             >
               <span>02 战略研究</span>
               <span aria-hidden="true">↗</span>
@@ -1874,6 +1903,8 @@ onUnmounted(() => {
             <a
               href="/product-selection"
               class="footer-pill-btn"
+              rel="external"
+              target="_self"
             >
               <span>03 选品与爆品</span>
               <span aria-hidden="true">↗</span>
@@ -1891,6 +1922,8 @@ onUnmounted(() => {
             <a
               href="/content-science"
               class="footer-pill-btn"
+              rel="external"
+              target="_self"
             >
               <span>05 内容科学</span>
               <span aria-hidden="true">↗</span>
@@ -2069,7 +2102,7 @@ onUnmounted(() => {
               <div class="side-pillar-group">
                 <span class="mono-label side-pillar-kicker">02 · 战略研究</span>
                 <div class="side-asset-links">
-                  <a href="/min-profit-model" class="side-asset-chip">企业最小盈利模型 ↗</a>
+                  <a href="/min-profit-model" class="side-asset-chip" rel="external" target="_self">企业最小盈利模型 ↗</a>
                   <button
                     type="button"
                     class="side-asset-chip is-btn"
@@ -2097,7 +2130,7 @@ onUnmounted(() => {
               <div class="side-pillar-group">
                 <span class="mono-label side-pillar-kicker">03 · 选品与爆品</span>
                 <div class="side-asset-links">
-                  <a href="/product-selection" class="side-asset-chip">选品量化体检系统 ↗</a>
+                  <a href="/product-selection" class="side-asset-chip" rel="external" target="_self">选品量化体检系统 ↗</a>
                   <button
                     type="button"
                     class="side-asset-chip is-btn"
@@ -2153,7 +2186,7 @@ onUnmounted(() => {
               <div class="side-pillar-group">
                 <span class="mono-label side-pillar-kicker">05 · 内容科学</span>
                 <div class="side-asset-links">
-                  <a href="/content-science" class="side-asset-chip">交互总控台 ↗</a>
+                  <a href="/content-science" class="side-asset-chip" rel="external" target="_self">交互总控台 ↗</a>
                   <button
                     type="button"
                     class="side-asset-chip is-btn"

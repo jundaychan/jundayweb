@@ -173,7 +173,7 @@ description: 大白话讲透三级记忆漏斗（3–4 个组块上限）、联�
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
 <a class="jd-backlink-chip" href="/brand/case-consumption-waves"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜消费升级与降级并存周期的品牌跃迁机会</span></a>
-<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
 <a class="jd-backlink-chip" href="/consumer/threshold-and-attention"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">感觉阈限、韦伯定律与注意力突围 · 跨过大脑三道过滤闸门</span></a>
 <a class="jd-backlink-chip" href="/consumer/schema-and-expectation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">心理图式、格式塔、符号学与消费预期偏差 · 掌控人脑的「翻译器」</span></a>
 </div>

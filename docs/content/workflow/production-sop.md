@@ -332,7 +332,7 @@ AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合�
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/guide"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">AI 拆解提示词总控与使用说明</span></a>
 </div>

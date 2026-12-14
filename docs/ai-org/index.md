@@ -172,7 +172,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 
 答案是两条腿同时走，但<strong>先定组织方向，再选具体工具</strong>，绝不为了玩工具而玩工具：
 
-- <strong>想一页看清 AI 怎么托起整家消费品公司的 7 步经营闭环</strong>：直接打开公开全景交互页[从 0 到 10 亿：AI 驱动消费品 7 步全景方法论](/methodology)，看清本专栏作为第 7 步底座引擎如何 10 倍速放大前面 6 步；
+- <strong>想一页看清 AI 怎么托起整家消费品公司的 7 步经营闭环</strong>：直接打开公开全景交互页<a href="/methodology" rel="external" target="_self">从 0 到 10 亿：AI 驱动消费品 7 步全景方法论</a>，看清本专栏作为第 7 步底座引擎如何 10 倍速放大前面 6 步；
 - <strong>想打通技术底座与动手实操</strong>：配合[AI 研究总导览](/guide/)与[学习路线图](/roadmap)，按需查[2026 主流大模型选型对比](/models/comparison)、[商业场景提示词库](/prompts/business)、[MCP 通用接口协议](/mcp/)、[RAG 知识库](/rag/)、[Agent Skills 技能化沉淀](/agent-skills/)、[工作流自动化](/workflow/)、[Agent 搭建实战](/agent-guide/)以及生产级防翻车护栏[Agent Harness 体系](/agent-harness/)；
 - <strong>想把这套 AI 组织哲学落回真实零售与品牌生意</strong>：直接联动[战略研究总纲](/strategy/)（特别是[组织演进](/strategy/org-evolution)、[绩效与激励机制](/strategy/performance-system)和[管理者心智升级](/strategy/leadership-mindset)），再把 AI 并行能力喂给[选品与爆品](/selection/)、[消费者定性定量验证](/consumer/qual-quant-validation)、[内容科学](/content/)、[品牌研究](/brand/)与[电商 AI 实战](/ecommerce/)。
 
@@ -191,7 +191,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 准备好了？下一篇，我们直接把第一个全球顶尖工具翻开：看 <strong>Orca</strong> 是如何把「老板一个人跟 AI 聊天」，变成「统帅一支零冲突并行的 AI 部门舰队」的。
 
 - 立即进入下一篇：[拆解 Orca：老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？](/ai-org/orca-agent-fleet)
-- 回到全站全景路线图：[一页看透：从 0 到 10 亿 · 7 步全景方法论 ↗](/methodology)
+- 回到全站全景路线图：<a href="/methodology" rel="external" target="_self">一页看透：从 0 到 10 亿 · 7 步全景方法论 ↗</a>
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -203,7 +203,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/methodology" target="_self"><span class="jd-backlink-pillar">全景方法论</span><span class="jd-backlink-name">全景方法论 · 从 0 到 10 亿：AI 驱动消费品 7 步全景方法论</span></a>
+<a class="jd-backlink-chip" href="/methodology" rel="external" target="_self"><span class="jd-backlink-pillar">全景方法论</span><span class="jd-backlink-name">全景方法论 · 从 0 到 10 亿：AI 驱动消费品 7 步全景方法论</span></a>
 <a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/t3-control-plane"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 T3 Code · 为什么公司千万别绑死单一模型，而要建自己的「中立调度台」？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>

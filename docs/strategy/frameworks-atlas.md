@@ -194,7 +194,7 @@ description: 一页速查 29 个经受商业检验的经营与战略核心框架
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
-<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
 <a class="jd-backlink-chip" href="/strategy/strategic-planning"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略规划全流程 · 从环境洞察到超级模型落地</span></a>
 <a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
 <a class="jd-backlink-chip" href="/strategy/decision-and-change"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">变革与决策 · 抗偏误决断、危机回路、失败学与组织变革</span></a>

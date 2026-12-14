@@ -191,9 +191,9 @@ OpenAI *A Practical Guide to Building Agents* 与全球一线 AI 工程团队有
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
-<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/agent-guide/testing"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 测试与评测驱动开发（EDD）：上线前的硬门槛</span></a>
 <a class="jd-backlink-chip" href="/models/text"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">文字与推理模型（2026.12）：国产四大主力与海外三大旗舰选型</span></a>
 <a class="jd-backlink-chip" href="/models/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">图片生成模型（2026.12）：电商主图分层编辑与 4K 品牌视觉选型</span></a>

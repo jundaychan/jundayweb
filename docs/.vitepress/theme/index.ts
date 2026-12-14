@@ -10,16 +10,25 @@ import {
 } from './gateAuth'
 import './style.css'
 
-function isStandaloneStaticPage(rawPath: string): boolean {
-  const p = normalizeRoutePath(rawPath)
-  return (
-    p === '/content-science' ||
-    p === '/content-science.html' ||
-    p === '/product-selection' ||
-    p === '/product-selection.html' ||
-    p === '/min-profit-model' ||
-    p === '/min-profit-model.html'
-  )
+const STANDALONE_STATIC_PAGE_RE =
+  /^\/(methodology|product-selection|min-profit-model|content-science)(\.html)?\/?$/i
+
+export function isStandaloneStaticPage(rawPath: string): boolean {
+  if (!rawPath) return false
+  let pathname = rawPath
+  if (/^https?:\/\//i.test(rawPath)) {
+    try {
+      const u = new URL(rawPath)
+      if (typeof window !== 'undefined' && u.origin !== window.location.origin) {
+        return false
+      }
+      pathname = u.pathname
+    } catch {
+      return false
+    }
+  }
+  const p = normalizeRoutePath(pathname)
+  return STANDALONE_STATIC_PAGE_RE.test(p)
 }
 
 const theme: Theme = {

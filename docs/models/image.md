@@ -89,8 +89,8 @@ Step 3 · 终审校色与多尺寸规范（5 分钟）
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">5</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/content-science" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
-<a class="jd-backlink-chip" href="/product-selection" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
+<a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/ecommerce/image-framework"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">生图实操框架：从「老板语言」到「4+1」精准指令</span></a>
 <a class="jd-backlink-chip" href="/tools/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图工具实测（2026 年 12 月）</span></a>
 <a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>

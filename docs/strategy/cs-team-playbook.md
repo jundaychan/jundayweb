@@ -251,7 +251,7 @@ description: 把电商客服从「成本中心」改造为「转化率最后一�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">2</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
 <a class="jd-backlink-chip" href="/strategy/talent-lifecycle"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">用人、选人、留人与淘汰全链条：构建反内卷的人才供应链</span></a>
 </div>
 </div>

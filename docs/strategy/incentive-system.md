@@ -261,7 +261,7 @@ description: 告别「今天给提成、明天发奖金、后天送股权」的�
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
-<a class="jd-backlink-chip" href="/min-profit-model" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
+<a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
 <a class="jd-backlink-chip" href="/strategy/cs-team-playbook"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">客服团队高转化管理指南：分型、跨界招聘、话术三段位与现金墙</span></a>
 <a class="jd-backlink-chip" href="/strategy/performance-system"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">绩效管理体系：SABCD、2332、OKR 与杜邦拆解的实战落地</span></a>
 <a class="jd-backlink-chip" href="/strategy/xhs-team-playbook"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">小红书运营团队实操指南：招聘、28 天上岗、SABCD 与矩阵奖金</span></a>
