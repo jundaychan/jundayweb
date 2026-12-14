@@ -211,11 +211,11 @@ description: 大白话讲透消费介入度“先抬后降”铁律、皮肤科�
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
 <a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>
 <a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
 <a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：画面性/流程性二分、99→101 感知线与不可拍品类退路</span></a>
 <a class="jd-backlink-chip" href="/consumer/threshold-and-attention"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">感觉阈限、韦伯定律与注意力突围 · 跨过大脑三道过滤闸门</span></a>
 <a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
 </div>

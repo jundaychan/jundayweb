@@ -260,17 +260,17 @@ description: 客资私信型高情绪礼品全链路复盘：三档价格锚定�
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e14-emotion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">14 情绪：全片放大乘数与信任的第三条路径</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：画面性/流程性二分、99→101 感知线与不可拍品类退路</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e14-emotion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">14 情绪：全片放大乘数、情绪外化替代与分平台天花板</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
@@ -280,7 +280,10 @@ description: 客资私信型高情绪礼品全链路复盘：三档价格锚定�
 <a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/pyramid-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素金字塔 2.0</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 </div>
 </div>
 </div>

@@ -262,7 +262,7 @@ description: 说人话讲透顾客从搜索一个词到掏钱下单的完整 7 �
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
 <a class="jd-backlink-chip" href="/brand/private-domain-and-loyalty"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新锐品牌私域流量真相与电商客户忠诚度模型</span></a>
 <a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
 <a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>

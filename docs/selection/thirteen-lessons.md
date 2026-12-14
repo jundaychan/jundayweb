@@ -274,7 +274,7 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术（升级 AABD）</span></a>
 <a class="jd-backlink-chip" href="/brand/user-mindset-and-expectation"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">消费预期管理、用户兴奋度曲线与自传播动机</span></a>
 <a class="jd-backlink-chip" href="/content/growth/four-promotion-models"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">四种基本促销形式底层原理：如何放量且不伤品牌价格锚点</span></a>
 <a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>

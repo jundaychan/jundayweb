@@ -228,8 +228,8 @@ description: 电商挂车直购型高颜值实物全案：79 元浮雕冰箱贴�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：画面性/流程性二分、99→101 感知线与不可拍品类退路</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
@@ -237,11 +237,11 @@ description: 电商挂车直购型高颜值实物全案：79 元浮雕冰箱贴�
 <a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术（升级 AABD）</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">11</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
@@ -251,6 +251,8 @@ description: 电商挂车直购型高颜值实物全案：79 元浮雕冰箱贴�
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
+<a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/case-walkthrough"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">串起 14 要素拆一条 48 秒片</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
 </div>
 </div>

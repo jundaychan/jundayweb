@@ -165,8 +165,8 @@ description: 深度复盘 HomeFacialPro（HFP）累计 1428 个账号、6247 次
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/growth/launch-media-kol"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品上市期媒体与 KOL 投放方法论：节奏、阶梯与转化闭环</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
 <a class="jd-backlink-chip" href="/content/growth/media-retention-principle"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">媒体效力留存原理：短/中/长期渠道的组合投放公式</span></a>
 <a class="jd-backlink-chip" href="/content/growth/four-promotion-models"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">四种基本促销形式底层原理：如何放量且不伤品牌价格锚点</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>

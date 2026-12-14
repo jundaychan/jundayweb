@@ -224,7 +224,7 @@ description: 手把手拿一款“午休睡完脖子不酸的颈枕”当实战�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
 <a class="jd-backlink-chip" href="/content/growth/douyin-live-conversion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">抖音兴趣电商与直播间销售转化模型全解</span></a>
 <a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
 <a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>

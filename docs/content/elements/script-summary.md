@@ -5,7 +5,12 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
 
 # 脚本五要素总览：一条完整的五环说服链
 
-> [全局四要素](/content/elements/global-summary)定好了「为什么买、叫谁买、怎么做、长什么样」之后，内容进入真正让用户点头掏钱的核心段落——**脚本五要素**。这五个要素不是零散的技巧，而是一条严密的**五环说服链**：每一环都负责打掉用户心里的一道防线。
+<div class="jd-boss-brief" style="margin:16px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>脚本五要素是整套 52 篇内容科学里「真·说服力含金量最高」的核心腹地！</strong> 按升级后的<strong>三层因果分级</strong>一眼看清分工：其中 4 个——<strong>05 痛点归因重构、07 品类 PK（升级为带视觉证明的 AABD）、08 USP（含交付性三标准）、09 可核验权威</strong>——属于 <strong>🎯 6 大真·可测因果杠杆</strong>，每一项都值得单独跑严谨的 A/B 测新；而 <strong>06 场景</strong> 本质上是 <strong>🧭 商业前提坐标</strong>（最值钱的子招是节点钩子、小红书场景 SEO 与收尾截止日）。切记：<strong>别拿前 3 秒完播去枪毙 15–40 秒的 USP 与权威</strong>，内核杠杆必须看中后段留存、CVR 与 7/14 日退货净 ROI（详见 <a href="/content/elements/rating-and-weights" style="color:#B84A39;font-weight:600;">科学评级与提升度 Lift</a> 与 <a href="/content/overview/dual-platform-science" style="color:#B84A39;font-weight:600;">双平台算法机制对照</a>）。</div>
+</div>
+
+> [全局四要素](/content/elements/global-summary)定好了商业坐标与拍摄容器之后，内容进入真正让用户点头掏钱的核心段落——**脚本五要素**。这五个要素构成一条环环相扣的**五环说服链**：每一环负责打掉用户心里的一道防线（冲动低客单品无需五关塞满，中高客单重决策品则需按需咬合）。
 
 ---
 
@@ -80,13 +85,13 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
 
 下表按说服链顺序汇总五个要素的核心任务、关键工具与「48 秒 AI 家庭私教案例 DEMO-001」对应拆解：
 
-| 序号与要素 | 用户在问什么 | 它负责做什么 | 主战位置 | 核心实战工具 | DEMO-001 对应示例 |
+| 序号与要素 | 科学身份 | 用户在问什么 | 主战位置 | 核心实战工具（2026 升级版） | DEMO-001 对应示例 |
 | --- | --- | --- | --- | --- | --- |
-| **[05 痛点](/content/elements/e05-pain-point)** | 我有这个问题吗？ | 挖出用户平时没意识到的那个点，从现状往外推 | 1–10s 钩子 / 10–20s 原理 | 隐性痛点冰山 + **痛点原理法** + 效能句 | 「不是不努力，是不知道这道题在考什么」 |
-| **[06 场景](/content/elements/e06-scenario)** | 我什么时候会遇到？ | 给出时节、使用、带入三类时刻，让问题变近 | 0–5s 时节 / 10–30s 代入 / 收尾 | **时节场景年历** + 开头/中段/收尾三位置 | 「现在暑假，每天半小时，开学摸底考见效」 |
-| **[07 品类 PK](/content/elements/e07-category-pk)** | 为什么不用老办法？ | 比解法不比品牌，先破老方案结构缺陷再立新 | 8–20s 接口 → 内核前段 | 四步推导法 + **AABB 句式** + 够大够痛够相关 | 「补习班一个月八千，补了两年还倒数第三」 |
-| **[08 USP](/content/elements/e08-usp)** | 你凭什么更好？ | 让用户看完脱口说出「它不一样的那一点」 | 15–40s 内核主体（自解释可前置） | **1 + 3 + N 凳子结构** + 自造概念/需求封装 | 「触电思维」+ 定位卡点/讲题根/出变式三功能 |
-| **[09 权威](/content/elements/e09-authority)** | 我凭什么信你？ | 借有背书力的人、场、事，给核心卖点作担保 | 0–5s 入场券 / 20–40s 担保书 | **人/场/事 × 付费/免费六宫格** + 多层叠加 | 「清北阿里出来的老师研发，12 万家庭在用」 |
+| **[05 痛点](/content/elements/e05-pain-point)** | 🎯 真·因果杠杆 | 我有这个问题吗？ | 1–10s 钩子 / 10–20s 原理 | 隐性痛点冰山 + <strong>痛点归因重构</strong> + 5s 内效能句（防恐吓限流） | 「不是不努力，是不知道这道题在考什么」 |
+| **[06 场景](/content/elements/e06-scenario)** | 🧭 商业前提坐标 | 我什么时候会遇到？ | 0–5s 时节 / 10–30s 代入 / 收尾 | <strong>时节场景年历</strong> + 小红书场景长尾 SEO + 真实截止日促单 | 「现在暑假，每天半小时，开学摸底考见效」 |
+| **[07 品类 PK](/content/elements/e07-category-pk)** | 🎯 真·因果杠杆 | 为什么不用老办法？ | 8–20s 接口 → 内核前段 | 四步推导 + <strong>AABD（补视觉证明 D）</strong> + 不点名/防伪 PK 红线 | 「补习班一个月八千，补了两年还倒数第三」+ 抖收据 |
+| **[08 USP](/content/elements/e08-usp)** | 🎯 真·因果杠杆 | 你凭什么更好？ | 15–40s 内核主体（自解释可前置） | <strong>1 + 3 + N 凳子结构</strong> + <strong>交付性三标准</strong>（防吹牛退货反噬） | 「触电思维」+ 定位卡点/讲题根/出变式三功能 |
+| **[09 权威](/content/elements/e09-authority)** | 🎯 真·因果杠杆 | 我凭什么信你？ | 0–5s 入场券 / 20–40s 担保书 | <strong>人/场/事六宫格</strong> + 垂直关联度优先 + 2025 资质合规红线 | 「清北阿里出来的老师研发，12 万家庭在用」 |
 
 ---
 
@@ -156,9 +161,10 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
 
 - [05 痛点：水面下的认知边界与痛点原理法 →](/content/elements/e05-pain-point)
 - [06 场景：三类时间尺度、三位置分工与时节年历 →](/content/elements/e06-scenario)
-- [07 品类 PK：比解法不比品牌的先破后立术 →](/content/elements/e07-category-pk)
-- [08 USP：1+3+N 凳子结构与五档差异化光谱 →](/content/elements/e08-usp)
+- [07 品类 PK：比解法不比品牌的先破后立术（升级 AABD）→](/content/elements/e07-category-pk)
+- [08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环 →](/content/elements/e08-usp)
 - [09 权威：人场事六宫格与多层免费背书叠法 →](/content/elements/e09-authority)
+- 延伸对照：[双平台算法机制与要素权重对照 →](/content/overview/dual-platform-science) ｜ [科学评级与提升度 Lift →](/content/elements/rating-and-weights)（全专栏 <strong>52 篇</strong>）
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -168,25 +174,26 @@ description: 脚本五要素构成一条环环相扣的说服链：痛点→场�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、对照组提升度 Lift 与分桶评估法</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/elements/global-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">全局四要素总览：需求 · 人群 · 类型 · 特征</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术（升级 AABD）</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e09-authority"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">09 权威：人场事六宫格与多层免费背书叠法</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
-<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：删繁就简——三层因果分级与跨层防漏清单</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/elements/global-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">全局四要素总览：需求 · 人群 · 类型 · 特征</span></a>
 <a class="jd-backlink-chip" href="/content/elements/visual-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">视觉五要素总览：按「眼睛想确认什么」排的信任链</span></a>
-<a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
 </div>
 </div>
 </div>

@@ -20,7 +20,7 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
   </div>
 </div>
 
-> **一句话总原则**：先定坐标（需求、人群、场景 + 大/小类型），再搭最小内核，用最便宜的硬广测出「到底有没有人买」；测通了再换外壳放大，测不通立刻退回换需求。每一步都有过关门槛，过关才花下一笔钱。
+> **一句话总原则**：先定坐标（需求、人群、场景 + 平台载体），再搭可交付的最小内核，用最便宜的硬广测出「到底有没有人买、买了退不退货」；测通了再换外壳放大，测不通立刻退回换需求。每一步都有过关门槛，过关才花下一笔钱。跨平台起盘前，建议先对照 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science) 明确抖音千川与小红书搜索的载体差异。
 
 ---
 
@@ -128,10 +128,10 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
 
 | 阶段关口 | 🟢 绿线（立即放行进入下一步） | 🟡 黄线（原地补齐，暂不加码） | 🔴 红线（强制拦截 / 退回重做） |
 | --- | --- | --- | --- |
-| **阶段 0 事实卡** | 价格、规格、交付、禁用词全员背熟，合规无漏洞 | 部分卖点边界含糊，待法务/产品确认 | 没写事实卡直接开写脚本或违规承诺 |
-| **阶段 1 定坐标** | 1 主需求 + 2 备选全为用户原话，搜索/评论有据 | 需求偏书面语或类型拍起来超出团队产能 | 无数据自嗨需求、标榜「全家适用」 |
+| **阶段 0 事实卡** | 价格、规格、**可交付边界（能做/不能做）**、禁用词全员背熟，合规无漏洞 | 部分卖点边界含糊，待法务/产品确认 | 没写事实卡直接开写脚本或夸大承诺（埋下高退货地雷） |
+| **阶段 1 定坐标** | 1 主需求 + 2 备选全为用户原话，搜索/评论/真实样本有据（绝不靠主观连乘拍脑袋） | 需求偏书面语或类型拍起来超出团队产能 | 无数据自嗨需求、标榜「全家适用」 |
 | **阶段 2 搭内核** | 说服链五关齐备 + ≥1 个可直拍的可见证据 | 仅有口头卖点，缺实验/超效等视觉实证 | 跳过内核直接砸钱拍剧情或找达人 |
-| **阶段 3 硬广测** | 稳定出单（1–5 单）或高客单稳定问价/留资 | 有人点击/互动但零问价，需换 PK/USP 路径 | 3 轮换需求仍零成交 → 退回重审产品与定价 |
+| **阶段 3 硬广测** | 稳定出单（1–5 单）或高客单稳定问价/留资，且首批交付退货率健康 | 有人点击/互动但零问价，需换 PK/USP 路径或报价承接方式 | 3 轮换需求仍零成交，或首单退货率爆表 → 退回重审产品与交付 |
 | **阶段 4 单点放大** | 新外壳使 3s 完播提升且后段转化率不掉 | 完播拉高但转化折半（外壳与内核脱节） | 测通后继续拍同水平硬广，不锁内核换外壳 |
 
 ### 最快的三条铁律
@@ -223,7 +223,7 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
 | 维度 | [定制冰箱贴](/content/cases/custom-magnet) | [定制歌曲](/content/cases/custom-song) | [医美注射 IP](/content/cases/medical-aesthetics) |
 | --- | --- | --- | --- |
 | **阶段 0 事实卡最重红线** | 79 元；发夹等配饰可做，脸上的痣做不出，严禁承诺 | 299 / 520 / 2980 三档；前两档绝不提制作方式与「真人演唱」；7 天出歌 | 不做治疗前后对比，患者不出镜，不用名额限时；投放版须有医疗广告审查证明 |
-| **阶段 1 主需求与类型** | 主需求「闺蜜结婚伴娘送新娘」；图文 · 照片对成品 | 主需求「男生纪念日送女友不会表达」；图文 · 聊天截图 + 实物 | 主需求「想打针但怕被推卡」；真人口播 · 诊室坐播 |
+| **阶段 1 主需求与类型** | 主需求「闺蜜结婚伴娘送新娘」；图文 · 照片对成品 | 主需求「女生送男友生日」（经 280 条小红书实证盘子修正，推翻早期拍脑袋排序）；图文 · 聊天截图 + 实物 | 主需求「想打针但怕被推卡」；真人口播 · 诊室坐播 |
 | **结果长在哪里** | 长在实物上，一眼看得见 | 长在收礼人的表情与反应里 | 长在脸上，但受法规约束不能直接演 |
 | **阶段 2 内核核心证据** | **超级效果**：照片对成品的那一下对比 | **情绪 + 截图实验**：问卷暗号真写进歌词 + 收礼人反应 | **笃定 + 免费权威 + 验真实验**：讲风险、医生名牌、当面拆盒验真 |
 | **阶段 3 过关门槛** | 79 元冲动价位，直接看**下单数** | 客单价较高，主推 520 档，先看**私信问价**再看成交 | 线下履约，看**私信领须知与预约面诊人数** |
@@ -266,7 +266,7 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
 
 - **上一篇**：[串起 14 要素拆一条 48 秒片](/content/workflow/case-walkthrough)
 - **下一篇**：[内容制作流程 SOP](/content/workflow/production-sop)（进入单一专项后的十阶段标准作业飞轮）
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/) ｜ [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)
 - **相关实战**：[测新与控制变量](/content/workflow/testing-and-attribution) ｜ [90 天落地路线图与模板](/content/playbook/roadmap-templates)
 
 <!-- BACKLINKS:START -->
@@ -279,26 +279,25 @@ description: 人手与预算有限时，新品从 0 到 100 的 6 步专项推�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/pyramid-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素金字塔 2.0</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术（升级 AABD）</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e09-authority"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">09 权威：人场事六宫格与多层免费背书叠法</span></a>
-<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+<a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
 <a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
 <a class="jd-backlink-chip" href="/content/elements/global-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">全局四要素总览：需求 · 人群 · 类型 · 特征</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/case-walkthrough"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">串起 14 要素拆一条 48 秒片</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/production-sop"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容制作流程 SOP</span></a>

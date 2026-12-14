@@ -1,13 +1,19 @@
 ---
 title: 03 类型：按生产方式划分的落地桥梁
-description: 全局四要素之三：大类型、小类型、外壳类型三层树状拆解，理解平台竞价宽框架逻辑、五种类型生产线对比与 ELM 选型方法。
+description: 全局四要素之三：大类型、小类型、外壳类型三层树状拆解，理解 2025 抖音纯混剪降权真相、小红书图文 vs 视频 ROI 差异与按决策深浅选型法。
 ---
 
 # 03 类型：按生产方式划分的落地桥梁
 
-> **一句话定义**：类型就是**这条片是怎么做出来的**。按生产方式给内容分类：看到一条片，能立刻说出它要什么人、什么场地、是拍的还是剪的、要不要演员，就看懂了它的类型。
->
-> 需求和人群回答「做什么」，类型回答「怎么做出来」——它是从想法走向成片的那座桥，也是控制「用户第一秒把这条片当成广告还是分享」的旋钮。
+<div style="margin:14px 0 18px;padding:12px 16px;border-radius:12px;border:1px solid rgba(45,106,79,0.38);background:rgba(45,106,79,0.10);display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:13px;line-height:1.6;color:var(--vp-c-text-1);">
+  <span style="display:inline-block;padding:2px 10px;border-radius:999px;background:#2D6A4F;color:#F9F7F2;font-weight:700;font-size:12px;">📦 生产与包装容器</span>
+  <span><strong>科学身份声明</strong>：类型是<strong>拍摄生产线与成本配置</strong>，不是独立的心理说服因果变量。它回答「用多少人、多少钱、哪种格式拍出来」，同时与 <a href="/content/elements/e04-feature" style="color:#B84A39;font-weight:600;">E04 特征</a> 在「外壳形态」上高度交叠；选型成败看的是<strong>单条回本周期与平台分发规则</strong>。</span>
+</div>
+
+<div class="jd-boss-brief" style="margin:16px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>第一句先泼一盆 2025–2026 的保命冷水：彻底扔掉「80% 产能靠混剪」的旧口号！</strong> 2025 年起，抖音算法已对<strong>纯混剪、批量拼凑素材系统性降权</strong>（官方与一线实测红线：<strong>画面重复度需 &lt; 18%、文案重复度 &lt; 12%</strong>，且画质评分成隐形门槛），再拿同一批老画面换配音批产就是交智商税。选类型就守三条铁律：① <strong>0→1 阶段先用低成本真人实拍把内核跑出单</strong>，别一上来花几万拍微剧情；② <strong>按平台挑载体</strong>——抖音千川拼真人实拍口播/场景演绎/流程演示，小红书搜索端<strong>干货清单/实拍对比图文</strong>经常以 1/5 的成本吊打剧情视频且吃半年长尾；③ <strong>贵品讲透逻辑，便宜品一帧给画面</strong>，别让制作成本把利润吃光。</div>
+</div>
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-e03-e04-type-feature.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：03 类型三层树 + 04 特征红利衰减规律">
@@ -293,19 +299,49 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
 | **证言** | 真实授权故事与截图 | 授权收礼人聊天截图 | **红线禁止**：严禁患者证言 |
 | **比较** | 跟花/口红/包比 | 跟 199 元三天凋谢的花比 | 只比项目与原理，严禁比竞品机构 |
 
-### 2. ELM（精细加工可能性模型）决定类型深度
+### 2. 按「顾客掏钱前动多少脑子」决定拍摄深浅
 
-- **高客单、高风险（走中心路径）**：如医美注射、2980 档定制歌，用户会逐条审视论据，必须选**头模讲解、问诊答疑、三档明细对比**等能讲透逻辑的类型。
-- **低客单、强视觉冲动（走边缘路径）**：如 79 元定制冰箱贴，用户看一眼像不像就决定下单，应选**照片对成品实拍对比、开箱反应**，第一帧给出强视觉线索，讲一分钟工艺反而掉完播。
+别被营销课本里的英文缩写绕晕，说白了就是看<strong>顾客买这件东西怕不怕踩坑</strong>：
+- <strong>高客单、怕踩坑、要动脑比对（理性深讲）</strong>：比如医美注射、2980 元定制歌、几千块的教育课和家电。顾客会一条条核对逻辑和证据，必须选<strong>医生头模讲解、真人问答拆解、三档明细实拍</strong>等能讲透道理的类型。
+- <strong>低客单、看颜值或瞬时冲动（一眼给结果）</strong>：比如 79 元定制冰箱贴、9.9 元零食小物。顾客扫一眼「像不像、馋不馋」就拍板，应选<strong>照片对成品实拍对比、开箱第一反应</strong>，第一帧直接甩强画面，啰里啰嗦讲一分钟工艺反而掉完播。
 
-### 3. 叙事传输与原生广告边界
+### 3. 故事感外壳与「不骗人」红线
 
-- **叙事传输**：剧情/Vlog/日记体之所以能让防备心重的人看进去，靠的是「人物真实、情节起伏、细节经得起推敲」；**卖点必须埋在情节转折点**，一停下来硬念卖点立刻出戏。
-- **用不像广告的壳拿停留，用坦白拿信任**：开头可以原生，中段必须大方亮出产品与必要标识；若是医美等强防备类目，反而要第一秒亮出医生真实身份，坦白本身就是信任感。
+- <strong>故事感怎么不让人出戏</strong>：Vlog、微剧情、日记体之所以能让排斥广告的人看下去，靠的是「人物像活人、细节经得起琢磨」；<strong>产品卖点必须藏在剧情转折里</strong>，一停下来硬背广告词观众立刻划走。
+- <strong>用不像硬广的壳拿停留，用坦白拿信任</strong>：开头可以走生活日常，中段必须大方亮明产品与必要标识；像医美、大健康这类防备心极重的行业，反而要第一秒亮出真实身份与资质，<strong>坦白本身就是最硬的信任感</strong>。
 
 ---
 
-## 四、边界与变形
+## 四、真有效还是伪有效？生效边界 vs 失效反例（分平台 / 品类 / 客单价）
+
+::: warning 2025–2026 平台剧变红线：纯混剪已成系统性降权高危区！
+过去常听人说「80% 公司的 80% 素材都是混剪」，那套经验在 2025 年以后的抖音生态里<strong>已经彻底过期</strong>：
+1. <strong>抖音原创度与画质门槛收紧</strong>：平台查重模型对纯拼接混剪、同一组产品空镜反复换配音的素材系统性限流，一线跑量安全线要求<strong>画面重复度 &lt; 18%、文案重复度 &lt; 12%</strong>，且基础画质清晰度不达标直接丧失推流资格（详见 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)）。
+2. <strong>内部互抄直接自杀</strong>：如果公司里几个剪辑师共用同一个公共素材盘互相拼剪，不仅拿不到新流量，还会拖累整个广告账户的跑量权重。<strong>混剪现在只能做「实拍新钩子 + 少量旧演示片段」的辅助增效，绝不能当 80% 主力盘！</strong>
+:::
+
+| 维度 | 什么时候真有效（强命中区） | 什么时候会失效 / 翻车反例（慎用与避坑区） |
+| --- | --- | --- |
+| <strong>平台差异</strong> | <strong>抖音千川</strong>：真人实拍口播、实拍流程演示、高原生感轻剧情/Vlog（宽框架吃外圈便宜流量）；<br><strong>小红书搜索与种草</strong>：<strong>干货清单图文、前后实拍对比图、聊天截图/实况图</strong>——制作成本往往只有剧情视频的 1/5，却天然吃搜索长尾与高收藏转化。 | 盲目把抖音千川的「微剧情/高成本混剪视频」搬到小红书，拍摄成本翻 5 倍，用户带着搜索比价目的进来根本没耐心看你演 45 秒小品，ROI 惨不忍睹；反过来，把纯静态多图生搬到抖音信息流，2 秒跳出率极易飙过 40%。 |
+| <strong>阶段与成本</strong> | <strong>成熟放量期</strong>：核心卖点已经跑出稳定利润，用 Vlog / 剧情 / 横测多类型扩圈抢外围人群。 | <strong>0→1 冷启动期</strong>：内核卖点还没测通出单，就花几周筹备演员、场地拍微剧情，一周只出 1 条测试素材，试错速度慢到直接把预算烧穿。 |
+| <strong>品类差异</strong> | <strong>需要眼见为实的功效/定制品</strong>：必须匹配「实拍对比、一镜到底演示、桌面测评」这类能直接出画面证据的类型。 | <strong>选错载体拍不出证据</strong>：比如卖极度依赖质感和对比度的家居清洁剂、定制浮雕冰箱贴，却选了「主播干坐着纯口播 60 秒」，用户听不见证据全划走。 |
+
+---
+
+## 五、别凭感觉猜：单要素定量 A/B 验证卡
+
+既然类型本质是「生产线与投入产出比（ROI）配置」，测类型就绝不能只看谁拍得好看，必须把<strong>单条制作成本与回本周期</strong>算进总账！
+
+| 验证维度 | 执行标准与落地动作 |
+| --- | --- |
+| <strong>实验控制变量</strong> | <strong>锁死同一个已验证的内核（同需求、同人群、同核心卖点）</strong>，只换 2–3 种生产载体/类型对照生产：例如在抖音测「真人实拍口播 vs 实拍流程演示 vs 实况图文」，在小红书测「实拍对比图文 vs 真人短视频」。 |
+| <strong>观测核心指标</strong> | <strong>效率与效益双表联看</strong>：① <strong>前端过审与分发</strong>：画面查重/限流提示、CPM、2 秒跳出率（抖音警惕 &gt;40%）、5 秒完播率；② <strong>转化效率</strong>：点击率 CTR、商品转化率 CVR、千次展示成交额 GPM；③ <strong>经营硬账</strong>：<strong>单条制作人天成本 + 单条净毛利回本周期</strong>。 |
+| <strong>成立线与推翻线</strong> | <strong>成立线</strong>：某种类型在连续产出 3–5 条系列测试（单组千川消耗 ≥ 20 倍目标出价，或小红书自然+聚光跑满 7–14 天）后，<strong>综合净 ROI（扣除制作拍摄人力成本后）领先对照类型 ≥ 20%</strong>，且跑量稳定不触发查重降权 → 升为主力生产线。<br><strong>推翻线</strong>：制作成本高出 3 倍以上但 GPM / 净 ROI 持平，或 2 秒跳出率持续 &gt;40% 且无长尾转化 → 立刻叫停该类型扩产。 |
+| <strong>防坑提醒</strong> | ① <strong>警惕「爆一条就梭哈」</strong>：任何新类型必须做成 3–5 条同系列验证可复制性，排除单条运气；② <strong>严控重复度</strong>：同一类型系列化时，前 5 秒实拍镜头、景别与台词必须重新录制，防止踩中画面重复度 ≥ 18% 的降权线。 |
+
+---
+
+## 六、边界与变形
 
 - **类型 vs [特征](/content/elements/e04-feature)**：换掉它要不要换生产流程？要重新布景重拍是**类型**（如「黑板大字报成绩开场」），只改字幕样式和配乐是**特征**（如「黄底黑字大字报字幕」）。
 - **0 到 1 阶段先别铺类型**：新品先用最低成本的朴素硬广把[外壳内核模型](/content/foundations/shell-core-model)里的最小内核跑通出单，再去扩 Vlog 和剧情；内核没跑通时换再多类型都是在放大无效转化。
@@ -336,10 +372,11 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
 </div>
 </div>
@@ -351,13 +388,13 @@ description: 全局四要素之三：大类型、小类型、外壳类型三层�
 <a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
 <a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
 <a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
-<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：删繁就简——三层因果分级与跨层防漏清单</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
 <a class="jd-backlink-chip" href="/content/elements/global-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">全局四要素总览：需求 · 人群 · 类型 · 特征</span></a>
-<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、对照组提升度 Lift 与分桶评估法</span></a>
 <a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 </div>
 </div>
 </div>

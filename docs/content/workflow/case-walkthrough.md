@@ -20,6 +20,14 @@ description: 用教育信息流完整样本 DEMO-001，从第 0 秒到第 48 秒
   </div>
 </div>
 
+::: warning 教学样例诚实声明：DEMO-001 仅作结构演示，绝非实投证据
+本篇拆解的 48 秒教育信息流样本（`DEMO-001`）为**自建教学示范剧本，不含任何真实广告消耗或成交数据**。它的唯一用途是手把手演示「定坐标 → 切时间轴 → 看要素协同 → 找三处改片位」的操作步骤，**绝不能拿编造出来的剧本去反证 14 要素理论有效**。
+如果你想看真金白银砸出来的真实数据如何检验、甚至修正理论假设，请直接对照站内三份硬核实证案例：
+- 🧪 [礼物赛道投放爆款拆解（161 条聚光真实花费）](/content/cases/gift-teardown) — 实证揭露套路标题 CTR 翻倍但开口率暴跌至 1/4（`-0.7` 负相关）与「正文报价 vs 评论接私信」强杠杆；
+- 🧪 [实战 01 · 定制歌曲（280 条小红书 + 36 条聚光）](/content/cases/custom-song) — 用真实数据推翻主观拍脑袋打分排序；
+- 🧪 [实战 02 · 定制冰箱贴（345 条小红书实证）](/content/cases/custom-magnet) — 印证小红书封面视觉锤与工艺边界透明的可交付转化力。
+:::
+
 > **一条好片从来不是 14 个要素排队上场，而是多个要素在同一秒、同一帧里并行干活**：一句话在扎痛点，同一帧在借同框属性，讲述者的情绪再给它们乘上一个放大系数。
 
 本文以一条 48 秒教育信息流样例（`DEMO-001`）为解剖样本，完整演示 14 要素、说服链五关、视觉五证据与 [要素乘法模型](/content/foundations/multiplication-model) 的协同落法。该片优势在于**说服链完整、情绪曲线饱满**，短板集中在**视觉侧**：承诺了三个效果，镜头只兑现了一个，且符号动作完全留白。
@@ -318,9 +326,9 @@ description: 用教育信息流完整样本 DEMO-001，从第 0 秒到第 48 秒
 
 ### 交给 AI 执行：分四轮跑完，绝不一口气吞完
 
-- **第一轮（坐标 + 时间轴）**：先让 AI 输出坐标判断与带秒数时间轴（视觉读帧推荐多模态主力 **Gemini 4 Neon** 或国产直连 **Qwen4-Max**，选型见 [2026.12 模型对比](/models/comparison)），**人先核验一遍**再往下跑。
+- **第一轮（坐标 + 时间轴）**：先让 AI 输出坐标判断与带秒数时间轴（视觉读帧推荐**原生多模态视觉理解模型**，具体选型与价格对比见 [模型对比与选型方案](/models/comparison)），**人先核验一遍**再往下跑。特别提醒：实测表明当前最强模型在视频时序/节奏推理上准确率仅约 48%，卡点、情绪真假与节奏必须真人肉眼看原片复核。
 - **第二轮（并行专拆）**：调用 [P1–P14 要素提示词](/content/prompts/14-elements-prompts)，附带时间轴，强制逐条标明原句、秒数与载体，没有就写「未识别到」。
-- **第三轮（合并诊断）**：合并去重，生成热力表、配合检查与四类诊断（深度逻辑归因推荐 **Claude Fable 5.2** / **GPT-6.3 Astra** / 国产 **DeepSeek-V4 Pro**）。
+- **第三轮（合并诊断）**：合并去重，生成热力表、配合检查与四类诊断（深度逻辑归因推荐**旗舰长上下文推理模型**，详见 [模型对比与选型方案](/models/comparison)）。
 - **第四轮（EV 改造拍板）**：输出三处 EV 排序改造方案，最终由操盘手按拍摄成本拍板先动哪一刀。
 
 ---
@@ -355,7 +363,7 @@ description: 用教育信息流完整样本 DEMO-001，从第 0 秒到第 48 秒
 
 - **上一篇**：[要素评级权重、出现位置地图与拆解逻辑精讲](/content/elements/rating-and-weights)
 - **下一篇**：[新品专项顺序与卡关诊断](/content/workflow/new-product-order)（把单片拆解升维为新品 0→100 推进顺序）
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/) ｜ [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)
 - **配套工具**：[内容制作流程 SOP](/content/workflow/production-sop) ｜ [P0–P15 全套要素提示词](/content/prompts/14-elements-prompts) ｜ [B1–B5 批量提示词](/content/prompts/batch-prompts)
 
 <!-- BACKLINKS:START -->
@@ -369,22 +377,21 @@ description: 用教育信息流完整样本 DEMO-001，从第 0 秒到第 48 秒
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
+<a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/pyramid-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素金字塔 2.0</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/pyramid-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素金字塔 2.0</span></a>
 <a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>

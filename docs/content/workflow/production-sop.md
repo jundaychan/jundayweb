@@ -31,7 +31,7 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
 </figure>
 
 > **要素，是内容的最小单元；专项，是获得要素的主要方式；流程，是针对要素的发现、测试与放大。**
-> **铁律顺序**：要素共识 → 标准化流程 → 组织岗位与绩效（顺序绝不可倒置）。
+> **适用边界与铁律**：本 SOP 原生主战场为抖音千川短视频拆解与测新；跨平台执行（如小红书 65%+ 搜索图文）请同步对照 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)。推进顺序永远是：要素共识 → 标准化流程 → 组织岗位与绩效（绝不可倒置）。
 
 ---
 
@@ -100,10 +100,10 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
     <rect x="362" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-amber)" stroke-width="1.4" />
     <text x="372" y="214" font-size="11" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">3 · 专拆 Deconstruct</text>
     <text x="372" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">只看目标要素，留原句</text>
-    <text x="372" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">10 条中出现 6+ 即立项</text>
+    <text x="372" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">同步抽平庸组做对照</text>
     <rect x="535" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.4" />
     <text x="545" y="214" font-size="11" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">4 · 统计再决策 Rank</text>
-    <text x="545" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">频率 × 位置 × 消耗</text>
+    <text x="545" y="232" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">算 Lift 提升度 + 分桶</text>
     <text x="545" y="248" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">人判权重出 S 级清单</text>
     <rect x="708" y="194" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.4" />
     <text x="718" y="214" font-size="11" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">5 · 提炼改写 Refine</text>
@@ -124,7 +124,7 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
     <rect x="535" y="296" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.4" />
     <text x="545" y="316" font-size="11" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">7 · 测新 Test</text>
     <text x="545" y="334" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">4–5 条 + 对照组</text>
-    <text x="545" y="350" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">ABCD · 新要素放 A</text>
+    <text x="545" y="350" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">分段测新 · 联看退货</text>
     <rect x="362" y="296" width="156" height="68" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.4" />
     <text x="372" y="316" font-size="11" font-weight="700" fill="var(--jd-accent)" font-family="var(--jd-font-sans)">8 · 复盘归因 Review</text>
     <text x="372" y="334" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">还原过程，看看内容</text>
@@ -157,9 +157,9 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
 | --- | --- | --- | --- | --- |
 | **0 · 前置准备** | 懂产品 + 懂需求 + 拆近 30 天自家爆款 | 操盘手 + 全员 | 《共识语言表》 | 任意 2 人看同条爆款叫出的要素名完全一致 |
 | **1 · 决策 Decide** | 按 EV 公式选定本轮唯一专项 | 操盘手 | 《专项立项单》 | 专项名细到不可再分（如「外壳金句专项」） |
-| **2 · 对标 Benchmark** | 按要素化跨品类找最强 5 家+ 品牌 | 专项负责人 | 100+ 样本链接池 | ≥5 个品牌 × 消耗 Top 20 = ≥100 条素材 |
+| **2 · 对标 Benchmark** | 跨品类找最强 5 家+（优先 1–5 万粉中小号且超均值 5 倍），同步拉平庸对照组 | 专项负责人 | 爆款组 + 平庸对照组样本池 | ≥5 品牌真爆款 + 同等赛道平庸组对照（防大号滤镜与幸存者偏差） |
 | **3 · 专拆 Deconstruct** | 只盯目标要素逐条填表，留原句与秒数 | 专项负责人 / AI | 《专项拆解表》+ 词表 | 100% 留逐字原句/画面与秒数，缺失标「无」 |
-| **4 · 统计再决策** | 按 `f / P / b / c` 算权重分并人工复核 | 操盘手 | 《S/A/B/C 清单》 | 列出全部中间值，严禁模型或个人拍脑袋评级 |
+| **4 · 统计再决策** | 算 **Lift 提升度**（爆款率÷平庸率）并按外壳/内核分桶评级 | 操盘手 | 《S/A/B/C 清单》 | 列出 Lift 与中间值，剔除全行业标配卫生因素，不歧视中后段内核 |
 | **5 · 提炼改写** | 分子拆原子（句式+词/7 步），换本地词 | 编导 | 《本地化改写稿》 | 替换进去的词/镜头均经过验证，未抄丢搭档 |
 | **6 · 制作 Produce** | 按 ABCD 装配，锁死 B/C/D 旧接口 | 编导 + 剪辑 | 4–5 条测新 + 1 对照 | 每条新变量严格 `= 1`，通过 [出街前检查清单](/content/playbook/roadmap-templates#表-12-出街前最后检查清单建议打印贴在剪辑位旁) |
 | **7 · 测新 Test** | 新要素放 A 段上线同预算/同时段对测 | 投放 + 编导 | 《测新数据回填表》 | 跑满有效消耗门槛，带 T0 对照组基准线 |
@@ -170,8 +170,8 @@ description: 内容科学的三层定位、七步极简流程与十阶段完整�
 
 | 监控指标 | 🟢 绿线（健康 · 加速推进） | 🟡 黄线（预警 · 立即纠偏） | 🔴 红线（止损 · 强制打回） |
 | --- | --- | --- | --- |
-| **对标样本量** | ≥ 5 家品牌 × 20 条 = 100+ 条 | 3–4 家品牌 / 50–80 条（仅作探索） | < 30 条就下结论（统计失真，打回重拉） |
-| **要素立项频次** | Top 10 中出现 ≥ 6 条，或 `W ≥ 0.75` | 出现 4–5 条，或 `0.55 ≤ W < 0.75` | 出现 ≤ 2 条纯偶发，严禁投入大专项 |
+| **对标样本量与口径** | ≥5 品牌真爆款（单条超账号均值 5 倍，优先 1–5 万粉中小号）+ 同赛道平庸对照组 | 3–4 品牌 / 50–80 条（仅作探索） | &lt;30 条或无平庸对照组就定级（幸存者偏差，打回重拉） |
+| **要素立项 Lift 阈值** | **Lift 提升度 ≥ 2.0** 且跨品牌稳定（爆款出现率显著高于平庸组） | `1.3 ≤ Lift < 2.0`（列为观察候选） | `Lift ≈ 1.0`（两组都高频，属字幕/露包装类基础标配，严禁当 S 级立项） |
 | **单轮测新条数** | 4–5 条候选 + 1 条 T0 对照组 | 3 条候选 + 1 条 T0（高客单轻测） | 仅测 1–2 条或无 T0 对照组（结论作废） |
 | **A 段 3s 完播率** | 高于对照组 T0 ≥ 15% | 与 T0 持平（±10% 内），调分数细节 | 低于 T0 ≥ 20% → 停耗，换外壳或查人群 |
 | **后段转化 / 问价率** | 达标且与 T0 持平或更高 | 有消耗但转化低于 T0 30%（查接口衔接） | 高消耗零转化 → 立刻停投，修 C/D 内核 |
@@ -232,30 +232,37 @@ EV ≈ 价值 ÷ 成本 × 胜率
 | 重点看什么 | 它如何把这一个需求打透 | 它们各自切中了哪些增量需求 |
 | 适用目标 | 单点打穿转化 | 寻找增量盘子 |
 
-**样本量硬指标**：**5 家以上品牌 × 每家按消耗排序前 20 条 = 100+ 条素材**。数量不够，统计频率就没有统计学意义。
+**样本量与防滤镜硬口径（必补平庸对照组！）**：
+1. **排除大号粉丝滤镜**：单条数据好 ≠ 真爆款。拉取外部对标时，**单条数据必须超过该账号日常均值 5 倍以上**才算真爆款，且**优先拆 1–5 万粉的中小黑马号**（头部百万粉大号自带粉丝滤镜，复制难度极高）；
+2. **强制配齐「爆款组 + 平庸内容对照组」**：不能只拉 5 家 × 消耗 Top 20 = 100 条爆款！必须在同赛道同步抽取 **30–50 条平庸内容（低赞/低消耗样本）作为对照组**——没有对照组，只数爆款会把「加了字幕」「露出产品包装」「口播价格」这类 95% 视频都有的基础标配误判成 S 级爆款秘诀！
 
 ### 阶段 3 · 专拆（Deconstruct）
 
-采用 **专拆而非精拆**：这 100 条素材里其他维度一概不看，只盯本轮专项的那一个要素（做需求只看前 3–10 秒，做外壳视觉只看前 1–3 秒画面，做金句只摘金句）。
+采用 **专拆而非精拆**：爆款组和平庸对照组里其他维度一概不看，只盯本轮专项的那一个要素（做外壳视觉只看前 1–3 秒画面，做实验/USP 则只看中后段内核实证）。
 
 **统计表最少必备列**：
 
-| 品牌/来源 | 素材链接 | 要素归类 | **原句 / 原画面描述** | 出现位置（秒） | 出现次数 | 消耗 / 点赞 |
-| --- | --- | --- | --- | --- | --- | --- |
+| 分组（爆款/平庸） | 品牌/来源 | 粉丝量级 / 超均值倍数 | 素材链接 | 要素归类 | **原句 / 原画面描述** | 出现位置（秒） | 消耗 / 点赞 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 > **为什么必须死守「记原句」？** 从具象文案抽象成要素标签，再从标签下切回新文案时，中间极易丢失最扎人的语感与细节。同时留住抽象标签和原始句面，才能根治「抄着抄着抄丢了」。
 
-**要素立项经验阈值**：10 条头部素材里有 **6 条以上**反复出现，即可作为有效要素纳入候选。
-
 ### 阶段 4 · 统计与再决策（Rank & Decide Again）
 
-「统计要素频率是最关键的一步，没有数据就没有决策依据。」综合三个客观维度排序，产出标注 `S / A / B / C` 的 **S 级要素清单**：
-1. **出现频率**（次数越多权重越高）
-2. **出现位置**（越靠视频前端权重越高）
-3. **对应结果**（关联消耗或高赞排序）
+「只数爆款会骗人，真正的有效要素是**能把爆款和平庸拉开差距的那个因子**。」本阶段强制计算 **Lift 提升度**，并按结构段分桶评级：
+
+```text
+Lift 提升度 = 爆款组出现率（f_top） ÷ 平庸对照组出现率（f_base）
+```
+
+1. **看 Lift 提升度而非裸频率**：若某要素在爆款组出现 80%、在平庸组也出现 78%（`Lift ≈ 1.03`），它只是行业卫生标配而非爆款杠杆；若在爆款组出现 50%、在平庸组仅出现 12%（`Lift ≈ 4.2`），这才是高杠杆真候选！
+2. **外壳段与内核段分桶排序（不再歧视中后段）**：
+   - **外壳段要素（0–10s）**：结合 Lift 提升度 + 靠前位置 + 跨品牌覆盖率排序；
+   - **内核段要素（10s+，如 USP / 实验 / 权威 / 报价承接）**：天然出现在中后段，**取消位置靠前加权**，重点看 Lift 提升度 + 跨品牌覆盖率 + 对应素材的转化/消耗 Top 20% 占比；
+3. **最终由人拍板，再进小额实投证伪**：统计出来的只是「强相关」，不是「真因果」——算出的 S 级候选清单必须送入阶段 6–7 的控制变量实测才能盖章生效。
 
 ::: warning AI 与人的分工红线
-AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合位置、频率与消耗数据最终拍板**，不能让大模型凭语感主观打分。
+AI 极擅长语音转写、文案标签归类与批量算 Lift，但 **剪辑节奏、情绪真假与最终立项权重必须由人复核拍板**，不能让大模型凭语感主观打 S/A/B/C。
 :::
 
 ### 阶段 5 · 提炼改写（Refine）
@@ -267,7 +274,7 @@ AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合�
 ### 阶段 6 & 7 · 制作与测新（Produce & Test）
 
 - **唯一纪律**：**控制变量，用已验证要素去测新要素**。
-- **测新三原则**：数量充分（4–5 条起 + 对照组）、一次只改 1 个新变量、新要素必须前置放在 A 段（1–3s），B 段（3–10s）用 S 级已验证片段固定作接口。完整排期与归因详见 [测新与控制变量](/content/workflow/testing-and-attribution)。
+- **测新三原则（分段实证升级）**：数量充分（4–5 条起 + T0 对照组，有效消耗 ≥20 倍出价）、一次只改 1 个新变量、**按结构段测新**（测外壳/钩子动 A 段锁 BCD，测中后段 USP/实验/权威/报价锁 AB 动 C/D），并五维联看 CPM × 3s完播 × CTR × 有效开口/CVR × 7–14 天退货率。完整排期、防人群漂移与指标反推见 [测新、控制变量与归因](/content/workflow/testing-and-attribution)。
 
 ### 阶段 8 · 复盘与归因（Review）
 
@@ -316,7 +323,7 @@ AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合�
 
 - **上一篇**：[新品专项顺序与卡关诊断](/content/workflow/new-product-order)
 - **下一篇**：[测新、控制变量与归因](/content/workflow/testing-and-attribution)（把阶段 6–9 的 ABCD 测新、横纵排列与归因决策表彻底落盘）
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/) ｜ [双平台算法与要素权重对照](/content/overview/dual-platform-science)
 - **实战配套**：[90 天落地路线图与 13 张模板](/content/playbook/roadmap-templates) ｜ [AI 提示词总控指南](/content/prompts/guide)
 
 <!-- BACKLINKS:START -->
@@ -327,10 +334,11 @@ AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
@@ -338,18 +346,17 @@ AI 极擅长批量穷举和频次统计，但 **要素权重必须由人结合�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
-<a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
 <a class="jd-backlink-chip" href="/content/overview/quick-card"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">一页速查卡</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/case-walkthrough"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">串起 14 要素拆一条 48 秒片</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
 </div>
 </div>
 </div>

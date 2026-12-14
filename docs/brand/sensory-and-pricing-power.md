@@ -169,9 +169,9 @@ description: 破除电商圈成本论迷思，深度拆解成本 21.6 元背后�
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
 <a class="jd-backlink-chip" href="/selection/traits-and-experience"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块二&amp;三（05–12）：说人话排掉库存配件暗雷，把货做成顺手又爽的爆品</span></a>
 <a class="jd-backlink-chip" href="/selection/visual-crossing-mot"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">视觉穿透与产品 IP：购前 6 秒留住人，把名字配色做成防抄资产</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反常与双 4 分招牌动作设计</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：画面性/流程性二分、99→101 感知线与不可拍品类退路</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反差、动作重复、跨行迁移与品类硬边界</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/brand/user-mindset-and-expectation"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">消费预期管理、用户兴奋度曲线与自传播动机</span></a>
 </div>

@@ -97,8 +97,8 @@ description: 从 Day 0 共识语言到 Day 90 飞轮成型的三阶段落地甘�
 
 | 周次 | 所属阶段 | 本周唯一核心动作 | 必交产出品 | 验收硬指标（过关线） | 负责角色 |
 | --- | --- | --- | --- | --- | --- |
-| **W1** | Day 0 + 摸自己 | 开 2–3h 共识语言会；拉自家近 90 天素材跑 `B4` | 《表 6 共识语言表》+《表 13 单人单专项分工表》 | 全员同片同词；每人认领明确要素 | 操盘手 + 全员 |
-| **W2** | 摸清自己 | 完成自家爆款 vs 平庸组差异归因 + 搭镜头仓 v1 | 《自家有效要素清单》+《表 7 镜头仓 v1》 | 说清自家爆款核心 3 要素，镜头归仓 ≥30 条 | 操盘手 + 剪辑 |
+| **W1** | Day 0 + 90 天复盘（最高优） | 开 2–3h 共识语言会；**第一优先级启动近 90 天自家爆款要素复盘（B4）**；同步签发三项组织治理制度（测新三层绩效 + 买/偷/借版权红线 + 防内部互抄 &lt;18% 规则） | 《表 6 共识语言表》+《表 13 分工表》+《组织治理卡》 | 全员同片同词；测新容错机制生效；内部互抄红线签字落盘 | 操盘手 + 老板 + 全员 |
+| **W2** | 摸清自己 | 完成自家近 90 天 Top20% vs Bottom50% 的 **Lift 提升度** 归因 + 搭镜头仓 v1 | 《自家有效要素清单》+《表 7 镜头仓 v1》 | 说清自家爆款真正拉开差距的核心要素，镜头归仓 ≥30 条 | 操盘手 + 剪辑 |
 | **W3** | 需求与人群基建 | 跑 `P1 需求` + `P2 人群` 专拆与遍历（新品同步出事实卡） | 《需求地图》+《表 10 人群遍历表》 | 1 主需求 + 2 备选全为用户原话；挖出 ≥3 机会人群 | 策略 / 编导 |
 | **W4** | 双外壳 · 视觉 | 启动「外壳视觉类型专项」：5 家+ × 20 条只看前 3s | 《表 1 视觉拆解表》+《表 2 频率评级表》 | 100+ 样本入表，筛出 Top 5 候选视觉外壳 | 视觉专项负责人 |
 | **W5** | 双外壳 · 金句 | 启动「外壳脚本金句专项」：强拆句式 + 词汇 | 《表 9 跨品类句式库 v1》+ Top 5 候选金句 | 100+ 样本入表，每条均留逐字原句与秒数 | 脚本专项负责人 |
@@ -118,9 +118,10 @@ description: 从 Day 0 共识语言到 Day 90 飞轮成型的三阶段落地甘�
 ### 前置 · Day 0：2–3 小时共识语言会
 拉出自家近 30 天按消耗排序的 Top 20% 爆款与 Bottom 50% 平庸素材，全员借助 [P0 总控提示词](/content/prompts/14-elements-prompts#p0-总控提示词一次跑全-14-个要素) 逐条过一遍，找出只在爆款组高频出现的要素，统一短名称呼并填入下方的**表 6《共识语言表》**。验收线：任意两位成员看同一条素材，叫出的要素名完全一致。
 
-### 阶段一 · Day 1–30：摸清自己（零对标成本最高优）
-- **核心专项（最高优）**：运行 [B4 自家素材归因专项](/content/prompts/batch-prompts#b4-自家素材归因专项提示词拆自己最高优)，对近 90 天全部自家素材做对比拆解，交付《自家有效要素清单》《镜头素材库 v1》与《当前缺口清单》。
-- **并行基建**：启动 [P1 需求专项](/content/prompts/14-elements-prompts#p1-需求专项提示词只看前-310-秒) 与 [P2 人群专项](/content/prompts/14-elements-prompts#p2-人群专项提示词)（若处于新品 0→1 GTM 期，这两项拉至最高优并配合硬广验证）。
+### 阶段一 · Day 1–30：摸清自己（企业落地的绝对第一优先级）
+- **第一优先级（绝对排在抄竞品前面）**：运行 [B4 自家素材归因专项](/content/prompts/batch-prompts#b4-自家素材归因专项提示词拆自己最高优)，对自家近 90 天全部投放素材做 **爆款组 vs 平庸组 Lift 提升度对比**，交付《自家有效要素清单》《镜头素材库 v1》与《当前缺口清单》。自家真金白银跑出来的规律，自带人群与交付验证，复制胜率远超盲抄外部同行。
+- **同步立住三大组织治理底座**：① 宣布<strong>测新三层绩效改革</strong>（测新配额容错 + 有效归因结论奖 + 爆款阶梯与复用分红），消除编导“怕测废扣钱”心理；② 明确素材版权<strong>「买 / 偷 / 借」红线</strong>；③ 启用素材领用互斥规则，**严防公司内部不同编导互抄自家爆款底料导致抖音画面重复度超 18% 集体限流**（详见 [2026 组织落地三大治理红线](/content/playbook/advanced-pitfalls)）。
+- **并行基建**：启动 [P1 需求专项](/content/prompts/14-elements-prompts#p1-需求专项提示词只看前-310-秒) 与 [P2 人群专项](/content/prompts/14-elements-prompts#p2-人群专项提示词)（跨平台布局前同步对照 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)）。
 
 ### 阶段二 · Day 15–45：两个必做的高 EV 外壳专项 + 首轮测新
 - **外壳视觉类型专项（必做）**：用 `P3 + P10` 要素化对标 5 家+ × Top 20（100+ 素材），**只看前 1–3 秒画面**，命名到可检索颗粒度，产出《外壳视觉类型频率表》与 Top 5 待测外壳。
@@ -158,14 +159,14 @@ description: 从 Day 0 共识语言到 Day 90 飞轮成型的三阶段落地甘�
 【表1b 命名词表】
 归一化命名	一句话定义	同义变体
 
-【表2 要素频率与公式评级表】
-归一化命名	出现条数	总条数	f频率	平均起始秒	P位置分	覆盖品牌数	b普适度	Top20%占比c	W权重分	建议评级	衰退预警
+【表2 要素对照组Lift与分桶评级表】
+归一化命名	所属桶(外壳段/内核段)	爆款组出现率f_top	平庸组出现率f_base	Lift提升度	平均起始秒	跨品牌覆盖b	头部占比c	建议评级/卫生标配	衰退预警
 
-【表3a 测新排期表】
-编号	A段(1-3s测新位)	B段(3-10s S级固定接口)	C段(10-30s已验证内核)	D段(30s+已验证收尾)	唯一变量	排期日期
+【表3a 分段测新排期表】
+编号	测试模式(动A锁BCD/锁AB动CD)	A段(0-3s外壳)	B段(3-10s固定接口)	C段(10-30s内核)	D段(30s+报价承接)	唯一新变量	排期日期
 
-【表3b 测新结果回填表】
-编号	消耗金额	转化/问价	ROI	3s完播率	消耗周期	vs对照组	最终评级	资产处置
+【表3b 五维测新结果与售后交付回填表】
+编号	消耗/达20倍出价?	CPM	2s跳出/3s完播	CTR	有效开口/CVR	首日ROI	7-14天退货率	净成交ROI	复测次数(x/3)	最终评级与处置
 
 【表4b 四分法复盘归因表】
 编号	数据表现	问题类型(数量/权重/分数/组合)	具体判断依据	下一轮可执行动作
@@ -216,33 +217,30 @@ PK对象	路径1-4	够大(1-5)	够痛(1-5)	够相关(1-5)	AABB可用表达	验�
 | --- | --- | --- |
 | | | |
 
-### 表 2 · 要素频率与公式评级表（阶段 4 再决策）
+### 表 2 · 要素对照组 Lift 与分桶评级表（阶段 4 再决策）
 
-> 计算公式：`f = 出现条数 / 总条数`；`P = 1.0 (≤3s) / 0.8 (3–10s) / 0.4 (10–30s) / 0.1 (>30s)`；`b = 覆盖品牌数 / 总品牌数`；`c = 命中素材中消耗 Top20% 占比`；`W = 0.35f + 0.30P + 0.20b + 0.15c`。初评：`W≥0.75 且 f≥0.6 且 b≥0.6 → S`，`W≥0.55 → A`，`W≥0.35 → B`，其余 `C`；近 30 天出现占比低于近 90 天均值 50% 标「衰退中」。首次试点后用实投结果回校系数。
+> 计算口径：必须同时统计「爆款组（单条超均值 5 倍，优先 1–5 万粉中小号）」与「同赛道平庸对照组」，算 `Lift = f_top ÷ max(f_base, 0.02)`。`f_top ≥ 60%` 但 `Lift < 1.3` 自动判为「基础卫生标配」不入差异化 S 级池；外壳段（0–10s）与内核段（10s+）分桶评级，严禁拿前 3 秒位置歧视中后段 USP、实验与权威。
 
-| 归一化命名 | 出现条数 | 总条数 | f 频率 | 平均起始秒 | P 位置分 | 覆盖品牌数 | b 普适度 | Top20% 占比 c | W 权重分 | 建议评级 | 衰退预警 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | | | | | | | | | |
+| 归一化命名 | 所属桶（外壳/内核） | 爆款率 f_top | 平庸率 f_base | **Lift 提升度** | 平均起始秒 | 跨品牌 b | 头部占比 c | 建议评级 / 卫生标配 | 衰退预警 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | 外壳段 / 内核段 | | | | | | | S / A / B / C / 标配 | |
 
-### 表 3 · 测新排期与结果回填表（阶段 7 测新）
+### 表 3 · 分段测新排期与五维交付回填表（阶段 7 测新）
 
-> 填表纪律：必须设对照组 `T0`；每条新变量严格等于 1；B 段接口全程锁死。
+> 填表纪律：必须设对照组 `T0`；每条新变量严格等于 1；测外壳动 A 锁 BCD，测内核/报价锁 AB 动 C/D；单条跑满 ≥20 倍出价、差异 &gt;20% 且独立复测 ≥3 次才正式入库。
 
-| 编号 | A 段（1–3s · 测新位） | B 段（3–10s · S 级接口固定） | C 段（10–30s · 已验证内核） | D 段（30s+ · 已验证收尾） | 唯一变量 | 排期日期 |
-| --- | --- | --- | --- | --- | --- | --- |
-| **T0（对照）** | 已验证旧要素 | S 级验证片段 | 已验证内核 | 已验证收尾 | 无（基准） | |
-| T1 | 候选 ① | 同上 | 同上 | 同上 | A 段 = 候选 ① | |
-| T2 | 候选 ② | 同上 | 同上 | 同上 | A 段 = 候选 ② | |
-| T3 | 候选 ③ | 同上 | 同上 | 同上 | A 段 = 候选 ③ | |
-| T4 | 候选 ④ | 同上 | 同上 | 同上 | A 段 = 候选 ④ | |
-| T5 | 候选 ⑤ | 同上 | 同上 | 同上 | A 段 = 候选 ⑤ | |
+| 编号 | 测试模式 | A 段（0–3s 外壳） | B 段（3–10s S 级接口） | C 段（10–30s 内核） | D 段（30s+ 报价/收尾） | 唯一新变量 | 排期日期 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **T0（对照）** | 基准线 | 已验证旧外壳 | S 级验证片段 | 已验证内核 | 已验证承接 | 无（基准） | |
+| T1–T5 | 动 A 锁 BCD | 候选外壳 ①–⑤ | 同上（锁死） | 同上（锁死） | 同上（锁死） | A 段 = 候选 | |
+| K1–K5 | 锁 AB 动 C/D | 同 T0（锁死） | 同上（锁死） | 候选 USP/实验/报价 | 候选报价/收尾 | C 或 D 段 = 候选 | |
 
-**投放结果回填：**
+**五维投放结果与 7–14 天交付回填：**
 
-| 编号 | 消耗金额 | 转化 / 问价 | ROI | 3s 完播率 | 消耗周期 | vs 对照组 | 最终评级 | 资产处置 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T0 | | | | | | — | 基准 | — |
-| T1 | | | | | | +__% | S / A / B / C | 入库裂变 / 打磨 / 淘汰 |
+| 编号 | 消耗（≥20×出价?） | CPM | 2s跳出 / 3s完播 | CTR | 有效开口 / CVR | 首日 ROI | **7–14 天退货率** | **净成交 ROI** | 复测进度 | 最终评级与处置 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| T0 | ✅ | | | | | | | | 基准 | 对照线 |
+| T1 | | | | | | | | | 1/3 | 复测 / 漂移淘汰 / 交付驳回 |
 
 ### 表 4 · 复盘归因表（阶段 8 复盘）
 
@@ -390,19 +388,29 @@ PK对象	路径1-4	够大(1-5)	够痛(1-5)	够相关(1-5)	AABB可用表达	验�
 [ ] 前 10 秒至少落地 3 个可命名要素
 [ ] 本条只含 1 个新变量，其余零件全来自已验证库
 
-【5. 视听细节与红线】
-[ ] BGM 从副歌来临前约 3 秒起
+【5. 视听细节、交付与防互抄红线】
+[ ] BGM 从副歌来临前约 3 秒起，清晰度过关（防 VQScore 降权）
 [ ] 同框符合 45° 仰角（不过高、不过低）
-[ ] 字幕与已验证风格一致；未「抄到 78%」丢掉关键搭档要素
+[ ] 承诺完全符合产品真实交付边界（无夸大功效，防 7–14 天高退货反噬）
+[ ] 严守素材版权「买/偷/借」红线（授权齐备，严禁盗搬洗稿与假人设）
+[ ] 已核查内部素材库：与公司其他在投爆款画面重复度 < 18%、文案重复度 < 12%
 ```
 
 ### 表 13 · 团队单人单专项分工表
 
-| 负责人 | 认领要素 / 专项 | 当前阶段 | 对标已锁 | 100+ 已拉 | 统计完成 | 决策完成 | 测新完成 | 复盘完成 |
+| 负责人 | 认领要素 / 专项 | 当前阶段 | 对标已锁 | 对照组齐 | Lift 算完 | 决策完成 | 测新完成 | 7–14天交付复盘 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 成员 A | 需求 / 人群 / 类型 / 特征 / 品类 PK | | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 成员 B | 痛点 / USP / 场景 / 权威 / 同框 | | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 成员 C | 超效 / 符号动作 / 实验 / 情绪 | | [ ] | [ ] | [ ] | [ ] | [ ] | [ ] |
+
+### 附表 · 2026 组织治理与测新绩效卡（建议团队 W1 签发上墙）
+
+| 治理模块 | 执行细则 | 考核 / 追责抓手 |
+| --- | --- | --- |
+| **1. 测新三层绩效** | ① 每周测新配额达标且守单变量 → 测废不扣款；② 跑满 20×出价并交完整五维归因报告 → 发**有效归因结论奖**；③ 复测 ≥3 次入库 S 级且退货率健康 → 首创者享**阶梯提成 + 他人复用分红** | 彻底打破“只看单条爆款、全员不敢测新”死结 |
+| **2. 版权「买/偷/借」** | **买**（肖像/切片/字体/BGM 前置签授权）、**偷**（严禁盗剪/扒图/非法爬虫，违者零容忍）、**借**（只借跨行业抽象结构，画面 100% 原创实拍） | 出街前法务/主管勾选《表 12》版权项放行 |
+| **3. 防内部互抄与优先复盘** | ① 原爆款组主导裂变，跨组严禁拿同一底料微调，确保全公司**画面重复度 &lt; 18%**；② 每季度第一优先必跑**近 90 天自家爆款要素复盘（B4）** | 素材库领用登记 + 季度 W1 强制复盘会验收 |
 
 ---
 
@@ -410,7 +418,8 @@ PK对象	路径1-4	够大(1-5)	够痛(1-5)	够相关(1-5)	AABB可用表达	验�
 
 - **上一篇**：[高阶反直觉技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls)
 - **下一篇**：[类目实战总览 & 跨类目要素借鉴](/content/cases/)（进入定制歌曲、冰箱贴、医美与礼物投放真实全案）
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **双平台对照**：[双平台算法机制与要素权重对照（抖音千川 × 小红书搜索）](/content/overview/dual-platform-science)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/)
 - **全流程回查**：[新品专项顺序与卡关诊断](/content/workflow/new-product-order) ｜ [内容制作流程 SOP](/content/workflow/production-sop) ｜ [P0–P15 提示词库](/content/prompts/14-elements-prompts)
 
 <!-- BACKLINKS:START -->
@@ -421,11 +430,12 @@ PK对象	路径1-4	够大(1-5)	够痛(1-5)	够相关(1-5)	AABB可用表达	验�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
@@ -434,10 +444,9 @@ PK对象	路径1-4	够大(1-5)	够痛(1-5)	够相关(1-5)	AABB可用表达	验�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
 <a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/tools-methods"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">36 个内容方法与工具库</span></a>
@@ -445,7 +454,7 @@ PK对象	路径1-4	够大(1-5)	够痛(1-5)	够相关(1-5)	AABB可用表达	验�
 <a class="jd-backlink-chip" href="/content/workflow/master-workflow"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高手实操 0→100 还原与一线问答精华</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/production-sop"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容制作流程 SOP</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
 </div>
 </div>
 </div>

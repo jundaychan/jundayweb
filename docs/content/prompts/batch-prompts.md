@@ -20,7 +20,7 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
   </div>
 </div>
 
-> 单条拆解只能回答「这条片里有什么」，**批量统计才能回答「到底哪一个要素更重要」**。本篇前半部分提供 `B1–B5` 五条工业级批量提示词（标注 2026.12 旗舰模型搭配与输入清单，详见 [模型对比与选型方案](/models/comparison)），后半部分以 `DEMO-001` 实测验证防幻觉与资产入库闭环。
+> 单条拆解只能回答「这条片里有什么」，**带对照组的批量统计才能回答「到底哪一个要素拉开了爆款和平庸的差距」**。本篇前半部分提供 `B1–B5` 五条工业级批量提示词（按模型能力档位选型，最新型号与价目见 [模型对比与选型方案](/models/comparison)），后半部分以教学样本 `DEMO-001` 演示防幻觉与资产入库流程。
 
 ---
 
@@ -34,7 +34,7 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
       </marker>
     </defs>
     <text x="16" y="22" font-size="13.5" font-weight="700" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">B4 摸家底 → B1 批量专拆 → B2 公式定级 → B3 找乘法组合 → P15 测新 → B5 四分法复盘</text>
-    <text x="16" y="40" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">核心约束：S/A/B/C 初评严禁模型主观拍脑袋，严格按 W = 0.35f + 0.30P + 0.20b + 0.15c 计算并结合人工两步评级</text>
+    <text x="16" y="40" font-size="11" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">核心约束：必须输入「爆款组 + 平庸对照组」计算 Lift 提升度，并按外壳段/内核段分桶评级，绝不歧视中后段内核</text>
     <!-- 5 张卡 -->
     <rect x="16" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-accent)" stroke-width="1.6" />
     <rect x="16" y="60" width="156" height="26" rx="8" fill="var(--jd-accent)" />
@@ -52,10 +52,10 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
     <text x="199" y="166" font-size="9.5" font-weight="700" fill="var(--jd-amber)" font-family="var(--jd-font-sans)">输出可统计 JSON 数组</text>
     <rect x="362" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
     <rect x="362" y="60" width="156" height="26" rx="8" fill="var(--jd-green)" />
-    <text x="440" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-mono)">B2 · 公式评级</text>
-    <text x="372" y="106" font-size="10" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">频率 × 位置 × 品牌 × 消耗</text>
-    <text x="372" y="124" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">列出全部 f/p/b/c 中间值</text>
-    <text x="372" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">自动触发 30 天衰退预警</text>
+    <text x="440" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#F9F7F2" font-family="var(--jd-font-mono)">B2 · Lift 分桶评级</text>
+    <text x="372" y="106" font-size="10" font-weight="600" fill="var(--jd-ink)" font-family="var(--jd-font-sans)">爆款组 ÷ 平庸组算 Lift</text>
+    <text x="372" y="124" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">外壳段与内核段分开评分</text>
+    <text x="372" y="140" font-size="9.5" fill="var(--jd-ink-secondary)" font-family="var(--jd-font-sans)">剔除标配 + 30 天衰退预警</text>
     <text x="372" y="166" font-size="9.5" font-weight="700" fill="var(--jd-green)" font-family="var(--jd-font-sans)">产出 S / A / B / C 清单</text>
     <rect x="535" y="60" width="156" height="120" rx="8" fill="var(--jd-surface)" stroke="var(--jd-green)" stroke-width="1.5" />
     <rect x="535" y="60" width="156" height="26" rx="8" fill="var(--jd-green)" />
@@ -84,9 +84,9 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
 
 ### B1 · 批量专拆提示词（拆 100 条，只拆一个要素）
 
-- **适用任务**：面对 20–100+ 对标样本只拆本轮专项的唯一要素，输出归一化词表 + 明细表 + 统计用 JSON。
-- **推荐模型（2026.12）**：长上下文批处理首选 **Gemini 4 Neon**（1M 上下文）或国产直连 **Kimi K3 / K3.1**；极致性价比批量 API 选 **DeepSeek-V4.1-Flash**（详见 [模型对比](/models/comparison)）。
-- **输入素材清单**：专项名称 + 对应 `P1–P14` 要素定义段 + 每次建议喂 `20–30` 条结构化素材（分批喂防截断）+ 已有归一化词表。
+- **适用任务**：面对 20–100+ 对标样本（**必须同时包含「爆款组」与「平庸对照组」**）只拆本轮专项的唯一要素，输出归一化词表 + 明细表 + 统计用 JSON。
+- **推荐模型档位**：首选**长上下文批处理模型**（每批喂 20–30 条防截断；需看视频帧时切**原生多模态视觉理解模型**，具体型号见 [模型对比与选型方案](/models/comparison)）。
+- **输入素材清单**：专项名称 + 对应 `P1–P14` 要素定义段 + 每条素材标注 `分组(爆款组/平庸对照组)` + 已有归一化词表。
 
 ```text
 你是专项批量拆解员。本轮专项 = 【{{专项名_如外壳脚本金句专项}}】。
@@ -98,7 +98,9 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
 {{粘贴对应P1到P14提示词中的要素定义段落}}
 
 【输入】
-以下是 {{样本条数N}} 条素材，每条包含：品牌、链接、发布时间、消耗/点赞排名、转写、分镜。
+以下是 {{样本条数N}} 条素材，分为「爆款组」（单条超账号均值5倍+，优先1-5万粉中小号）
+与「平庸对照组」（同赛道普通/低消耗样本）。
+每条包含：分组、品牌、链接、发布时间、消耗/点赞表现、转写、分镜。
 {{粘贴结构化素材数组_建议每批20到30条}}
 
 【硬约束】
@@ -116,67 +118,83 @@ description: 面向 20–100 条素材的 B1 批量专拆、B2 客观公式评�
 | 归一化命名 | 同义变体 |
 
 第二部分：逐条拆解表
-| 序号 | 品牌 | 消耗排名 | 归一化命名 | 具体内容（逐字） | 句式 | 词汇 | 出现位置(秒) | 结构段 | 载体 |
+| 序号 | 分组(爆款/平庸) | 品牌 | 表现分层 | 归一化命名 | 具体内容（逐字） | 句式 | 词汇 | 出现位置(秒) | 结构段 | 载体 |
 
-第三部分：直接以 JSON 数组再输出一遍（供后续程序统计用）
-[{"序号":1,"品牌":"","消耗排名":1,"命名":"","内容":"","句式":"","词汇":"",
+第三部分：直接以 JSON 数组再输出一遍（供后续 B2 统计 Lift 用）
+[{"序号":1,"分组":"爆款","品牌":"","表现":"Top20%","命名":"","内容":"","句式":"","词汇":"",
   "起始秒":0,"结束秒":3,"结构段":"外壳","载体":"脚本"}]
 ```
 
-### B2 · 频率统计与公式评级提示词
+### B2 · 对照组 Lift 提升度与分桶评级提示词（科学升级版）
 
-- **适用任务**：把 `B1` 拆完的 100+ 条 JSON 数据按客观权重公式算出 `f / P / b / c / W` 中间值，自动输出 S/A/B/C 初评与衰退预警。
-- **推荐模型（2026.12）**：优先用 Excel / Python 直算；若由大模型代算，选数学与代码执行稳健的 **GPT-6.3 Astra** / **Gemini 4 Carbon** 或国产 **DeepSeek-V4 Pro**（高并发打分路由可用 **Gemini Decision 1**，详见 [模型对比](/models/comparison)）。
-- **输入素材清单**：`B1` 产出的完整 JSON 数组 + 对应总品牌数与发布时间字段。
+- **适用任务**：输入「爆款组 + 平庸对照组」完整 JSON，计算每个要素的 **Lift 提升度（爆款出现率 ÷ 平庸出现率）**，自动剔除全行业卫生标配（如字幕/露包装），并按 **外壳段（0–10s）** 与 **内核段（10s+）** 分别评级，彻底消除旧公式对中后段 USP、实验、权威与报价机制的系统性歧视！
+- **推荐模型档位**：**优先用 Excel / Python 直算**确保零计算错误；若由大模型代算，选**旗舰长上下文推理模型**并开启代码执行校核（型号选型见 [模型对比与选型方案](/models/comparison)）。
+- **输入素材清单**：`B1` 产出的含 `分组(爆款/平庸)` 的完整 JSON 数组 + 总品牌数与统计时间窗。
 
-> **实操提示**：权重系数 `0.35 / 0.30 / 0.20 / 0.15` 与阈值 `0.75 / 0.55 / 0.35` 为推荐初始值，首次试点后可按类目回校，最终评级需结合 [要素评级与权重](/content/elements/rating-and-weights) 的两步评级法复核。
+> **科学边界声明**：本提示词算出的 `Lift` 与分桶评级属于**启发式相关性粗排**（找出最值得先测的候选变量），**不能直接等同于因果规律**——任何 S/A 级候选都必须送入 [测新、控制变量与归因](/content/workflow/testing-and-attribution) 跑小额 A/B 实投证伪，并同步参考 [要素评级与权重](/content/elements/rating-and-weights)。
 
 ```text
-你是专项统计员。输入是上一步的 JSON 数组。任务：算出每个要素的权重与建议评级。
+你是专项统计分析员。输入包含「爆款组」与「平庸对照组」两组 JSON 数据。
+任务：计算每个要素的 Lift 提升度，并按「外壳段 / 内核段」分别输出启发式评级清单。
 
 【输入数据】
-总品牌数：{{总品牌数}}
+爆款组总条数 N_top：{{爆款组条数}}
+平庸对照组总条数 N_base：{{平庸组条数}}
+覆盖总品牌数：{{总品牌数}}
 素材统计时间窗：{{如近90天}}
 JSON 数组：
-{{粘贴B1产出的完整JSON数组}}
+{{粘贴B1产出的含爆款与平庸双组完整JSON数组}}
 
-【计算规则（严格执行，不许主观调整）】
-对每个「归一化命名」计算：
-  f = 出现条数 / 总条数                         （频率）
-  p = 该要素平均起始秒                          （位置，越小越靠前）
-  b = 该要素覆盖的不同品牌数 / 总品牌数          （跨品牌普适度）
-  c = 使用该要素的素材中，消耗排名 Top20% 的占比 （结果相关度）
+【计算规则（严格执行，禁止主观调整）】
+一、基础对照指标（全部要素必算）：
+  f_top  = 爆款组中出现该要素的条数 / N_top      （爆款组出现率）
+  f_base = 平庸组中出现该要素的条数 / N_base     （平庸组出现率；若为 0 可记 <1/N_base 并标注样本数）
+  Lift   = f_top / max(f_base, 0.02)            （提升度：衡量拉开爆款与平庸差距的真实杠杆）
+  b      = 爆款组中覆盖该要素的不同品牌数 / 总品牌数（跨品牌普适度）
+  c      = 爆款组命中素材中，消耗/转化 Top20% 的占比（头部贡献度）
+  p_avg  = 爆款组中该要素的平均起始秒
 
-  位置分 P = 1.0 (p≤3) / 0.8 (3<p≤10) / 0.4 (10<p≤30) / 0.1 (p>30)
+二、卫生标配过滤器（防幸存者偏差）：
+  若 f_top ≥ 0.60 且 Lift < 1.30 → 直接标记为【基础标配 / 卫生因素】（如字幕、产品包装露出），
+  不进入差异化 S 级竞争池！
 
-  权重分 W = f × 0.35 + P × 0.30 + b × 0.20 + c × 0.15
-
-【评级规则】
-W ≥ 0.75 且 f ≥ 0.6 且 b ≥ 0.6  → S
-W ≥ 0.55                         → A
-W ≥ 0.35                         → B
-其余                             → C
+三、按结构段分桶评级（严禁拿前3秒位置去打压中后段内核！）：
+  先根据该要素主要所在结构段归入对应桶：
+  - 【外壳段桶（0–10s：外壳视觉、金句、人群呼唤、封面钩子）】：
+      要求前端拉停留力：综合看 Lift、f_top、b 与前端位置（p_avg ≤ 10s）。
+      S 级候选：Lift ≥ 2.0 且 f_top ≥ 0.30 且 b ≥ 0.50 且 p_avg ≤ 10s
+      A 级候选：Lift ≥ 1.5 且 f_top ≥ 0.20
+      B 级候选：1.2 ≤ Lift < 1.5
+      C 级 / 淘汰：Lift < 1.2（或归入基础标配）
+  - 【内核段桶（10s+：USP、品类PK、随手小实验、权威背书、报价与承接机制）】：
+      天然位于中后段，【完全取消位置靠前惩罚】！重点看 Lift、跨品牌度 b 与头部贡献 c。
+      S 级候选：Lift ≥ 2.0 且 f_top ≥ 0.25 且 b ≥ 0.40 且 c ≥ 0.40
+      A 级候选：Lift ≥ 1.5 且 f_top ≥ 0.15
+      B 级候选：1.2 ≤ Lift < 1.5
+      C 级 / 淘汰：Lift < 1.2（或归入基础标配）
 
 【硬约束】
-1. 必须列出每个要素的 f / p / b / c / P / W 全部中间值，不许只给结论。
-2. 不许因为「某句话听起来很好」而调高评级。
-3. 同时输出【衰退预警】：若该要素在最近 30 天内出现次数占比 < 最近 90 天平均的 50%，
-   标记「衰退中」。
+1. 必须列出每个要素的 f_top / f_base / Lift / b / c / p_avg / 所属桶 全部中间值。
+2. 禁止因为「某句话听起来很炸」而主观调高评级；若某要素总出现条数 < 5，强制标注「样本过小待补样」。
+3. 输出【衰退预警】：若该要素在近 30 天爆款中出现率 < 近 90 天均值的 50%，标记「衰退中」。
+4. 明确提醒：统计 Lift 仅证明「强相关」，必须进入分段控制变量小额实投验证因果。
 
 【输出格式】
-| 归一化命名 | f | 平均起始秒 | P | b | c | W | 评级 | 衰退预警 |
+一、外壳段要素评级表（0–10s 桶）
+| 归一化命名 | f_top | f_base | Lift 提升度 | 平均起始秒 | b 跨品牌 | c 头部占比 | 建议评级 | 衰退预警 |
 
-补充输出：
-- S 级要素清单（可直接进入裂变）
-- A 级要素清单（继续测新验证）
-- 位置分布图（说明哪些要素集中在 0-3s，哪些在 3-10s，哪些在中后段）
-- 【决策建议】基于 EV 原则，推荐本轮优先测新的 5 个要素并说明理由
+二、内核段要素评级表（10s+ 桶 · 无位置歧视）
+| 归一化命名 | f_top | f_base | Lift 提升度 | 平均起始秒 | b 跨品牌 | c 头部占比 | 建议评级 | 衰退预警 |
+
+三、基础卫生标配清单（f_top 高但 Lift < 1.30，不作为差异化测新变量）
+
+四、本轮优先测新建议（外壳段 Top 3 + 内核段 Top 2，附推荐测新模式：动 A 锁 BCD 或 锁 AB 动 C/D）
 ```
 
 ### B3 · 要素组合矩阵提示词（挖掘乘法机会）
 
 - **适用任务**：从多要素拆解记录中挖掘高消耗共现组合（重点抓「外延 × 内延」与「S × S」），并挖出未试过的高潜空白组合喂给 `P15`。
-- **推荐模型（2026.12）**：逻辑关联推理选 **Claude Fable 5.2** / **Gemini 4 Carbon**，国产直连选 **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：首选**旗舰长上下文推理模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：`B2` 产出的各要素评级清单 + 每条素材的要素组合与消耗排名记录。
 
 ```text
@@ -217,7 +235,7 @@ W ≥ 0.35                         → B
 ### B4 · 自家素材归因专项提示词（拆自己，最高优）
 
 - **适用任务**：对比自家近 90 天 Top 20% 爆款与 Bottom 50% 平庸素材，提炼真正有效的差异要素，并产出 Day 0/Day 30《团队共识语言表》。
-- **推荐模型（2026.12）**：超长跨样本交叉对比首选 **GPT-6.3 Astra**（Persistent 模式）或 **Kimi K3 / K3.1**（国产长文档王者），配合 **Claude Fable 5.2** 做归因提炼（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：超长跨样本交叉对比首选**旗舰长上下文推理模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：近 90 天全量投放素材的链接、发布时间、消耗、转化、3s 完播率、带秒数转写与分镜描述。
 
 ```text
@@ -268,46 +286,44 @@ W ≥ 0.35                         → B
 
 ### B5 · 复盘诊断提示词（测新之后）
 
-- **适用任务**：一轮 `T0 + T1–T5` 控制变量测新跑完后，剥离非内容干扰，用四分法定位每条成败并产出下轮镜头级动作。
-- **推荐模型（2026.12）**：深度归因与决策推理首选 **Claude Fable 5.2** / **Gemini 4 Carbon**，国产直连选 **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
-- **输入素材清单**：本轮 `T0 + T1–T5` 完整脚本 + 各条真实投放数据（消耗/转化/3s 完播/ROI）+ 唯一变量说明 + 已验证要素库。
+- **适用任务**：一轮分段控制变量测新跑完有效消耗门槛（≥20 倍出价）后，先排除人群池漂移、模型衰退与售后交付问题，再用四分法定位每条成败并产出下轮镜头级动作。
+- **推荐模型档位**：深度归因与决策推理首选**旗舰长上下文推理模型**（详见 [模型对比与选型方案](/models/comparison)）。
+- **输入素材清单**：本轮 `T0 + 测新组` 完整脚本 + 各条五维投放数据（消耗/CPM/2s跳出/3s完播/CTR/有效开口或CVR/首日ROI/**7–14天退货率**）+ 唯一变量说明（A段外壳还是C/D段内核）+ 已验证要素库。
 
 ```text
-你是内容复盘诊断员。使用「内容问题四分法」。
+你是内容复盘诊断员。使用「五维归因排雷 + 内容问题四分法」。
 
 【输入】
-- 本轮测新脚本（T0 对照组 + T1~T5）：{{粘贴脚本}}
-- 各条数据（消耗、转化、3s 完播率、ROI）：{{粘贴投放数据表}}
-- 本轮唯一变量说明：{{说明本轮A段唯一测新变量}}
+- 本轮测新模式：{{模式一:动A锁BCD / 模式二:锁AB动C或D}}
+- 本轮测新脚本（T0 对照组 + 测新条）：{{粘贴脚本}}
+- 各条五维数据（消耗、CPM、2s跳出、3s完播、CTR、有效开口/CVR、首日ROI、7-14天退货率）：{{粘贴投放数据表}}
+- 本轮唯一变量说明：{{说明本轮唯一测新变量}}
 - 我方已验证要素库：{{粘贴已验证要素摘要}}
 
-【诊断框架：四类要素问题】
-① 数量问题：这条素材里的要素太少，信息密度不足
-② 权重问题：用的要素本身不重要（位置靠后 / 频率低）
-③ 分数问题：要素类型对，但这一个执行太差
-④ 复用/组合问题：S 级要素配了 B/C 级要素，被乘法拉平
+【第一步：先排四类致命归因盲区（必须在四分法之前排查）】
+A. 样本是否达标：消耗是否 ≥20 倍出价？与 T0 差异是否 >20%？未达标则判「样本不足不下结论」。
+B. 算法人群池漂移：若 CTR / 3s 完播暴涨但有效开口/CVR 暴跌 >30%，优先判定为「外壳换人漂移」。
+C. 模型衰退 vs 创意衰退：消耗降但 CTR 反升 → 模型衰退（新建计划）；CTR 降且连续3天下滑 → 创意衰退（迭代素材）。
+D. 交付反噬检查：若 7–14 天退货率显著高于店铺均值或差评指「与视频不符」，一票否决降级下架。
 
-【快速定位规则】
-- 没消耗/消耗极少 → A 段外壳问题 或 人群定错
-- 有消耗、无转化 → C/D 段内核问题
-- 有转化、ROI 低 → 竞价问题 或 内核转化效率低
-- 前期好、后期掉 → 要素时效衰减，需升级其他要素分数
+【第二步：内容问题四分法】
+① 数量问题：这条素材里的要素太少，信息密度不足
+② 权重问题：用的要素对照组 Lift 太低，属于卫生标配或低杠杆词
+③ 分数问题：要素类型对，但这一个执行太糙、演得假或吹过头
+④ 复用/组合问题：A 外壳与 B 接口断层，或前后人货不匹配
 
 【硬约束】
-1. 必须先判断这是不是内容问题。若数据差异可能来自投放时段、出价、
-   客单价、直播间承接，先单列出来，不要强行归因到要素。
-2. 每个结论必须指出对应的是四类问题中的哪一类。
-3. 必须给出【下一轮的具体动作】，动作必须是可执行的
-   （「换成已验证的黑板同框」，而不是「优化画面」）。
-4. 不许用「感觉」「氛围」「质感」这类词做诊断依据。
+1. 先排查非内容因素（出价/时段/直播间/落地页/内部画面重复度超18%），不要强行归因到要素。
+2. 每个结论必须落到具体秒数与可执行的下轮动作（如「锁 AB 换 C 段 5 秒随手实验」，禁止写「优化画面/提升网感」）。
+3. 提醒是否需要独立复测（同一变量复测 ≥3 次才正式入库）。
 
 【输出格式】
-一、非内容因素排查
-二、逐条诊断
-| 条目 | 数据表现 | 问题类型①②③④ | 具体判断依据 | 下一轮动作 |
-三、本轮结论：测新变量是否有效？该变量的建议评级？
-四、可入库的新要素（若有）
-五、下一轮测新设计（变量 + 接口 + 条数）
+一、样本门槛、人群漂移、衰退模式与售后交付排查
+二、非内容外部因素排查
+三、逐条四分法诊断表
+| 条目 | 五维数据表现 | 问题归类 | 具体判断依据 | 下一轮可执行动作 |
+四、本轮结论：是否有效（差异>20%）？当前复测进度（第 X/3 次）？
+五、可入库或需淘汰的要素及下轮测新设计
 ```
 
 ---
@@ -316,13 +332,15 @@ W ≥ 0.35                         → B
 
 ::: warning 批量跑 100+ 样本最常翻车的 3 个地方
 1. **单次喂料超过 30 条导致模型偷懒省略**：哪怕模型有 1M 上下文，单次输出超过 30 行表格仍容易出现「以下同上」或漏行——**每批严格喂 20–30 条，把上一批产出的「命名词表」贴给下一批，最后合并 JSON 一起跑 B2**。
-2. **让 `B2` 纯文本心算出错**：大样本超过 50 条时，优先把 `B1` 的 JSON 丢进 Excel / Python 或开启推理模型的代码解释器执行公式，**强制检查全部 `f / P / b / c / W` 中间值**，绝不让模型直接吐评级。
-3. **跑 `B4 / B5` 时没喂投放数据与外部背景**：只贴脚本不贴消耗、3s 完播与是否换过主播/出价，AI 会把大盘波动硬编成「脚本痛点不够深」，污染整个团队的复盘共识。
+2. **让 `B2` 纯文本心算出错或忘记喂平庸对照组**：大样本超过 50 条时，优先把 `B1` 的 JSON 丢进 Excel / Python 或开启代码解释器计算，**必须同时喂「爆款组 + 平庸对照组」算出全部 `f_top / f_base / Lift / b / c` 中间值**，且严格按外壳/内核分桶，绝不让模型直接吐评级。
+3. **跑 `B4 / B5` 时只喂首日数据不喂后端数据**：不贴 CPM、有效开口/CVR 和 7–14 天退货率，AI 就会把“靠吹牛外壳换来的高 CTR 毒爆款”误判成 S 级资产。
 :::
 
 ---
 
-## 四、实战验证全流程精华（以 DEMO-001 完整跑测为例）
+## 四、提示词结构与防幻觉测试演示（以教学样本 DEMO-001 为例）
+
+> **诚实说明**：`DEMO-001` 为自建教学示范剧本，**不含任何真实广告消耗数据**，此处仅用来测试提示词会不会瞎编乱造（防幻觉校验）；真实商业数据对理论的校验与修正请看 [礼物赛道 161 条聚光复盘](/content/cases/gift-teardown)、[定制歌曲 280 条实证](/content/cases/custom-song) 与 [定制冰箱贴 345 条实证](/content/cases/custom-magnet)。
 
 为了检验这套提示词是否真正可用而非纸上谈兵，我们构造了一条 48 秒教育信息流样本（`DEMO-001`——AI 家庭私教暑假投放片，完整时间轴见 [串起 14 要素拆一条 48 秒片](/content/workflow/case-walkthrough)），并**刻意在样本中埋了两个陷阱**：
 1. 彻底缺失「符号动作」；
@@ -370,8 +388,8 @@ W ≥ 0.35                         → B
 
 - **上一篇**：[P0–P15 全套要素拆解与生成提示词](/content/prompts/14-elements-prompts)
 - **下一篇**：[36 个内容方法与工具库](/content/playbook/tools-methods)（查阅全体系 36 个实战方法与工具抓手）
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
-- **关联工具**：[2026.12 模型对比与选型方案](/models/comparison) ｜ [90 天落地路线图与 13 张模板](/content/playbook/roadmap-templates)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/) ｜ [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)
+- **关联工具**：[模型对比与选型方案](/models/comparison) ｜ [90 天落地路线图与 13 张模板](/content/playbook/roadmap-templates)
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -381,25 +399,26 @@ W ≥ 0.35                         → B
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
-<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
+<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、对照组提升度 Lift 与分桶评估法</span></a>
+<a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/case-walkthrough"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">串起 14 要素拆一条 48 秒片</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/tools-methods"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">36 个内容方法与工具库</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
-<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/what-is-element"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">什么是要素</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/tools-methods"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">36 个内容方法与工具库</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>

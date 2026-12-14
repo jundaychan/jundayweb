@@ -167,7 +167,7 @@ description: 彻底拆掉直播间玄学“网感”和被动招商思维，用�
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/growth/douyin-live-conversion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">抖音兴趣电商与直播间销售转化模型全解</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
 <a class="jd-backlink-chip" href="/content/growth/four-promotion-models"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">四种基本促销形式底层原理：如何放量且不伤品牌价格锚点</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/brand/user-mindset-and-expectation"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">消费预期管理、用户兴奋度曲线与自传播动机</span></a>

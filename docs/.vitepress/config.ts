@@ -172,7 +172,8 @@ export default defineConfig({
         activeMatch: '^/content',
         items: [
           { text: '交互总控台', link: '/content-science', target: '_self', rel: 'external' },
-          { text: '完整 51 篇图文知识库', link: '/content/', target: '_self' },
+          { text: '完整 52 篇图文知识库', link: '/content/', target: '_self' },
+          { text: '双平台实证与权重对照', link: '/content/overview/dual-platform-science', target: '_self' },
           { text: '一页速查卡', link: '/content/overview/quick-card', target: '_self' },
           { text: '14 要素字典', link: '/content/overview/dictionary', target: '_self' },
           { text: '新品媒体与 KOL 投放', link: '/content/growth/launch-media-kol', target: '_self' },
@@ -783,13 +784,14 @@ export default defineConfig({
         },
       ],
 
-      // === 内容营销科学体系（51 篇全量侧边栏） ===
+      // === 内容营销科学体系（52 篇全量侧边栏） ===
       '/content/': [
         {
           text: '导览与总览',
           collapsed: false,
           items: [
             { text: '知识库首页', link: '/content/' },
+            { text: '双平台算法机制与要素权重对照（抖音×小红书）', link: '/content/overview/dual-platform-science' },
             { text: '一页速查卡', link: '/content/overview/quick-card' },
             { text: '体系全貌', link: '/content/overview/system-map' },
             { text: '14 要素字典', link: '/content/overview/dictionary' },

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>内容营销科学 · 14 要素拆解体系 · 内容科学 | Junday</title>
-  <meta name="description" content="Junday 以 AI 驱动的消费品创新 · 04 内容科学专栏：内容要素化、获取专项化、创作乘法化。用要素乘法模拟器、14 要素 60 秒 ABCD 交互时间轴、EV 专项决策计算器、5 大卡关分诊台与 51 篇图文知识库，把爆款玄学变成可复现的科学工程。" />
+  <meta name="description" content="Junday 以 AI 驱动的消费品创新 · 04 内容科学专栏：实证内容工程与双平台算法对照。用真实商业漏斗模拟器、14 要素三层因果时间轴、EV 专项决策计算器、5 大卡关分诊台与 52 篇图文知识库，把爆款玄学变成可验证、可归因的工程体系。" />
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
   <meta name="baiduspider" content="noindex, nofollow" />
@@ -13,14 +13,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Junday" />
   <meta property="og:title" content="内容营销科学 · 14 要素拆解体系 · 内容科学 | Junday" />
-  <meta property="og:description" content="以 AI 驱动的消费品创新 · 04 内容科学专栏：交互式要素乘法实验室、14 要素时间轴与 51 篇图文知识库总控台。" />
+  <meta property="og:description" content="以 AI 驱动的消费品创新 · 04 内容科学专栏：真实商业漏斗模拟器、14 要素三层因果时间轴、双平台算法权重与 52 篇图文知识库总控台。" />
   <meta property="og:url" content="https://junday.net/content-science" />
   <meta property="og:image" content="https://junday.net/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="内容营销科学 · 14 要素拆解体系 · 内容科学 | Junday" />
-  <meta name="twitter:description" content="以 AI 驱动的消费品创新 · 04 内容科学专栏：交互式要素乘法实验室、14 要素时间轴与 51 篇图文知识库总控台。" />
+  <meta name="twitter:description" content="以 AI 驱动的消费品创新 · 04 内容科学专栏：真实商业漏斗模拟器、14 要素三层因果时间轴、双平台算法权重与 52 篇图文知识库总控台。" />
   <meta name="twitter:image" content="https://junday.net/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1239,6 +1239,34 @@
       margin-top: 4px;
     }
 
+    .funnel-warning-banner {
+      margin: 16px 0 18px;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      background: var(--accent-softer);
+      border: 1px solid rgba(184, 74, 57, 0.30);
+      border-left: 4px solid var(--accent);
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .funnel-warning-banner strong {
+      color: var(--accent);
+    }
+
+    .tl-tier-dot {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+    .tl-tier-dot.t-premise { background: var(--accent-soft); color: var(--accent); }
+    .tl-tier-dot.t-causal { background: var(--green-bg); color: var(--green); }
+    .tl-tier-dot.t-container { background: var(--slate-bg); color: var(--slate); }
+
     /* ============================================================
        板块 3：互动工坊②｜14 要素 × 60 秒 ABCD 交互时间轴地图
        ============================================================ */
@@ -1516,7 +1544,7 @@
 
     .el-info-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
     }
 
@@ -2265,11 +2293,11 @@
         </div>
 
         <nav class="page-toc-bar" aria-label="页面章节索引">
-          <a href="#hero" class="nav-link active">01 科学基石</a>
-          <a href="#lab-multiply" class="nav-link">02 要素乘法实验室</a>
-          <a href="#lab-timeline" class="nav-link">03 14 要素时间轴</a>
+          <a href="#hero" class="nav-link active">01 实证基石</a>
+          <a href="#lab-multiply" class="nav-link">02 真实漏斗模拟器</a>
+          <a href="#lab-timeline" class="nav-link">03 14 要素因果时间轴</a>
           <a href="#lab-ev-triage" class="nav-link">04 EV 决策 &amp; 分诊台</a>
-          <a href="#roadmap" class="nav-link">05 路线与全景地图</a>
+          <a href="#roadmap" class="nav-link">05 路线与 52 篇地图</a>
         </nav>
 
         <div class="hero-grid">
@@ -2279,113 +2307,109 @@
               <span>专栏 04 · 内容科学 · 承载能力 04：更科学地表达价值、赢得消费信任</span>
             </div>
 
-            <h1 class="hero-title">内容营销科学 · <em>14 要素</em>拆解体系</h1>
+            <h1 class="hero-title">内容营销科学 · <em>双平台实证</em>要素工程</h1>
 
             <p class="hero-lead">
-              把不可复现的「爆款玄学」，拆成 14 类可命名、可统计、可单点测新、可相乘的最小单元；用「专项」批量获取 S 级要素，再用「乘法组合 + 控制变量」建起可复现的表达与信任工程。
+              撕掉伪科学口号，保留 14 要素作团队统一词典，但按科学身份严格拆清「3 商业前提 × 6 大核心可测因果杠杆 × 3 包装容器 + 3 必补开关」；打通抖音千川与小红书搜索双平台机制，用对照组 Lift 与控制变量 A/B 稳步拉高胜率、压低试错成本。
             </p>
 
             <div class="mantra-strip">
               <div class="mantra-pill">
-                <span class="m-idx">MANTRA 01</span>
+                <span class="m-idx">AXIOM 01</span>
                 <strong>内容要素化</strong>
-                <span>把感性的爆款拆成可命名、可统计的最小零件</span>
+                <span>14 共识词典，分清前提、因果杠杆与包装容器</span>
               </div>
               <div class="mantra-pill">
-                <span class="m-idx">MANTRA 02</span>
-                <strong>获取专项化</strong>
-                <span>分类、聚焦、突破：别人都在练圈，你在练弯道</span>
+                <span class="m-idx">AXIOM 02</span>
+                <strong>对照实证化</strong>
+                <span>先复盘自家 90 天，用对照组 Lift + A/B 证伪</span>
               </div>
               <div class="mantra-pill">
-                <span class="m-idx">MANTRA 03</span>
-                <strong>创作乘法化</strong>
-                <span>先做 S 级配件再叉乘组装，N × M 批量裂变</span>
+                <span class="m-idx">AXIOM 03</span>
+                <strong>漏斗放大化</strong>
+                <span>双平台适配 + 真实漏斗修短板 + 退货交付闭环</span>
               </div>
             </div>
 
             <div class="hero-ctas">
-              <a href="#lab-multiply" class="btn-primary">体验交互实验室 ↓</a>
-              <a href="/content/" class="btn-secondary">进入完整 51 篇图文知识库 →</a>
+              <a href="#lab-multiply" class="btn-primary">体验真实漏斗模拟器 ↓</a>
+              <a href="/content/" class="btn-secondary">进入完整 52 篇图文知识库 →</a>
+              <a href="/content/overview/dual-platform-science" class="btn-secondary">必读：抖音 × 小红书机制对照 →</a>
             </div>
 
             <div class="hero-footnote">
-              <span>◆ 2 大思维 · 3 大模型 · 14 核心要素</span>
-              <span>◆ 22 套方法工具 · AI 拆解提示词库</span>
-              <span>◆ 3 大真实类目实战 + 投放数据复盘</span>
+              <span>◆ 双平台算法实证 · 三层因果分级 · 3 大必补开关</span>
+              <span>◆ 36 套工具方法 · AI 拆解边界指南</span>
+              <span>◆ 真实投放花费反证（161 条聚光 + 280 条小红书）</span>
             </div>
           </div>
 
-          <!-- 右侧精致视觉卡：学科可复现度梯度 + 内容科学四环 -->
-          <aside class="science-card" aria-label="内容科学底层定位">
+          <!-- 右侧精致视觉卡：三层因果分层 + 三步实证科学观 -->
+          <aside class="science-card" aria-label="内容科学实证底座">
             <div>
               <div class="sc-block-head">
-                <h3>学科可复现度梯度 · 内容属于社会科学</h3>
-                <span class="sc-badge">50% ~ 80%</span>
+                <h3>去伪存真 · 14 要素三层因果身份</h3>
+                <span class="sc-badge">EMPIRICAL</span>
               </div>
               <div class="grad-list">
-                <div class="grad-row">
-                  <span class="g-name">数学 · 逻辑</span>
-                  <div class="grad-track"><div class="grad-fill" style="width:100%"></div></div>
-                  <span class="grad-pct">≈ 100%</span>
-                </div>
-                <div class="grad-row">
-                  <span class="g-name">物理 · 工程</span>
-                  <div class="grad-track"><div class="grad-fill" style="width:99%"></div></div>
-                  <span class="grad-pct">99%</span>
-                </div>
-                <div class="grad-row">
-                  <span class="g-name">化学 · 材料</span>
-                  <div class="grad-track"><div class="grad-fill" style="width:95%"></div></div>
-                  <span class="grad-pct">95%</span>
-                </div>
-                <div class="grad-row">
-                  <span class="g-name">生物 · 医学</span>
-                  <div class="grad-track"><div class="grad-fill" style="width:85%"></div></div>
-                  <span class="grad-pct">85%</span>
-                </div>
                 <div class="grad-row is-focus">
-                  <span class="g-name">内容 · 社科 ★</span>
-                  <div class="grad-track"><div class="grad-fill" style="width:72%"></div></div>
-                  <span class="grad-pct">50–80%</span>
+                  <span class="g-name">🎯 6 大因果杠杆</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:92%"></div></div>
+                  <span class="grad-pct">A/B 主测</span>
+                </div>
+                <div class="grad-row">
+                  <span class="g-name">🧭 3 个商业前提</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:76%"></div></div>
+                  <span class="grad-pct">先定靶心</span>
+                </div>
+                <div class="grad-row">
+                  <span class="g-name">🔌 3 大必补开关</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:86%"></div></div>
+                  <span class="grad-pct">报价/搜/退</span>
+                </div>
+                <div class="grad-row">
+                  <span class="g-name">📦 3 个包装容器</span>
+                  <div class="grad-track"><div class="grad-fill" style="width:54%"></div></div>
+                  <span class="grad-pct">拆参数测</span>
                 </div>
               </div>
               <div class="sc-callout" style="margin-top:12px;">
-                <strong>第一性定位：</strong>内容科学不保证单条必爆，而是把出爆款的概率从玄学 10% 拉到工程化 50–80%，并让每一次失败<strong>可归因、可复盘</strong>。
+                <strong>诚实基线：</strong>一线千川真实跑量爆款率常年在 <strong>3%–15%</strong>（绝不吹嘘 50%–80%）。内容科学的真正价值，是用<strong>对照组 Lift + 小额 A/B 证伪</strong>把赌运气变成「提胜率 + 降试错成本 + 留组织资产」。
               </div>
             </div>
 
             <div>
               <div class="sc-block-head">
-                <h3>内容科学四环 · 从看懂到复利</h3>
+                <h3>内容实证四环 · 从看懂到净利闭环</h3>
                 <span class="sc-badge">4-STEP LOOP</span>
               </div>
               <div class="loop-grid">
                 <div class="loop-node">
                   <span class="l-num">01</span>
-                  <strong>看懂</strong>
-                  <span>识别爆款真正起作用的因子</span>
+                  <strong>定平台</strong>
+                  <span>分清抖音赛马 vs 小红书搜索</span>
                 </div>
                 <div class="loop-node">
                   <span class="l-num">02</span>
-                  <strong>拆出</strong>
-                  <span>100+ 专拆，统计要素频率</span>
+                  <strong>算 Lift</strong>
+                  <span>爆款组 ÷ 平庸组，淘汰标配</span>
                 </div>
                 <div class="loop-node">
                   <span class="l-num">03</span>
-                  <strong>留下</strong>
-                  <span>沉淀词库、句式库、镜头库</span>
+                  <strong>测因果</strong>
+                  <span>差异 &gt;20% 且复测 ≥3 次证伪</span>
                 </div>
                 <div class="loop-node">
                   <span class="l-num">04</span>
-                  <strong>再用</strong>
-                  <span>控制变量测新，S×S 叉乘放大</span>
+                  <strong>保交付</strong>
+                  <span>联看 14 天退货率，防毒爆款</span>
                 </div>
               </div>
             </div>
 
             <div class="sc-formula-foot">
-              <span>GMV = 要素₁ × 要素₂ × … × 要素ₖ</span>
-              <a href="/content/foundations/why-science" style="color:var(--accent);text-decoration:none;font-weight:700;">读《为什么要做内容科学》→</a>
+              <span>净产 = 曝光×停留×CTR×留存×CVR×(1−退货)</span>
+              <a href="/content/overview/dual-platform-science" style="color:var(--accent);text-decoration:none;font-weight:700;">读《双平台算法与权重》→</a>
             </div>
           </aside>
         </div>
@@ -2393,33 +2417,42 @@
     </section>
 
     <!-- ============================================================
-         板块 1.5：一图看懂 · 内容科学四大核心模型图解
+         板块 1.5：一图看懂 · 内容科学四大核心实证总图
          ============================================================ -->
     <section id="concepts-overview" class="page-section">
       <div class="container">
-        <div class="section-eyebrow">VISUAL CONCEPTS · FOUR CORE FRAMEWORKS</div>
-        <h2 class="section-title">一图看懂 · 内容科学四大核心总图</h2>
+        <div class="section-eyebrow">VISUAL CONCEPTS · FOUR EMPIRICAL FRAMEWORKS</div>
+        <h2 class="section-title">一图看懂 · 内容科学四大实证总图</h2>
         <p class="section-subtitle">
-          先用 4 张白板总图打通底层逻辑：为什么内容属于社会科学、14 要素三层金字塔怎么搭、外壳×内核如何先留人再成交、以及 60 秒短视频黄金位置如何排布。
+          先用 4 张核心白板总图打通真地基：双平台算法机制为什么照搬必死、14 要素去伪存真三层因果怎么分、为什么必须看对照组 Lift 破除幸存者偏差、以及外壳 × 内核双轨怎么先留人再成交。
         </p>
 
         <div class="jd-concept-grid">
           <figure class="jd-concept-figure">
-            <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-social-science-prob.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：内容属于社会科学：把爆款概率从 10% 拉到 50–80%">
-              <img src="https://cdn.junday.net/concepts/cs-social-science-prob.webp" alt="内容属于社会科学：把爆款概率从 10% 拉到 50–80%" width="1536" height="1024" loading="lazy" decoding="async" />
+            <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-dual-platform-weights.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：抖音千川 vs 小红书搜索：同一套内容为什么换平台就死">
+              <img src="https://cdn.junday.net/concepts/cs-dual-platform-weights.webp" alt="抖音千川 vs 小红书搜索：同一套内容为什么换平台就死" width="1536" height="1024" loading="lazy" decoding="async" />
             </a>
             <figcaption>
-              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 内容属于社会科学：把爆款概率从 10% 拉到 50–80%</strong> — 不赌单条玄学奇迹，用统计拆解与控制变量拉高长期爆款命中率。</span>
-              <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-social-science-prob.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 抖音千川 vs 小红书搜索双平台权重差异</strong> — 抖音靠前 3 秒打断与视觉超效冲动转化，小红书靠 65%+ 搜索、封面 OCR 与前 10 字关键词长尾种草。</span>
+              <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-dual-platform-weights.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
             </figcaption>
           </figure>
           <figure class="jd-concept-figure">
-            <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：内容科学金字塔 2.0：14 要素三层架构">
-              <img src="https://cdn.junday.net/concepts/cs-pyramid-model.webp" alt="内容科学金字塔 2.0：14 要素三层架构" width="1536" height="1024" loading="lazy" decoding="async" />
+            <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-14-elements-causal-layers.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：14 要素去伪存真三层图：商业前提 × 6 大因果杠杆 × 包装容器">
+              <img src="https://cdn.junday.net/concepts/cs-14-elements-causal-layers.webp" alt="14 要素去伪存真三层图：商业前提 × 6 大因果杠杆 × 包装容器" width="1536" height="1024" loading="lazy" decoding="async" />
             </a>
             <figcaption>
-              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 内容科学金字塔 2.0：14 要素三层架构</strong> — 全局战略层定方向、脚本结构层造转化、视觉呈现层抓停留，层层支撑缺一不可。</span>
-              <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 14 要素去伪存真三层因果图</strong> — 区分 3 商业前提、6 大可测因果杠杆与 3 包装容器，补齐报价承接、搜索入口与退货交付三大开关。</span>
+              <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-14-elements-causal-layers.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+            </figcaption>
+          </figure>
+          <figure class="jd-concept-figure">
+            <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-lift-vs-survivorship.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：别被爆款幸存者偏差骗了：真有效要看提升度 Lift">
+              <img src="https://cdn.junday.net/concepts/cs-lift-vs-survivorship.webp" alt="别被爆款幸存者偏差骗了：真有效要看提升度 Lift" width="1536" height="1024" loading="lazy" decoding="async" />
+            </a>
+            <figcaption>
+              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 对照组提升度（Lift）破除幸存者偏差</strong> — 只数 100 条爆款会把行业标配误判成 S 级；用爆款组 ÷ 平庸组才筛得出真因子。</span>
+              <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-lift-vs-survivorship.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
             </figcaption>
           </figure>
           <figure class="jd-concept-figure">
@@ -2427,17 +2460,8 @@
               <img src="https://cdn.junday.net/concepts/cs-shell-core-model.webp" alt="外壳 × 内核双轨模型：先留人，再成交" width="1536" height="1024" loading="lazy" decoding="async" />
             </a>
             <figcaption>
-              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 外壳 × 内核双轨模型：先留人，再成交</strong> — 优质外壳拉高完播与点击，硬核内核完成说服与下单，双轨协同才有高 GMV。</span>
+              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 外壳 × 内核双轨模型（边界定律 × 蛋壳模型）</strong> — 先实投测通可交付内核，再按「边界外新鲜、边界内相关」切新外壳，严防人群池漂移。</span>
               <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-shell-core-model.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
-            </figcaption>
-          </figure>
-          <figure class="jd-concept-figure">
-            <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-60s-timeline.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：14 要素 60 秒短视频黄金位置地图">
-              <img src="https://cdn.junday.net/concepts/cs-60s-timeline.webp" alt="14 要素 60 秒短视频黄金位置地图" width="1536" height="1024" loading="lazy" decoding="async" />
-            </a>
-            <figcaption>
-              <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 14 要素 60 秒短视频黄金位置地图</strong> — 前 3 秒抓人群痛点，中段铺 USP 与实证实验，尾段情绪收口促成交。</span>
-              <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-60s-timeline.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
             </figcaption>
           </figure>
         </div>
@@ -2445,123 +2469,127 @@
     </section>
 
     <!-- ============================================================
-         板块 2：互动工坊①｜要素乘法交互模拟器
+         板块 2：互动工坊①｜真实商业漏斗模拟器（去伪升级）
          ============================================================ -->
     <section id="lab-multiply" class="page-section">
       <div class="container">
-        <div class="section-eyebrow">INTERACTIVE LAB 01 · MULTIPLICATION MODEL</div>
-        <h2 class="section-title">要素乘法交互模拟器：为什么「每个都还行」等于「整体掉队」？</h2>
+        <div class="section-eyebrow">INTERACTIVE LAB 01 · REAL COMMERCIAL FUNNEL</div>
+        <h2 class="section-title">真实商业漏斗模拟器：漏斗严格连乘，内容要素切忌乱乘</h2>
         <p class="section-subtitle">
-          将每个要素相对同行平均水平记为 <span class="mono" style="font-weight:700;color:var(--ink);">1.0×</span>（低于 1.0 拖后腿，高于 1.0 领先）。拖动下方 5 个核心因子滑块，或一键切换 4 个经典团队情景，实时观察连乘效应与红虚线分水岭。
+          把一条素材的五个客观漏斗环节相对行业基准记为 <span class="mono" style="font-weight:700;color:var(--ink);">1.0×</span>（默认行业基线：3s 停留 40% × CTR 2.5% × 中段留存 35% × CVR 2.0% × 交付留存 85%）。拖动滑块或切换 4 个真实业务情景，直观观察<strong>高退货毒爆款</strong>与<strong>转化承接断层</strong>如何拖垮净利。
         </p>
 
-        <div class="presets-bar" id="multPresetsBar" role="group" aria-label="四个经典团队情景预设">
+        <div class="funnel-warning-banner" role="note">
+          <strong>⚠️ 科学警示（必读）：</strong>只有客观商业漏斗环节（<code>曝光 × 3s 停留 × 点击 CTR × 中段留存 × 转化 CVR × (1 − 退货率)</code>）才严格成立数学连乘；<strong>14 个内容要素之间存在替代（OR）、互补与边际递减关系，严禁拿拍脑袋的主观打分盲目连乘！</strong>（主观误差 ±20% 连乘 5 次会放大成 7.5 倍噪音。）
+        </div>
+
+        <div class="presets-bar" id="multPresetsBar" role="group" aria-label="四个真实业务漏斗情景预设">
           <button type="button" class="preset-btn" data-preset="teamA">
             <div class="preset-top">
-              <span class="preset-tag t-red">A 团队 · 整体掉队</span>
+              <span class="preset-tag t-red">情景 A · 平庸跟风</span>
               <span class="preset-val">0.59×</span>
             </div>
-            <div class="preset-name">全部 0.9（单看都还行）</div>
-            <div class="preset-desc">抄了七八成，在推荐流里就是零分</div>
+            <div class="preset-name">五环全是 0.9×（抄到七八成）</div>
+            <div class="preset-desc">每段漏斗略弱于同行，净产出直接腰斩</div>
           </button>
 
           <button type="button" class="preset-btn" data-preset="teamB">
             <div class="preset-top">
-              <span class="preset-tag t-green">B 团队 · 微弱复利</span>
-              <span class="preset-val">1.61×</span>
+              <span class="preset-tag t-amber">情景 B · 吹牛毒爆款</span>
+              <span class="preset-val">0.81×</span>
             </div>
-            <div class="preset-name">全部 1.1（略好于同行）</div>
-            <div class="preset-desc">每个只领先 10%，连乘放大 61%</div>
+            <div class="preset-name">高点击高停留 + 交付留存崩盘</div>
+            <div class="preset-desc">夸大外壳骗来首单，50%+ 高退货直接打穿净利</div>
           </button>
 
           <button type="button" class="preset-btn" data-preset="teamC">
             <div class="preset-top">
-              <span class="preset-tag t-amber">C 团队 · 短板拖垮</span>
-              <span class="preset-val">0.73×</span>
+              <span class="preset-tag t-red">情景 C · 承接断层</span>
+              <span class="preset-val">0.70×</span>
             </div>
-            <div class="preset-name">4 个 1.1 配 1 个 0.5</div>
-            <div class="preset-desc">S 级金句配 C 级画面，一块短板全盘拉平</div>
+            <div class="preset-name">CTR 1.3× 但 CVR 暴跌至 0.45×</div>
+            <div class="preset-desc">套路标题引来泛人群，或报价/详情页脱节</div>
           </button>
 
           <button type="button" class="preset-btn is-active" data-preset="teamD">
             <div class="preset-top">
-              <span class="preset-tag t-accent">D 团队 · 专项爆发</span>
-              <span class="preset-val">2.25×</span>
+              <span class="preset-tag t-green">情景 D · 实证双优闭环</span>
+              <span class="preset-val">2.35×</span>
             </div>
-            <div class="preset-name">2 个 S 级 1.5 + 3 个 1.0</div>
-            <div class="preset-desc">先把一两个要素磨到 S 级，其他守住平均线</div>
+            <div class="preset-name">各环稳健领先 + 低退货交付</div>
+            <div class="preset-desc">精准外壳 × 可交付 USP × 实拍证据 × 稳健售后</div>
           </button>
         </div>
 
         <div class="lab-grid">
-          <!-- 左：5 个滑块控制 -->
+          <!-- 左：5 个真实漏斗环节滑块 -->
           <div class="lab-panel">
             <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-              <strong style="font-size:15px;">调节 5 大核心要素倍数（相对同行 1.0×）</strong>
+              <strong style="font-size:15px;">调节 5 大真实商业漏斗环节（相对行业基准 1.0×）</strong>
               <button type="button" id="resetMultBtn" class="btn-secondary btn-sm" style="height:30px;font-size:12px;padding:0 11px;">重置为 1.0×</button>
             </div>
 
             <div class="slider-item">
               <div class="slider-head">
-                <label for="sl1" class="slider-title">① 需求 / 人群外壳 <span class="slider-sub">前 3s 喊准谁在买</span></label>
-                <span class="slider-val-badge" id="val1">1.50×</span>
+                <label for="sl1" class="slider-title">① 3 秒停留率 <span class="slider-sub">基准 40% · 前 3s 钩子/封面</span></label>
+                <span class="slider-val-badge" id="val1">1.25×</span>
               </div>
-              <input type="range" id="sl1" class="j-range" min="0.5" max="1.5" step="0.05" value="1.5" />
-              <div class="range-scale"><span>0.5× 严重偏靶</span><span>1.0× 同行平均</span><span>1.5× S 级精准</span></div>
+              <input type="range" id="sl1" class="j-range" min="0.5" max="1.5" step="0.05" value="1.25" />
+              <div class="range-scale"><span>0.5×（约 20%）</span><span>1.0×（基准 40%）</span><span>1.5×（约 60%）</span></div>
             </div>
 
             <div class="slider-item">
               <div class="slider-head">
-                <label for="sl2" class="slider-title">② 痛点 / PK 接口 <span class="slider-sub">3–10s 留住往下看</span></label>
-                <span class="slider-val-badge" id="val2">1.00×</span>
+                <label for="sl2" class="slider-title">② 点击率 CTR <span class="slider-sub">基准 2.5% · 场景喊人/视觉锤</span></label>
+                <span class="slider-val-badge" id="val2">1.20×</span>
               </div>
-              <input type="range" id="sl2" class="j-range" min="0.5" max="1.5" step="0.05" value="1.0" />
-              <div class="range-scale"><span>0.5× 生硬像广告</span><span>1.0× 同行平均</span><span>1.5× 扎心无缝</span></div>
+              <input type="range" id="sl2" class="j-range" min="0.5" max="1.5" step="0.05" value="1.20" />
+              <div class="range-scale"><span>0.5×（约 1.25%）</span><span>1.0×（基准 2.5%）</span><span>1.5×（约 3.75%）</span></div>
             </div>
 
             <div class="slider-item">
               <div class="slider-head">
-                <label for="sl3" class="slider-title">③ USP 最小内核 <span class="slider-sub">10–30s 凭什么买我</span></label>
-                <span class="slider-val-badge" id="val3">1.00×</span>
+                <label for="sl3" class="slider-title">③ 中段留存率 <span class="slider-sub">基准 35% · 痛点重构/品类 PK</span></label>
+                <span class="slider-val-badge" id="val3">1.15×</span>
               </div>
-              <input type="range" id="sl3" class="j-range" min="0.5" max="1.5" step="0.05" value="1.0" />
-              <div class="range-scale"><span>0.5× 泛泛而谈</span><span>1.0× 同行平均</span><span>1.5× 脱口而出</span></div>
+              <input type="range" id="sl3" class="j-range" min="0.5" max="1.5" step="0.05" value="1.15" />
+              <div class="range-scale"><span>0.5×（1/3 处大流失）</span><span>1.0×（基准 35%）</span><span>1.5×（约 52.5%）</span></div>
             </div>
 
             <div class="slider-item">
               <div class="slider-head">
-                <label for="sl4" class="slider-title">④ 超级效果 / 实验证据 <span class="slider-sub">眼睛一看就信</span></label>
-                <span class="slider-val-badge" id="val4">1.50×</span>
+                <label for="sl4" class="slider-title">④ 下单转化率 CVR <span class="slider-sub">基准 2.0% · 可交付 USP/实验/报价</span></label>
+                <span class="slider-val-badge" id="val4">1.30×</span>
               </div>
-              <input type="range" id="sl4" class="j-range" min="0.5" max="1.5" step="0.05" value="1.5" />
-              <div class="range-scale"><span>0.5× 纯口播无证</span><span>1.0× 同行平均</span><span>1.5× 101 分暴击</span></div>
+              <input type="range" id="sl4" class="j-range" min="0.45" max="1.5" step="0.05" value="1.30" />
+              <div class="range-scale"><span>0.45×（人群漂移/断层）</span><span>1.0×（基准 2.0%）</span><span>1.5×（约 3.0%）</span></div>
             </div>
 
             <div class="slider-item">
               <div class="slider-head">
-                <label for="sl5" class="slider-title">⑤ 情绪 / 权威放大 <span class="slider-sub">全片信任放大系数</span></label>
-                <span class="slider-val-badge" id="val5">1.00×</span>
+                <label for="sl5" class="slider-title">⑤ 交付留存 (1−退货率) <span class="slider-sub">基准 85% · 实物兑现防反噬</span></label>
+                <span class="slider-val-badge" id="val5">1.05×</span>
               </div>
-              <input type="range" id="sl5" class="j-range" min="0.5" max="1.5" step="0.05" value="1.0" />
-              <div class="range-scale"><span>0.5× 僵硬像念稿</span><span>1.0× 同行平均</span><span>1.5× 极强代入</span></div>
+              <input type="range" id="sl5" class="j-range" min="0.5" max="1.15" step="0.05" value="1.05" />
+              <div class="range-scale"><span>0.5×（57% 退货崩盘）</span><span>1.0×（15% 退货）</span><span>1.15×（极低退货）</span></div>
             </div>
           </div>
 
-          <!-- 右：动态柱状图与四分法自动诊断 -->
+          <!-- 右：动态柱状图与真实漏斗自动诊断 -->
           <div class="lab-panel">
             <div class="mult-hero-result">
               <div>
-                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);letter-spacing:0.08em;margin-bottom:4px;">综合内容势能倍数（相对同行 1.00×）</div>
-                <div class="mult-score-big" id="multTotalScore">2.25×</div>
-                <div class="mult-eq-line" id="multEqLine">1.50 × 1.00 × 1.00 × 1.50 × 1.00 = 2.25×</div>
+                <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-muted);letter-spacing:0.08em;margin-bottom:4px;">净产出效率倍数（扣完退货 · 相对行业基准 1.00×）</div>
+                <div class="mult-score-big" id="multTotalScore">2.35×</div>
+                <div class="mult-eq-line" id="multEqLine">1.25 × 1.20 × 1.15 × 1.30 × 1.05 = 2.35×</div>
               </div>
-              <span class="mult-grade-pill" id="multGradePill">S 级爆发区</span>
+              <span class="mult-grade-pill" id="multGradePill">高净利放量区</span>
             </div>
 
             <div class="bar-chart-wrap">
               <div class="bar-chart-head">
-                <span>各要素与综合倍数对比（满格 = 2.50×）</span>
-                <span class="mono" style="color:var(--red);font-weight:700;">┊ 1.0× 同行分水岭</span>
+                <span>各漏斗环节与综合净产出对比（满格 = 2.50×）</span>
+                <span class="mono" style="color:var(--red);font-weight:700;">┊ 1.0× 行业基线</span>
               </div>
               <div class="chart-stage" id="multBarChart">
                 <div class="baseline-line" aria-hidden="true"><span class="baseline-label">1.0×</span></div>
@@ -2570,11 +2598,12 @@
             </div>
 
             <div class="diag-box" id="multDiagBox">
-              <h4 id="multDiagTitle">四分法诊断 · 专项突破模型（建议立刻组合裂变）</h4>
-              <p id="multDiagBody">当前没有拖后腿的短板因子，且已将 2 个核心要素打磨至 S 级（≥1.4×）。这正是「专项思维」的最优解：先单点打穿，再做 S × S 组合乘法。</p>
+              <h4 id="multDiagTitle">漏斗诊断 · 双优闭环（可进入合规裂变放量）</h4>
+              <p id="multDiagBody">五段商业漏斗无短板且交付退货健康，净产出达行业基线 2.35 倍。下一步守住原创度红线（画面重复度 &lt;18%），用组合矩阵扩大战果。</p>
               <div class="diag-links">
-                <a href="/content/foundations/multiplication-model" class="btn-secondary btn-sm">精读《要素乘法模型》→</a>
-                <a href="/content/workflow/testing-and-attribution" class="btn-secondary btn-sm">看《四分法归因与测新》→</a>
+                <a href="/content/foundations/multiplication-model" class="btn-secondary btn-sm">精读《真实漏斗与乘法边界》→</a>
+                <a href="/content/overview/dual-platform-science" class="btn-secondary btn-sm">看《双平台算法与权重对照》→</a>
+                <a href="/content/workflow/testing-and-attribution" class="btn-secondary btn-sm">看《测新归因与防漂移》→</a>
               </div>
             </div>
           </div>
@@ -2583,22 +2612,22 @@
     </section>
 
     <!-- ============================================================
-         板块 3：互动工坊②｜14 要素 × 60 秒 ABCD 交互时间轴地图
+         板块 3：互动工坊②｜14 要素三层因果 × 60 秒 ABCD 交互时间轴地图
          ============================================================ -->
     <section id="lab-timeline" class="page-section">
       <div class="container">
-        <div class="section-eyebrow">INTERACTIVE LAB 02 · 14 ELEMENTS × ABCD TIMELINE</div>
-        <h2 class="section-title">14 要素 × 60 秒 ABCD 交互时间轴地图</h2>
+        <div class="section-eyebrow">INTERACTIVE LAB 02 · 14 ELEMENTS CAUSAL TIERS × TIMELINE</div>
+        <h2 class="section-title">14 要素三层因果 × 60 秒 ABCD 交互时间轴地图</h2>
         <p class="section-subtitle">
-          记住两条铁律：<strong>① 出现越靠前，权重越高</strong>；<strong>② 「全局 / 脚本 / 视觉」分的是专项入口通道，而非唯一归属</strong>（14 要素中仅「同框」与「符号动作」为纯视觉单通道）。点击下方任意要素查看 S 级标准、典型案例并直达全图文精讲。
+          保留 E01–E14 编号作团队共识词典，但必须看清两条实证真相：<strong>① 按科学身份分为「3 商业前提 / 8 真因果杠杆（合并为 6 大主测块）/ 3 包装容器」</strong>；<strong>② 14 要素中仅「同框」「符号动作」（纯视觉单通道）与「类型」（整片生产格式）为单维主战，其余 11 项均跨文案与视觉双通道</strong>。点击任意要素查看失效边界、怎么测有效并直达精讲。
         </p>
 
-        <div class="filter-bar" id="elFilterBar" role="tablist" aria-label="14 要素层级筛选">
+        <div class="filter-bar" id="elFilterBar" role="tablist" aria-label="14 要素因果与层级筛选">
           <button type="button" class="filter-chip is-active" role="tab" aria-selected="true" data-filter="all">全部要素 (14)</button>
-          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="global">全局四要素 (4)</button>
-          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="script">脚本五要素 (5)</button>
-          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="visual">视觉五要素 (5)</button>
-          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="cross">跨层核心 (7)</button>
+          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="premise">🧭 商业前提 (3)</button>
+          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="causal">🎯 真因果杠杆 (8)</button>
+          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="container">📦 包装容器 (3)</button>
+          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="cross">★ 跨层双通道 (11)</button>
           <span class="filter-count-pill" id="elFilterCount">显示 14 / 14 项</span>
         </div>
 
@@ -2659,20 +2688,28 @@
               <p id="elChannel"></p>
             </div>
             <div class="el-info-cell">
-              <span class="cell-k">03 · S 级判定标准</span>
+              <span class="cell-k">03 · 高分执行标准</span>
               <p id="elSGrade"></p>
             </div>
             <div class="el-info-cell">
-              <span class="cell-k">04 · 典型爆款案例</span>
+              <span class="cell-k">04 · 典型实战例子</span>
               <p id="elCase"></p>
+            </div>
+            <div class="el-info-cell" style="border-left:3px solid var(--red);">
+              <span class="cell-k" style="color:var(--red);">05 · 失效边界（啥情况会翻车）</span>
+              <p id="elBoundary"></p>
+            </div>
+            <div class="el-info-cell" style="border-left:3px solid var(--green);">
+              <span class="cell-k" style="color:var(--green);">06 · 怎么测才算真有效</span>
+              <p id="elHowToTest"></p>
             </div>
           </div>
 
           <div class="el-footer-strip">
-            <span>提示：点击上方时间轴中任意一条，即可切换对应要素详情并直达完整图文指南。</span>
+            <span>提示：点击上方时间轴中任意一行，即可查看科学身份、失效边界、测试口径并直达全图文精讲。</span>
             <div style="display:flex;gap:14px;flex-wrap:wrap;">
-              <a href="/content/elements/cross-layer-matrix" style="color:var(--accent);font-weight:600;text-decoration:none;">查看跨层二维矩阵 &amp; 效果链五环 →</a>
-              <a href="/content/elements/rating-and-weights" style="color:var(--accent);font-weight:600;text-decoration:none;">S 级两步评级与权重标准 →</a>
+              <a href="/content/overview/dual-platform-science" style="color:var(--accent);font-weight:600;text-decoration:none;">查看双平台权重对照（抖音 × 小红书）→</a>
+              <a href="/content/elements/cross-layer-matrix" style="color:var(--accent);font-weight:600;text-decoration:none;">查看跨层二维矩阵 →</a>
             </div>
           </div>
         </article>
@@ -2881,11 +2918,12 @@
           <div class="chapter-card">
             <div class="chapter-head">
               <span class="chapter-idx">CHAPTER 01</span>
-              <span class="chapter-count">5 篇</span>
+              <span class="chapter-count">6 篇</span>
             </div>
-            <h4>总览入口与统一口径</h4>
+            <h4>双平台机制与基准字典</h4>
             <div class="chapter-links">
-              <a href="/content/"><span>知识库首页总览</span><span>→</span></a>
+              <a href="/content/"><span>知识库首页总览（52 篇）</span><span>→</span></a>
+              <a href="/content/overview/dual-platform-science"><span>双平台算法机制与要素权重 ★</span><span>→</span></a>
               <a href="/content/overview/quick-card"><span>一页速查卡</span><span>→</span></a>
               <a href="/content/overview/system-map"><span>核心概述与体系全貌</span><span>→</span></a>
               <a href="/content/overview/dictionary"><span>要素字典 v1</span><span>→</span></a>
@@ -2983,7 +3021,7 @@
               <a href="/content/prompts/guide"><span>提示词总控与说明</span><span>→</span></a>
               <a href="/content/prompts/14-elements-prompts"><span>14 条要素拆解提示词</span><span>→</span></a>
               <a href="/content/prompts/batch-prompts"><span>批量专项提示词</span><span>→</span></a>
-              <a href="/content/playbook/tools-methods"><span>22 个工具与方法</span><span>→</span></a>
+              <a href="/content/playbook/tools-methods"><span>36 个工具与方法</span><span>→</span></a>
               <a href="/content/playbook/glossary"><span>78 条行业黑话词典</span><span>→</span></a>
               <a href="/content/playbook/advanced-pitfalls"><span>高阶反直觉与避坑</span><span>→</span></a>
               <a href="/content/playbook/roadmap-templates"><span>90 天路线图与模板</span><span>→</span></a>
@@ -3030,7 +3068,7 @@
         </div>
 
         <div class="footer-capsules">
-          <a href="/content/" class="footer-pill is-primary">进入完整 51 篇知识库 →</a>
+          <a href="/content/" class="footer-pill is-primary">进入完整 52 篇知识库 →</a>
           <a href="/" class="footer-pill">首页 · junday.net</a>
           <a href="/guide/" class="footer-pill">AI 研究 ↗</a>
           <a href="/product-selection" class="footer-pill">选品与爆品 ↗</a>
@@ -3110,27 +3148,27 @@
     }
 
     /* ============================================================
-       2. 互动工坊①｜要素乘法交互模拟器
+       2. 互动工坊①｜真实商业漏斗模拟器
        ============================================================ */
     const MULT_FACTORS = [
-      { id: "sl1", valId: "val1", short: "需求/人群外壳" },
-      { id: "sl2", valId: "val2", short: "痛点/PK 接口" },
-      { id: "sl3", valId: "val3", short: "USP 最小内核" },
-      { id: "sl4", valId: "val4", short: "超效/实验证据" },
-      { id: "sl5", valId: "val5", short: "情绪/权威放大" },
+      { id: "sl1", valId: "val1", short: "3s 停留率", baseRate: 0.40 },
+      { id: "sl2", valId: "val2", short: "点击率 CTR", baseRate: 0.025 },
+      { id: "sl3", valId: "val3", short: "中段留存率", baseRate: 0.35 },
+      { id: "sl4", valId: "val4", short: "下单转化 CVR", baseRate: 0.020 },
+      { id: "sl5", valId: "val5", short: "交付留存(1-退货)", baseRate: 0.85 },
     ];
 
     const MULT_PRESETS = {
       teamA: [0.9, 0.9, 0.9, 0.9, 0.9],
-      teamB: [1.1, 1.1, 1.1, 1.1, 1.1],
-      teamC: [1.1, 1.1, 1.1, 0.5, 1.1],
-      teamD: [1.5, 1.0, 1.0, 1.5, 1.0],
+      teamB: [1.4, 1.3, 0.9, 0.9, 0.55],
+      teamC: [1.2, 1.3, 1.0, 0.45, 1.0],
+      teamD: [1.25, 1.2, 1.15, 1.3, 1.05],
     };
 
     function badgeClassForFactor(v) {
       if (v < 0.95) return "is-low";
       if (v <= 1.05) return "is-mid";
-      if (v < 1.35) return "is-high";
+      if (v < 1.25) return "is-high";
       return "is-s";
     }
 
@@ -3175,28 +3213,27 @@
       const scoreEl = $("multTotalScore");
       scoreEl.textContent = total.toFixed(2) + "×";
       scoreEl.style.color = barColorForScore(total);
-      $("multEqLine").textContent = vals.map((v) => v.toFixed(2)).join(" × ") + " = " + total.toFixed(2) + "×";
+      $("multEqLine").textContent = vals.map((v) => v.toFixed(2)).join(" × ") + " = " + total.toFixed(2) + "×（净产出相对基准）";
 
       const pill = $("multGradePill");
       if (total < 0.85) {
-        pill.textContent = "C 级掉队区 · 跑不动";
+        pill.textContent = "亏损预警区 · 漏斗漏水";
         pill.style.background = "var(--red-bg)";
         pill.style.color = "var(--red)";
       } else if (total < 1.05) {
-        pill.textContent = "B 级平庸线 · 随大流";
+        pill.textContent = "平庸保本线 · 难放量";
         pill.style.background = "var(--amber-bg)";
         pill.style.color = "var(--amber)";
       } else if (total < 1.6) {
-        pill.textContent = "A 级跑赢区 · 可放量";
+        pill.textContent = "稳健跑赢区 · 可小步放大";
         pill.style.background = "var(--green-bg)";
         pill.style.color = "var(--green)";
       } else {
-        pill.textContent = "S 级爆发区 · 爆款势能";
+        pill.textContent = "高净利放量区 · 双优闭环";
         pill.style.background = "var(--accent-soft)";
         pill.style.color = "var(--accent)";
       }
 
-      // 渲染柱状图（满格 2.50x，1.0x 在 40% 处）
       const maxScale = 2.5;
       const chart = $("multBarChart");
       const rowsHtml = MULT_FACTORS.map((f, idx) => {
@@ -3216,35 +3253,37 @@
         <div class="baseline-line" aria-hidden="true"><span class="baseline-label">1.0×</span></div>
         ${rowsHtml}
         <div class="bar-row is-total">
-          <span class="bar-label">综合势能（连乘）</span>
+          <span class="bar-label">扣退货净产效率</span>
           <div class="bar-track"><div class="bar-fill" style="width:${totalPct.toFixed(1)}%;background:${barColorForScore(total)};"></div></div>
           <span class="bar-num" style="color:${barColorForScore(total)};">${total.toFixed(2)}×</span>
         </div>
       `;
 
-      // 自动输出四分法诊断结论
       const minVal = Math.min(...vals);
       const minIdx = vals.indexOf(minVal);
-      const sCount = vals.filter((v) => v >= 1.35).length;
       const lowCount = vals.filter((v) => v < 0.95).length;
+      const [stayV, ctrV, midV, cvrV, delivV] = vals;
 
       let dTitle = "";
       let dBody = "";
-      if (minVal <= 0.7 && vals.some((v) => v >= 1.05)) {
-        dTitle = `四分法诊断 · 复用/组合短板拖垮（短板：${MULT_FACTORS[minIdx].short} ${minVal.toFixed(2)}×）`;
-        dBody = `其他要素已经在及格线以上，但「${MULT_FACTORS[minIdx].short}」严重失分（${minVal.toFixed(2)}×），把整条视频的势能直接拉到 ${total.toFixed(2)}×。处方：不要盲目重拍整片，控制变量只把这块短板补回 1.0× 以上。`;
+      if (delivV <= 0.75) {
+        dTitle = `漏斗警告 · 吹牛外壳毒爆款（交付留存仅 ${delivV.toFixed(2)}×，高退货反噬）`;
+        dBody = `哪怕前端停留（${stayV.toFixed(2)}×）与点击（${ctrV.toFixed(2)}×）很高，过高的 7–14 天退货率已把净产效率拖垮到 ${total.toFixed(2)}×，还会伤店铺权重！处方：立刻砍掉过度承诺话术，把 USP 校准到实物可交付水位。`;
+      } else if (ctrV >= 1.15 && cvrV <= 0.75) {
+        dTitle = `漏斗警告 · 高点击陷阱 / 承接断层（CTR ${ctrV.toFixed(2)}× 但 CVR 仅 ${cvrV.toFixed(2)}×）`;
+        dBody = `这是站内 161 条聚光实投最常见的翻车形态：套路外壳引来了爱凑热闹的泛流量（算法人群池漂移），或正文报价/商品卡首屏与素材脱节。处方：收紧外壳「边界定律」，同步做「正文报价 vs 评论区接私信」A/B 对测。`;
+      } else if (minVal <= 0.75) {
+        dTitle = `漏斗诊断 · 单点瓶颈拖垮全局（短板：${MULT_FACTORS[minIdx].short} ${minVal.toFixed(2)}×）`;
+        dBody = `其余环节正常，但「${MULT_FACTORS[minIdx].short}」失分严重，把整条链路净产出拉低到 ${total.toFixed(2)}×。处方：不要整片推倒重拍，只针对这一段设计控制变量实验（差异 >20% 且复测 ≥3 次）。`;
       } else if (lowCount >= 3) {
-        dTitle = "四分法诊断 · 典型「抄到七八成 = 零分」（分数问题）";
-        dBody = `共有 ${lowCount} 个要素低于同行平均线，单看每个都差一点点，连乘后只剩 ${total.toFixed(2)}×。处方：立刻停止「整片复刻」，按专项思维挑最靠前的 1 个要素（外壳/效果）先打磨到 1.3× 以上。`;
-      } else if (sCount >= 2 && minVal >= 0.95) {
-        dTitle = `四分法诊断 · 专项突破成功（${sCount} 个 S 级因子驱动 ${total.toFixed(2)}×）`;
-        dBody = "零短板 + S 级长板，这是内容科学的理想态！处方：锁定当前已验证的 S 级内核，进入「组合乘法」阶段——用 N 个外壳/时节 × M 个镜头做矩阵裂变放大消耗。";
-      } else if (total >= 1.05) {
-        dTitle = "四分法诊断 · 稳健跑赢线（建议打造 1 个 S 级王牌因子）";
-        dBody = `各项要素均衡高于同行（综合 ${total.toFixed(2)}×），已具备跑量基础。处方：按「先深后宽」原则，从「需求外壳」或「超级效果/实验」中选 1 项做专项突破，冲刺 2.0×+ 爆发区。`;
+        dTitle = "漏斗诊断 · 典型「每环略弱 = 整体掉队」";
+        dBody = `共有 ${lowCount} 个环节低于行业基准，连乘后净产出只剩 ${total.toFixed(2)}×。处方：先复盘自家近 90 天赚钱与赔钱素材，挑最卡脖子的 1 段用高 Lift 实证杠杆单点突破。`;
+      } else if (total >= 1.6 && minVal >= 0.95) {
+        dTitle = `漏斗诊断 · 双优闭环达成（扣退货净产效率 ${total.toFixed(2)}×）`;
+        dBody = "五段商业漏斗全面跑赢行业基线且退货率健康！处方：锁定当前已验证的转化内核骨架，守住抖音画面重复度 <18% 原创红线，用多场景/多达人实拍做矩阵放量。";
       } else {
-        dTitle = "四分法诊断 · 权重/分数平庸区（缺乏停留或转化锚点）";
-        dBody = `综合倍数 ${total.toFixed(2)}× 贴近行业平均线，推荐流中极易淹没。处方：检查最弱的「${MULT_FACTORS[minIdx].short}」，同时对照四分法复盘（数量 → 权重 → 分数 → 组合）找到突破口。`;
+        dTitle = `漏斗诊断 · 稳健基线区（当前净产 ${total.toFixed(2)}×）`;
+        dBody = `整体接近或略高于行业平均，重点盯紧当前相对最弱的「${MULT_FACTORS[minIdx].short}（${minVal.toFixed(2)}×）」，结合双平台机制做单变量测试往上提一档。`;
       }
       $("multDiagTitle").textContent = dTitle;
       $("multDiagBody").textContent = dBody;
@@ -3288,154 +3327,202 @@
     const ELEMENTS_DATA = [
       {
         id: "E01", name: "需求", layer: "global", layerLabel: "全局四要素", grain: "中间级", cross: true,
+        causalTier: "premise", causalShort: "前提", causalLabel: "🧭 商业前提",
         slug: "/content/elements/e01-demand",
-        bars: [{ left: 0, width: 42, label: "前 3–10s 必现（核心外壳）" }],
-        def: "用户掏钱下单的核心理由，必须用用户白话表达（需求 = 人群 × 场景 × 卡点）。",
+        bars: [{ left: 0, width: 42, label: "前 3–10s 必现（商业靶心）" }],
+        def: "顾客掏钱下单的原点理由，必须用用户大白话表达（属于商业前提坐标，不是独立的内容刺激零件）。",
         pos: "A 外壳 → B 接口（前 3~10 秒必现；决定整条片的方向与人群天花板）",
-        channel: "脚本 + 视觉双通道均可承载（跨层核心）",
-        sGrade: "覆盖「强度×广度×急度×兑现度÷拥挤度」前列，直击第二层结果需求，用户一眼产生「这跟我有关」。",
-        example: "定制歌曲：「问他想要啥他说都行，结果第一句就绷不住了」；冰箱贴：「把婚纱照放到每天开冰箱都看得到的地方」。"
+        channel: "脚本 + 视觉双通道均可承载（跨层双通道）",
+        sGrade: "先查抖音指数/小红书搜索下拉词与供需比，锁定真实有搜索、有痛感的结果需求，绝不靠主观公式拍脑袋排名。",
+        example: "定制歌曲：用 280 条小红书实证锁定「女送男生日」与「当爸爸后第一个生日」（CTR 19%–21%）。",
+        boundary: "拿主观连乘公式打分极易翻车（定制歌主观第一名实测仅 1 条）；低客单冲动零食/奇趣小物往往靠即时视觉刺激，硬套理性需求打分会错杀爆品。",
+        howToTest: "锁定同人群与同拍法，对比 3 个需求切口的 3s 完播率 + CTR + 有效询单/加购率，同步查平台真实搜索热度。"
       },
       {
         id: "E02", name: "人群", layer: "global", layerLabel: "全局四要素", grain: "中间级", cross: true,
+        causalTier: "premise", causalShort: "前提", causalLabel: "🧭 商业前提",
         slug: "/content/elements/e02-audience",
         bars: [{ left: 0, width: 26, label: "0–5s 精准喊人" }],
-        def: "带有特定标签和需求集合的目标群体。核心铁律：内容定人群 ≠ 投放工具人群。",
-        pos: "A 外壳（前 1~5 秒贴标签，用场合喊人比报年龄准 10 倍）",
-        channel: "文案喊人 + 视觉同框定人（跨层核心）",
-        sGrade: "一句话或一个画面就让目标用户对号入座，泛人群换曝光、窄节点换高点击率（14%~19%）。",
-        example: "「下个月要当伴娘的姐妹」「当爸爸后的第一个生日」「结婚五年被吐槽从没写过情话的老公」。"
+        def: "带有特定标签与生活处境的买家群体，决定系统把内容推给谁、拦住谁（属于商业前提/定向过滤器）。",
+        pos: "A 外壳（前 1~5 秒贴标签；千川防过窄、小红书宜精准细分）",
+        channel: "文案喊人 + 视觉同框定人（跨层双通道）",
+        sGrade: "一句话或一个真实画面让买家对号入座，同时兼顾投放池大小与转化精准度。",
+        example: "「下个月要当伴娘的姐妹」「当爸爸后的第一个生日」「某祛痘护肤品按部位/年龄细切实现千万级增长」。",
+        boundary: "在抖音千川过度窄化喊人（如「32 岁上海二胎宝妈」）会直接导致人群池枯竭、CPM 飙升；低客单大众日用品硬喊窄人群会自断流量。",
+        howToTest: "做「宽场景喊人 vs 窄标签喊人」对照，绝不能只看 CTR，必须联看 CPM、千川人群洞察精准度、CVR 与单客成本 CPA。"
       },
       {
         id: "E03", name: "类型", layer: "global", layerLabel: "全局四要素", grain: "分子级", cross: false,
+        causalTier: "container", causalShort: "容器", causalLabel: "📦 包装容器",
         slug: "/content/elements/e03-type",
-        bars: [{ left: 0, width: 100, label: "整片生产方式属性（大类型 → 小类型 → 外壳类型）" }],
-        def: "按素材生产方式划分的分类体系，需要专有认知，用来提高团队人效与爆款胜率。",
-        pos: "贯穿整片（决定拍法与流程；起好名字的「外壳类型」可直接做系列）",
-        channel: "生产方式（图文实况 / 聊天截图 / 混剪 / 素人口播 / 现场记录）",
-        sGrade: "低制作成本却能反复跑出高停留，且具备可系列化复用的外壳结构（如「拆礼物偷拍反应」「劝停清单」）。",
-        example: "医美 IP 的「面诊单划掉开场」「黑话翻译双人对话」；礼品的「不同预算分档攻略」。"
+        bars: [{ left: 0, width: 100, label: "整片生产格式配置（实拍口播 / 测评 / 图文 / Live 图）" }],
+        def: "按拍摄制作方式划分的生产格式容器，用来核算成本与团队排期，本身不是心理说服机制。",
+        pos: "贯穿整片（决定拍法、单条成本与平台适配度）",
+        channel: "单维生产格式属性（非双通道内容刺激）",
+        sGrade: "抖音优先「少而精真人实拍测评/口播」，小红书搜索端优先「低成本高收藏干货/横评图文」。",
+        example: "医美 IP 的「面诊单划掉开场」；小红书「6–9 图实拍测评清单」（成本仅视频约 1/5、长尾半年+）。",
+        boundary: "2025 抖音算法已对「纯混剪」系统性降权（画面重复度需 <18%）；小红书搜索端盲目花大钱拍剧情视频往往打不过干货图文。",
+        howToTest: "固定同一脚本内核，对比「真人实拍口播 vs 图文轮播 vs Live 图」的 CPM、2s 跳出率、GPM 与单条回本周期。"
       },
       {
         id: "E04", name: "特征", layer: "global", layerLabel: "全局四要素", grain: "分子级", cross: true,
+        causalTier: "container", causalShort: "容器", causalLabel: "📦 包装容器",
         slug: "/content/elements/e04-feature",
-        bars: [{ left: 0, width: 100, label: "全片叠加表达（金句句式 / 形容词名词化 / 字幕与剪辑包装）" }],
-        def: "一眼认出来的显性组合表达（常以 A+B+C 描述），金句、效果词库与视觉包装都在这层。",
-        pos: "全片叠加（其中外壳金句与数字化标题位于前 3 秒，权重极高）",
-        channel: "脚本 + 视觉 + 剪辑 + VO 全通道叠加（跨层核心）",
-        sGrade: "把虚浮形容词变成具体数字或名词，观众过目不忘且能跨品复用句式。",
-        example: "睫毛膏「苍蝇腿 / 太阳花」；定制歌「藏了 7 个暗号，他听懂 6 个」；礼品「把名字藏在项链里」。"
+        bars: [{ left: 0, width: 100, label: "全片外显包装集合（金句 / 数字字幕 / 节奏 / BGM / 排版）" }],
+        def: "塔外装不下的外显包装集合（金句、字幕数字、剪辑快切、BGM、小红书标题排版），本质是创意参数库。",
+        pos: "全片叠加（其中前 3 秒大字幕、标题前 10 字关键词权重极高）",
+        channel: "脚本 + 视觉 + 剪辑 + 声音全通道叠加（跨层双通道）",
+        sGrade: "把虚浮形容词换成具体数字或画面名词（如「苍蝇腿 / 太阳花」「7 个暗号」），并严守小红书前 10 字放核心词。",
+        example: "抖音前 3 秒数字大字幕 + 副歌前置；小红书标题前 10 字放「干皮秋冬不卡粉」精准长尾词。",
+        boundary: "绝不能把「特征」当整体测！在高客单专业品（医疗/高端护肤/B2B）硬塞「黄底大字报 + 浮夸快切」，会直接触发廉价感与广告免疫。",
+        howToTest: "必须拆回单个原子参数单独测：如只测「具象数字标题 vs 形容词标题」看 CTR；只测「副歌前置 vs 原声」看 2s 跳出率。"
       },
       {
         id: "E05", name: "痛点", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: true,
+        causalTier: "causal", causalShort: "因果", causalLabel: "🎯 真因果杠杆",
         slug: "/content/elements/e05-pain-point",
-        bars: [{ left: 4, width: 38, label: "外壳钩子 + 接口转折" }, { left: 44, width: 18, label: "原理展开", secondary: true }],
-        def: "用户本身就存在、不解决就会持续「不爽」的问题；隐性痛点比显性痛点更能洗量。",
-        pos: "A/B 外壳接口（1~10s 唤起共鸣）或 C 内核前段（10~20s 痛点原理法洗量）",
-        channel: "脚本用户原话 + 视觉痛点画面（跨层核心）",
-        sGrade: "走「痛点 → 讲清原理 → 用户认同 → 引出方案」四步，挖出用户自己没意识到的根因。",
-        example: "医美：「不是你不懂，是你一直在听别人替你选」；礼品：「不是礼物不够贵，是里面没有你们的事」。"
+        bars: [{ left: 4, width: 38, label: "外壳钩子 + 接口转折" }, { left: 44, width: 18, label: "原理重构", secondary: true }],
+        def: "用户本来就难受的卡点；其中「隐性痛点归因重构（讲清为什么老办法没用）」是核心可测的说服杠杆。",
+        pos: "A/B 外壳接口（1~10s 唤起共鸣）或 C 内核前段（10~20s 讲原理洗量）",
+        channel: "脚本用户原话 + 视觉痛点画面（跨层双通道）",
+        sGrade: "走「扎痛点 → 讲清底层原因 → 用户点头认同 → 顺势出解法」，不说教、不贩卖虚假焦虑。",
+        example: "医美：「不是你不懂，是你一直在听别人替你选」；礼品：「不是礼物不够贵，是里面没有你们的故事」。",
+        boundary: "悦己/潮玩/零食等纯欲望型品类硬挖焦虑痛点极易惹反感；小红书与抖音 2025 严打过度恐吓与制造容貌/健康焦虑，易触发限流。",
+        howToTest: "做「显性痛点直述 vs 隐性原理重构 vs 欲望结果前置」三组对照，同看 5s 完播、1/3 处留存、≥8 字场景评论占比与后端 CVR。"
       },
       {
         id: "E06", name: "场景", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: true,
+        causalTier: "premise", causalShort: "前提", causalLabel: "🧭 商业前提",
         slug: "/content/elements/e06-scenario",
-        bars: [{ left: 0, width: 24, label: "时节钩子" }, { left: 44, width: 32, label: "使用代入演示" }, { left: 82, width: 18, label: "截止日促单", secondary: true }],
-        def: "与购买及使用强绑定的时空切片（时节场景 / 使用场景 / 带入型人生高光场景）。",
-        pos: "开头 0~5s（时节钩子）+ 内核 10~30s（使用代入）+ 收尾 30s+（倒推截止日促单）",
-        channel: "脚本情境句 + 视觉真实场景（跨层核心）",
-        sGrade: "不止给地点，更给「时刻 + 动作」，能沉淀进全年时节年历库循环复用。",
-        example: "「秋天早上起来不想化妆」「每天早上开冰箱拿牛奶第一眼就看到」「想圣诞前收到，12 月 12 日前下单」。"
+        bars: [{ left: 0, width: 24, label: "时节/搜索钩子" }, { left: 44, width: 32, label: "使用代入" }, { left: 82, width: 18, label: "截止日促单", secondary: true }],
+        def: "与购买及使用强绑定的具体「时刻 + 动作」（不止是一个地点），既是前提坐标，也能作收尾促单触发器。",
+        pos: "开头 0~5s（时节/搜索词钩子）+ 内核 10~30s（使用代入）+ 收尾 30s+（截止日促单）",
+        channel: "脚本情境句 + 视觉真实生活场景（跨层双通道）",
+        sGrade: "写到「具体时刻 + 动作」，小红书把「场景词 + 痛点词」写进前 10 字标题，吃半年到一年免费长尾搜索。",
+        example: "「早上赶时间不化妆又不想素颜出门」「圣诞前收到须 12 月 12 日前下单」「他当爸爸后的第一个生日」。",
+        boundary: "无节点日常标品（抽纸/数据线）硬蹭节日显得生硬；抖音低价冲动品把宝贵前 10 秒全用来铺垫生活场景会直接拉爆 2s 跳出率。",
+        howToTest: "同内核对比「开头时节钩子 vs 收尾截止日促单 vs 无场景直给卖点」，测 3s 留存、加购率与 CVR；小红书额外盯 30 天长尾搜索。"
       },
       {
-        id: "E07", name: "品类 PK", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: false,
+        id: "E07", name: "品类 PK", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: true,
+        causalTier: "causal", causalShort: "因果", causalLabel: "🎯 真因果杠杆",
         slug: "/content/elements/e07-category-pk",
-        bars: [{ left: 20, width: 36, label: "8–20s 接口 → 内核前段（先破后立）" }],
-        def: "对比解决同一需求的旧品类 / 老办法，戳破结构性缺陷，再把换新方案的门槛说小（好换）。",
-        pos: "B 接口后段 → C 内核前段（8~20s，承上启下把注意力无缝接到 USP）",
-        channel: "脚本 AABB 对比为主，可叠加视觉对比",
-        sGrade: "只比解法不拉踩具体品牌，用 AABB 句式一击破旧，并给出极低的迁移门槛。",
-        example: "「一束花 399 三天就谢，一首歌 299 能听一辈子」「79 元对比 888 红包，她记住的是这个」。"
+        bars: [{ left: 20, width: 36, label: "8–20s 接口 → 内核前段（先破后立 + 视觉对比）" }],
+        def: "对比老品类/老办法的结构性缺陷，再把换新方案的门槛说小（好换），直接降低顾客换新犹豫的强杠杆。",
+        pos: "B 接口后段 → C 内核前段（8~20s；小红书常以「避坑/10 款横评」图文落地）",
+        channel: "脚本 AABD 对比 + 视觉前后/分屏对比（跨层双通道）",
+        sGrade: "只比旧解法不拉踩具体品牌，配一镜到底视觉对比，并给出极低试错门槛（如先看效果图满意再做）。",
+        example: "「一束花 399 三天就谢，一首歌 299 能听一辈子」「79 元立体浮雕对比十几元平面贴」。",
+        boundary: "同质化老标品没真差异却硬造伪 PK，评论区立刻遭反驳护旧；冒犯已购老方案用户尊严或恶意踩具体竞品易遭举报限流。",
+        howToTest: "锁死 A 段和 C 段，对比「PK 老品类 vs PK 老习惯 vs 不做 PK 直讲卖点」，盯 3–12s 留存折线、评论质疑率与最终 CVR。"
       },
       {
-        id: "E08", name: "USP", layer: "script", layerLabel: "脚本五要素", grain: "分子级", cross: false,
+        id: "E08", name: "USP", layer: "script", layerLabel: "脚本五要素", grain: "分子级", cross: true,
+        causalTier: "causal", causalShort: "因果", causalLabel: "🎯 真因果杠杆",
         slug: "/content/elements/e08-usp",
-        bars: [{ left: 42, width: 42, label: "15–40s 内核主体（1 + 3 + N 骨架）" }],
-        def: "独特的产品物理卖点或虚拟价值主张——用户听完能脱口复述的那一点差异。",
-        pos: "C 内核主体（15~40s，整条片转化成交的承重墙）",
-        channel: "脚本 1+3+N 结构为主 + 视觉可交付证明",
-        sGrade: "自解释、可交付、同行没说透：1 个核心概念 + 3 个支撑理由 + N 项背书。",
-        example: "医美「减法面诊（三层看脸 + 三栏面诊单 + 风险先讲）」；定制歌「暗号歌词：每首藏 3 个暗号」。"
+        bars: [{ left: 42, width: 42, label: "15–40s 内核主体（1+3+N + 可交付校验）" }],
+        def: "观众看完能脱口复述的那一点真差异（1 个核心卖点 + 3 个可验证支撑），转化的绝对承重墙。",
+        pos: "C 内核主体（15~40s，勿拿位置分歧视它；自解释强 USP 可前置 0~3s）",
+        channel: "脚本 1+3+N 结构 + 视觉可交付实拍证明（跨层双通道）",
+        sGrade: "自解释、真差异、经得起 14 天收货体验检验（从「吹牛换 ROI」走向「可交付保复购」）。",
+        example: "定制歌「每首藏 3 个暗号 + 第 3 天先看初稿」；某清洁剂「顽固油垢 30 秒瓦解且不伤厨电涂层」。",
+        boundary: "产品无真差异却硬造玄学自造词（量子/纳米微囊）或吹过头，短期可能骗点击下单，但 7–14 天高退货率与差评会反噬整个店铺。",
+        howToTest: "锁死前 10 秒外壳，对比「单点 1+3+N vs 多卖点平铺」，放进「CTR + CVR + 14 天退货率 + 差评率」四维闭环里验真假。"
       },
       {
         id: "E09", name: "权威", layer: "script", layerLabel: "脚本五要素", grain: "中间级", cross: true,
+        causalTier: "causal", causalShort: "因果", causalLabel: "🎯 真因果杠杆",
         slug: "/content/elements/e09-authority",
-        bars: [{ left: 0, width: 20, label: "开局背书", secondary: true }, { left: 52, width: 34, label: "20–40s 证明段" }],
-        def: "借有信用背书的人、场、事替你担保卖点与效果。权威可以是免费的，更是一种思维习惯。",
-        pos: "A 开头（0~5s 建立听的资格）或 C 内核后段（20~40s 证明卖点可信）",
-        channel: "视觉为主（人/场/证书）+ 脚本引用（跨层核心，只拉文案会漏一半）",
-        sGrade: "行内人身份 + 专业场域 + 可核对细节（如改稿记录、扫码验真），比空喊「8000+ 好评」可信十倍。",
-        example: "「前迪奥粉底产品经理」「写过 N 首定制歌的词作者」「院长穿白大褂站诊室讲风险」。"
+        bars: [{ left: 0, width: 20, label: "开局背书", secondary: true }, { left: 52, width: 34, label: "20–40s 可核验信源" }],
+        def: "借可核验的专业人/场/过程细节打消「真的假的」怀疑，在高客单与高风险品类具备极强信任杠杆。",
+        pos: "A 开头（0~5s 建立听的资格）或 C 内核后段（20~40s 证真）",
+        channel: "视觉场域/过程为主 + 脚本引用（跨层双通道，只拆文案会漏一半）",
+        sGrade: "真实工作台、改稿记录、扫码验真、强相关垂直行内人，比盲请不相关大明星转化高得多。",
+        example: "「写过百首歌的词作者改稿过程实拍」「用垂直运动达人实测防汗」替代无关联大牌硬站台。",
+        boundary: "2025 小红书与抖音高压严打虚构医疗/营养/专家人设（乱穿白大褂直接限流封号）！低客单冲动品硬塞实验室数据显得僵硬做作。",
+        howToTest: "锁死卖点，对比「无背书 vs 免费过程权威（工作台/验真） vs 垂直行内人」，盯评论区质疑率、CVR 与扣坑位费后的净 ROI。"
       },
       {
         id: "E10", name: "同框", layer: "visual", layerLabel: "视觉五要素", grain: "原子级", cross: false,
+        causalTier: "container", causalShort: "容器", causalLabel: "📦 包装容器",
         slug: "/content/elements/e10-coframe",
-        bars: [{ left: 0, width: 100, label: "第一帧起贯穿全片 · 与什么同框，就借什么属性（高半个身位）" }],
-        def: "与货出现在同一画框内的人、场、物、声。决定用户潜意识对「贵不贵、像不像我」的第一判断。",
-        pos: "第一帧起贯穿全片（纯视觉单通道核心要素）",
-        channel: "纯视觉（人 / 场景 / 道具 / 包装）",
-        sGrade: "遵循「45 度仰角 / 高半个身位」原则，用礼盒、丝带、真实生活空间或专业诊室精准借势。",
-        example: "奶油礼盒丝带把百元礼物拍出几百质感；老家冰箱门配外卖单瞬间锁定「送爸妈」人群。"
+        bars: [{ left: 0, width: 100, label: "第 1 帧起贯穿全片 · 视觉氛围与首眼价位锚（纯视觉单通道）" }],
+        def: "与货出现在同一画框内的人、场、物，决定用户潜意识对「贵不贵、像不像我、像不像广告」的第一判断。",
+        pos: "第一帧起贯穿全片（纯视觉单通道；小红书首图颜值与留白命门）",
+        channel: "纯视觉单通道（人物 / 生活场景 / 道具 / 光线与留白）",
+        sGrade: "真实生活感略高于目标用户半个身位；小红书封面保持单一视觉锤、主视觉占 50–60%、留白 ≥ 20%。",
+        example: "奶油礼盒丝带提升百元礼物心理价位；自然光窗边生活实拍替换白底详情页硬广图（CTR 翻倍）。",
+        boundary: "过度精致浮夸会拉出疏离感（下沉/实用用户觉得「不是给我的」）；一帧硬叠 5–6 层信息会导致画面杂乱，直接拉低封面 CTR。",
+        howToTest: "锁定同一主播与台词，只换背景/道具（白底棚拍 vs 真实生活场景 vs 礼盒同框），对比 2s 跳出率、首图 CTR 与问价流失率。"
       },
       {
-        id: "E11", name: "超级效果", layer: "visual", layerLabel: "视觉五要素", grain: "分子级", cross: false,
+        id: "E11", name: "超级效果", layer: "visual", layerLabel: "视觉五要素", grain: "分子级", cross: true,
+        causalTier: "causal", causalShort: "因果", causalLabel: "🎯 真因果杠杆",
         slug: "/content/elements/e11-super-effect",
-        bars: [{ left: 0, width: 22, label: "0–3s 超效外壳" }, { left: 54, width: 30, label: "20–35s 转化高潮" }],
-        def: "一个看了就想买的决定性镜头：不是 99 分，是 101 分（含效果链 6 步逐帧打磨）。",
-        pos: "A 外壳（前 1~3s 拿停留）或 C 内核高潮（20~35s 拿转化暴击）",
-        channel: "视觉镜头为主（脚本层效果词/承诺记入效果链 F2/F3）",
-        sGrade: "先暗后亮、节奏定格、结果一眼看穿——观众不用听声音就被这一帧钉住。",
-        example: "定制歌第一句歌词与收礼人愣住同帧；冰箱贴原照与立体浮雕 45 度侧光同框。"
+        bars: [{ left: 0, width: 22, label: "0–3s 结果前置" }, { left: 54, width: 30, label: "20–35s 画面/流程超效" }],
+        def: "看了就想买的视觉结果冲击（分「画面性超效」与「流程性超效」两类），和 E12 同属眼见为实的视觉证据层。",
+        pos: "A 外壳（前 3–5s 结果前置可大幅提转化）或 C 内核高潮（20~35s）",
+        channel: "视觉实拍镜头为主 + 脚本效果词/承诺 F2/F3（跨层双通道）",
+        sGrade: "把强视觉品类的流程步骤拆细（某厨电清洁剂靠 6 步流程超效从两位数跑到七位数消耗），并可写成达人 brief 复用。",
+        example: "清洁剂「盖章→喷洒→静置→一擦反光」流程超效；彩妆「一刷根根分明太阳花」；食品「拉丝爆汁光影质感」。",
+        boundary: "哪怕头部团队落地率也仅约 50%！延迟/不可见效品类（抗老、益生菌、课程、软件）硬逼 2 秒超效只会拍成假特效或夸大封号——改用 E14 情绪外化替代。",
+        howToTest: "测「结果前移到 5s vs 放 30s」及「流程性超效 vs 常规展示」，盯 3s 完播、CTR、CVR，并必须同步监控 14 天退货率。"
       },
       {
-        id: "E12", name: "实验", layer: "visual", layerLabel: "视觉五要素", grain: "中间级", cross: false,
+        id: "E12", name: "实验", layer: "visual", layerLabel: "视觉五要素", grain: "中间级", cross: true,
+        causalTier: "causal", causalShort: "因果", causalLabel: "🎯 真因果杠杆",
         slug: "/content/elements/e12-experiment",
-        bars: [{ left: 40, width: 44, label: "10–35s 内核证据段（把形容词演出来）" }],
-        def: "广义实验：用「描述可视法」把一切文字和口头形容词，变成一镜到底的可视对照事实。",
-        pos: "C 内核证明段（10~35s，专门打消「真的假的」怀疑）",
-        channel: "视觉实拍对照为主 + 脚本类比",
-        sGrade: "单变量左右对照 + 一镜到底不剪辑，让观众把视频当工具收藏。",
-        example: "美妆「眼影从后往前 vs 从前往后扫」（21 万藏）；冰箱贴「平面 vs 浮雕侧面拿尺子量」「吸住一沓 A4 纸」。"
+        bars: [{ left: 40, width: 44, label: "10–35s 视觉证真段（5–8s 一镜到底 / 周期打卡）" }],
+        def: "把嘴上的形容词变成眼见为实的对照事实（随手小实验 / 复杂实拍实验 / 周期打卡实验），最强抗怀疑武器。",
+        pos: "C 内核证明段（10~35s；小红书测评与周期打卡笔记的收藏引擎）",
+        channel: "视觉实拍对照为主 + 脚本类比论证（跨层双通道）",
+        sGrade: "单变量左右对照 + 5–8 秒一镜到底不剪辑，或标注真实时间戳的 14–28 天打卡实录。",
+        example: "美妆「眼影扫法左右脸对照」（21 万收藏）；冰箱贴「尺子量厚度 + 吸住一沓 A4 纸」；户外器材「沉水变速实拍」。",
+        boundary: "伪实验/魔术套路（如早期碘伏还原实验）早已被用户识破为智商税；单次实验步骤超过 8 秒太拖沓，还没出结果观众就划走了。",
+        howToTest: "对比「纯口播卖点 vs 5 秒随手小实验 vs 第三方报告」，盯中段留存、收藏率、评论区「假的/智商税」占比与跳转 CVR。"
       },
       {
         id: "E13", name: "符号动作", layer: "visual", layerLabel: "视觉五要素", grain: "原子级", cross: false,
+        causalTier: "causal", causalShort: "条件因果", causalLabel: "🎯 条件性因果杠杆",
         slug: "/content/elements/e13-signature-action",
-        bars: [{ left: 0, width: 22, label: "0–3s 停留抓手" }, { left: 48, width: 24, label: "卖点放大动作", secondary: true }],
-        def: "一个/一组可放大产品卖点、同时具备「停留 + 转化」双属性的标志性身体动作。",
-        pos: "A 外壳（前 1~3s 钩住）+ C 效果展示段（纯视觉单通道要素）",
-        channel: "纯视觉动作 + 同期音效",
-        sGrade: "遵循「合理反常」原则，可固定为整套系列的视觉指纹，让人看动作就想起品牌。",
-        example: "医美院长红笔「唰」划掉面诊单；定制歌「把一只耳机塞进他耳朵」；冰箱贴「啪一下贴上冰箱」。"
+        bars: [{ left: 0, width: 22, label: "0–3s 抓眼动作" }, { left: 48, width: 24, label: "卖点放大/重复动作", secondary: true }],
+        def: "具备「停留 + 放大卖点」双属性的合理反常身体动作（含「动作重复」与跨行业动作迁移），极度依赖品类。",
+        pos: "A 外壳（前 1~3s）+ C 效果展示段（纯视觉单通道，限强物理互动品类）",
+        channel: "纯视觉身体动作 + 同期音效（纯视觉单通道）",
+        sGrade: "合理反常且直接指向核心卖点（如拉裤头、揪弹力、连续吃/刷），可沉淀为全系列视觉指纹。",
+        example: "服饰大力拉裤头/揪光腿神器；大健康借「拉裤头」暗示减围度；冰箱贴「啪一下吸上冰箱」；院长红笔「唰」划掉面诊单。",
+        boundary: "最易被高估的窄品类要素！无物理交互的虚拟服务、软件、咨询、教育或小红书纯图文强行凹招牌动作（拍桌子/扔笔）会沦为油腻尬演。",
+        howToTest: "做「常规展示 vs 合理反常动作 vs 重复动作」A/B 测，必须同时看 2s 跳出率（停留）和 CTR/CVR（是否真放大卖点而非纯猎奇）。"
       },
       {
         id: "E14", name: "情绪", layer: "visual", layerLabel: "视觉五要素", grain: "中间级", cross: true,
+        causalTier: "causal", causalShort: "因果", causalLabel: "🎯 真因果杠杆",
         slug: "/content/elements/e14-emotion",
-        bars: [{ left: 0, width: 28, label: "0–5s 情绪外壳" }, { left: 28, width: 72, label: "全片放大系数（信任第三条路径）", secondary: true }],
-        def: "画面里的人有真实情绪波动，并能带动观众同频波动；既是外壳，也是所有要素的乘数。",
-        pos: "A 外壳（前 1~5s 钩住）+ 全片曲线（怀疑→愣住→破防→笑）",
-        channel: "人脸微表情 + VO 笃定语气 + 脚本节奏（跨层核心）",
-        sGrade: "反差越真实可信度越高（如嘴硬直男破防、老人偷偷抹泪、院长笃定劝退），无实验时可作信任兜底。",
-        example: "「男生感到被爱也会哭」「姥姥翻完绘本偷偷抹泪」「院长自嘲：天天劝人别做，财务找我谈话」。"
+        bars: [{ left: 0, width: 28, label: "0–5s 情绪钩子" }, { left: 28, width: 72, label: "全片笃定感 / 情绪外化替代超效", secondary: true }],
+        def: "画面里人的真实情绪波动并带动观众同频有感；2026 核心进阶用法是用「情绪外化代替效果外化」。",
+        pos: "A 外壳（前 1~5s 钩住）+ 全片情绪曲线（抖音冲动强，小红书贵在真实克制）",
+        channel: "人脸微表情 + VO 笃定语气 + 脚本反差节奏（跨层双通道）",
+        sGrade: "反差越真实可信度越高（嘴硬直男破防、老人偷偷抹泪、真人笃定劝退），也是对抗 AI 生成感的核心壁垒。",
+        example: "礼品「姥姥翻完绘本偷偷抹泪」「他连发三条朋友圈炫耀」；难拍超效的美妆/教育用真实使用者喜悦替代硬效展示。",
+        boundary: "小红书搜索用户带着理性对比目的来查攻略，过度煽情吼叫/假哭反转会立刻被判「假、像广告」，导致收藏率暴跌与评论区嘲讽。",
+        howToTest: "分平台对比「平静顾问式 vs 笃定分享式 vs 强冲突破防式」：抖音看 3s 完播+转发+CVR，小红书看收藏率+正向评论比+私信率。"
       },
     ];
 
     let activeElFilter = "all";
     let selectedElId = "E01";
 
+    function tierBadgeStyle(tier) {
+      if (tier === "premise") return "background:var(--accent-soft);color:var(--accent);";
+      if (tier === "causal") return "background:var(--green-bg);color:var(--green);";
+      return "background:var(--slate-bg);color:var(--slate);";
+    }
+
     function renderElementDetail(el) {
       $("elBadges").innerHTML = `
-        <span class="el-tag" style="background:var(--accent-soft);color:var(--accent);">${el.id} · ${el.layerLabel}</span>
-        <span class="el-tag">颗粒度：${el.grain}</span>
-        ${el.cross ? '<span class="el-tag" style="background:var(--amber-bg);color:var(--amber);">★ 跨层核心要素</span>' : '<span class="el-tag">单通道主战</span>'}
+        <span class="el-tag" style="${tierBadgeStyle(el.causalTier)}">${el.causalLabel}</span>
+        <span class="el-tag">${el.id} · ${el.layerLabel}</span>
+        ${el.cross ? '<span class="el-tag" style="background:var(--amber-bg);color:var(--amber);">★ 跨层双通道</span>' : '<span class="el-tag">单维/单通道主战</span>'}
       `;
       $("elName").textContent = `${el.id} · ${el.name}要素`;
       $("elDef").textContent = el.def;
@@ -3443,6 +3530,8 @@
       $("elChannel").textContent = el.channel;
       $("elSGrade").textContent = el.sGrade;
       $("elCase").textContent = el.example;
+      $("elBoundary").textContent = el.boundary;
+      $("elHowToTest").textContent = el.howToTest;
       $("elReadBtn").href = el.slug;
       flashPanel($("elDetailCard"));
     }
@@ -3451,6 +3540,9 @@
       const list = ELEMENTS_DATA.filter((el) => {
         if (activeElFilter === "all") return true;
         if (activeElFilter === "cross") return el.cross;
+        if (activeElFilter === "premise" || activeElFilter === "causal" || activeElFilter === "container") {
+          return el.causalTier === activeElFilter;
+        }
         return el.layer === activeElFilter;
       });
       const countEl = $("elFilterCount");
@@ -3474,7 +3566,7 @@
             <div class="tl-meta">
               <span class="tl-id l-${el.layer}">${el.id}</span>
               <span class="tl-name">${el.name}</span>
-              ${el.cross ? '<span class="tl-cross-dot">跨层</span>' : ''}
+              <span class="tl-tier-dot t-${el.causalTier}">${el.causalShort}</span>
             </div>
             <div class="tl-track">
               <div class="tl-grid-bg" aria-hidden="true"><span></span><span></span><span></span><span></span></div>

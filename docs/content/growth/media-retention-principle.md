@@ -10,6 +10,10 @@ description: 揭示数字化媒体「信息、资料、知识」三档效力留�
   <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>同样花 100 万广告费，有的品牌钱一停流量瞬间归零，有的品牌却越投越便宜——决定性分水岭在于是否懂得「媒体效力留存原理」。</strong> 所有数字化内容按生命周期与调用方式分为三档：<strong>短期“信息型”</strong>（开屏/信息流，即发即逝，适合批量密度测素材与冲曝光）、<strong>中期“资料型”</strong>（垂类社媒/公众号周期触达，适合账号 A/B/C/D 分层高频复投）、<strong>长期“知识与沉淀型”</strong>（小红书/知乎/百科/评测长尾搜索，持续数年免费承接高意向搜索）。把三档渠道按比例配成组合，再叠加<strong>账号分层复投 × 文案十轮精改 × SKU 轮换矩阵</strong>，才能把广告费变成复利资产。</div>
 </div>
 
+::: info 模块定位桥梁：14 要素单条素材之外的「媒介承接与放量闭环」
+本篇位于 <code>growth/</code> 媒介放量闭环，专门解答<strong>「用 14 要素和分段测新跑出的好内容，该按什么比例分配到短期信息流、中期达人复投和长期搜索沉淀渠道？」</strong>。配合 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science) 一起看，就能明白为什么抖音天然承担「短期测爆 + 7 天慢热放大」、小红书天然承担「65%+ 长期搜索沉淀」。
+:::
+
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-media-retention.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：媒体效力留存三档矩阵：短爆 × 中覆盖 × 长搜索">
     <img src="https://cdn.junday.net/concepts/cs-media-retention.webp" alt="媒体效力留存三档矩阵：短爆 × 中覆盖 × 长搜索：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
@@ -154,13 +158,22 @@ description: 揭示数字化媒体「信息、资料、知识」三档效力留�
 | <strong>高速放量期（1 → 10）</strong> | <strong>30%</strong>（爆款内容加热放大 + 节点信息流拦截） | <strong>50%</strong>（A 级号年框高频复投 + 持续 20% 预算测新号） | <strong>20%</strong>（随新品拓展同步补齐细分功效词搜索卡位） | A/B 级账号贡献占比 ≥ 60% + 全域综合 ROI 稳步爬升 |
 | <strong>成熟守盘期（10 → 100）</strong> | <strong>35%</strong>（大促节点全域人群再营销定向收割） | <strong>40%</strong>（多 SKU 轮换复投激活老客与泛人群破圈） | <strong>25%</strong>（权威背书更新 + 负面词防御与长尾词垄断） | 品牌主动搜索指数持续增长 + 综合获客成本跑赢大盘均值 |
 
+> **与 14 要素资产库的闭环衔接**：短期信息流渠道通过 [分段控制变量测新](/content/workflow/testing-and-attribution) 低成本筛出的 S 级痛点、可交付 USP 与随手小实验，不要用完即弃——立刻沉淀进中期达人 Brief 与长期小红书搜索笔记（前 10 字埋词 + 封面 OCR 视觉锤），让同一份好内容同时吃下三档渠道的复利。
+
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
 <div class="jd-backlinks-head">
 <span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
 <h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
 </div>
-<div class="jd-backlinks-grid jd-backlinks-grid--single">
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
+</div>
+</div>
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
 <div class="jd-backlinks-chips">
@@ -180,6 +193,8 @@ description: 揭示数字化媒体「信息、资料、知识」三档效力留�
     <a href="/content/" style="color:var(--vp-c-text-2);text-decoration:none;">内容科学知识库</a>
     <span style="color:var(--vp-c-divider);">|</span>
     <a href="/content/workflow/testing-and-attribution" style="color:#C88A2E;font-weight:600;text-decoration:none;">测新与控制变量</a>
+    <span style="color:var(--vp-c-divider);">|</span>
+    <a href="/content/overview/dual-platform-science" style="color:var(--vp-c-text-2);text-decoration:none;">双平台机制对照</a>
     <span style="color:var(--vp-c-divider);">|</span>
     <a href="/content/growth/four-promotion-models" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：四种基本促销形式底层原理 →</a>
   </div>

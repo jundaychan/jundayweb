@@ -7,6 +7,17 @@ description: 把 14 要素拆解体系落到定制歌曲、定制冰箱贴、医
 
 > **15 秒速读**：本模块把 [14 要素拆解体系](/content/) 落到三大高差异化商业战场——**客资私信型**（定制歌曲）、**电商挂车型**（定制冰箱贴）与**强监管高信任 IP 型**（医美医院 IP），并叠加 **礼品 × 美妆跨类目借鉴** 与 **161 条聚光真实花费复盘**，每篇都附可直接开拍的要素总卡与脚本骨架。
 
+<div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(47,111,91,0.36);border-left:4px solid #2F6F5B;background:var(--vp-c-bg-soft);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#2F6F5B;">EMPIRICAL SCIENCE · 一切理论服从真实数据：3 大实证案例如何反哺并修正理论页</div>
+  <div style="margin-top:8px;font-size:14px;line-height:1.75;color:var(--vp-c-text-1);">相比仅作教学结构演示、不含消耗数据的 <code>DEMO-001</code>，本模块沉淀的 <strong>161 条聚光真实花费 + 280 条小红书定制歌 + 345 条小红书冰箱贴</strong> 三份一线实证数据，不仅不是理论的“附庸例证”，更直接<strong>推翻并修正了旧版理论页的三条核心假设</strong>：</div>
+</div>
+
+| 站内硬核实证数据集 | 真实数据发现了什么（反直觉铁证） | 直接反哺与修正了哪篇理论页 |
+| --- | --- | --- |
+| **[礼物赛道投放爆款拆解](/content/cases/gift-teardown)**<br>（161 条聚光真实花费 + 48 个带单/留资榜） | ① 套路标题点击率 **14.2%** 是非套路 **7.9%** 的近两倍，但有效开口率暴跌至 **1/4**，全样本 CTR 与开口率秩相关 **-0.7**；<br>② 最强转化开关是 **「正文直接明报价 vs 评论区接私信」**（原 14 要素里根本没有这一项！） | 击穿旧版“改前 3 秒不改人群分布”假设，直接推动 [测新、控制变量与归因](/content/workflow/testing-and-attribution) 升级为**防人群池漂移五维联看模型**与**补入转化报价承接开关** |
+| **[实战 01 · 定制歌曲](/content/cases/custom-song)**<br>（280 条小红书样本 + 36 条聚光在投） | 280 条真实数据里，「男送女」仅 **1 条**，「女送男」高达 **36 条**——当场推翻了旧版用主观连乘公式拍脑袋算出来的「男送女 167 分排第一」 | 证伪“主观拍脑袋打分连乘”的误差放大陷阱，推动 [新品专项顺序](/content/workflow/new-product-order) 与需求页全部改以真实搜索量与样本盘子校验 |
+| **[实战 02 · 定制冰箱贴](/content/cases/custom-magnet)**<br>（345 条小红书实证样本） | 高颜值实物在小红书的胜负手是 **「封面单一视觉锤 + 照片对成品 45° 侧光真实对比 + 工艺边界透明（坦诚痣做不出但发夹能做）」** | 印证小红书搜索种草与「可交付预期管理」远胜夸大吹牛，直接呼应 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science) |
+
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-cases-transfer.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：跨类目要素迁移：一套公式打穿不同赛道">
     <img src="https://cdn.junday.net/concepts/cs-cases-transfer.webp" alt="跨类目要素迁移：一套公式打穿不同赛道：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
@@ -218,15 +229,15 @@ description: 把 14 要素拆解体系落到定制歌曲、定制冰箱贴、医
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
-<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
-<a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
 <a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-magnet"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 02 · 定制冰箱贴全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
+<a class="jd-backlink-chip" href="/content/cases/medical-aesthetics"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 03 · 医美医院 IP 全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">

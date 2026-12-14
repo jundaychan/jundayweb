@@ -8,7 +8,7 @@ description: 可一键复制的 P0 总控提示词、P1–P14 要素专项提示
 <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px;">
   <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-accent);margin-bottom:4px;">本篇执行目标</div>
-    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">即拿即用 P0–P15 全部 16 条提示词，配套 2026.12 旗舰模型搭配与素材清单，一次出 S 级拆解与脚本。</div>
+    <div style="font-size:13.5px;color:var(--jd-ink);line-height:1.55;">即拿即用 P0–P15 全部 16 条提示词，附 AI 能力红线与模型档位建议，配合人工复核稳定出片。</div>
   </div>
   <div style="background:var(--jd-surface);border:1px solid var(--jd-border);border-radius:10px;padding:12px 14px;">
     <div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--jd-amber);margin-bottom:4px;">适用角色</div>
@@ -20,14 +20,20 @@ description: 可一键复制的 P0 总控提示词、P1–P14 要素专项提示
   </div>
 </div>
 
-> 使用前建议先通读 [AI 拆解提示词总控与使用说明](/content/prompts/guide) 与 [2026.12 模型对比与选型方案](/models/comparison)。本页收录全部 16 条即拿即用的标准提示词，代码块右上角均可一键复制。日常专项坚持**一次只跑一条（专拆）**，将代码块内双大括号占位符替换为你的结构化素材即可运行。
+> 使用前建议先通读 [AI 拆解提示词总控与使用说明](/content/prompts/guide) 与 [模型对比与选型方案](/models/comparison)。本页收录全部 16 条即拿即用的标准提示词，代码块右上角均可一键复制。日常专项坚持**一次只跑一条（专拆）**，将代码块内双大括号占位符替换为你的结构化素材即可运行。
+
+::: danger AI 拆片能力的诚实红线（来自真实评测，运行前必读！）
+真实多模态基准评测显示：即便当前最强模型，**视频时序与剪辑节奏推理准确率仅约 48%**，**小红书多图轮播的跨图关联仅 28%–39%**。
+- **放心交给 AI 跑**：`P1–P9` 里的台词转录提取、痛点/卖点/场景归类、竞品评论聚类、归一化表格输出；
+- **必须真人肉眼复核**：`P10–P14` 涉及的**剪辑节奏、卡点爽感、动作自然度、微表情/情绪真假、多图跨页叙事与网感**——AI 只能给你做初筛草稿，绝不能盲信全自动结论直接拍板！
+:::
 
 ### 提示词翻车自查 3 条（复制运行前扫一眼）
 
-::: warning 一次跑出 S 级结果的 3 个必查点
+::: warning 一次跑出靠谱结果的 3 个必查点
 1. **查有没有替换完所有双大括号占位符**：代码块中所有占位符均放在代码围栏内，发送前确保已填入带精确秒数的转写与分镜（缺秒数会导致位置统计全废）。
-2. **查视觉与跨层要素是否喂了分镜**：跑 `P5/P6/P8/P9`（跨层）和 `P10–P14`（视觉五要素）时，只喂纯口播稿会漏掉 50% 以上有效要素；建议直接用原生多模态模型 **Gemini 4 Neon** 或 **Qwen4-Max** 附关键帧截图/视频直读。
-3. **查单条拆解是否越界打评级**：单条 `P0–P14` 只负责穷举事实，绝不要求模型对单条片主观打 `S/A/B/C`；评级统一交给 [B1–B5 批量公式提示词](/content/prompts/batch-prompts)。
+2. **查视觉与跨层要素是否喂了分镜并人工复核**：跑 `P5/P6/P8/P9`（跨层）和 `P10–P14`（视觉五要素）时，只喂纯口播稿会漏掉 50% 以上有效要素；建议用**原生多模态视觉理解模型**附关键帧截图/视频直读初筛，再由真人看原片复核节奏与情绪。
+3. **查单条拆解是否越界打评级**：单条 `P0–P14` 只负责穷举事实，绝不要求模型对单条片主观打 `S/A/B/C`；评级统一交给 [B1–B5 批量对照提示词](/content/prompts/batch-prompts) 算 Lift 提升度并按外壳/内核分桶。
 :::
 
 ---
@@ -53,7 +59,7 @@ description: 可一键复制的 P0 总控提示词、P1–P14 要素专项提示
 ## P0 · 总控提示词（一次跑全 14 个要素）
 
 - **适用任务**：拆自家已跑爆的素材做全量深度归因，或用于 Day 0 团队统一共识语言训练（**不用于** 100+ 批量专项）。
-- **推荐模型（2026.12）**：深度推理旗舰 **Claude Fable 5.2** / **GPT-6.3 Astra** / **Gemini 4 Carbon**；国产直连首选 **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**旗舰长上下文推理模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：A 级完整喂料（品牌/链接/消耗排名/时长 + 带秒数逐句转写 + 带秒数关键帧分镜 + BGM 与字幕样式）。
 
 ```text
@@ -125,7 +131,7 @@ A(0-3s)= ；B(3-10s)= ；C(10-30s)= ；D(30s+)=
 ### P1 · 需求专项提示词（只看前 3–10 秒）
 
 - **适用任务**：提取前 3–10 秒用户大白话主/次需求，并反推旧解决方案与 USP 封装可能。
-- **推荐模型（2026.12）**：**Claude Fable 5.2** / **Gemini 4 Neon**；国产直连 **豆包 2.1 Pro** / **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**旗舰长上下文推理模型** 或 **中文口语理解强的对话模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：前 15 秒带时间戳口播转写 + 前 10 秒关键帧画面描述。
 
 ```text
@@ -162,7 +168,7 @@ A(0-3s)= ；B(3-10s)= ；C(10-30s)= ；D(30s+)=
 ### P2 · 人群专项提示词
 
 - **适用任务**：剥离平台八大人群套话，精准提取个性化人群标签，并按人群遍历法挖出蓝海机会人群。
-- **推荐模型（2026.12）**：**Claude Fable 5.2** / **GPT-6.3 Astra**；国产直连 **DeepSeek-V4 Pro** / **豆包 2.1 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**旗舰长上下文推理模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：完整带时间戳转写 + 人物年龄/服饰/场景分镜描述 + 本品类背景说明。
 
 ```text
@@ -198,7 +204,7 @@ A(0-3s)= ；B(3-10s)= ；C(10-30s)= ；D(30s+)=
 ### P3 · 类型专项提示词
 
 - **适用任务**：按「大类型 / 小类型 / 外壳类型」拆解生产方式、复刻步骤与拍摄成本，并做系列化延展。
-- **推荐模型（2026.12）**：多模态读帧首选 **Gemini 4 Neon**，国产直连 **Qwen4-Max**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**原生多模态视觉理解模型**（需人工复核剪辑节奏与拍摄成本，选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数完整分镜描述（优先附前 5 秒与中段截图）+ 简略口播转写。
 
 ```text
@@ -234,7 +240,7 @@ A(0-3s)= ；B(3-10s)= ；C(10-30s)= ；D(30s+)=
 ### P4 · 特征专项提示词（含金句）
 
 - **适用任务**：拆解爆款金句（强拆成「跨品类句式 + 本品类词汇」）、名词化/数字化清单与 BGM 卡点特征。
-- **推荐模型（2026.12）**：中文语感拆解首选 **豆包 2.1 Pro** / **Claude Fable 5.2**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**中文口语理解强的对话模型**（BGM 卡点节奏必须真人听原片核对，选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数逐字口播转写 + 大字报/字幕样式 + BGM 切入点描述。
 
 ```text
@@ -283,7 +289,7 @@ A(0-3s)= ；B(3-10s)= ；C(10-30s)= ；D(30s+)=
 ### P5 · 品类 PK 专项提示词
 
 - **适用任务**：提取并按 AABB 四步法推导旧方案 PK 路径，同步检查画面并置对比，并拓展 3 个新 PK 对象。
-- **推荐模型（2026.12）**：逻辑推演选 **Claude Fable 5.2** / **GPT-6.3 Astra**；国产直连 **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**旗舰长上下文推理模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数完整口播转写 + 对比镜头分镜描述（双品并置/道具/收据等）。
 
 ```text
@@ -326,7 +332,7 @@ PK 对象的四条路径：
 ### P6 · 痛点专项提示词
 
 - **适用任务**：区分显性/隐性痛点、识别「痛点原理法」结构与公域痛点迁移空间，并补查视觉痛点镜头。
-- **推荐模型（2026.12）**：**Claude Fable 5.2** / **豆包 2.1 Pro**；国产推理可选 **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**旗舰长上下文推理模型** / **中文口语理解强的对话模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数完整口播转写 + 痛点特写/道具分镜描述。
 
 ```text
@@ -368,7 +374,7 @@ PK 对象的四条路径：
 ### P7 · USP 专项提示词
 
 - **适用任务**：按 `1 + 3 + N` 结构还原核心 USP 与支撑证据，评估自造概念词的解释成本并产出候选 USP。
-- **推荐模型（2026.12）**：策略提炼与命名首选 **Claude Fable 5.2** / **GPT-6.3 Astra**；国产直连 **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**旗舰长上下文推理模型**（详见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数完整口播转写 + 产品功能演示分镜 + 产品事实卡要点。
 
 ```text
@@ -413,7 +419,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ### P8 · 场景专项提示词
 
 - **适用任务**：精准提取时节 / 使用 / 带入三类场景词，核查视觉实景与 BGM 暗示，并直接生成全年 12 月替换表。
-- **推荐模型（2026.12）**：多模态看景 + 中文改写推荐 **Gemini 4 Neon** / **豆包 2.1 Pro**，国产多模态选 **Qwen4-Max**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**原生多模态视觉理解模型** + **中文口语表达强的对话模型**（选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数完整转写 + 实景环境分镜描述 + BGM 风格。
 
 ```text
@@ -450,7 +456,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ### P9 · 权威专项提示词
 
 - **适用任务**：穷举片中全部人/场/事背书（尤其是容易漏掉的视觉权威与免费权威），并产出「要素化选人」清单。
-- **推荐模型（2026.12）**：图文并读首选 **Gemini 4 Neon** / **Qwen4-Max**；背书策略扩写选 **Claude Fable 5.2**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**原生多模态视觉理解模型**（选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：A 级转写 + 逐镜头人物服饰/工牌/背景场地/奖杯/字幕条描述。
 
 ```text
@@ -492,7 +498,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ### P10 · 同框专项提示词
 
 - **适用任务**：用过度归因法逐镜头穷举「人 / 场 / 事 / VO」并校核 45° 仰角与纵向信息密度。
-- **推荐模型（2026.12）**：原生看图/看视频主力 **Gemini 4 Neon**，国产直连 **Qwen4-Max**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**原生多模态视觉理解模型**（45° 仰角与生活感是否出戏必须真人复核，选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：逐镜头分镜描述（含人物穿着妆造、背景道具、VO 音色语气）+ 关键帧截图 + 目标人群画像。
 
 ```text
@@ -534,7 +540,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ### P11 · 效果链专项提示词（v2 五环升级版）
 
 - **适用任务**：全拆「需求 → 承诺 → 效果词 → 效果镜头 → 效果证据」五环，执行承诺与兑现一致性核查并按 EV 排补齐动作。
-- **推荐模型（2026.12）**：多模态视频精读 + 严谨推演首选 **Gemini 4 Neon / Carbon** 或 **GPT-6.3 Astra**；国产直连 **Qwen4-Max**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**原生多模态视觉理解模型** + **旗舰长上下文推理模型**（是否达到“哇塞”及剪辑节奏必须真人看原片复核，选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：A 级完整转写 + 高潮效果镜头逐帧描述（建议附 2–3 张效果对比帧截图）。
 
 > **v2 升级价值**：原版仅拆视觉超级效果镜头，会漏掉脚本层的「效果承诺」与「效果词」，还容易让教育、服务等类目误以为「做不了效果」。本版按 **效果链五环** 全拆，并新增 **承诺 ↔ 兑现一致性检查**。
@@ -611,7 +617,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ### P12 · 符号动作专项提示词
 
 - **适用任务**：用「停留分 × 转化分双 ≥4」标尺筛出真符号动作，淘汰无效炫技，并生成 5 个合理反常候选动作。
-- **推荐模型（2026.12）**：动作读帧首选 **Gemini 4 Neon**（支持原生视频理解）或国产 **Qwen4-Max**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**原生多模态视觉理解模型**（动作幅度与自然度必须真人肉眼复核，选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带时间戳动作分镜描述（含手部/肢体/道具交互细节）+ 核心卖点一句。
 
 ```text
@@ -649,7 +655,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ### P13 · 实验专项提示词
 
 - **适用任务**：抓出片中所有「只说没演」的纯口头形容词，用描述可视法设计低成本随手小实验与停留放大噱头。
-- **推荐模型（2026.12）**：实验创意与类比设计首选 **Claude Fable 5.2** / **Gemini 4 Neon**；国产直连 **DeepSeek-V4 Pro**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**旗舰长上下文推理模型** / **原生多模态视觉理解模型**（选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数完整口播转写 + 演示镜头分镜描述。
 
 ```text
@@ -691,7 +697,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ### P14 · 情绪专项提示词
 
 - **适用任务**：逐段绘制情绪强度曲线（视觉表情 + 脚本措辞双查），并执行「信任三路径」底线体检。
-- **推荐模型（2026.12）**：原生音视频微表情/语气理解首选 **Gemini 4 Neon** / **GPT-6.3 Astra**；国产直连 **豆包 2.1 Pro** / **Qwen4-Max**（详见 [模型对比](/models/comparison)）。
+- **推荐模型档位**：**原生多模态视觉理解模型**（特别警告：微表情与演技真假 AI 识别偏弱，必须真人看原片复核！选型见 [模型对比与选型方案](/models/comparison)）。
 - **输入素材清单**：带秒数逐字转写 + 表情/眼神/语速/语气变化分镜描述。
 
 ```text
@@ -737,30 +743,29 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 
 ## P15 · 要素组合生成提示词（做新素材用）
 
-- **适用任务**：严格按 ABCD 控制变量纪律，把已验证要素库一键组装成「5 条测新脚本 + 1 条基准对照组 T0」。
-- **推荐模型（2026.12）**：中文口语短视频脚本首选 **豆包 2.1 Pro / Turbo**（国产直连）；高客单品牌克制文风首选 **Claude Fable 5.2**（详见 [模型对比](/models/comparison)）。
-- **输入素材清单**：本轮 5 个 A 段测新候选 + 已验证 B/C/D 固定片段原文 + 已验证需求/人群/USP/权威/同框清单。
+- **适用任务**：严格按分段控制变量纪律（测外壳动 A 锁 BCD；测中后段 USP/实验/权威/报价锁 AB 动 C/D），把已验证要素库组装成「5 条测新脚本 + 1 条基准对照组 T0」。
+- **推荐模型档位**：**中文口语表达强的对话模型**（去翻译腔、贴合真人语感；高客单克制文风可配**旗舰长上下文推理模型**，详见 [模型对比与选型方案](/models/comparison)）。
+- **输入素材清单**：本轮测新模式 + 5 个唯一测新候选 + 其余固定段已验证脚本原文 + 坐标库与交付红线。
 
-> **拆解的终点是可控变量生成**。将已验证的接口与内核库填入下方占位符，一键生成 `5 条测新脚本 + 1 条基准对照组`。
+> **拆解的终点是可控变量生成**。将已验证的固定段填入下方占位符，一键生成 `5 条测新脚本 + 1 条基准对照组`。
 
 ```text
-你是内容要素组合生成器。任务：基于我提供的【已验证要素库】，产出 5 条测新脚本。
+你是内容要素组合生成器。任务：基于我提供的【已验证要素库】，产出 5 条分段测新脚本 + 1 条基准对照组 T0。
 
 【组合规则】
-1. 采用 ABCD 结构：A(1-3s) + B(3-10s) + C(10-30s) + D(30s+)
-2. 控制变量：只有 A 段是本轮测新变量，B/C/D 必须全部来自已验证要素库。
-3. 5 条脚本的 A 段各不相同，B/C/D 完全一致。
-4. 另外单独产出 1 条【对照组】：A 段使用已验证的旧要素。
-5. 不允许发明未经验证的新要素放进 B/C/D。
+1. 采用 ABCD 结构：A(0-3s外壳) + B(3-10s接口) + C(10-30s内核) + D(30s+承接与报价)
+2. 分段控制变量（二选一，不可混用）：
+   - 模式一（测外壳/钩子/人群呼唤）：仅变动 A 段，B/C/D 必须全部锁死为已验证旧片段。
+   - 模式二（测中后段 USP/实验/权威/报价）：锁死同一版已验证 A 段 + B 段接口，仅变动 C 段或 D 段。
+3. 5 条脚本在变动段各不相同，其余固定段一字不改。
+4. 单独产出 1 条【对照组 T0】：全部使用已验证旧要素。
+5. 严禁在脚本里写超过产品真实交付能力的夸大承诺（防 7–14 天高退货反噬）。
 
-【已验证要素库】
-- 本轮 A 段测新候选（5 个）：{{填入5个A段候选}}
-- 已验证 B 段接口片段（S 级，固定）：{{填入S级B段固定脚本与画面}}
-- 已验证 C 段内核结构：{{填入已验证C段内核}}
-- 已验证 D 段收尾片段：{{填入已验证D段收尾}}
-- 已验证需求：{{填入需求}}   - 已验证人群：{{填入人群}}
-- 已验证 USP：{{填入USP}}   - 已验证权威：{{填入权威}}
-- 已验证同框方案：{{填入同框方案}}
+【本轮测新配置】
+- 本轮测新模式：{{模式一：动A锁BCD / 模式二：锁AB动C或D}}
+- 本轮唯一测新候选（5 个）：{{填入5个候选变量}}
+- 固定段已验证脚本原文（一字不改）：{{填入锁定的固定段脚本与画面}}
+- 已验证坐标与事实红线（需求/人群/USP/可交付边界）：{{填入坐标与红线}}
 
 【硬约束】
 1. 每条脚本必须逐句给出文案 + 对应画面描述 + 时间戳。
@@ -770,7 +775,7 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 5. 不许写「（此处放一个吸引人的画面）」这类占位，画面必须可执行。
 
 【输出格式】
-### 测新条 T1（变量：A段=候选①）
+### 测新条 T1（唯一变量：{{段位}}=候选①）
 | 时间 | 文案 | 画面 |
 要素清单：
 唯一变量：
@@ -781,10 +786,10 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 ……
 
 ### 本轮测新说明
-- 变量维度：
-- 固定接口：
-- 预期观测指标：3s完播率 / 消耗 / 转化
-- 判定规则：
+- 测新模式与唯一变量：
+- 强制锁定段：
+- 五维观测指标：CPM / 2s跳出与3s完播 / CTR / 有效开口或CVR / 7–14天退货率
+- 判定规则：有效消耗 ≥20 倍出价，与 T0 差异 >20% 进入复测队列（复测 ≥3 次正式入库）
 ```
 
 ---
@@ -816,8 +821,8 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 
 - **上一篇**：[AI 拆解提示词总控与使用说明](/content/prompts/guide)
 - **下一篇**：[B1–B5 批量专项提示词与实战验证](/content/prompts/batch-prompts)
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
-- **配套延伸**：[2026.12 模型对比与选型方案](/models/comparison) ｜ [14 要素评级与权重](/content/elements/rating-and-weights) ｜ [跨层性与二维矩阵](/content/elements/cross-layer-matrix)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/) ｜ [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)
+- **配套延伸**：[模型对比与选型方案](/models/comparison) ｜ [14 要素评级与权重](/content/elements/rating-and-weights) ｜ [跨层性与二维矩阵](/content/elements/cross-layer-matrix)
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -833,21 +838,20 @@ USP 可以是自造概念词（如「母题思维」「触电思维」「早C晚
 <a class="jd-backlink-chip" href="/content/prompts/guide"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">AI 拆解提示词总控与使用说明</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反常与双 4 分招牌动作设计</span></a>
-<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反差、动作重复、跨行迁移与品类硬边界</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：删繁就简——三层因果分级与跨层防漏清单</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/production-sop"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容制作流程 SOP</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：删繁就简——三层因果分级与跨层防漏清单</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/why-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">为什么要做内容科学</span></a>
 <a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>

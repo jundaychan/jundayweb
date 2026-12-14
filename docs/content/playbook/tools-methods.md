@@ -30,8 +30,9 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 | 刷了很多片但抓不住为什么爆 | **08 专拆 + 09 过度归因法 + 10 要素化对标** | 跨品类找最强 5 家，100+ 样本只盯 1 个要素并穷举视觉细节 |
 | 文案写出来全是空话、没人信 | **14 名词化 + 15 数字化 + 16 描述可视法** | 把抽象形容词换成具象名词/数字，再配 1 个随手小实验 |
 | 卖点平铺太散，观众记不住 | **17 1+3+N + 18 AABB + 20 痛点原理法** | 只打 1 个核心 USP，用 3 条证据支撑，借隐性原理造认知落差 |
-| 测新数据跑不出规律或归不了因 | **25 控制变量 + 26 ABCD + 29 四分法** | 锁死 B/C/D 旧接口，新要素放 A 段，按数量/权重/分数/组合归因 |
-| 团队带教全靠「感觉」，越做越累 | **33 共识语言表 + 34 单人单专项 + 35 讲要素** | 拆自家爆款统一短名，要素认领到人，评审改用要素与评级对话 |
+| 测新数据跑不出规律或出现人群漂移 | **25 分段控制变量 + 26 ABCD + 29 四分法** | 测外壳动 A 锁 BCD，测内核锁 AB 动 C/D，五维联看含退货率 |
+| 团队不敢测新、内部互抄限流或版权踩雷 | **37 测新绩效改革 + 38 买/偷/借红线 + 39 防互抄与 90 天复盘** | 改三层复合激励、严守版权边界、控内部画面重复度 &lt;18% |
+| 团队带教全靠「感觉」，越做越累 | **33 共识语言表 + 34 单人单专项 + 35 讲要素** | 优先拆自家 90 天爆款统一短名，要素认领到人，用要素对话 |
 
 ---
 
@@ -110,7 +111,7 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 | --- | --- | --- | --- |
 | **01** | **专项法** | **分类、聚焦、突破** | 把庞大内容系统拆成独立单要素专项，走完「定选题 → 锁对标 → 专拆 → 决策 → 制作 → 测新 → 裂变放大」。铁律：专拆非精拆、5 家+对标、100+ 样本、必计频率。详见 [专项思维](/content/foundations/specialized-thinking) |
 | **02** | **EV 原则** | `EV ≈ 价值 ÷ 成本 × 胜率` | 专项排序决策工具。价值看是否靠前，胜率看是否反复被数据验证，成本看获取难度。**优先高价值 · 低成本 · 高胜率**，先赢小仗建正循环，求深不求多 |
-| **03** | **要素乘法模型** | `GMV = 要素₁ × 要素₂ × … × 要素ₖ` | 解释「为什么少一个点整条就归零」以及「为何每个要素都是其他要素的放大系数」。详见 [要素乘法模型](/content/foundations/multiplication-model) |
+| **03** | **漏斗连乘与要素协同** | `GMV = 曝光 × CTR × 留存 × CVR × 客单` | 漏斗各阶段是真连乘，而内容要素之间常存在替代互补（如实验与笃定情绪至少占其一），并非机械 14 项全乘。详见 [要素乘法模型](/content/foundations/multiplication-model) |
 | **04** | **外壳—内核模型** | 外壳拿停留（0–10s），内核拿转化 | 解决「资源有限先攻哪里」：0→1 先验证最小内核，1→10 锁内核换外壳放量。详见 [外壳内核模型](/content/foundations/shell-core-model) |
 | **05** | **要素金字塔 2.0** | 全局 4 要素 → 脚本 5 / 视觉 5 → 最小内核 | 搭建全站 14 要素层级坐标系与先后依赖关系。详见 [要素金字塔](/content/foundations/pyramid-model) |
 
@@ -172,9 +173,9 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 
 | 编号 | 工具名称 | 执行规则 |
 | --- | --- | --- |
-| **25** | **控制变量测新法** | 一次只放 1 个新要素，其余全用已验证旧要素；新要素必须放在最前面 |
-| **26** | **ABCD 四段结构** | `A(1–3s 测新)` + `B(3–10s S 级固定接口)` + `C(10–30s 已验证内核)` + `D(30s+ 爆款收尾)` |
-| **27** | **外验 / 内验双校验** | 先用外部公域消耗数据做外验初筛，再用自家控制变量投放做内验拍板 |
+| **25** | **分段控制变量测新法** | 一次只改 1 个新变量：测外壳/钩子动 A 锁 BCD；测中后段 USP/实验/权威/报价锁 AB 动 C/D，并五维联看防人群池漂移 |
+| **26** | **ABCD 分段结构 + 五维归因** | `A(0–3s 外壳)` + `B(3–10s S 级接口)` + `C(10–30s 内核)` + `D(30s+ 报价承接)`；必须联看 `CPM × 3s完播 × CTR × 开口/CVR × 7–14 天退货率` |
+| **27** | **外验（Lift）/ 内验双校验** | 外部对标必带平庸对照组算 **Lift 提升度** 做外验初筛，再用自家小额实投（有效消耗 ≥20×出价、差异 &gt;20%、复测 ≥3 次）做内验拍板 |
 | **28** | **叠壳（S + S）** | 将两个独立跑通的 S 级外壳叠加剪辑（A+B → A+B+C），放大爆率确定性 |
 | **29** | **内容问题四分法** | 复盘必按「数量 → 权重 → 分数 → 组合」四问顺序定位根因 |
 | **30** | **还原过程 8 字法** | 用 **「还原过程，看看内容」** 终结团队一句「试过了不行」的敷衍汇报 |
@@ -191,6 +192,9 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 | **34** | **单人单专项分工** | 把 14 要素明确切分认领到个人，杜绝「人人都在看片、无人对要素负责」 |
 | **35** | **讲要素代替讲感受** | 彻底改掉「感觉太平了」的带教习惯，改用「A 段 B 级金句配 C 级同框」精准纠偏 |
 | **36** | **一次做功多次受益** | 把全年 12 个月的时节爆款词与句式沉淀为 [时节场景年历库](/content/playbook/roadmap-templates#表-5-时节场景年历库一次做功年年复用)，首年打透、次年直接循环调用 |
+| **37** | **测新三层绩效改革（2026 治理）** | 废除“只考核单条爆款提成”的单一 KPI，改为 **测新配额容错 + 有效归因结论奖金 + 爆款阶梯与跨组复用分红**，让团队敢按科学规范试错 |
+| **38** | **素材版权「买 / 偷 / 借」红线（2026 治理）** | **买**（前置签商业/肖像/切片授权）、**偷**（严禁盗搬洗稿/假买家秀/非法爬虫）、**借**（只借跨行业抽象结构，画面 100% 自家原创实拍） |
+| **39** | **防内部互抄与 90 天自家爆款优先复盘** | 管控企业内部素材领用，防止多编导互抄自家爆款底料触发抖音**画面重复度 &gt;18%** 集体限流；把 **90 天自家爆款要素专项复盘（B4）** 确立为企业落地第一优先级 |
 
 ---
 
@@ -208,8 +212,9 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 ## 顺滑阅读导航
 
 - **上一篇**：[B1–B5 批量专项提示词与实战验证](/content/prompts/batch-prompts)
-- **下一篇**：[78 条行业黑话与内部术语词典](/content/playbook/glossary)
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
+- **下一篇**：[内容科学核心词典（三层因果版）](/content/playbook/glossary)
+- **双平台对照**：[双平台算法机制与要素权重对照（抖音千川 × 小红书搜索）](/content/overview/dual-platform-science)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/)
 - **配套工具**：[高阶反直觉技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls) ｜ [90 天落地路线图与 13 张模板](/content/playbook/roadmap-templates)
 
 <!-- BACKLINKS:START -->
@@ -229,18 +234,16 @@ description: 从内容科学体系中逐一提炼的 36 个实战方法与工具
 <a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e09-authority"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">09 权威：人场事六宫格与多层免费背书叠法</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术（升级 AABD）</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
-<a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
-<a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">78 条行业黑话与内部术语词典</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容科学核心词典（三层因果精简版）</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/batch-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">B1–B5 批量专项提示词与实战验证</span></a>
 </div>
 </div>

@@ -10,6 +10,10 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
   <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>今天推新品，最容易亏光本钱的死法就是：详情页和口碑还没铺好，一上来就砸钱找几个大 V 或猛投硬广——流量来了全是漏水！</strong> 真正稳赚不赔的顺序刚好要「倒着来」（行话叫<strong>逆向 AIDA 节奏</strong>）：先把承接水池修好（搜索口碑、权威背书、真实评价和好详情页），再按「先赚站内高意向现钱 → 再投垂直达人扩圈种草 → 最后拿跑赢的大 V 素材喂信息流借大促总爆」三轮阶梯放大，千万别靠大额降价去催熟还没听过你的陌生人。</div>
 </div>
 
+::: info 模块定位桥梁：14 要素单条素材之外的「媒介承接与放量闭环」
+前面 40 篇的 14 要素与控制变量测新，解决的是<strong>「单条内容能不能留住人、能不能把人说服」</strong>；本模块（<code>growth/</code> 4 篇）解决的是<strong>好素材跑通之后的外部媒介组合、促销机制与直播承接放量</strong>。投放前建议同步对照 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)，让单条内容要素与跨平台媒介节奏无缝咬合。
+:::
+
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-launch-kol.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：新品上市期媒体与 KOL 三阶段投放模型">
     <img src="https://cdn.junday.net/concepts/cs-launch-kol.webp" alt="新品上市期媒体与 KOL 三阶段投放模型：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
@@ -164,6 +168,14 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
 | <strong>第二轮（扩圈）</strong> | <strong>Interest 兴趣人群</strong>（销售场景外垂类） | 抖音/小红书/知乎/公众号垂类 KOL 矩阵 | 收割高活跃尝鲜客，同时大规模沉淀品牌兴趣人群包并跑出高点击素材 |
 | <strong>第三轮（总爆）</strong> | <strong>全域蓄水池 + Awareness 泛人群</strong> | 拿二轮跑赢的大 V 素材喂信息流 + 站内外大促收割 | 借平台大促（618/双11/超品日）集中激活前期数周沉淀的潜在人群，实现日销几十倍级爆发 |
 
+### 2025–2026 实战衔接：星图种草 × 千川转化（星川联动）与自然流放大
+
+把上述逆向三轮放量落到今天的抖音生态，最核心的实操桥梁就是 **「星川联动（星图达人种草 × 千川付费转化）」** 与 **「自然流先跑通 → 付费再放大」**：
+
+1. **星图端守住「让用户有感」的种草主目标**：找与产品核心效果强相关的垂直达人（要素关联选人，而非只看粉丝数），用已验证的 14 要素内核给达人下发步骤化 Brief（如流程性超效步骤），重点考核**互动深度（收藏/评论/进店搜品牌词）与种草人群包沉淀**，绝不拿首日直接 ROI 逼死种草达人；
+2. **自然流跑赢 → 授权切千川付费放量**：紧盯达人自然发布后的 3–7 天慢热数据，把自然流里跑出高完播、高正面评论、高进店搜索的爆款素材（**前置签好「买」的投放授权**），直接接入千川做精准定向加热与人群再营销收割；
+3. **守住双平台协同与单一主目标**：抖音靠星川联动打穿种草到转化的短链路，小红书靠 65%+ 搜索笔记和封面 OCR 接住所有搜品牌名查口碑的买家（详见 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)），并用 [五维测新与 7–14 天退货闭环](/content/workflow/testing-and-attribution) 守住净利底线。
+
 ---
 
 ## 五、经典实战全链路复盘：高客单低频新品如何上市即登顶
@@ -188,22 +200,24 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
 <a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
 <a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 <a class="jd-backlink-chip" href="/brand/case-beauty-war"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜HFP × 新锐国货美妆的投放破局与复购拷问</span></a>
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 </div>
 </div>
 </div>
@@ -216,6 +230,8 @@ description: 拆解消费新品上市期基于 AIDA 用户决策模型的三步�
   <a href="/content/workflow/new-product-order" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：新品启动内容顺序与打法</a>
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
     <a href="/content/" style="color:var(--vp-c-text-2);text-decoration:none;">内容科学知识库</a>
+    <span style="color:var(--vp-c-divider);">|</span>
+    <a href="/content/overview/dual-platform-science" style="color:var(--vp-c-text-2);text-decoration:none;">双平台机制对照</a>
     <span style="color:var(--vp-c-divider);">|</span>
     <a href="/content-science" style="color:#C88A2E;font-weight:600;text-decoration:none;">内容科学总控台</a>
     <span style="color:var(--vp-c-divider);">|</span>

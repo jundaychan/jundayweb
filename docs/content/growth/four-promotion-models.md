@@ -10,6 +10,10 @@ description: 深度拆解满减、加赠、抽奖、头彩四大基本促销形�
   <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>促销的唯一本质是“降低用户决策成本、加速成交转化”，但滥用直接降价只会永久毁掉品牌的价格锚点。</strong> 一场高 ROI 的组合大促由四枚精密齿轮咬合而成：<strong>满减</strong>当主菜扛起性价比底盘（拉高客单价）、<strong>加赠</strong>靠市场价与采购价的不对称性制造沉没成本并阻断竞品跟价、<strong>抽奖</strong>以极低成本安抚 60%–70% 够不到最高档的普通买家、<strong>头彩</strong>用限时限量在消费者脑中钉死开卖时间锚点。记住“<strong>有主有次、目标锚定、有实有虚、1+2 联调</strong>”十六字铁律，克制使用，方能既放巨量又守住品牌溢价。</div>
 </div>
 
+::: info 模块定位桥梁：14 要素单条素材之外的「媒介承接与放量闭环」
+在全站内容体系里，促销设计对应的正是单条素材的<strong>「D 段临门促单机制」与「报价承接开关」</strong>：前中段靠 14 要素（痛点重构、品类 PK、可交付 USP 与视觉证据）把产品价值感拉满，尾段与落地页才用克制的满减、加赠、抽奖、头彩帮用户跨过下单门槛。绝不能拿暴力破价替代内容说服；同时，大促机制变动对转化与退货率的影响，必须纳入 [测新、控制变量与归因](/content/workflow/testing-and-attribution) 的五维交付闭环统一复盘。
+:::
+
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-four-promotions.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：四种基本促销形式对比：放量杠杆与价格锚点保护">
     <img src="https://cdn.junday.net/concepts/cs-four-promotions.webp" alt="四种基本促销形式对比：放量杠杆与价格锚点保护：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
@@ -181,13 +185,22 @@ description: 深度拆解满减、加赠、抽奖、头彩四大基本促销形�
 
 真正能穿越周期的顶级消费品牌，全年死守正价纪律，日常仅用<strong>加赠、会员礼遇、场景限定组合</strong>做价值增量，把真正有冲击力的利益爆发克制地留给一年仅有的 2–3 次核心节点——<strong>唯有平时的极度克制，才能在关键一役引爆用户兴奋曲线的最高峰</strong>。
 
+> **与内容测新闭环衔接**：测试不同促销机制（如满减 vs 加赠）或报价位置时，请使用 [分段测新模式二（锁 AB 动 D 段）](/content/workflow/testing-and-attribution)，同步追踪 **7–14 天部分退货率与净成交 ROI**；跨平台大促节奏配置可参考 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)。
+
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
 <div class="jd-backlinks-head">
 <span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
 <h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
 </div>
-<div class="jd-backlinks-grid jd-backlinks-grid--single">
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
+</div>
+</div>
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
@@ -214,6 +227,8 @@ description: 深度拆解满减、加赠、抽奖、头彩四大基本促销形�
     <a href="/content/" style="color:var(--vp-c-text-2);text-decoration:none;">内容科学知识库</a>
     <span style="color:var(--vp-c-divider);">|</span>
     <a href="/content/playbook/advanced-pitfalls" style="color:#C88A2E;font-weight:600;text-decoration:none;">高阶技巧与避坑清单</a>
+    <span style="color:var(--vp-c-divider);">|</span>
+    <a href="/content/overview/dual-platform-science" style="color:var(--vp-c-text-2);text-decoration:none;">双平台机制对照</a>
     <span style="color:var(--vp-c-divider);">|</span>
     <a href="/content/growth/douyin-live-conversion" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：抖音兴趣电商与直播间转化模型 →</a>
   </div>

@@ -137,16 +137,16 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 | **10→100 多点开花** | 叠壳（A+B）+ 权威升级 + 三大词库 + 11 类镜头仓 | 单月裂变产出占比 ≥60%，新人可按库出片 | 裂变效率放缓 → 跨品类引入外延要素 | 沉迷无序测新，验证过的 S 级不裂变 |
 | **衰退期破局** | 重跑 B4 拆自己 + 全库权重重检 + 二代 USP | 跑出新 S 级外壳或二代 USP 接棒 | 单壳红利期只剩 50% → 提高搭档分数 | 抱着去年 S 级旧壳死磕出价硬扛 |
 
-### AI 智能集群 × 2026.12 旗舰模型落位建议
+### AI 智能集群 × 模型能力落位建议（附真实能力红线）
 
-> 详细模型价格、国内直连可用性与场景横评，见全站 [2026 年 12 月模型对比与选型方案](/models/comparison)。
+> **诚实能力红线（别迷信全自动）**：多项公开基准实测表明，即便当前最强多模态模型，在<strong>视频时序与剪辑节奏推理</strong>上准确率也仅约 <strong>48%</strong>，在<strong>小红书多图轮播跨图关联</strong>上仅 <strong>28%–39%</strong>。AI 是把转写、归类、算表压缩到极致的超级助理，但节奏爽感、情绪真假、网感与归因拍板必须真人把关。各档位最新模型价格、国内直连可用性与横评见全站 [模型对比与选型方案](/models/comparison)。
 
-| 集群节点 | 自动化程度 | 推荐 2026.12 旗舰模型（海外 / 国内直连） | 人工不可替代的拍板关口 |
+| 集群节点 | 自动化程度 | 推荐模型能力档位（不绑死单一版本代号） | 人工不可替代的拍板关口 |
 | --- | --- | --- | --- |
-| **1. 决策 / 复盘 Agent** | 人在环（低） | **GPT-6.3 Astra** / **Claude Fable 5.2** ｜ 国产：**DeepSeek-V4 Pro** | 拍板 EV 优先级、剥离非内容干扰 |
-| **2. 拆解 Agent（视觉+脚本）** | 高 | **Gemini 4 Neon**（1M + 原生音视频读帧） ｜ 国产：**Qwen4-Max** | 首轮核验坐标与关键帧语义防幻觉 |
-| **3. 批量统计 / 粗筛 Agent** | 极高 | **Gemini Decision 1**（输出 $0 路由打分） / **Kimi K3.1** ｜ 国产：**DeepSeek-V4.1-Flash** | 对照公式中间值复核 S/A/B/C 评级 |
-| **4. 改写 / 测新生成 Agent** | 中高 | **Claude Fable 5.2**（高质感去 AI 味） ｜ 国产：**豆包 2.1 Pro / Turbo**（口语最自然） | 核对控制变量 `= 1` 与品牌合规红线 |
+| **1. 决策 / 复盘 Agent** | 人在环（低） | **旗舰长上下文推理模型**（强逻辑归因与结构化推导） | 拍板 EV 优先级、排除算法人群漂移与非内容干扰 |
+| **2. 拆解 Agent（视觉+脚本）** | 中高 | **原生多模态视觉理解模型**（支持视频/多帧直传 + 语音转写 ASR） | 肉眼复核剪辑节奏、卡点爽感、微表情真假与防幻觉 |
+| **3. 批量统计 / 粗筛 Agent** | 极高 | **高性价比批处理结构化模型**（配合 Excel / Python 直算 Lift 提升度） | 核对「爆款组 vs 平庸对照组」Lift 值与分桶评级 |
+| **4. 改写 / 测新生成 Agent** | 中高 | **中文口语表达强的对话模型**（去翻译腔、贴合真人语感） | 核对控制变量 `= 1`、可交付性与平台合规红线 |
 
 ### 做外壳必须同时满足的三个前提
 1. **转化内核已经被验证过**（否则拉进来再多流量也不买单）。
@@ -208,7 +208,7 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 
 ### A 组 · 关于要素本质
 1. **怎么判断一条刷到的视频值不值得拆？** 唯一标准是**重复拿结果**——同一个点在不同账号或不同场景下反复起量。落到动作上，就是拉 5 个对标 × 消耗 Top 20（共 100 条）看什么反复出现。
-2. **重复出现几次才能算要素？** 经验阈值是 **10 条里有 6 条以上**反复出现，同时叠加「出现在前几秒」一起看。
+2. **怎么区分真有效要素和行业标配？** 不能只数「10 条爆款里出现 6 条」（字幕和产品包装 95% 都有），必须同步拉取同赛道平庸对照组算 **Lift 提升度（爆款出现率 ÷ 平庸出现率）**，Lift 显著大于 2 且经过自家小额实测验证才算真有效。
 3. **我觉得黑板是要素，同事觉得很普通怎么办？** 要素识别本就不是绝对确定性科学，而是提升出爆概率的方法论。存在分歧时别争论，放进控制变量测试由数据裁决。
 4. **要素和「爆点」是一回事吗？** 是，只是团队内部称呼不同，核心是团队统一语言。
 5. **USP 怎么拆？它不像最小单元。** 14 要素分「原子级」（金句、词汇、单镜头、单动作）与「分子级」（USP、类型、特征、外壳）。分子级要素必须继续向下拆解到不可再分，才能进表统计。
@@ -223,7 +223,7 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 ### C 组 · 关于专拆与统计
 11. **拆一条片必须把 14 个要素全填满吗？** 做日常专项时**严禁精拆，坚持专拆**——做金句专项只看金句，做需求专项只看前 3–10 秒，其他全跳过，否则 100 条根本拆不完。
 12. **为什么拆表里死活都要保留「原句」？** 具象→抽象→再具象的过程必然掉信息。留着原句才能保住真正扎心的口语质感。
-13. **直接把 20 条片扔给 AI 总结要素行不行？** AI 能穷举，但**无法判断权重**。权重必须靠「出现频率 + 位置靠前 + 消耗排序」三个客观数据定，再由人拍板。
+13. **直接把 20 条片扔给 AI 总结要素行不行？** AI 能批量转写、归类、算 Lift，但**无法替代真人判断节奏、网感与情绪真假**（视频时序推理准确率仅约 48%），更不能让模型凭语感主观打 S/A/B/C，必须「对照组 Lift + 按外壳/内核分桶 + 人拍板 + 实投验证」。
 
 ### D 组 · 关于权重、分数与跨行业
 14. **权重和分数到底怎么区分？** **权重**是这一大类重不重要（如「明星背书」这个类目）；**分数**是这次具体执行够不够顶（请的这位明星够不够分量、演得自不自然）。
@@ -244,7 +244,7 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 25. **AI 拆得不如顶级编导准，还有意义吗？** 极有意义——人精拆 5 个点拍 10 条，AI 粗筛 20 个及格点帮团队低成本测 100 条，只要守住单点底线，综合胜率与 ROI 反而碾压纯人工。
 26. **三大词库（效果/痛点/PK）什么时候建最划算？** 放到 **10→100 阶段**再系统建，0→1 阶段建词库属于典型过早优化。
 27. **团队明天就想落地，第一件事做什么？** 拉一次 2 小时全员会，一起拆自家近 30 天跑得最好的爆款，先统一「什么是外壳、什么是内核、什么是 14 要素」的**共识语言**。
-28. **负面清单里最致命的红线是什么？** 不整片照抄（抄到 78% 在算法平台就是 0 分）、不在 0→1 瞎做创意、不在品和价上甩锅归因、不和平台审核红线硬碰硬。
+28. **负面清单里最致命的红线是什么？** 不整片盗搬照抄、不在 0→1 瞎做创意、不用过度吹嘘外壳换高退货率反噬店铺、不放任团队内部互抄自家爆款底料导致画面重复度超 18% 集体限流、不和平台审核红线硬碰硬。跨平台打法差异详见 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)。
 
 ---
 
@@ -252,8 +252,8 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 
 - **上一篇**：[测新、控制变量与归因](/content/workflow/testing-and-attribution)
 - **下一篇**：[AI 拆解提示词总控与使用说明](/content/prompts/guide)（把工作流直接接入工业级 AI 提示词集群）
-- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（47 篇）](/content/)
-- **延伸参考**：[2026.12 模型对比与选型方案](/models/comparison) ｜ [高阶技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls) ｜ [90 天落地路线图](/content/playbook/roadmap-templates)
+- **返回中枢**：[内容营销科学交互总控台](/content-science) ｜ [知识库首页（52 篇）](/content/) ｜ [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)
+- **延伸参考**：[模型对比与选型方案](/models/comparison) ｜ [高阶技巧与 48 条避坑清单](/content/playbook/advanced-pitfalls) ｜ [90 天落地路线图](/content/playbook/roadmap-templates)
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -263,10 +263,11 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/guide"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">AI 拆解提示词总控与使用说明</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
@@ -275,12 +276,11 @@ description: 揭秘资深内容操盘手的真实日常、0→1→10→100 四�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/guide"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">AI 拆解提示词总控与使用说明</span></a>
-<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新与控制变量</span></a>
+<a class="jd-backlink-chip" href="/content/workflow/testing-and-attribution"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">测新、控制变量与归因（实证升级版）</span></a>
 </div>
 </div>
 </div>

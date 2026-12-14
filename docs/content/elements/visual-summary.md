@@ -5,7 +5,12 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
 
 # 视觉五要素总览：同框 · 超级效果 · 实验 · 符号动作 · 情绪
 
-> 视觉主要影响人的潜意识，是感性的、快速的、不受控的。它往往先于思考一步占领心智——**脚本讲道理，视觉给证据、给感觉。**
+<div class="jd-boss-brief" style="margin:16px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>脚本讲道理，视觉给证据、给感觉——但在全站 52 篇的「三层因果分级」下，这五个视觉要素绝不能一锅端地平均使劲！</strong> 看清它们的真实科学身份：① <strong>📦 10 同框</strong> 是视觉氛围与心理价位锚点校验（别一帧硬叠 5 层毁掉小红书单一视觉锤）；② <strong>🎯 11 超级效果 + 12 实验</strong> 同源归入「眼见为实视觉证据层」——注意头部团队超效落地率也仅约 50%，能拍流程超效就拆步骤下发达人 brief，延迟见效品立刻改用<strong>周期打卡实验</strong>或<strong>情绪外化替代效果外化</strong>；③ <strong>🎯 13 符号动作</strong> 是<strong>条件生效窄因果杠杆</strong>，只在服饰/美妆/食品等强物理交互品强效，虚拟服务硬凹必成尬演；④ <strong>🎯 14 情绪</strong> 是核心放大器，但小红书搜索页严防情绪过载吼叫。双平台规则对照详见 <a href="/content/overview/dual-platform-science" style="color:#B84A39;font-weight:600;">双平台算法机制与要素权重对照</a>。</div>
+</div>
+
+> 视觉主要影响人的直觉判断，是感性的、快速的、先于理性思考一步发生作用的——**脚本讲道理，视觉给证据、给感觉。**
 
 在 14 要素内容科学拆解体系中，[全局四要素](/content/elements/global-summary)定下「卖给谁、为什么买、怎么生产、什么风格」，[脚本五要素](/content/elements/script-summary)构成「唤起 → 否定 → 差异 → 代入 → 背书」的理性说服链，而**视觉五要素**则是先于语言发生作用的潜意识信任链。
 
@@ -91,13 +96,13 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
 
 ## 二、视觉五要素速查对比表
 
-| 序号 | 要素 | 眼睛想确认的问题 | 核心作用 | 主战位置 | 典型标杆案例 | 深度精讲 |
-|---|---|---|---|---|---|---|
-| **10** | **同框** | 这是给谁的、值多少钱？ | 借人、场、物、声的属性，定在「高半个身位」 | 第 1 帧起贯穿全片 | 素色针织衫妈妈 + 家用小黑板 + 红叉试卷 + 口音同期声 | [进入精讲 →](/content/elements/e10-coframe) |
-| **11** | **超级效果** | 用了之后到底有多好？ | 把核心效果镜头磨到 101 分，跨过用户感知线 | 前 1–3 秒（外壳）或 20–35 秒（内核高潮） | 睫毛膏刷完先垂眼再抬眼对上补光灯，眼里出高光带微笑 | [进入精讲 →](/content/elements/e11-super-effect) |
-| **12** | **实验** | 证明给我看，是不是真的？ | 把抽象形容词演成看得见的事实，轻重分四档 | 10–35 秒证据段（内核） | 分屏双秒表 18:00 对 00:48；马桶圈喷前喷后培养皿对照 | [进入精讲 →](/content/elements/e12-experiment) |
-| **13** | **符号动作** | 有没有让我停下记住的动作？ | 合理反常且放大核心卖点，沉淀为账号记号 | 前 1–3 秒露一下 + 效果段完整做一遍 | 沿睫毛根部「随手刷几下」；医美红笔干脆划掉多余项目 | [进入精讲 →](/content/elements/e13-signature-action) |
-| **14** | **情绪** | 我信不信、心动不动？ | 做外壳拿停留、叠要素做乘数、用笃定兜住信任 | 0–5 秒外壳 + 全片起伏曲线 | 无奈抖收据 → 7–12 秒「后来我才知道」转笃定 → 含泪笑 | [进入精讲 →](/content/elements/e14-emotion) |
+| 序号 | 要素 | 科学身份 | 眼睛想确认的问题 | 2026 核心打法与硬边界 | 深度精讲 |
+|---|---|---|---|---|---|
+| **10** | **同框** | 📦 生产与包装容器 | 这是给谁的、值多少钱？ | 收拢为视觉氛围与价位锚点校验；45° 高半格，防小红书杂乱叠层与过度精致疏离感 | [进入精讲 →](/content/elements/e10-coframe) |
+| **11** | **超级效果** | 🎯 视觉证据杠杆 | 用了之后到底有多好？ | 区分<strong>画面性 vs 流程性超效</strong>（拆步骤发达人 brief）；正视 50% 落地率，不可拍品走打卡/情绪退路 | [进入精讲 →](/content/elements/e11-super-effect) |
+| **12** | **实验** | 🎯 视觉证据杠杆 | 证明给我看，是不是真的？ | 升级<strong>四级光谱</strong>（描述可数 / 5 秒随手 / 复杂实拍 / 周期打卡）；严拒过时伪实验魔术 | [进入精讲 →](/content/elements/e12-experiment) |
+| **13** | **符号动作** | 🎯 窄杠杆（强物理品） | 有没有让我停下记住的动作？ | 合理反差 + <strong>动作重复</strong> + <strong>跨行动作迁移</strong>；无物理交互的软件/咨询/图文慎用防尬演 | [进入精讲 →](/content/elements/e13-signature-action) |
+| **14** | **情绪** | 🎯 核心因果杠杆 | 我信不信、心动不动？ | <strong>情绪外化替代效果外化</strong> + 节日情绪外壳专项；小红书搜索页严控情绪天花板防收藏暴跌 | [进入精讲 →](/content/elements/e14-emotion) |
 
 ::: tip 同一个镜头可以记在多个要素下
 视觉是并行的，同一秒画面常常同时承载多个要素。拆解时的铁律是：**每个要素只记它管的那一面**。
@@ -201,8 +206,9 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
 3. [12 实验：把嘴上的形容词演成眼见为实的证据](/content/elements/e12-experiment)：用描述可视法把嘴上的形容词变成眼见为实的证据
 4. [13 符号动作：合理反常与双 4 分招牌动作设计](/content/elements/e13-signature-action)：按「合理反常」设计停留与转化双 4 分的账号招牌动作
 5. [14 情绪：全片放大乘数与信任的第三条路径](/content/elements/e14-emotion)：画一条有起伏的共振曲线，把所有要素乘上 1.5 倍
-6. **必读进阶**：[要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)（修正「效果=视觉」与「权威=脚本」的结构性盲区）
-7. **体系收官**：[要素评级权重、出现位置地图与拆解逻辑精讲](/content/elements/rating-and-weights)（从拆单条到建 S 级资产库）
+6. **必读进阶**：[要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)（删繁就简，用三层因果分级收拢复杂标签）
+7. **体系收官**：[要素评级权重、对照组提升度 Lift 与分桶评估法](/content/elements/rating-and-weights)（彻底废除幸存者偏差与位置分歧视，建立真实验评估体系）
+8. **平台对照**：[双平台算法机制与要素权重对照（抖音千川 × 小红书搜索）](/content/overview/dual-platform-science)（全专栏 <strong>52 篇</strong>完整闭环）
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -214,23 +220,22 @@ description: 为什么视觉要素必须单列？一文打通同框、超级效�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/elements/global-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">全局四要素总览：需求 · 人群 · 类型 · 特征</span></a>
 <a class="jd-backlink-chip" href="/content/elements/script-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">脚本五要素总览：一条完整的五环说服链</span></a>
-<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：删繁就简——三层因果分级与跨层防漏清单</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反常与双 4 分招牌动作设计</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e14-emotion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">14 情绪：全片放大乘数与信任的第三条路径</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：画面性/流程性二分、99→101 感知线与不可拍品类退路</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反差、动作重复、跨行迁移与品类硬边界</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e14-emotion"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">14 情绪：全片放大乘数、情绪外化替代与分平台天花板</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e09-authority"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">09 权威：人场事六宫格与多层免费背书叠法</span></a>
-<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、出现位置地图与拆解逻辑精讲</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">1</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
 </div>
 </div>
 </div>

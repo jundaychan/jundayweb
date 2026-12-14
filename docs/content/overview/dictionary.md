@@ -1,189 +1,151 @@
 ---
 title: 要素字典 v1
-description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–F6 效果链子要素、R1–R5 原子单元，以及全站统一的命名规则与口径裁决。
+description: 全站唯一的要素编号与科学身份基准：完整列出 E01–E14 三层因果分级、3 大必补开关、进阶按需的 F1–F6 与 R1–R5，以及去伪存真后的全站统一口径。
 ---
 
 # 要素字典 v1
 
-> 本页是整套知识库的**唯一要素命名与编号基准**。无论是人工拆片、拉表统计、要素入库，还是编写 AI 拆解提示词，所有要素 ID 与标准名称一律以本表为准。
+<div class="jd-boss-brief" style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>团队一开复盘会就鸡同鸭讲，编导说的「卖点」、投手说的「痛点」、剪辑说的「钩子」压根不是一回事。</strong>这页就是全团队和 AI 拆片共用的<strong>唯一编号字典</strong>。但我们专门做了「去繁就简」的瘦身：<strong>新手和日常开会只抓主表 E01–E14（按 3 商业前提 × 6 核心因果杠杆 × 3 包装容器分类）外加 3 个必补后端开关就够了</strong>；后面的 F1–F6（效果链）和 R1–R5（原子颗粒度）只是给高阶建库、写 AI 统计脚本时按需选用的放大镜，千万别逼着编导死记 25 套标签。</div>
+</div>
 
-本字典融合了两个互补维度：
-- <strong>轴 1（专项入口）</strong>：14 要素沿全局 / 脚本 / 视觉三大通道切分，回答「做专项时从哪拆效率最高」；
-- <strong>轴 2（内容对象）</strong>：按用户心理关口切分，并补全了传统视觉分类容易遗漏的 **F1–F6 效果链** 与 **R1–R5 原子单元**。跨层原理解析见 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)。
+本字典融合了三个互补维度，帮团队既能「统一起名字」，又不会「把前提和杠杆搞混」：
+- <strong>科学身份（三层因果分级）</strong>：先分清谁是商业前提（3）、谁是真正能拿去 A/B 测试的因果杠杆（6）、谁是生产包装容器（3）；
+- <strong>专项入口（全局 / 脚本 / 视觉）</strong>：回答「拆片时从哪条通道切入效率最高」；
+- <strong>进阶颗粒度（F1–F6 / R1–R5，按需选用）</strong>：做大样本统计或写 AI 拆解词表时，把分子级要素进一步拆到可数数的最小单元。跨通道原理见 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)。
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-  <svg viewBox="0 0 820 278" role="img" aria-label="三维要素编码体系地图：E系列主表、F系列效果链与R系列原子单元" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ELEMENT TAXONOMY · E01–E14 + F1–F6 + R1–R5 三级编码体系</text>
-    <!-- 第一层：E系列 -->
-    <rect x="16" y="38" width="788" height="94" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.5" />
-    <text x="32" y="61" fill="var(--jd-accent)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">E SERIES · 14 大核心要素（类 / 专项入口）</text>
-    <rect x="32" y="72" width="218" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--jd-accent)" stroke-opacity="0.35" />
-    <text x="44" y="92" fill="var(--jd-accent)" font-size="11.5" font-weight="700">全局 4 · E01–E04</text>
-    <text x="44" y="110" fill="var(--vp-c-text-1)" font-size="12">需求 · 人群 · 类型 · 特征</text>
-    <rect x="264" y="72" width="260" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.5" />
-    <text x="276" y="92" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">脚本 5 · E05–E09（说服链顺序）</text>
-    <text x="276" y="110" fill="var(--vp-c-text-1)" font-size="12">痛点 · 场景 · 品类PK · USP · 权威</text>
-    <rect x="538" y="72" width="250" height="48" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
-    <text x="550" y="92" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">视觉 5 · E10–E14（视觉确认链）</text>
-    <text x="550" y="110" fill="var(--vp-c-text-1)" font-size="12">同框 · 超效 · 实验 · 动作 · 情绪</text>
-    <!-- 第二层：F系列与R系列并排 -->
-    <rect x="16" y="146" width="446" height="116" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
-    <text x="32" y="170" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">F SERIES · 效果链六环（F1–F6，补齐脚本层效果缺口）</text>
-    <rect x="32" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="64" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F1</text>
-    <text x="64" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果需求</text>
-    <rect x="102" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="134" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F2 ★</text>
-    <text x="134" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果承诺</text>
-    <rect x="172" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="204" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F3 ★</text>
-    <text x="204" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果词</text>
-    <rect x="242" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="274" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">F4</text>
-    <text x="274" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果镜头</text>
-    <rect x="312" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="344" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">F5</text>
-    <text x="344" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果证据</text>
-    <rect x="382" y="184" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
-    <text x="414" y="206" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">F6 ★</text>
-    <text x="414" y="226" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果暗示</text>
-    <!-- 右侧：R系列 -->
-    <rect x="476" y="146" width="328" height="116" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
-    <text x="492" y="170" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">R SERIES · 原子级统计单元（R1–R5）</text>
-    <text x="492" y="196" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">R1 句式</tspan> · <tspan font-weight="700">R2 词汇</tspan>（进句式库 / 词库）</text>
-    <text x="492" y="218" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">R3 单镜头</tspan> · <tspan font-weight="700">R4 单动作</tspan>（进分类镜头库）</text>
-    <text x="492" y="240" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">R5 BGM / 剪辑手法</tspan>（整片风格备注）</text>
+  <svg viewBox="0 0 820 286" role="img" aria-label="三维要素编码与三层因果分级地图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ELEMENT TAXONOMY · E01–E14 主表（三层因果分级）+ 3 必补开关 + 进阶 F/R 放大镜</text>
+    <rect x="16" y="38" width="788" height="102" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.5" />
+    <text x="32" y="61" fill="var(--jd-accent)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">CORE DICTIONARY · 日常必用：E01–E14 共识词典 + 3 大必补开关</text>
+    <rect x="32" y="72" width="174" height="56" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--jd-accent)" stroke-opacity="0.4" />
+    <text x="42" y="92" fill="var(--jd-accent)" font-size="11.5" font-weight="700">🧭 3 商业前提</text>
+    <text x="42" y="112" fill="var(--vp-c-text-1)" font-size="11.5">E01 需求 · E02 人群 · E06 场景</text>
+    <rect x="216" y="72" width="240" height="56" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
+    <text x="226" y="92" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">🎯 6 大核心因果杠杆（A/B 主测）</text>
+    <text x="226" y="112" fill="var(--vp-c-text-1)" font-size="11">E05/E07/E08/E09/E11+12(+13)/E14</text>
+    <rect x="466" y="72" width="154" height="56" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
+    <text x="476" y="92" fill="var(--vp-c-text-2)" font-size="11.5" font-weight="700">📦 3 包装容器</text>
+    <text x="476" y="112" fill="var(--vp-c-text-1)" font-size="11.5">E03 类型·E04 特征·E10 同框</text>
+    <rect x="630" y="72" width="158" height="56" rx="8" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
+    <text x="640" y="92" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">🔌 3 必补开关</text>
+    <text x="640" y="112" fill="var(--vp-c-text-1)" font-size="11">报价承接 · 搜索入口 · 退货</text>
+    <rect x="16" y="154" width="446" height="116" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.55" />
+    <text x="32" y="178" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">OPTIONAL F SERIES · 进阶按需：效果链六环（F1–F6）</text>
+    <rect x="32" y="192" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="64" y="214" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F1</text>
+    <text x="64" y="234" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果需求</text>
+    <rect x="102" y="192" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="134" y="214" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F2 ★</text>
+    <text x="134" y="234" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果承诺</text>
+    <rect x="172" y="192" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="204" y="214" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700">F3 ★</text>
+    <text x="204" y="234" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果词</text>
+    <rect x="242" y="192" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="274" y="214" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">F4</text>
+    <text x="274" y="234" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果镜头</text>
+    <rect x="312" y="192" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="344" y="214" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700">F5</text>
+    <text x="344" y="234" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果证据</text>
+    <rect x="382" y="192" width="64" height="58" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-divider)" />
+    <text x="414" y="214" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700">F6 ★</text>
+    <text x="414" y="234" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">效果暗示</text>
+    <rect x="476" y="154" width="328" height="116" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
+    <text x="492" y="178" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">OPTIONAL R SERIES · 进阶按需：原子单元（R1–R5）</text>
+    <text x="492" y="204" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">R1 句式</tspan> · <tspan font-weight="700">R2 词汇</tspan>（做 AI 频率统计时拆到此层）</text>
+    <text x="492" y="226" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">R3 单镜头</tspan> · <tspan font-weight="700">R4 单动作</tspan>（进分类实拍镜头库）</text>
+    <text x="492" y="248" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">R5 BGM / 剪辑节奏</tspan>（整片风格备注，AI 测不准需人检）</text>
   </svg>
 </div>
 
 ---
 
-## 一、14 要素主表（E01–E14）
+## 一、14 要素主表（E01–E14 · 附三层因果身份）
 
-> 脚本 5 要素按用户**说服链**排序（我有这个问题吗 → 什么时候遇到 → 为什么不用老办法 → 你凭什么更好 → 我凭什么信你）；视觉 5 要素按**眼睛确认顺序**排序。编号与全站路由一一严格对齐。
+> 编号与全站路由严格对齐（零断链）；「专项入口」是拆片通道，「科学身份」告诉你它到底是不是独立的因果测试杠杆。
 
-| ID | 要素 | 专项入口 | 可承载载体 | 内容对象（轴 2） | 颗粒度 | 主战结构段 | 提示词 | 沉淀库 | 详解 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **E01** | 需求 | 全局 | 脚本 + 视觉 | 为什么买 | 中间级 | 外壳（前 3–10s） | [P1](/content/prompts/14-elements-prompts) | 需求清单 | [需求要素](/content/elements/e01-demand) |
-| **E02** | 人群 | 全局 | 脚本 + 视觉 | 谁在买 | 中间级 | 外壳（前 1–5s） | [P2](/content/prompts/14-elements-prompts) | [人群遍历表](/content/playbook/roadmap-templates) | [人群要素](/content/elements/e02-audience) |
-| **E03** | 类型 | 全局 | 生产方式（整片属性） | 怎么呈现 | 分子级 | 整片 | [P3](/content/prompts/14-elements-prompts) | 外壳类型清单 | [类型要素](/content/elements/e03-type) |
-| **E04** | 特征 | 全局 | 脚本 + 视觉 + 剪辑 + VO | 怎么呈现 | 分子级 | 整片 | [P4](/content/prompts/14-elements-prompts) | [句式库](/content/playbook/roadmap-templates) | [特征要素](/content/elements/e04-feature) |
-| **E05** | 痛点 | 脚本 | 脚本 + 视觉 | 为什么买 | 中间级 | 外壳 或 内核前段 | [P6](/content/prompts/14-elements-prompts) | [痛点词库](/content/playbook/roadmap-templates) | [痛点要素](/content/elements/e05-pain-point) |
-| **E06** | 场景 | 脚本 | 脚本 + 视觉 | 为什么买 | 中间级 | 外壳 + 内核 + 收尾 | [P8](/content/prompts/14-elements-prompts) | [时节场景年历库](/content/playbook/roadmap-templates) | [场景要素](/content/elements/e06-scenario) |
-| **E07** | 品类 PK | 脚本 | 脚本 + 视觉 | 凭什么是我 | 中间级 | 接口 → 内核前段 | [P5](/content/prompts/14-elements-prompts) | [品类 PK 库](/content/playbook/roadmap-templates) | [品类 PK 要素](/content/elements/e07-category-pk) |
-| **E08** | USP | 脚本 | 脚本为主 + 视觉可证 | 凭什么是我 | 分子级（1+3+N） | 内核主体 | [P7](/content/prompts/14-elements-prompts) | USP 清单 | [USP 要素](/content/elements/e08-usp) |
-| **E09** | 权威 | 脚本 | **视觉为主** + 脚本 | 凭什么信 | 中间级 | 外壳 或 内核证明 | [P9](/content/prompts/14-elements-prompts) | [镜头库·权威类](/content/playbook/roadmap-templates) | [权威要素](/content/elements/e09-authority) |
-| **E10** | 同框 | 视觉 | 纯视觉 | 怎么呈现 | 原子级 | 全片（第 1 帧起） | [P10](/content/prompts/14-elements-prompts) | [镜头库·同框类](/content/playbook/roadmap-templates) | [同框要素](/content/elements/e10-coframe) |
-| **E11** | 超级效果 | 视觉 | 视觉（脚本效果见 F 链） | 有多好 | 分子级（6 步） | 外壳 或 内核高潮 | [P11](/content/prompts/14-elements-prompts) | [镜头库·超效类](/content/playbook/roadmap-templates) | [超级效果要素](/content/elements/e11-super-effect) |
-| **E12** | 实验 | 视觉 | 视觉为主 + 脚本类比 | 有多好 / 凭什么信 | 中间级 | 内核证明段 | [P13](/content/prompts/14-elements-prompts) | [镜头库·实验类](/content/playbook/roadmap-templates) | [实验要素](/content/elements/e12-experiment) |
-| **E13** | 符号动作 | 视觉 | 纯视觉 | 怎么呈现 | 原子级 | 外壳 + 效果展示 | [P12](/content/prompts/14-elements-prompts) | [镜头库·动作类](/content/playbook/roadmap-templates) | [符号动作要素](/content/elements/e13-signature-action) |
-| **E14** | 情绪 | 视觉 | 脚本 + VO + 视觉 | 凭什么信（放大系数） | 中间级 | 外壳 + 全片 | [P14](/content/prompts/14-elements-prompts) | [镜头库·情绪类](/content/playbook/roadmap-templates) | [情绪要素](/content/elements/e14-emotion) |
+| ID | 要素 | 科学身份（三层分级） | 专项入口 | 可承载载体 | 主战结构段 | 提示词 | 详解 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **E01** | 需求 | 🧭 商业前提 | 全局 | 脚本 + 视觉 | 外壳（前 3–10s） | [P1](/content/prompts/14-elements-prompts) | [需求要素](/content/elements/e01-demand) |
+| **E02** | 人群 | 🧭 商业前提 | 全局 | 脚本 + 视觉 | 外壳（前 1–5s） | [P2](/content/prompts/14-elements-prompts) | [人群要素](/content/elements/e02-audience) |
+| **E03** | 类型 | 📦 包装容器 | 全局 | 整片生产格式（单维） | 整片 | [P3](/content/prompts/14-elements-prompts) | [类型要素](/content/elements/e03-type) |
+| **E04** | 特征 | 📦 包装容器 | 全局 | 脚本 + 视觉 + 剪辑 + VO | 整片（拆子参数测） | [P4](/content/prompts/14-elements-prompts) | [特征要素](/content/elements/e04-feature) |
+| **E05** | 痛点 | 🎯 真因果杠杆 | 脚本 | 脚本 + 视觉 | 外壳 或 内核前段 | [P6](/content/prompts/14-elements-prompts) | [痛点要素](/content/elements/e05-pain-point) |
+| **E06** | 场景 | 🧭 商业前提 | 脚本 | 脚本 + 视觉 | 开头 + 内核 + 收尾 | [P8](/content/prompts/14-elements-prompts) | [场景要素](/content/elements/e06-scenario) |
+| **E07** | 品类 PK | 🎯 真因果杠杆 | 脚本 | 脚本 + 视觉 | 接口 → 内核前段 | [P5](/content/prompts/14-elements-prompts) | [品类 PK 要素](/content/elements/e07-category-pk) |
+| **E08** | USP | 🎯 真因果杠杆 | 脚本 | 脚本 + 视觉可交付证明 | **内核主体 15–40s** | [P7](/content/prompts/14-elements-prompts) | [USP 要素](/content/elements/e08-usp) |
+| **E09** | 权威 | 🎯 真因果杠杆 | 脚本 | **视觉为主** + 脚本 | 开头 或 内核证明 | [P9](/content/prompts/14-elements-prompts) | [权威要素](/content/elements/e09-authority) |
+| **E10** | 同框 | 📦 包装容器 | 视觉 | 纯视觉（单通道） | 第 1 帧起贯穿全片 | [P10](/content/prompts/14-elements-prompts) | [同框要素](/content/elements/e10-coframe) |
+| **E11** | 超级效果 | 🎯 真因果杠杆 | 视觉 | 视觉为主 + 脚本效果词 | 外壳 或 内核高潮 | [P11](/content/prompts/14-elements-prompts) | [超级效果要素](/content/elements/e11-super-effect) |
+| **E12** | 实验 | 🎯 真因果杠杆 | 视觉 | 视觉实拍为主 + 脚本类比 | 内核证明段 10–35s | [P13](/content/prompts/14-elements-prompts) | [实验要素](/content/elements/e12-experiment) |
+| **E13** | 符号动作 | 🎯 条件性杠杆 | 视觉 | 纯视觉（单通道） | 外壳 + 效果展示 | [P12](/content/prompts/14-elements-prompts) | [符号动作要素](/content/elements/e13-signature-action) |
+| **E14** | 情绪 | 🎯 真因果杠杆 | 视觉 | 人脸 + VO + 脚本 | 外壳 + 全片曲线 | [P14](/content/prompts/14-elements-prompts) | [情绪要素](/content/elements/e14-emotion) |
 
-**三点必读说明**：
-- **专项入口 ≠ 要素归属**：例如 E09 权威虽归在脚本通道入口，但实际转化中一半以上靠「画面同框场地与背书」承载。拆解时务必检查「可承载载体」列的所有通道。
-- **跨层提示词约束**：批量运行 AI 拆解时，请先阅读 [提示词总控指南](/content/prompts/guide) 中的跨层补充约束，避免只抓文案、漏抓画面。
-- **原子与分子**：分子级要素（如 E03 类型、E04 特征、E08 USP、E11 超级效果）内部包含多个子零件，入库前必须继续往下拆到可统计的原子级。
+### 必须补入拆解表的 3 个高杠杆外部开关
 
----
-
-## 二、效果链子要素（F1–F6）
-
-「效果」是一个完整的内容对象，不是单一的视觉镜头。传统 14 要素只覆盖了视觉呈现与基础需求（F1 / F4 / F5），因此本字典专门补齐 **F2 效果承诺、F3 效果词、F6 效果暗示**，拆解和入库时与 E 系列享有同等地位。
-
-<div style="margin:20px 0;padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);">
-  <svg viewBox="0 0 820 124" role="img" aria-label="效果链六环闭环图：从效果需求到承诺、效果词、镜头、证据与暗示" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <g>
-      <rect x="10" y="20" width="116" height="84" rx="10" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-      <text x="68" y="42" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F1 · 对应 E01</text>
-      <text x="68" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果需求</text>
-      <text x="68" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">用户想要什么结果</text>
-      <path d="M130 62 L142 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
-      <polygon points="142,58 148,62 142,66" fill="var(--vp-c-text-3)" />
-      <rect x="148" y="20" width="116" height="84" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
-      <text x="206" y="42" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F2 · 新增</text>
-      <text x="206" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果承诺</text>
-      <text x="206" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">形容词数字化句式</text>
-      <path d="M268 62 L280 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
-      <polygon points="280,58 286,62 280,66" fill="var(--vp-c-text-3)" />
-      <rect x="286" y="20" width="116" height="84" rx="10" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
-      <text x="344" y="42" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F3 · 新增</text>
-      <text x="344" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果词</text>
-      <text x="344" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">形容词名词化词库</text>
-      <path d="M406 62 L418 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
-      <polygon points="418,58 424,62 418,66" fill="var(--vp-c-text-3)" />
-      <rect x="424" y="20" width="116" height="84" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
-      <text x="482" y="42" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F4 · 对应 E11</text>
-      <text x="482" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果镜头</text>
-      <text x="482" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">99→101 超级效果</text>
-      <path d="M544 62 L556 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
-      <polygon points="556,58 562,62 556,66" fill="var(--vp-c-text-3)" />
-      <rect x="562" y="20" width="116" height="84" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.5" />
-      <text x="620" y="42" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F5 · 对应 E12</text>
-      <text x="620" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果证据</text>
-      <text x="620" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">可视对比与实验</text>
-      <path d="M682 62 L694 62" stroke="var(--vp-c-text-3)" stroke-width="1.4" />
-      <polygon points="694,58 700,62 694,66" fill="var(--vp-c-text-3)" />
-      <rect x="700" y="20" width="110" height="84" rx="10" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
-      <text x="755" y="42" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">F6 · 新增</text>
-      <text x="755" y="64" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">效果暗示</text>
-      <text x="755" y="86" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11">旁证 / 氛围暗示</text>
-    </g>
-  </svg>
-</div>
-
-| ID | 效果链环节 | 核心载体 | 对应 E 系列 | 常用工具 | 沉淀目标 |
-| --- | --- | --- | --- | --- | --- |
-| **F1** | 效果需求 | 脚本 / 视觉 | = E01 需求 | 需求专项 | 需求清单 |
-| **F2** | 效果承诺 | 脚本 | 新增补位 | 形容词数字化 | [句式库](/content/playbook/roadmap-templates) |
-| **F3** | 效果词 | 脚本·词汇 | 新增补位 | 形容词名词化 | [效果词库](/content/playbook/roadmap-templates) |
-| **F4** | 效果镜头 | 视觉 | = E11 超级效果 | 99→101 / 超效流程分解法 | [镜头库·超效类](/content/playbook/roadmap-templates) |
-| **F5** | 效果证据 | 视觉 | = E12 实验 | 描述可视法 | [镜头库·实验类](/content/playbook/roadmap-templates) |
-| **F6** | 效果暗示 | 视觉 / 脚本 | 新增补位 | 隐喻与侧面反衬 | [镜头库](/content/playbook/roadmap-templates) |
-
-完整论证与「承诺 ↔ 兑现一致性诊断」见 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)。
+| 开关编号 | 名称 | 为什么原 14 要素漏掉了、却绝不能缺？ | 参考实证与入口 |
+| --- | --- | --- | --- |
+| **S01** | **转化承接与报价机制** | 正文报价 vs 评论区接私信、商品卡首屏是否与素材承诺一致，直接让线索/下单成本差出几倍 | [礼物赛道 161 条聚光复盘](/content/cases/gift-teardown) |
+| **S02** | **平台检索与点击入口** | 小红书封面视觉锤 OCR、标题前 10 字关键词、话题三桶；抖音前 2 秒画质 VQScore 与搜索截流 | [双平台算法与权重对照](/content/overview/dual-platform-science) |
+| **S03** | **交付预期与退货率** | 只看首日 ROI 吹过头，7–14 天高退货率与差评会直接打残店铺权重与账号模型 | [USP 可交付标准](/content/elements/e08-usp) |
 
 ---
 
-## 三、原子级单元（R1–R5，可直接统计频率）
+## 二、进阶按需工具：效果链（F1–F6）与原子单元（R1–R5）
 
-要让 AI 准确数出频率、避免同义分散，拆解的终点必须落到以下五类原子单元：
+> <strong>KISS 使用提示</strong>：普通编导日常沟通不必背诵以下 11 个子编号。只有在**搭建公司词库/镜头库**或**让 AI 批量数频率**时，再把粗颗粒要素拆到这一层，防止同义词把统计拆散。
 
+### 2.1 效果链子要素（F1–F6）
+把「效果」拆成文案与视觉两半，避免只看镜头漏掉文案效果承诺（如「3 天提亮」）：
+
+| ID | 效果链环节 | 核心载体 | 对应 E 系列 | 常用大白话做法 |
+| --- | --- | --- | --- | --- |
+| **F1** | 效果需求 | 脚本 / 视觉 | = E01 需求 | 写清顾客想要什么具体结果 |
+| **F2** | 效果承诺 | 脚本 | 补充文案层 | 把模糊形容词换成可核验的数字或时间周期 |
+| **F3** | 效果词 | 脚本·词汇 | 补充词汇层 | 把抽象形容词换成画面感极强的名词（如「太阳花」） |
+| **F4** | 效果镜头 | 视觉 | = E11 超级效果 | 画面性超效 / 流程性超效 |
+| **F5** | 效果证据 | 视觉 | = E12 实验 | 5–8 秒一镜到底对照或周期打卡实拍 |
+| **F6** | 效果暗示 | 视觉 / 脚本 | 补充旁证层 | 收礼人发三条朋友圈炫耀、路人回头追问等侧面反应 |
+
+### 2.2 原子级统计单元（R1–R5）
 | ID | 原子单元 | 来源要素 | 沉淀目标 |
 | --- | --- | --- | --- |
 | **R1** | 句式 | E04 特征 / 外壳金句 / F2 效果承诺 | [句式库](/content/playbook/roadmap-templates) |
-| **R2** | 词汇 | E04 特征 / E05 痛点 / F3 效果词 | [三库（效果/痛点/PK 词库）](/content/playbook/roadmap-templates) |
-| **R3** | 单个镜头 | E10 同框 / E11 超级效果 / E12 实验 / E14 情绪 | [分类镜头素材库](/content/playbook/roadmap-templates) |
-| **R4** | 单个动作 | E13 符号动作 | [镜头库·使用动作类](/content/playbook/roadmap-templates) |
-| **R5** | BGM / 剪辑手法 | E04 特征 | [镜头库（风格备注列）](/content/playbook/roadmap-templates) |
+| **R2** | 词汇 | E04 特征 / E05 痛点 / F3 效果词 | [词库模板](/content/playbook/roadmap-templates) |
+| **R3** | 单个镜头 | E10 同框 / E11 超效 / E12 实验 / E14 情绪 | [分类镜头素材库](/content/playbook/roadmap-templates) |
+| **R4** | 单个动作 | E13 符号动作 | [动作镜头库](/content/playbook/roadmap-templates) |
+| **R5** | BGM / 剪辑节奏 | E04 特征 | 风格备注列（<strong>注意 AI 时序推理仅 ~48%，须人工核对</strong>） |
 
 ---
 
-## 四、命名规则与全站统一口径
+## 三、命名铁律与全站统一口径（去伪存真版）
 
-### 4.1 三条命名铁律
-1. **要素名唯一化**：只使用本字典的标准名称。拆解中遇到的同义说法全部记入命名词表的「同义变体」列，防止统计频率被拆散。
-2. **专项名细到不可再分**：采用 `[位置/阶段] + [要素] + [子维度] + 专项` 格式（例如：`外壳脚本金句专项`、`隐性痛点挖掘专项`），详见 [内容制作流程 SOP](/content/workflow/production-sop)。
-3. **评级唯一口径**：全站采用**两步评级法**（权重公式初评 → 人工复核 5 项主观标准 → 投放测新最终裁决），详见 [要素评级权重与拆解逻辑](/content/elements/rating-and-weights)。
+### 3.1 三条命名铁律
+1. <strong>要素名唯一化</strong>：统一用 E01–E14 标准名；拆解中遇到的同义说法全部归并到同一标签下，防止统计频率被切碎。
+2. <strong>专项名细到不可再分</strong>：写成 `[平台/位置] + [要素] + [子维度] + 专项`（如 `抖音外壳痛点提问专项`、`小红书搜索封面视觉锤专项`）。
+3. <strong>数据标注三级置信度</strong>：所有对外/对内复盘报告必须注明 `✅ 官方可溯源` / `⚠️ 行业共识` / `🧪 自家实测`。
 
-### 4.2 全站关键口径裁决汇总
+### 3.2 全站关键口径裁决汇总（已按实证口径校准）
 
 | 易产生分歧的口径 | 全站统一裁决 |
 | --- | --- |
-| <strong>S 级怎么判？</strong> | 不单靠公式也不单靠拍脑袋：**公式初评 + 人工复核 + 测新裁决**。 |
-| <strong>权重公式里的系数固定吗？</strong> | `0.35 / 0.30 / 0.20 / 0.15` 是初始值；单次统计内保持不变，首次试点后用真实投放测新结果回校。 |
-| **可重复的量化阈值** | 「10 条中出现 ≥ 6 条」与 `f ≥ 0.6` 为同一条件，全站统一写作 `f ≥ 0.6`。 |
-| <strong>三库（词库）何时建？</strong> | **1→10 内核跑通后再建完整词库**；0→1 阶段只做金句频率表与核心句式库，避免过早重工程。 |
+| <strong>S 级到底怎么判？</strong> | <strong>废除「只数 100 条爆款 `f ≥ 0.6` 即 S 级」的旧做法！</strong> 统一采用：<strong>爆款组 vs 平庸对照组看提升度（Lift）粗排 → 按结构段分桶评定 → 小额实投 A/B 测新（含退货率）最终裁决</strong>。 |
+| <strong>权重公式 `0.35/0.30/0.20/0.15` 是真理吗？</strong> | <strong>不是。</strong> 它仅作冷启动启发式排序参考，且<strong>不可把「出现越靠前分越高」套在 USP/实验/权威等中后段内核要素上</strong>，避免系统性歧视转化内核。 |
+| <strong>全专栏一共多少篇？</strong> | 全站内容科学专栏最新口径统一为 <strong>52 篇</strong>（含新增压轴篇 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)）。 |
+| <strong>什么时候建词库和镜头库？</strong> | <strong>1→10 内核实投跑通后再建完整库</strong>；0→1 阶段先把自家小额测新的转化与退货率跑正，避免过早搞重文档工程。 |
 | <strong>「Live」指什么？</strong> | 指小红书 / 抖音上的 <strong>Live 图（实况图）</strong>，不是直播间切片。 |
-| <strong>场景放在收尾算浪费权重吗？</strong> | <strong>不算。</strong> 场景放开头管时间关联，放中间管代入，放收尾管「现在就下单」的促单理由，各司其职。 |
+| <strong>场景放收尾算浪费权重吗？</strong> | <strong>不算。</strong> 放开头管时间关联，放中间管使用代入，放收尾管截止日促单，各管各的漏斗环节。 |
 
 ---
 
 ## 相关阅读
+- [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)
 - [20 对易混要素边界裁决表](/content/overview/boundaries)
 - [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)
 - [要素评级权重与拆解逻辑](/content/elements/rating-and-weights)
 - [14 要素拆解提示词](/content/prompts/14-elements-prompts)
-- [90 天路线图与可复制模板](/content/playbook/roadmap-templates)
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -195,29 +157,28 @@ description: 全站唯一的要素编号基准：涵盖 E01–E14 主表、F1–
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：要素的跨层性与二维矩阵</span></a>
+<a class="jd-backlink-chip" href="/content/elements/cross-layer-matrix"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">必读进阶：删繁就简——三层因果分级与跨层防漏清单</span></a>
 <a class="jd-backlink-chip" href="/content/prompts/14-elements-prompts"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">P0–P15 全套要素拆解与生成提示词</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
-<a class="jd-backlink-chip" href="/content/playbook/roadmap-templates"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">90 天落地路线图与 13 张可复制表格模板</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术（升级 AABD）</span></a>
+<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/what-is-element"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">什么是要素</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/why-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">为什么要做内容科学</span></a>
 <a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
 <a class="jd-backlink-chip" href="/content/overview/quick-card"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">一页速查卡</span></a>
 <a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
-<a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">78 条行业黑话与内部术语词典</span></a>
+<a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容科学核心词典（三层因果精简版）</span></a>
 </div>
 </div>
 </div>

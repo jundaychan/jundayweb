@@ -1,264 +1,204 @@
 ---
 title: 要素金字塔 2.0
-description: 三大模型之首：纵切一条内容的全部要素，看清上层整片设定、中层说服与视觉双链、底层最小内核与塔外特征，并用 48 秒教育素材与睫毛膏案例完整跑一遍。
+description: 三大模型之首（去伪存真升级版）：保留 E01–E14 作团队共识词典，内部重构为「3 商业前提 × 6 核心可测因果杠杆 × 3 包装容器 + 3 必补后端开关」，并用真实案例交叉校准。
 ---
 
-# 要素金字塔 2.0
+# 要素金字塔 2.0（三层因果重构版）
 
-> **15 秒速读**：三大核心模型的第一个。纵切一条内容的上下游依赖——回答<strong>这么多要素，彼此是什么上下游依赖关系？</strong>上层定整片设定，中层过十道心理关，底层收拢成可复用的最小内核。
+<div class="jd-boss-brief" style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>老版 14 要素金字塔最大的问题，是把「战略前提」「心理说服刺激」和「拍摄包装格式」全混在一张表里当成同级零件。</strong>比如「需求/人群/场景」决定的是你卖给谁，「类型/特征/同框」决定的是你怎么拍，它们都不是能直接拿去做 A/B 测试的独立说服杠杆！所以这一版我们做了一次干净利落的去伪存真：<strong>保留 E01–E14 编号作团队统一词典，但内部严格切清「3 个商业前提 × 6 大真正可测的因果杠杆 × 3 个包装容器」</strong>，再在右侧补上原体系彻底漏掉的 <strong>3 个赚钱开关（报价承接 / 平台搜索入口 / 退货交付）</strong>。</div>
+</div>
 
 <figure class="jd-concept-figure">
-  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：内容科学金字塔 2.0：14 要素三层架构">
-    <img src="https://cdn.junday.net/concepts/cs-pyramid-model.webp" alt="内容科学金字塔 2.0：14 要素三层架构：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/cs-14-elements-causal-layers.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：14 要素去伪存真三层图：商业前提 × 6 大因果杠杆 × 包装容器">
+    <img src="https://cdn.junday.net/concepts/cs-14-elements-causal-layers.webp" alt="14 要素去伪存真三层图：商业前提 × 6 大因果杠杆 × 包装容器：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
   </a>
   <figcaption>
-    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 内容科学金字塔 2.0：14 要素三层架构</strong> — 纵切 14 要素为全局战略、脚本结构与视觉呈现三层，先定方向再造说服与停留，层层支撑。</span>
-    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-pyramid-model.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 14 要素去伪存真三层因果图</strong> — 顶层 3 商业前提定生意靶心，中层 6 大核心杠杆做 A/B 测新，底层 3 包装容器控制作格式，右侧 3 大必补开关守住平台入口与真实净利。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/cs-14-elements-causal-layers.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
   </figcaption>
 </figure>
 
-## 一、三层金字塔与塔外特征全景
+## 一、三层因果分级 + 3 大必补开关全景
 
-要素金字塔是一张**纵切结构图**：上一层决定了下一层能用什么、该用什么；底层收拢到最能促成下单的那一个高复用片段。
+把 14 个大杂烩按第一性原理重新归位，谁该先定、谁该花钱做实验、谁只是工程配置，一眼清清楚楚：
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-  <svg viewBox="0 0 820 384" role="img" aria-label="要素金字塔 2.0 三层架构与塔外特征图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">ELEMENT PYRAMID 2.0 · 上层定设定 → 中层过关口 → 底层最小内核</text>
-    <!-- 顶层：整片设定 -->
-    <polygon points="410,36 226,126 594,126" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.5" stroke-linejoin="round" />
-    <text x="410" y="72" text-anchor="middle" fill="var(--jd-accent)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">TOP · 全局 4（整条片的设定）</text>
-    <text x="410" y="96" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="15.5" font-weight="700">需求 × 人群 × 类型 × 特征</text>
-    <text x="410" y="116" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">打给谁 · 为什么买 · 怎么拍 · 整体长什么样</text>
-    <!-- 箭头 1 -->
-    <text x="410" y="144" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5">▼ 决定了下面能用什么、该用什么（上层错，全盘归零）</text>
-    <!-- 中层：片段说服 -->
-    <polygon points="200,154 620,154 708,248 112,248" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-width="1.5" stroke-linejoin="round" />
-    <text x="410" y="176" text-anchor="middle" fill="var(--vp-c-yellow-1)" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">MIDDLE · 片段里的说服（每段回答用户心里一道关）</text>
-    <!-- 脚本 5+ 左框 -->
-    <rect x="158" y="186" width="242" height="52" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.45" />
-    <text x="279" y="206" text-anchor="middle" fill="var(--jd-accent)" font-size="12.5" font-weight="700">脚本 5+ · 讲道理</text>
-    <text x="279" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5">痛点 · 场景 · 品类PK · USP · 权威</text>
-    <!-- 视觉 5+ 右框 -->
-    <rect x="420" y="186" width="242" height="52" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
-    <text x="541" y="206" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="12.5" font-weight="700">视觉 5+ · 给证据、给感觉</text>
-    <text x="541" y="226" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="11.5">同框 · 超级效果 · 实验 · 符号动作 · 情绪</text>
-    <!-- 箭头 2 -->
-    <text x="410" y="266" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5">▼ 收拢到最能促成下单的那一个高复用片段</text>
-    <!-- 底层：最小内核 -->
-    <rect x="70" y="276" width="680" height="50" rx="10" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-width="1.5" />
-    <text x="410" y="298" text-anchor="middle" fill="var(--vp-c-green-1)" font-size="13.5" font-weight="700">BOTTOM · 最小内核（简单、短促、可整段反复搬运、对转化影响最大）</text>
-    <text x="410" y="317" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5">最值得沉淀入库的成品核心资产 · 配套公式：内容 GMV = 要素₁ × 要素₂ × … × 要素ₙ</text>
-    <!-- 塔外框 -->
-    <rect x="70" y="338" width="680" height="34" rx="8" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-text-3)" stroke-dasharray="5,4" />
-    <text x="410" y="359" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="11.5"><tspan font-weight="700" fill="var(--vp-c-text-1)">塔外特征：</tspan>塔内装不下的显性风格（短句、快切、大字报字幕、特殊 BGM…）统一归进「特征」；塔内约 14–15 类，塔外可达上千个</text>
+  <svg viewBox="0 0 820 398" role="img" aria-label="14 要素三层因果分级与 3 大必补开关架构图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">CAUSAL PYRAMID 2.0 · 3 商业前提 × 6 核心因果杠杆 × 3 包装容器 + 3 必补开关</text>
+    <rect x="16" y="38" width="548" height="84" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.4" />
+    <text x="32" y="62" fill="var(--jd-accent)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">TIER 01 · 3 个商业前提坐标（不是内容刺激零件，先定生死靶心）</text>
+    <text x="32" y="88" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700">E01 需求 × E02 人群 × E06 场景</text>
+    <text x="32" y="109" fill="var(--vp-c-text-2)" font-size="12">决定「卖给谁、在什么时刻解决什么」；用平台搜索指数与供需比核实，不靠拍脑袋算分</text>
+    <rect x="16" y="136" width="548" height="148" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-width="1.4" />
+    <text x="32" y="160" fill="var(--vp-c-green-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">TIER 02 · 6 大核心可测因果杠杆（最值得花预算做 A/B 测试的真武器）</text>
+    <rect x="32" y="172" width="166" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
+    <text x="42" y="191" fill="var(--vp-c-text-1)" font-size="12" font-weight="700">① E05 痛点归因重构</text>
+    <text x="42" y="208" fill="var(--vp-c-text-2)" font-size="10.8">讲清老办法为何没用</text>
+    <rect x="208" y="172" width="166" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
+    <text x="218" y="191" fill="var(--vp-c-text-1)" font-size="12" font-weight="700">② E07 品类 PK</text>
+    <text x="218" y="208" fill="var(--vp-c-text-2)" font-size="10.8">先破旧方案 + 说小换新成本</text>
+    <rect x="384" y="172" width="166" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
+    <text x="394" y="191" fill="var(--vp-c-text-1)" font-size="12" font-weight="700">③ E08 可交付 USP</text>
+    <text x="394" y="208" fill="var(--vp-c-text-2)" font-size="10.8">1+3+N 差异 + 实物能兑现</text>
+    <rect x="32" y="226" width="166" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
+    <text x="42" y="245" fill="var(--vp-c-text-1)" font-size="12" font-weight="700">④ E09 合规权威</text>
+    <text x="42" y="262" fill="var(--vp-c-text-2)" font-size="10.8">可核验过程/信源，禁假专家</text>
+    <rect x="208" y="226" width="166" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
+    <text x="218" y="245" fill="var(--vp-c-text-1)" font-size="12" font-weight="700">⑤ E11+E12(+E13) 视觉证据</text>
+    <text x="218" y="262" fill="var(--vp-c-text-2)" font-size="10.8">超效+实验+条件性动作</text>
+    <rect x="384" y="226" width="166" height="44" rx="7" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-green-1)" stroke-opacity="0.45" />
+    <text x="394" y="245" fill="var(--vp-c-text-1)" font-size="12" font-weight="700">⑥ E14 情绪感染</text>
+    <text x="394" y="262" fill="var(--vp-c-text-2)" font-size="10.8">真实笃定与情绪外化替代</text>
+    <rect x="16" y="298" width="548" height="82" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" stroke-width="1.3" />
+    <text x="32" y="322" fill="var(--vp-c-text-2)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">TIER 03 · 3 个生产与包装容器（工程配置，测新时须拆回单个子参数）</text>
+    <text x="32" y="346" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">E03 类型（拍法格式） · E04 特征（标题/字幕/节奏/BGM） · E10 同框（画框质感）</text>
+    <text x="32" y="366" fill="var(--vp-c-text-2)" font-size="11.5">别把「特征」当整体测；抖音防纯混剪降权，小红书首图坚持单一视觉锤与留白</text>
+    <rect x="580" y="38" width="224" height="342" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-width="1.5" />
+    <text x="596" y="64" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700" font-family="var(--jd-font-mono),monospace">MUST-ADD · 3 大必补开关</text>
+    <text x="596" y="84" fill="var(--vp-c-text-2)" font-size="11.5">原 14 要素漏掉的真赚钱开关</text>
+    <rect x="596" y="100" width="192" height="78" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.5" />
+    <text x="608" y="122" fill="var(--jd-accent)" font-size="12.5" font-weight="700">🔌 开关 1：报价与承接</text>
+    <text x="608" y="143" fill="var(--vp-c-text-2)" font-size="11">正文报价 vs 评论接私信</text>
+    <text x="608" y="162" fill="var(--vp-c-text-2)" font-size="11">素材与落地页/直播间一致</text>
+    <rect x="596" y="192" width="192" height="78" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.5" />
+    <text x="608" y="214" fill="var(--jd-accent)" font-size="12.5" font-weight="700">🔌 开关 2：平台检索入口</text>
+    <text x="608" y="235" fill="var(--vp-c-text-2)" font-size="11">小红书封面 OCR + 前 10 字</text>
+    <text x="608" y="254" fill="var(--vp-c-text-2)" font-size="11">抖音 VQScore 画质 + 搜截流</text>
+    <rect x="596" y="284" width="192" height="80" rx="8" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.5" />
+    <text x="608" y="306" fill="var(--jd-accent)" font-size="12.5" font-weight="700">🔌 开关 3：交付与退货率</text>
+    <text x="608" y="327" fill="var(--vp-c-text-2)" font-size="11">承诺与实物体验一致</text>
+    <text x="608" y="346" fill="var(--vp-c-text-2)" font-size="11">防吹牛换首单、高退货反噬</text>
   </svg>
 </div>
 
+> <strong>补充对照</strong>：想看原版「全局 / 脚本 / 视觉」拆片入口视觉图，依然保留对照参考：[点击查看经典金字塔入口图](https://cdn.junday.net/concepts/cs-pyramid-model.webp)。两者分工很清晰：<strong>拆片拉表按「入口」找效率，设计 A/B 实验与定策略按「三层因果分级」分轻重！</strong>
+
 ---
 
-## 二、案例一：48 秒 AI 教育素材完整装入金字塔
+## 二、为什么这 6 大因果杠杆才是真正该花预算测的？
 
-这是一条完整的 48 秒实战样片（DEMO-001，卖 AI 家庭私教，投给初中生家长），详见逐帧演练 [串起 14 要素拆一条片](/content/workflow/case-walkthrough)。先看它的时间轴脚本：
+1. **为什么把 `E01 需求`、`E02 人群`、`E06 场景` 挪进「商业前提」？**
+   - 因为站内自己把 `E01` 写成了「人群 × 场景 × 卡点」，它直接吞进了 `E02`、`E05`、`E06`。它们管的是<strong>商业定位与选品靶心</strong>——选错靶心，下面拍得再好也是南辕北辙；但你不能拿「需求」和「画面字幕」放在同一张表里平权打分。
+2. **为什么把 `E11 超级效果`、`E12 实验` 和条件性 `E13 符号动作` 归为同一块「视觉证据」？**
+   - 因为它们共同解决顾客心里的同一道关——<strong>「别光用嘴说，演给我看让我眼见为实」</strong>。而且一线实操早已证明：哪怕头部团队，超级效果的稳定落地率也只有一半左右；遇到延迟见效或虚拟品类（抗老精华、课程、软件），硬逼拍 2 秒超效和浮夸符号动作只会变成假特效或尬演，此时直接用 **E12 周期打卡/对比实验** 或 **E14 情绪外化** 替代，照样跑出高转化。
+3. **为什么把 `E03 类型`、`E04 特征`、`E10 同框` 降级为「包装容器」？**
+   - `E03` 是生产成本与格式配置（2025 抖音纯混剪降权后更偏真人实拍，小红书偏干货图文）；`E04` 是兜底杂货筐（把字幕、金句、BGM、快切全塞在一起，测试时必须拆成单个子参数，比如只测「有数字标题 vs 无数字标题」）；`E10` 则负责首眼质感与留白，避免一帧硬塞 6 层信息把画面搞脏。
 
-| 时间段 | 台词与画面内容 |
+---
+
+## 三、用「真实实投案例」+「教学样片」双线跑一遍
+
+### 3.1 真实投放实证案例装入三层金字塔（来自站内 161 条聚光与 280 条小红书实测）
+看真实赚到钱的 [定制歌曲](/content/cases/custom-song) 与 [礼物赛道投放复盘](/content/cases/gift-teardown) 是怎么跑通三层金字塔的：
+
+| 因果层级 | 真实跑量案例的落地打法（非虚构剧本，有真实投放花费背书） |
 | --- | --- |
-| **0–3 秒** | 妈妈坐在黑板前：「我家孩子数学 29、英语 38，物理化学个位数，你敢信吗？」黑板大字写着「数学 29」，桌上摊满红叉试卷 |
-| **3–7 秒** | 「补习班一个月八千，补了整整两年，还是全班倒数第三。」手里抖一沓补习班收据 |
-| **7–12 秒** | 「后来我才知道，孩子不是不努力，是他根本不知道这道题在考什么。」 |
-| **12–20 秒** | 「研发团队把这个叫『触电思维』，找到电源，一整片题就全亮了。」屏幕上一道题点亮，周围三道连锁亮起 |
-| **20–28 秒** | 分屏对比：孩子自己做 18 分钟做不出来；打开 App 问一句，48 秒整条思路出来 |
-| **28–36 秒** | 展示三大功能：先问卡在哪一步、讲清题根、自动生成三道变式题 |
-| **36–42 秒** | 「研发是清北和一线科技大厂出来的老师，已经有 12 万个家庭在用。」 |
-| **42–48 秒** | 「现在暑假，每天半小时，开学摸底考就能见效。前 500 名 0 元试用 7 天。」妈妈含泪笑 |
+| <strong>🧭 商业前提</strong> | <strong>需求/人群/场景</strong>：小红书用 280 条自然笔记推翻拍脑袋公式，锁定真实第一主力「女生送男友生日」+ 投放黑马线「当爸爸后的第一个生日」（点击率实测达 19.4%–21%） |
+| <strong>🎯 6 大因果杠杆</strong> | <strong>品类 PK</strong>：399 鲜花三天就谢 vs 299 定制歌循环听一辈子；<strong>可交付 USP</strong>：每首歌藏 3 个专属暗号 + 第 3 天先看歌词初稿满意再出歌；<strong>视觉证据 & 情绪外化</strong>：不硬拍假特效，直接拍「嘴硬直男听第一句愣住、偷偷设成铃声、连发三条朋友圈炫耀」 |
+| <strong>📦 包装容器</strong> | <strong>类型/特征/同框</strong>：小红书以低成本 6–9 图实拍对话/实况图为主，标题前 10 字精准放搜索词，礼盒实拍拉高心理价位锚 |
+| <strong>🔌 3 大必补开关</strong> | <strong>报价承接</strong>：161 条聚光数据实证，客资类「正文不报价 + 评论区接私信」让开口率飙到 7.2%（正文直接报价仅 1.2%）；<strong>交付闭环</strong>：299/520 与 2980 真人演唱口径严格区分，绝不拿 2980 样歌骗低价档订单 |
 
-把这 48 秒完整装进要素金字塔 2.0：
-
-<div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-  <svg viewBox="0 0 820 376" role="img" aria-label="48 秒教育信息流素材装入要素金字塔完整映射图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <text x="16" y="22" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">CASE MAPPING · 48 秒 AI 教育样片（DEMO-001）装入金字塔</text>
-    <!-- 上层 -->
-    <rect x="16" y="38" width="788" height="92" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
-    <text x="32" y="60" fill="var(--jd-accent)" font-size="12" font-weight="700">上层 · 全局四要素（整片设定）</text>
-    <text x="32" y="82" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E01 需求：</tspan>孩子成绩太差，想尽快提上来　　<tspan font-weight="700">E02 人群：</tspan>补课无效的初中生家长（出镜：普通中年妈妈）</text>
-    <text x="32" y="102" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E03 类型：</tspan>素人家长自述 + App 录屏混剪；外壳类型为「黑板大字报 + 极端成绩数字」</text>
-    <text x="32" y="121" fill="var(--vp-c-text-2)" font-size="12"><tspan font-weight="700" fill="var(--vp-c-text-1)">E04 特征：</tspan>黑板大字报 + 分屏秒表；全片 6 处把抽象形容词换成具体数字或名词（5 处数字化、1 处名词化）</text>
-    <!-- 中层左：脚本 -->
-    <rect x="16" y="142" width="386" height="146" rx="12" fill="var(--vp-c-yellow-soft)" stroke="var(--vp-c-yellow-1)" stroke-opacity="0.6" />
-    <text x="32" y="166" fill="var(--vp-c-yellow-1)" font-size="12" font-weight="700">中层 · 脚本五要素（讲道理）</text>
-    <text x="32" y="190" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E05 痛点：</tspan>不是不努力，是不知道这道题在考什么</text>
-    <text x="32" y="211" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E06 场景：</tspan>暑假每天半小时，开学见效（收尾促单）</text>
-    <text x="32" y="232" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E07 品类 PK：</tspan>补习班八千一月、两年还倒数第三</text>
-    <text x="32" y="253" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E08 USP：</tspan>触电思维 + 3 步功能支撑（1+3+N）</text>
-    <text x="32" y="274" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E09 权威：</tspan>清北与一线大厂研发 · 12 万家庭在用</text>
-    <!-- 中层右：视觉 -->
-    <rect x="416" y="142" width="388" height="146" rx="12" fill="var(--vp-c-green-soft)" stroke="var(--vp-c-green-1)" stroke-opacity="0.55" />
-    <text x="432" y="166" fill="var(--vp-c-green-1)" font-size="12" font-weight="700">中层 · 视觉五要素（给证据、给感觉）</text>
-    <text x="432" y="190" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E10 同框：</tspan>素色针织衫妈妈 + 黑板 + 画满红叉的试卷</text>
-    <text x="432" y="211" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E11 超级效果：</tspan>48 秒出完整思路<tspan fill="var(--jd-accent)">（短板：只达普通效果）</tspan></text>
-    <text x="432" y="232" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E12 实验：</tspan>左右分屏秒表：自己做 18 分钟 vs App 48 秒</text>
-    <text x="432" y="253" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E13 符号动作：</tspan><tspan fill="var(--jd-accent)">缺失（短板：可补「红笔画圈连线」）</tspan></text>
-    <text x="432" y="274" fill="var(--vp-c-text-1)" font-size="12"><tspan font-weight="700">E14 情绪：</tspan>前期无奈 → 中段笃定 → 收尾含泪笑</text>
-    <!-- 底层：最小内核 -->
-    <rect x="16" y="300" width="788" height="62" rx="12" fill="var(--vp-c-bg-soft)" stroke="var(--jd-accent)" stroke-opacity="0.55" />
-    <text x="32" y="324" fill="var(--jd-accent)" font-size="12.5" font-weight="700">底层 · 最小内核（20–28 秒分屏对比片段）</text>
-    <text x="32" y="346" fill="var(--vp-c-text-1)" font-size="12">「自己做 18 分钟没头绪 vs 问一句 48 秒全出来」——短促、一眼看懂、直接证效，换任意开头和出镜家长都能整段搬走复用。</text>
-  </svg>
-</div>
-
-从这条拆解能直接看出三条铁律：
-1. **上层一换，下面全得换**：若需求改成「培养学习兴趣」，数学 29、补习班无效、18 分钟对 48 秒全都不对题；
-2. **类型决定中层能拍什么**：选了「自述 + 录屏」才有分屏实验，换成纯口播就只能干说，证据力度腰斩；
-3. **优化要精准补短板**：这条片的短板是符号动作缺失、超级效果不够，因此改版动作非常明确——补「红笔画圈连线」符号动作、加孩子豁然开朗的特写，而不是把本就不错的权威段再拉长。
+### 3.2 教学练手样片对照（`DEMO-001` 48 秒教育脚本）
+> <strong>诚实声明</strong>：站内 [串起 14 要素拆一条片](/content/workflow/case-walkthrough) 使用的「48 秒 AI 家庭私教（数学 29、英语 38、分屏 18 分钟对 48 秒）」是<strong>用于新人练习拆片手艺的教学演示样片，不含真实投放消耗数据</strong>。我们保留它帮你熟悉 14 个标签怎么往时间轴上贴，但<strong>绝不拿虚构剧本去证明某个理论有效</strong>——所有有效性判断一律以站内真实投放案例和你的自家 A/B 实测为准。
 
 ---
 
-## 三、案例二：美妆口播（睫毛膏）同表装入
+## 四、不同品类与双平台：哪些杠杆强、哪些天然弱？
 
-> 「当我把假睫毛换成这个，我好像解锁了夏天一整天不脱妆、不晕妆的秘密，非常适合公主们和 crush 们的约会神器。就这么沿着睫毛根部随手刷几下，根根分明的太阳花就出来了，多刷几遍也不会结块苍蝇腿。它添加了羽感纤维，能让睫毛看起来更纤长卷翘，就和自己天生的一样。还能防水防汗，出门不用担心晕成熊猫眼。」
-
-| 层级 | 要素 | 在这条脚本里的落地实例 |
-| --- | --- | --- |
-| **上层** | 需求 / 人群 / 类型 / 特征 | 卷翘不晕妆 / 要约会的年轻女生 / 真人试用口播 / <strong>形容词名词化（太阳花·苍蝇腿·熊猫眼）</strong> |
-| **中层·脚本** | 品类 PK / 场景 / USP / 痛点 | 把假睫毛换成这个 / 夏天一整天、约会 / 羽感纤维、防水防汗 / 结块、晕成熊猫眼 |
-| **中层·视觉** | 符号动作 / 超级效果 | 沿睫毛根部随手刷几下 / 根根分明的「太阳花」 |
-| **底层** | 最小内核 | 「随手刷几下 → 根根分明太阳花」这一动作 + 这一镜头 + 这句话 |
-
-教育和美妆两个毫不相干的品类，放进金字塔后的骨架完全同构——这就是模型的威力：<strong>跨品类的内容可以用同一套坐标来拆解、对比和复用。</strong>
-
----
-
-## 四、深度追问三连
-
-### 1. 为什么上层是这四个？
-它们的共同点不是笼统的「方向」，而是**作用于整条片**：需求和人群是**用户视角**（为什么买、谁在买），类型是**制作者视角**（生产方式），特征是**开放兜底**（把塔内装不下的整片风格全接住）。
-
-### 2. 为什么中层是「脚本 5 + 视觉 5」？
-因为用户从刷到到下单，脑子里要过 5 道**逻辑说服关**，眼睛要过 5 道**视觉确认关**：
-
-| 逻辑说服关（脚本 5） | 对应要素 | 眼睛确认关（视觉 5） | 对应要素 |
-| --- | --- | --- | --- |
-| 我有这个问题吗？ | [痛点](/content/elements/e05-pain-point) | 谁在用、在哪用，像不像我？ | [同框](/content/elements/e10-coframe) |
-| 什么时候会遇到？ | [场景](/content/elements/e06-scenario) | 用了之后到底有多好？ | [超级效果](/content/elements/e11-super-effect) |
-| 为什么不用老办法？ | [品类 PK](/content/elements/e07-category-pk) | 别光说，证明给我看！ | [实验](/content/elements/e12-experiment) |
-| 你凭什么更好？ | [USP](/content/elements/e08-usp) | 有没有一个让我停下记住的动作？ | [符号动作](/content/elements/e13-signature-action) |
-| 我凭什么信你？ | [权威](/content/elements/e09-authority) | 我有没有被真实感染到？ | [情绪](/content/elements/e14-emotion) |
-
-### 3. 三条实操修正（避开僵化教条）
-- **场景放最后不是浪费**：放开头拿时间关联、放中间拿使用代入、放收尾给「现在下单」的理由，位置取决于任务；
-- **最小内核是片段，不只是文案**：入库时必须把画面镜头、动作与台词打包存储；
-- <strong>情绪是「双波动」</strong>：画面里的人有波动、看视频的人也跟着波动，只有前者只是在表演。
-
----
-
-## 五、要素重要性因赛道与生命周期而异
-
-不同赛道对 14 个要素的天然依赖完全不同；同时在红海赛道里，人人都有的痛点和卖点会退化为「标配（用了不加分、不用扣分）」，拉开差距的是稀缺高分要素。
+<strong>切忌为了表格好看强行凑满 14 个要素！</strong>不同品类天然有强弱：
 
 <div style="margin:20px 0;overflow-x:auto;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);padding:12px;">
   <table style="width:100%;border-collapse:separate;border-spacing:4px;font-size:12.5px;text-align:center;border:none;background:transparent;">
     <thead>
       <tr>
         <th style="text-align:left;padding:8px 10px;border-radius:6px;">品类赛道</th>
-        <th style="padding:8px 6px;border-radius:6px;">需求·痛点</th>
+        <th style="padding:8px 6px;border-radius:6px;">痛点重构</th>
         <th style="padding:8px 6px;border-radius:6px;">品类 PK</th>
-        <th style="padding:8px 6px;border-radius:6px;">USP</th>
-        <th style="padding:8px 6px;border-radius:6px;">场景</th>
-        <th style="padding:8px 6px;border-radius:6px;">权威</th>
-        <th style="padding:8px 6px;border-radius:6px;">同框</th>
+        <th style="padding:8px 6px;border-radius:6px;">可交付 USP</th>
+        <th style="padding:8px 6px;border-radius:6px;">合规权威</th>
         <th style="padding:8px 6px;border-radius:6px;">超级效果</th>
-        <th style="padding:8px 6px;border-radius:6px;">实验</th>
+        <th style="padding:8px 6px;border-radius:6px;">实拍实验</th>
         <th style="padding:8px 6px;border-radius:6px;">符号动作</th>
-        <th style="padding:8px 6px;border-radius:6px;">情绪</th>
+        <th style="padding:8px 6px;border-radius:6px;">情绪外化</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">美妆个护</td>
-        <td>—</td>
-        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
-        <td>—</td><td>—</td><td>—</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
+        <td>中</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
+        <td>合规慎用</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强（彩妆）</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强（打卡）</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td>
+        <td>中</td>
       </tr>
       <tr>
         <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">家庭清洁</td>
-        <td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        <td>中</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td><td>—</td>
-      </tr>
-      <tr>
-        <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">食品饮料</td>
-        <td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
+        <td>中</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">极强（流程）</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">极强</td>
+        <td>中</td>
         <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td><td>—</td>
       </tr>
       <tr>
         <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">服装鞋配</td>
-        <td>—</td><td>—</td><td>—</td><td>—</td><td>—</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
+        <td>中</td>
+        <td>中</td>
+        <td>中</td>
         <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强（版型）</td>
+        <td>中（拉扯）</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">极强</td>
+        <td>中</td>
       </tr>
       <tr>
-        <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">知识教育</td>
+        <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">知识教育 / 咨询</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">极强</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">极强</td>
         <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
-        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
-        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">弱</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
+        <td>中（案例）</td>
+        <td style="background:var(--jd-accent-soft);color:var(--jd-accent);font-weight:700;border-radius:6px;">慎用防尬演</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">极强</td>
       </tr>
       <tr>
-        <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">家居大件</td>
-        <td>—</td><td>—</td><td>—</td>
+        <td style="text-align:left;font-weight:700;padding:8px 10px;color:var(--vp-c-text-1);">礼赠定制 / 情感品</td>
+        <td>中</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td>
         <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td>
-        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">强</td>
-        <td>—</td><td>—</td>
+        <td>中（过程）</td>
+        <td>中（细节）</td>
+        <td>中（盲测）</td>
+        <td>中</td>
+        <td style="background:var(--vp-c-green-soft);color:var(--vp-c-green-1);font-weight:700;border-radius:6px;">极强（核心）</td>
       </tr>
     </tbody>
   </table>
-  <div style="font-size:12px;color:var(--vp-c-text-3);margin-top:8px;">绿底 = 该赛道天然强杠杆要素；赤陶底 = 天然偏弱；「—」= 视细分单品而定。最终以本赛道爆款出现率倍数数据为准。</div>
+  <div style="font-size:12px;color:var(--vp-c-text-3);margin-top:8px;">绿底 = 该赛道天然强杠杆；赤陶底 = 天然偏弱或强套易翻车。跨平台差异请同步对照《双平台算法机制与要素权重对照》。</div>
 </div>
 
-### 品牌生命周期四阶段的主攻要素
-
-| 发展阶段 | 核心目标 | 优先攻克的要素 |
-| --- | --- | --- |
-| <strong>新品期（0→1）</strong> | 验证方向与成交 | 需求、人群、场景、USP，优先跑通最小内核 |
-| <strong>增长期（1→10）</strong> | 单点放量 | 外壳专项批量换壳 + 内核逐帧打磨 |
-| <strong>稳定期（10→100）</strong> | 多点开花 | 外壳细分叠壳、新类型、塔外特征、明星/权威背书 |
-| **衰退期** | 寻找第二曲线 | 全塔重检，挖掘新人群或开发全新 USP |
-
----
-
-## 六、拆解实操与 AI 数据结构意义
-
-- **从上往下拆、从上往下查错**：内容跑不动时，先查上层设定对不对，再查中层十道关哪道掉人，最后查最小内核是否够硬。<strong>上层错位，下层修不好。</strong>
-- **要素库的天然 Schema**：在搭建 AI 内容中台时，上层 4 要素就是每条素材的检索索引标签，中层 10 要素是结构化字段，最小内核是可直接调用的高转化成片模块，塔外特征则是开放扩展字段。
-- **适用边界**：本模型原生面向以「成交下单」为终点的短视频；若做品牌心智、知识号或纯种草，需把底层「最小内核」的目标替换为收藏、关注或品牌记忆点。
+### 品牌四阶段的主攻顺序
+- <strong>0→1 新品期</strong>：先定 3 个商业前提（需求/人群/场景），死磕 <strong>可交付 USP + 1 个过硬视觉证据/情绪外化 + 报价承接</strong>，小额实投验证真有人买且退货率健康；
+- <strong>1→10 增长期</strong>：锁住验证过的内核逻辑，抖音侧按「边界定律」拍新外壳与达人星川联动，小红书侧死磕搜索长尾词与高收藏图文矩阵；
+- <strong>10→100 放量期</strong>：拓展细分人群场景、叠加合规权威背书、严控原创度与退货率；
+- <strong>衰退期</strong>：全表重检，优先挖新人群场景或升级产品级真差异（回归 [选品与爆品双段体系](/selection/)）。
 
 ---
 
 ## 相关阅读
+- [双平台算法机制与要素权重对照](/content/overview/dual-platform-science)
 - [外壳内核模型](/content/foundations/shell-core-model)
 - [要素乘法模型](/content/foundations/multiplication-model)
-- [串起 14 要素拆一条片](/content/workflow/case-walkthrough)
-- [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)
-- [全局四要素总览](/content/elements/global-summary)
+- [礼物赛道投放爆款拆解（161 条聚光实证）](/content/cases/gift-teardown)
+- [定制歌曲全链路实战](/content/cases/custom-song)
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -268,22 +208,19 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/content/cases/custom-song"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">实战 01 · 定制歌曲全链路作战手册</span></a>
+<a class="jd-backlink-chip" href="/content/cases/gift-teardown"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">礼物赛道投放爆款拆解：6 大跑量招数与 161 条真实花费复盘</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/case-walkthrough"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">串起 14 要素拆一条 48 秒片</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e05-pain-point"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">05 痛点：水面下的认知边界与痛点原理法</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e10-coframe"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">10 同框：45° 仰角与第 1 帧纵向信息密度</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e11-super-effect"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">11 超级效果：跨越 99→101 感知线与效果链五环</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e07-category-pk"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">07 品类 PK：比解法不比品牌的先破后立术</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：把嘴上的形容词演成眼见为实的证据</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构与五档差异化光谱</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e13-signature-action"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">13 符号动作：合理反常与双 4 分招牌动作设计</span></a>
-<a class="jd-backlink-chip" href="/content/elements/e09-authority"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">09 权威：人场事六宫格与多层免费背书叠法</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
+<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">11</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
@@ -291,6 +228,7 @@ description: 三大模型之首：纵切一条内容的全部要素，看清上�
 <a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/specialized-thinking"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">专项思维</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/tools-methods"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">36 个内容方法与工具库</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/case-walkthrough"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">串起 14 要素拆一条 48 秒片</span></a>

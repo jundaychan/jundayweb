@@ -5,7 +5,12 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
 
 # 全局四要素总览：需求 · 人群 · 类型 · 特征
 
-> 全局四要素位于[要素金字塔](/content/foundations/pyramid-model)的顶层，决定一条内容的「根」。**前三个是坐标（决定为什么买、叫谁买、怎么做出来），第四个「特征」描述整条片长什么样。** 一旦上层坐标定错，下面所有脚本和视觉零件做到 S 级，在[要素乘法模型](/content/foundations/multiplication-model)里乘出来依然接近零。
+<div class="jd-boss-brief" style="margin:16px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>先说一句全站 52 篇最核心的去伪存真大实话：这四个「全局要素」本身都不是独立的说服零件，而是分成两拨干活的！</strong> ① <strong>🧭 商业前提坐标（01 需求 + 02 人群）</strong>：加上脚本层的 <a href="/content/elements/e06-scenario" style="color:#B84A39;font-weight:600;">06 场景</a>，决定「卖给谁、在何时何地、解决什么」——它们不能靠会议室连乘打分，必须拿搜索盘子和小预算实投验真；② <strong>📦 生产与包装容器（03 类型 + 04 特征）</strong>：决定「花多少钱拍出来、怎么把感觉翻译成剪辑参数」——2025 年起抖音已对纯混剪系统性降权，选载体前务必对照 <a href="/content/overview/dual-platform-science" style="color:#B84A39;font-weight:600;">双平台算法机制与要素权重对照</a>。</div>
+</div>
+
+> 全局四要素位于[要素金字塔](/content/foundations/pyramid-model)的顶层，决定一条内容的「根」。在升级后的<strong>三层因果分级</strong>中，我们不再把它们与真正的说服杠杆混在一起打分：<strong>01 需求 + 02 人群是 🧭 商业前提坐标，03 类型 + 04 特征是 📦 生产与包装容器</strong>；真正的 6 大可测说服杠杆落在中下层（痛点重构、品类 PK、可交付 USP、可核验权威、眼见为实视觉证据、情绪感染）。
 
 ---
 
@@ -85,7 +90,8 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
 
 | 维度 | [01 需求](/content/elements/e01-demand) | [02 人群](/content/elements/e02-audience) | [03 类型](/content/elements/e03-type) | [04 特征](/content/elements/e04-feature) |
 | --- | --- | --- | --- | --- |
-| **核心回答** | 为什么买 | 谁在买 | 怎么做出来 | 长什么样 |
+| **科学身份** | 🧭 商业前提坐标 | 🧭 商业前提坐标 | 📦 生产与包装容器 | 📦 生产与包装容器 |
+| **核心回答** | 为什么买 | 谁在买 | 怎么做出来 | 长什么样（具体参数） |
 | **系统角色** | 战略原点（目的地） | 精准对象（喊人停下） | 生产方式（人效与拓圈） | 显性组合（兜底与裂变） |
 | **出现位置** | 前 3–10 秒必现 | 前 1–5 秒贴标签 | 贯穿整片（外壳集中在 1–10 秒） | 贯穿整片（金句集中在 3–10 秒） |
 | **主要载体** | 文案 + 画面 | 文案定 + 同框定 | 生产方式（人 / 场 / 拍剪） | 脚本 · 视觉 · 剪辑 · VO / BGM |
@@ -161,8 +167,9 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
 
 ## 五、上下游衔接与专项顺序
 
-- **做新品从哪起步？** 按照[新品专项顺序](/content/workflow/new-product-order)，必须先定**需求**与**人群**，再选低成本**类型**跑通[外壳内核模型](/content/foundations/shell-core-model)，最后用**特征**与金句做系列化裂变。
-- **下一步阅读**：逐篇精读 [01 需求](/content/elements/e01-demand) → [02 人群](/content/elements/e02-audience) → [03 类型](/content/elements/e03-type) → [04 特征](/content/elements/e04-feature)，或直接进入[脚本五要素总览](/content/elements/script-summary)掌握说服链五关。
+- **先看平台边界，再动拍摄**：14 要素的原生主战场是抖音千川付费信息流，落地到小红书搜索端（65%+ 搜索占比、干货图文与封面 OCR）时，类型与特征的权重会剧烈变化，开工前必读 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science) 与 [科学评级与提升度 Lift](/content/elements/rating-and-weights)。
+- **做新品从哪起步？** 按照[新品专项顺序](/content/workflow/new-product-order)，必须先用真实搜索量和冷启动验证<strong>需求</strong>与<strong>人群</strong>，再选低成本且符合原创度红线的<strong>类型</strong>跑通[外壳内核模型](/content/foundations/shell-core-model)，最后用<strong>特征</strong>拆出单参数（数字/金句/版式）做可控 A/B 裂变。
+- **下一步阅读**：逐篇精读 [01 需求](/content/elements/e01-demand) → [02 人群](/content/elements/e02-audience) → [03 类型](/content/elements/e03-type) → [04 特征](/content/elements/e04-feature)，或直接进入[脚本五要素总览](/content/elements/script-summary)掌握说服链五关（全专栏共 <strong>52 篇</strong>）。
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -172,28 +179,26 @@ description: 全局四要素决定一条内容的根基：需求、人群、类�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/elements/e06-scenario"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">06 场景：三类时间尺度、三位置分工与时节年历</span></a>
+<a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/pyramid-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素金字塔 2.0</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e01-demand"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">01 需求：用户掏钱的那个原点理由</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e02-audience"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">02 人群：隔着屏幕喊出一个人的名字</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e03-type"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">03 类型：按生产方式划分的落地桥梁</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e04-feature"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">04 特征：一眼认出来的显性组合与金句引擎</span></a>
+<a class="jd-backlink-chip" href="/content/elements/rating-and-weights"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素评级权重、对照组提升度 Lift 与分桶评估法</span></a>
 <a class="jd-backlink-chip" href="/content/workflow/new-product-order"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品专项顺序与卡关诊断</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/shell-core-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">外壳内核模型</span></a>
-<a class="jd-backlink-chip" href="/content/elements/script-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">脚本五要素总览：一条完整的五环说服链</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/elements/script-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">脚本五要素总览：一条完整的五环说服链</span></a>
 <a class="jd-backlink-chip" href="/content/elements/visual-summary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">视觉五要素总览：按「眼睛想确认什么」排的信任链</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/multiplication-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素乘法模型</span></a>
-<a class="jd-backlink-chip" href="/content/foundations/pyramid-model"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素金字塔 2.0</span></a>
-<a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
 </div>
 </div>
 </div>

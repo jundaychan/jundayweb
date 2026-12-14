@@ -80,7 +80,7 @@ const sectionCopy = computed(() => {
     eyebrow: 'PRIVATE ACCESS · CONTENT SCIENCE',
     title: '内容营销科学体系 · 私享访问',
     subtitle:
-      '内容营销科学方法论总控台与 51 篇全图文实战知识库仅向受邀读者开放，请输入访问密码解锁进入。',
+      '内容营销科学方法论总控台与 52 篇全图文实战知识库仅向受邀读者开放，请输入访问密码解锁进入。',
   }
 })
 
