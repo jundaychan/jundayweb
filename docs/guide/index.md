@@ -12,14 +12,14 @@ hero:
       text: AI 组织与工具哲学（道）→
       link: /ai-org/
     - theme: alt
+      text: 7 步全景方法论 ↗
+      link: /methodology
+    - theme: alt
       text: 4 阶段学习路线
       link: /roadmap
     - theme: alt
       text: 2026.12 模型选型矩阵
       link: /models/comparison
-    - theme: alt
-      text: 选品量化体检 ↗
-      link: /product-selection
 
 features:
   - title: "4 阶段 × 6 步，跳出聊天框困局"
@@ -557,7 +557,17 @@ features:
   <div class="journal-sec-head">
     <span class="journal-eyebrow">SECTION 04 · CONNECTED OS</span>
     <h2>联动 Junday 商业方法论专题</h2>
-    <p class="subtitle">学完 AI 技术选择后，立刻落到「选品、内容、盈利模型」三个直接决定现金流的战场</p>
+    <p class="subtitle">学完 AI 技术选择后，立刻落到「全景方法论、选品、内容、盈利模型」四个直接决定现金流的战场</p>
+  </div>
+  <div style="margin:0 0 16px;">
+    <a href="/methodology" class="tool-portal-card" style="border-color:rgba(184,74,57,0.38);">
+      <div>
+        <span class="tool-portal-kicker">MASTER PLAYBOOK · 公开免密 · 全站一页串联</span>
+        <h3>从 0 到 10 亿：AI 驱动消费品创新的 7 步全景方法论</h3>
+        <p>把全站 6 大核心支柱、180 篇实战手册、4 大互动引擎与 121 张 R2 概念图，按定战略 → 懂活人 → 选品守门 → 爆品进攻 → 内容科学 → 品牌复利 → AI 原生组织引擎串成一条可自检的作战线。</p>
+      </div>
+      <span class="tool-portal-cta">一页看透 7 步全景方法论 ↗</span>
+    </a>
   </div>
   <div class="tools-matrix">
     <a href="/product-selection" class="tool-portal-card">

@@ -981,6 +981,14 @@ onUnmounted(() => {
 
                 <div class="hero-actions">
                   <a
+                    href="/methodology"
+                    class="btn-methodology-gold"
+                  >
+                    <span class="methodology-dot" aria-hidden="true"></span>
+                    <span>一页看透：7 步全景方法论</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
                     href="#works"
                     class="btn-primary"
                     @click.prevent="scrollToSection('works')"
@@ -1243,6 +1251,18 @@ onUnmounted(() => {
             <p class="gallery-note">
               全站资产清晰归类为 AI 研究、战略研究、选品与爆品、消费者研究、内容科学、品牌研究六大核心支柱。悬停任意系统行预览 3D 倾角画册浮卡，或按支柱快速筛选。
             </p>
+          </div>
+
+          <!-- 压轴总图入口条：一页看透 7 步全景方法论 -->
+          <div class="gallery-master-banner">
+            <div class="gallery-master-copy">
+              <span class="gallery-master-kicker">MASTER PLAYBOOK · 公开免密</span>
+              <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、180 篇手册与 121 张概念图串成一条不能颠倒的 7 步实战线。</span>
+            </div>
+            <a href="/methodology" class="gallery-master-cta">
+              <span>一页看透：7 步全景方法论</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
 
           <!-- 六大核心支柱交互筛选胶囊条 -->
@@ -2975,7 +2995,8 @@ onUnmounted(() => {
 
 .btn-primary,
 .btn-secondary,
-.btn-ghost {
+.btn-ghost,
+.btn-methodology-gold {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -2987,6 +3008,28 @@ onUnmounted(() => {
   text-decoration: none;
   cursor: pointer;
   transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.24s ease, border-color 0.24s ease, color 0.24s ease, box-shadow 0.24s ease;
+}
+
+.btn-methodology-gold {
+  background: linear-gradient(135deg, #B84A39 0%, #C96839 58%, #D9A03E 100%);
+  color: #FAF7F0;
+  border: 1px solid rgba(217, 160, 62, 0.55);
+  box-shadow: 0 12px 28px rgba(184, 74, 57, 0.28);
+}
+
+.btn-methodology-gold:hover {
+  background: linear-gradient(135deg, #9E3C2D 0%, #B84A39 55%, #C98B2B 100%);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(184, 74, 57, 0.36);
+}
+
+.methodology-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #F9E3B4;
+  box-shadow: 0 0 0 3px rgba(249, 227, 180, 0.25);
 }
 
 .btn-primary {
@@ -3639,6 +3682,61 @@ onUnmounted(() => {
   font-size: 14.5px;
   line-height: 1.72;
   color: rgba(244, 241, 234, 0.65);
+}
+
+.gallery-master-banner {
+  margin-top: 26px;
+  padding: 16px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(217, 160, 62, 0.34);
+  background: linear-gradient(120deg, rgba(184, 74, 57, 0.16) 0%, rgba(217, 160, 62, 0.10) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.gallery-master-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 420px;
+}
+
+.gallery-master-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #E5A93C;
+}
+
+.gallery-master-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(249, 247, 242, 0.86);
+}
+
+.gallery-master-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #D9624F 0%, #D9A03E 100%);
+  color: #171614;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.gallery-master-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
 }
 
 .gallery-filter-bar {
@@ -5096,7 +5194,8 @@ onUnmounted(() => {
 
   .btn-primary,
   .btn-secondary,
-  .btn-ghost {
+  .btn-ghost,
+  .btn-methodology-gold {
     justify-content: center;
   }
 
@@ -5108,6 +5207,15 @@ onUnmounted(() => {
   .capability-card:nth-child(4),
   .capability-card:nth-child(5) {
     grid-column: span 1;
+  }
+
+  .gallery-master-banner {
+    padding: 14px 16px;
+  }
+
+  .gallery-master-cta {
+    width: 100%;
+    justify-content: center;
   }
 
   .gallery-filter-bar {

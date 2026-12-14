@@ -339,17 +339,17 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 03',
-    value: 120,
+    value: 121,
     suffix: '',
     label: '张一图讲清概念图解',
-    note: '六大支柱全覆盖 · 暖米手绘商业信息图 · Cloudflare R2 全球加速',
+    note: '六大支柱与全景总图全覆盖 · 暖米手绘商业信息图 · Cloudflare R2 全球加速',
   },
   {
     code: 'METRIC 04',
     value: 180,
     suffix: '+',
     label: '篇全图文实战手册与工具',
-    note: '69 AI · 23 战略 · 15 选品 · 12 消费者 · 51 内容 · 10 品牌 + 3 大互动引擎',
+    note: '69 AI · 23 战略 · 15 选品 · 12 消费者 · 51 内容 · 10 品牌 + 4 大互动全景引擎',
   },
 ]
 

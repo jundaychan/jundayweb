@@ -41,6 +41,12 @@ const TARGET_FILES = ['roadmap.md']
 
 const STANDALONE_PAGES = [
   {
+    route: '/methodology',
+    title: '全景方法论 · 从 0 到 10 亿：AI 驱动消费品 7 步全景方法论',
+    pillar: { id: 'methodology', label: '全景方法论', isPrivate: false },
+    isStandalone: true,
+  },
+  {
     route: '/product-selection',
     title: '选品量化体检引擎（30秒互动算账台）',
     pillar: { id: 'selection', label: '选品与爆品', isPrivate: true },
@@ -61,6 +67,7 @@ const STANDALONE_PAGES = [
 ]
 
 const PILLAR_ORDER = {
+  methodology: 0,
   consumer: 1,
   selection: 2,
   brand: 3,
@@ -73,6 +80,9 @@ const MAX_OUTBOUND = 10
 const MAX_INBOUND = 12
 
 function getPillar(route) {
+  if (route === '/methodology') {
+    return { id: 'methodology', label: '全景方法论', isPrivate: false }
+  }
   if (route === '/min-profit-model' || route.startsWith('/strategy/')) {
     return { id: 'strategy', label: '战略研究', isPrivate: true }
   }
