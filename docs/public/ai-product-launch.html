@@ -280,6 +280,109 @@
   .svg-box svg { display: block; width: 100%; height: auto; min-width: 660px; }
   .fig-cap { margin-top: 12px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 
+  /* 概念图解杂志图框（R2 WebP 16:9 + 日/夜刊适配） */
+  .fig.fig-concept {
+    padding: 20px 20px 16px;
+    overflow: hidden;
+  }
+  .fig-concept .fig-head {
+    align-items: center;
+  }
+  .fig-concept-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .fig-zoom {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--red-dark);
+    text-decoration: none;
+    padding: 2px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--subtle);
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    white-space: nowrap;
+  }
+  .fig-zoom:hover {
+    border-color: var(--red-dark);
+    background: var(--red-soft);
+    transform: translateY(-1px);
+  }
+  .fig-media {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #F6F1E7;
+    text-decoration: none;
+  }
+  .fig-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.35s ease, filter 0.25s ease;
+  }
+  .fig-media:hover img {
+    transform: scale(1.012);
+  }
+  .fig-concept .fig-cap {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 13px;
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+  .fig-concept .fig-cap::before {
+    content: "";
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--red);
+    margin-top: 8px;
+  }
+  [data-theme="dark"] .fig-concept .fig-media,
+  html.dark .fig-concept .fig-media {
+    background: #1B1D21;
+    border-color: rgba(243, 239, 230, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  }
+  [data-theme="dark"] .fig-concept .fig-media img,
+  html.dark .fig-concept .fig-media img {
+    filter: brightness(0.92) contrast(1.03);
+  }
+  [data-theme="dark"] .fig-concept .fig-zoom,
+  html.dark .fig-concept .fig-zoom {
+    background: rgba(243, 239, 230, 0.06);
+    border-color: rgba(243, 239, 230, 0.16);
+    color: #F08A78;
+  }
+  [data-theme="dark"] .fig-concept .fig-zoom:hover,
+  html.dark .fig-concept .fig-zoom:hover {
+    background: rgba(217, 98, 79, 0.18);
+    border-color: rgba(240, 138, 120, 0.55);
+  }
+  @media (max-width: 640px) {
+    .fig.fig-concept {
+      padding: 16px 14px 14px;
+    }
+    .fig-concept .fig-title {
+      font-size: 15px;
+      line-height: 1.4;
+    }
+  }
+
   .cases {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -1053,6 +1156,20 @@
       </p>
     </div>
 
+    <figure class="fig fig-concept">
+      <div class="fig-head">
+        <div class="fig-title">概念图解 · 实体消费品极速上新的四道建筑门控（从虚拟筛款到封箱出货）</div>
+        <div class="fig-concept-meta">
+          <span class="fig-tag">CONCEPT DIAGRAM · FOUR-GATE FUNNEL</span>
+          <a class="fig-zoom" href="https://cdn.junday.net/concepts/ai-launch-four-gates-funnel.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+        </div>
+      </div>
+      <a class="fig-media" href="https://cdn.junday.net/concepts/ai-launch-four-gates-funnel.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：实体消费品极速上新的四道建筑门控（从虚拟筛款到封箱出货）">
+        <img src="https://cdn.junday.net/concepts/ai-launch-four-gates-funnel.webp" alt="概念图解：实体消费品极速上新的四道建筑门控（从虚拟筛款到封箱出货）" width="1344" height="756" loading="lazy" decoding="async" />
+      </a>
+      <figcaption class="fig-cap">自左向右依次穿过：墨绿假门筛款漏斗（Gate 1）→ 暖赭石 L1/L2/L3 递进工坊（Gate 2）→ 陶土红合规印章桥（Gate 3）→ 炭黑卡尺检验与封箱交付台（Gate 4）。</figcaption>
+    </figure>
+
     <!-- 图 1：四道生死门控全景图 -->
     <div class="fig">
       <div class="fig-head">
@@ -1413,6 +1530,20 @@
           锐评：口头微信确认的“照样品做”在工厂面前一文不值。真正保护小公司现金流的，不是和工厂老板称兄道弟，而是签字贴封条的金样与尾款前的随机盲抽。
         </div>
       </div>
+
+      <figure class="fig fig-concept">
+        <div class="fig-head">
+          <div class="fig-title">概念图解 · 破解“样品是天堂，大货是地狱”：双份火漆金样与盲抽 PSI</div>
+          <div class="fig-concept-meta">
+            <span class="fig-tag">CONCEPT DIAGRAM · GOLDEN SAMPLE &amp; PSI</span>
+            <a class="fig-zoom" href="https://cdn.junday.net/concepts/ai-launch-golden-sample-qc.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+          </div>
+        </div>
+        <a class="fig-media" href="https://cdn.junday.net/concepts/ai-launch-golden-sample-qc.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：破解“样品是天堂，大货是地狱”：双份火漆金样与盲抽 PSI">
+          <img src="https://cdn.junday.net/concepts/ai-launch-golden-sample-qc.webp" alt="概念图解：破解样品是天堂大货是地狱：双份火漆金样与盲抽 PSI" width="1344" height="756" loading="lazy" decoding="async" />
+        </a>
+        <figcaption class="fig-cap">左：无封样约束时，聚光灯下的完美手板背后往往是崩坏的量产大货；右：两件贴火漆封条的孪生“金样”稳立天平，配游标卡尺与随机盲抽护航整批出货。</figcaption>
+      </figure>
 
       <div class="tbl-wrap">
         <table>

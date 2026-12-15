@@ -250,6 +250,109 @@
   .svg-box svg { display: block; width: 100%; height: auto; min-width: 660px; }
   .fig-cap { margin-top: 12px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 
+  /* 概念图解杂志图框（R2 WebP 16:9 + 日/夜刊适配） */
+  .fig.fig-concept {
+    padding: 20px 20px 16px;
+    overflow: hidden;
+  }
+  .fig-concept .fig-head {
+    align-items: center;
+  }
+  .fig-concept-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .fig-zoom {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--red-dark);
+    text-decoration: none;
+    padding: 2px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--subtle);
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    white-space: nowrap;
+  }
+  .fig-zoom:hover {
+    border-color: var(--red-dark);
+    background: var(--red-soft);
+    transform: translateY(-1px);
+  }
+  .fig-media {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #F6F1E7;
+    text-decoration: none;
+  }
+  .fig-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.35s ease, filter 0.25s ease;
+  }
+  .fig-media:hover img {
+    transform: scale(1.012);
+  }
+  .fig-concept .fig-cap {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 13px;
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+  .fig-concept .fig-cap::before {
+    content: "";
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--red);
+    margin-top: 8px;
+  }
+  [data-theme="dark"] .fig-concept .fig-media,
+  html.dark .fig-concept .fig-media {
+    background: #1B1D21;
+    border-color: rgba(243, 239, 230, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  }
+  [data-theme="dark"] .fig-concept .fig-media img,
+  html.dark .fig-concept .fig-media img {
+    filter: brightness(0.92) contrast(1.03);
+  }
+  [data-theme="dark"] .fig-concept .fig-zoom,
+  html.dark .fig-concept .fig-zoom {
+    background: rgba(243, 239, 230, 0.06);
+    border-color: rgba(243, 239, 230, 0.16);
+    color: #F08A78;
+  }
+  [data-theme="dark"] .fig-concept .fig-zoom:hover,
+  html.dark .fig-concept .fig-zoom:hover {
+    background: rgba(217, 98, 79, 0.18);
+    border-color: rgba(240, 138, 120, 0.55);
+  }
+  @media (max-width: 640px) {
+    .fig.fig-concept {
+      padding: 16px 14px 14px;
+    }
+    .fig-concept .fig-title {
+      font-size: 15px;
+      line-height: 1.4;
+    }
+  }
+
   /* 每一律 */
   section.law {
     margin-bottom: 64px;
@@ -1318,6 +1421,20 @@
       </p>
     </div>
 
+    <figure class="fig fig-concept">
+      <div class="fig-head">
+        <div class="fig-title">概念图解 · 工业金字塔坍缩为 5 人人机蜂窝小队</div>
+        <div class="fig-concept-meta">
+          <span class="fig-tag">CONCEPT DIAGRAM · PYRAMID TO POD</span>
+          <a class="fig-zoom" href="https://cdn.junday.net/concepts/ai-evolution-pyramid-to-pod.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+        </div>
+      </div>
+      <a class="fig-media" href="https://cdn.junday.net/concepts/ai-evolution-pyramid-to-pod.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：工业金字塔坍缩为 5 人人机蜂窝小队">
+        <img src="https://cdn.junday.net/concepts/ai-evolution-pyramid-to-pod.webp" alt="概念图解：工业金字塔坍缩为 5 人人机蜂窝小队" width="1344" height="756" loading="lazy" decoding="async" />
+      </a>
+      <figcaption class="fig-cap">左：层层传话与审批纠缠的传统科层金字塔；右：以 3–5 名高密度核心骨干为中枢、外挂多智能体节点的扁平蜂窝小队。</figcaption>
+    </figure>
+
     <div class="cases">
       <div class="case-card pro">
         <span class="box-label lbl-sage">财报正证 · Shopify 控编铁律、赛维时代瘦身逆转 &amp; 美妆 MCN 6→1</span>
@@ -1370,6 +1487,20 @@
         传统公司按“工时、资历、带多少人头”发工资，这套规则天生在<strong>惩罚自动化</strong>。要把员工从“藏私防被裁”变成“主动用 AI 消灭重复劳动”，唯一办法是重构利益分配：<strong>把 AI 省下的人头预算拿出一大部分，通过“高底薪 + 10%–20% 经营净利润分润池”回馈给超级小队</strong>，并把“沉淀可复用的公共 SOP/Agent/评测集”直接写进核心奖金权重。
       </p>
     </div>
+
+    <figure class="fig fig-concept">
+      <div class="fig-head">
+        <div class="fig-title">概念图解 · 打破“68% 提效不涨薪”死锁的分钱飞轮</div>
+        <div class="fig-concept-meta">
+          <span class="fig-tag">CONCEPT DIAGRAM · INCENTIVE FLYWHEEL</span>
+          <a class="fig-zoom" href="https://cdn.junday.net/concepts/ai-evolution-incentive-flywheel.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+        </div>
+      </div>
+      <a class="fig-media" href="https://cdn.junday.net/concepts/ai-evolution-incentive-flywheel.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：打破“68% 提效不涨薪”死锁的分钱飞轮">
+        <img src="https://cdn.junday.net/concepts/ai-evolution-incentive-flywheel.webp" alt="概念图解：打破 68% 提效不涨薪死锁的分钱飞轮" width="1344" height="756" loading="lazy" decoding="async" />
+      </a>
+      <figcaption class="fig-cap">左：固守旧工时与行政施压，齿轮锈死、员工因怕被裁而本能退缩；右：高底薪 + 10%–20% 经营净利分润池让价值顺畅流转，驱动全员自发自动化。</figcaption>
+    </figure>
 
     <!-- 图 2：分钱死结 vs 激励相容飞轮 -->
     <div class="fig">

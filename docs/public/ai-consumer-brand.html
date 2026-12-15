@@ -276,6 +276,109 @@
   .svg-box svg { display: block; width: 100%; height: auto; min-width: 660px; }
   .fig-cap { margin-top: 12px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 
+  /* 概念图解杂志图框（R2 WebP 16:9 + 日/夜刊适配） */
+  .fig.fig-concept {
+    padding: 20px 20px 16px;
+    overflow: hidden;
+  }
+  .fig-concept .fig-head {
+    align-items: center;
+  }
+  .fig-concept-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .fig-zoom {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--red-dark);
+    text-decoration: none;
+    padding: 2px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--subtle);
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    white-space: nowrap;
+  }
+  .fig-zoom:hover {
+    border-color: var(--red-dark);
+    background: var(--red-soft);
+    transform: translateY(-1px);
+  }
+  .fig-media {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #F6F1E7;
+    text-decoration: none;
+  }
+  .fig-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.35s ease, filter 0.25s ease;
+  }
+  .fig-media:hover img {
+    transform: scale(1.012);
+  }
+  .fig-concept .fig-cap {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 13px;
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+  .fig-concept .fig-cap::before {
+    content: "";
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--red);
+    margin-top: 8px;
+  }
+  [data-theme="dark"] .fig-concept .fig-media,
+  html.dark .fig-concept .fig-media {
+    background: #1B1D21;
+    border-color: rgba(243, 239, 230, 0.16);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  }
+  [data-theme="dark"] .fig-concept .fig-media img,
+  html.dark .fig-concept .fig-media img {
+    filter: brightness(0.92) contrast(1.03);
+  }
+  [data-theme="dark"] .fig-concept .fig-zoom,
+  html.dark .fig-concept .fig-zoom {
+    background: rgba(243, 239, 230, 0.06);
+    border-color: rgba(243, 239, 230, 0.16);
+    color: #F08A78;
+  }
+  [data-theme="dark"] .fig-concept .fig-zoom:hover,
+  html.dark .fig-concept .fig-zoom:hover {
+    background: rgba(217, 98, 79, 0.18);
+    border-color: rgba(240, 138, 120, 0.55);
+  }
+  @media (max-width: 640px) {
+    .fig.fig-concept {
+      padding: 16px 14px 14px;
+    }
+    .fig-concept .fig-title {
+      font-size: 15px;
+      line-height: 1.4;
+    }
+  }
+
   .cases {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -1084,6 +1187,20 @@
       </p>
     </div>
 
+    <figure class="fig fig-concept">
+      <div class="fig-head">
+        <div class="fig-title">概念图解 · 吃水深度革命：22 人重型巨轮搁浅 vs 6 人轻艇深潜高利小池</div>
+        <div class="fig-concept-meta">
+          <span class="fig-tag">CONCEPT DIAGRAM · SMALL POND BREAKEVEN</span>
+          <a class="fig-zoom" href="https://cdn.junday.net/concepts/ai-consumer-small-pond-breakeven.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+        </div>
+      </div>
+      <a class="fig-media" href="https://cdn.junday.net/concepts/ai-consumer-small-pond-breakeven.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：吃水深度革命：22 人重型巨轮搁浅 vs 6 人轻艇深潜高利小池">
+        <img src="https://cdn.junday.net/concepts/ai-consumer-small-pond-breakeven.webp" alt="概念图解：吃水深度革命：22 人重型巨轮搁浅 vs 6 人轻艇深潜高利小池" width="1344" height="756" loading="lazy" decoding="async" />
+      </a>
+      <figcaption class="fig-cap">同样面对 1,500 万细分市场，固定成本高企的传统重船必然触底搁浅；将固定开支打穿 70% 的 5–8 人 AI 轻艇却能在深邃细分池塘里满载收获。</figcaption>
+    </figure>
+
     <!-- 图 1：财务账本对照图 -->
     <div class="fig">
       <div class="fig-head">
@@ -1167,6 +1284,20 @@
         但进场前必须过<strong>两道生死滤网</strong>：① <strong>AI 视觉适配度</strong>（主体结构是否硬朗、不易穿帮、退货率低）；② <strong>防白牌壁垒</strong>（用户试错成本高不高、愿不愿意为安全/功效/复购付溢价，而不敢随便买拼多多白牌）。
       </p>
     </div>
+
+    <figure class="fig fig-concept">
+      <div class="fig-head">
+        <div class="fig-title">概念图解 · 消费品 AI 视觉与类目生死线：实拍锁形绿区 vs 光学/退货红区</div>
+        <div class="fig-concept-meta">
+          <span class="fig-tag">CONCEPT DIAGRAM · CATEGORY REDLINE</span>
+          <a class="fig-zoom" href="https://cdn.junday.net/concepts/ai-consumer-category-redline.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+        </div>
+      </div>
+      <a class="fig-media" href="https://cdn.junday.net/concepts/ai-consumer-category-redline.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：消费品 AI 视觉与类目生死线：实拍锁形绿区 vs 光学/退货红区">
+        <img src="https://cdn.junday.net/concepts/ai-consumer-category-redline.webp" alt="概念图解：消费品 AI 视觉与类目生死线：实拍锁形绿区 vs 光学/退货红区" width="1344" height="756" loading="lazy" decoding="async" />
+      </a>
+      <figcaption class="fig-cap">左：美妆瓶罐、宠物罐装、小家居与硬结构配件可被精准网格锁形换景；右：珠宝光学折射失真与非标女装 70%–80%+ 退货循环是高危死坑。</figcaption>
+    </figure>
 
     <!-- 图 2：消费品类目红黑榜 -->
     <div class="fig">
