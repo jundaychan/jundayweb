@@ -59,6 +59,7 @@ export default defineConfig({
               { text: 'AI 时代 6 条组织管理铁律', link: '/ai-org/six-org-principles' },
               { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
               { text: 'AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
+              { text: '小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
             ],
           },
           {
@@ -216,6 +217,7 @@ export default defineConfig({
             { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
             { text: '管理者新职责与新 KPI 实操手册', link: '/ai-org/manager-playbook' },
             { text: '↗ AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
+            { text: '↗ 小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
           ],
         },
         {
@@ -577,6 +579,7 @@ export default defineConfig({
             { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
             { text: '管理者新职责与新 KPI 实操手册', link: '/ai-org/manager-playbook' },
             { text: '↗ AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
+            { text: '↗ 小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
           ],
         },
         {
@@ -613,6 +616,7 @@ export default defineConfig({
             { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
             { text: '管理者新职责与新 KPI 实操手册', link: '/ai-org/manager-playbook' },
             { text: '↗ AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
+            { text: '↗ 小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
           ],
         },
         {

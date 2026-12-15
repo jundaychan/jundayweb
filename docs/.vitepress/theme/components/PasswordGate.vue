@@ -36,6 +36,14 @@ const inputRef = ref<HTMLInputElement | null>(null)
 
 const sectionCopy = computed(() => {
   const normalized = normalizeRoutePath(props.targetPath || '/content/')
+  if (normalized.startsWith('/ai-company-evolution')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · AI COMPANY EVOLUTION',
+      title: '小公司 AI 时代进化五律 · 私享访问',
+      subtitle:
+        '《小公司 AI 时代进化五律：从管理重构到商业破局的总纲》系统阐述先立秩序、重写小队、必改分钱、选准战场与 80/20 稳步跃迁五大铁律，并附互动五关自测诊断器，仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/ai-native-org')) {
     return {
       eyebrow: 'PRIVATE ACCESS · AI NATIVE ORG REPORT',

@@ -1,0 +1,1859 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="baiduspider" content="noindex, nofollow" />
+  <title>小公司 AI 时代进化五律：从管理重构到商业破局的总纲 | Junday</title>
+  <meta name="description" content="为 3–30 人小公司打造的 AI 时代进化总纲：先立秩序、重写小队、必改分钱、选准战场、80/20 稳步跃迁。内含 3 张原创概念图解与交互式五道生死关自测诊断器。" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap"
+  />
+  <script>
+    (function () {
+      try {
+        var k = 'junday-theme', v = localStorage.getItem(k);
+        if (v !== 'night' && v !== 'day') {
+          var vp = localStorage.getItem('vitepress-theme-appearance');
+          if (vp === 'dark') v = 'night';
+          else if (vp === 'light') v = 'day';
+          else {
+            var legacy = localStorage.getItem('mpm_theme') || localStorage.getItem('junday_editorial_theme_v3') || localStorage.getItem('junday_ps_theme_v1');
+            v = (legacy === 'night' || legacy === 'dark') ? 'night' : 'day';
+          }
+        }
+        var isNight = v === 'night';
+        localStorage.setItem(k, v);
+        localStorage.setItem('vitepress-theme-appearance', isNight ? 'dark' : 'light');
+        document.documentElement.classList.toggle('dark', isNight);
+        document.documentElement.setAttribute('data-theme', isNight ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+  :root {
+    --paper: #F9F6F0;
+    --card: #FFFDF9;
+    --subtle: #F1EAE0;
+    --warm: #F5ECE4;
+    --ink: #1C1A18;
+    --ink-2: #4B443D;
+    --muted: #82786D;
+    --red: #B8432E;
+    --red-dark: #8F2F1F;
+    --red-soft: #F3DFD9;
+    --ochre: #B56E24;
+    --ochre-soft: #F6E9D8;
+    --sage: #2D5A4C;
+    --sage-soft: #DFEBE6;
+    --border: #E4DBC9;
+    --border-strong: #CEC0AA;
+    --shadow-sm: 0 2px 8px rgba(28, 26, 24, 0.04);
+    --shadow-md: 0 10px 30px rgba(28, 26, 24, 0.06);
+    --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --radius: 10px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.82;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .progress {
+    position: fixed;
+    top: 0; left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--red), var(--ochre));
+    z-index: 130;
+    transition: width 0.08s linear;
+  }
+
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 96px 24px 96px;
+  }
+
+  /* 刊头 */
+  .masthead {
+    border-top: 3px solid var(--ink);
+    border-bottom: 1px solid var(--border-strong);
+    padding: 28px 0 32px;
+    margin-bottom: 30px;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--red);
+    margin-bottom: 16px;
+  }
+  .pill {
+    background: var(--red-soft);
+    color: var(--red-dark);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  .masthead h1 {
+    font-family: var(--serif);
+    font-size: clamp(30px, 4.5vw, 44px);
+    line-height: 1.24;
+    color: var(--ink);
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+  }
+  .masthead .lead {
+    font-size: 17px;
+    line-height: 1.75;
+    color: var(--ink-2);
+    max-width: 820px;
+  }
+
+  /* 极简章节导航 */
+  .toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 34px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc a {
+    font-size: 13.5px;
+    color: var(--ink-2);
+    text-decoration: none;
+    padding: 5px 11px;
+    border-radius: 6px;
+    background: var(--subtle);
+    font-weight: 500;
+    transition: all 0.15s;
+  }
+  .toc a:hover, .toc a.active {
+    background: var(--red);
+    color: #FFFDF9;
+  }
+
+  /* 总纲宣言框 */
+  .manifesto {
+    background: var(--ink);
+    color: #F9F6F0;
+    border-radius: var(--radius);
+    padding: 28px 30px;
+    margin-bottom: 36px;
+    box-shadow: var(--shadow-md);
+  }
+  .manifesto .kicker {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.12em;
+    color: #E4A08E;
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .manifesto .headline {
+    font-family: var(--serif);
+    font-size: clamp(19px, 2.4vw, 23px);
+    line-height: 1.55;
+    color: #FFFDF9;
+    margin-bottom: 14px;
+  }
+  .manifesto .sub {
+    font-size: 14.5px;
+    line-height: 1.72;
+    color: #D2C8BC;
+    margin: 0;
+  }
+  .manifesto .sub strong {
+    color: #FFFDF9;
+  }
+
+  /* 概念图框 */
+  .fig {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 20px 16px;
+    margin: 26px 0 34px;
+    box-shadow: var(--shadow-md);
+  }
+  .fig-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .fig-title { font-family: var(--serif); font-size: 16.5px; font-weight: 700; color: var(--ink); }
+  .fig-tag { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.05em; }
+  .svg-box { width: 100%; overflow-x: auto; }
+  .svg-box svg { display: block; width: 100%; height: auto; min-width: 660px; }
+  .fig-cap { margin-top: 12px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+
+  /* 每一律主区块 */
+  section.law {
+    margin-bottom: 64px;
+    scroll-margin-top: 96px;
+  }
+  .law-header {
+    border-top: 2.5px solid var(--ink);
+    padding-top: 18px;
+    margin-bottom: 20px;
+  }
+  .law-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--red);
+    margin-bottom: 8px;
+  }
+  .law-eyebrow .stage-chip {
+    background: var(--subtle);
+    color: var(--ink-2);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+  .law-header h2 {
+    font-family: var(--serif);
+    font-size: clamp(23px, 3.1vw, 31px);
+    line-height: 1.32;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .law-claim {
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--red-dark);
+    padding-left: 14px;
+    border-left: 3px solid var(--red);
+  }
+
+  p { margin-bottom: 14px; font-size: 15.5px; color: var(--ink-2); }
+  strong { color: var(--ink); font-weight: 600; }
+
+  /* 方法论底座块 */
+  .method-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin: 18px 0 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .box-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .lbl-ink { background: var(--subtle); color: var(--ink); }
+  .lbl-red { background: var(--red-soft); color: var(--red-dark); }
+  .lbl-sage { background: var(--sage-soft); color: var(--sage); }
+  .lbl-ochre { background: var(--ochre-soft); color: #8A5114; }
+
+  .method-box p:last-child { margin-bottom: 0; }
+
+  /* 正反案例双栏 */
+  .cases {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 18px 0 22px;
+  }
+  .case-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 19px 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .case-card.pro { background: #F7FAF8; border-color: #C4D8D1; }
+  .case-card.con { background: #FDF7F4; border-color: #E5C2B8; }
+  .case-card h3 {
+    font-family: var(--serif);
+    font-size: 17px;
+    color: var(--ink);
+    margin: 4px 0 9px;
+    line-height: 1.38;
+  }
+  .case-card p { font-size: 14px; line-height: 1.7; margin-bottom: 8px; }
+  .case-card p:last-child { margin-bottom: 0; }
+
+  /* 唯一硬动作 + 因果过渡 */
+  .action-strip {
+    background: var(--warm);
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid var(--ochre);
+    border-radius: var(--radius);
+    padding: 15px 20px;
+    margin: 18px 0 14px;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+  .bridge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    color: var(--muted);
+    padding: 10px 14px;
+    background: var(--subtle);
+    border-radius: 6px;
+    font-style: italic;
+  }
+  .bridge strong { color: var(--red-dark); font-style: normal; white-space: nowrap; }
+
+  /* 进化路线表 */
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0 26px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--card);
+    box-shadow: var(--shadow-sm);
+  }
+  table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 14px; }
+  th {
+    background: var(--subtle);
+    color: var(--ink);
+    font-weight: 700;
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 2px solid var(--border-strong);
+  }
+  td {
+    padding: 13px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--ink-2);
+    vertical-align: top;
+    line-height: 1.65;
+  }
+  tr:last-child td { border-bottom: none; }
+  tbody tr:hover td { background: #FAF5EC; }
+  td.hl { color: var(--red-dark); font-weight: 700; }
+  td.shl { color: var(--sage); font-weight: 600; }
+
+  /* 五道关自测器 */
+  .diag {
+    background: var(--card);
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin: 34px 0 20px;
+    box-shadow: var(--shadow-md);
+    scroll-margin-top: 96px;
+  }
+  .diag-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .diag-head h3 { font-family: var(--serif); font-size: 19px; color: var(--ink); }
+  .diag-list { display: grid; gap: 10px; margin-bottom: 18px; }
+  .diag-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s;
+    user-select: none;
+  }
+  .diag-row:hover { border-color: var(--red); }
+  .diag-row.checked { background: #FDF7F4; border-color: var(--red); }
+  .diag-row input { margin-top: 4px; accent-color: var(--red); width: 16px; height: 16px; flex-shrink: 0; }
+  .diag-row span { font-size: 14px; color: var(--ink-2); line-height: 1.55; }
+  .diag-row strong { color: var(--ink); }
+  .diag-out {
+    background: var(--ink);
+    color: #F9F6F0;
+    border-radius: 8px;
+    padding: 18px 20px;
+  }
+  .diag-out .stage {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: #E4A08E;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .diag-out .msg { font-size: 14.5px; line-height: 1.7; color: #EFE8DE; }
+
+  /* 参考文献 */
+  .refs {
+    margin-top: 48px;
+    padding-top: 22px;
+    border-top: 2px solid var(--ink);
+  }
+  .refs h3 { font-family: var(--serif); font-size: 17.5px; margin-bottom: 12px; color: var(--ink); }
+  .refs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px 22px;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  .footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  @media (max-width: 780px) {
+    .cases, .refs-grid { grid-template-columns: 1fr; }
+    .manifesto { padding: 22px 20px; }
+  }
+
+  /* ============================================================
+     Junday Journal 全站统一变量、悬浮玻璃药丸顶栏与日/夜刊主题适配
+     ============================================================ */
+  :root {
+    --jd-font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+    --jd-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    --jd-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --bg-page: #F9F7F2;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F1EAE0;
+    --text-primary: #171614;
+    --text-secondary: #5E5A53;
+    --text-muted: #8A847A;
+    --border-soft: rgba(23, 22, 20, 0.10);
+    --border-strong-alpha: rgba(23, 22, 20, 0.20);
+    --ring-elevated: 0 0 0 1px rgba(23, 22, 20, 0.12), 0 16px 38px -16px rgba(23, 22, 20, 0.14);
+    --brand: #B84A39;
+    --brand-soft: rgba(184, 74, 57, 0.10);
+    --pill-bg: rgba(249, 247, 242, 0.84);
+    --pill-border: rgba(23, 22, 20, 0.12);
+    --pill-shadow: 0 12px 34px rgba(23, 22, 20, 0.09);
+    --nav-height: 76px;
+  }
+
+  html.dark,
+  [data-theme="dark"] {
+    --bg-page: #0E0F11;
+    --bg-surface: #1C1D20;
+    --bg-subtle: #1D1F24;
+    --text-primary: #F3EFE6;
+    --text-secondary: #A49E94;
+    --text-muted: #7C776E;
+    --border-soft: rgba(249, 247, 242, 0.10);
+    --border-strong-alpha: rgba(249, 247, 242, 0.20);
+    --ring-elevated: 0 0 0 1px rgba(249, 247, 242, 0.14), 0 18px 42px -14px rgba(0, 0, 0, 0.65);
+    --brand: #D9624F;
+    --brand-soft: rgba(217, 98, 79, 0.16);
+    --pill-bg: rgba(23, 24, 27, 0.84);
+    --pill-border: rgba(249, 247, 242, 0.13);
+    --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
+
+    /* 原报告变量夜刊适配 */
+    --paper: #0E0F11;
+    --card: #16171B;
+    --subtle: #1D1F24;
+    --warm: #211C19;
+    --ink: #F3EFE6;
+    --ink-2: #B9B2A7;
+    --muted: #8A847A;
+    --red: #D9624F;
+    --red-dark: #F08A78;
+    --red-soft: rgba(217, 98, 79, 0.18);
+    --ochre: #E5A93C;
+    --ochre-soft: rgba(229, 169, 60, 0.18);
+    --sage: #58B88E;
+    --sage-soft: rgba(88, 184, 142, 0.18);
+    --border: rgba(243, 239, 230, 0.12);
+    --border-strong: rgba(243, 239, 230, 0.22);
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.32);
+    --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.46);
+  }
+
+  html {
+    scroll-padding-top: 96px;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  /* 胶片微噪点层 */
+  .film-grain-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    pointer-events: none;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  [data-theme="dark"] .film-grain-overlay {
+    opacity: 0.04;
+  }
+
+  /* 全站统一居中悬浮磨砂玻璃药丸顶栏（7 项锁死 54px） */
+  .floating-pill-header {
+    position: fixed;
+    top: 16px;
+    left: 0;
+    right: 0;
+    z-index: 120;
+    display: flex;
+    justify-content: center;
+    padding: 0 16px;
+    pointer-events: none;
+  }
+
+  .glass-pill-nav {
+    pointer-events: all;
+    width: min(1080px, calc(100vw - 24px));
+    max-width: 1080px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 10px 0 12px;
+    border-radius: 999px;
+    background: var(--pill-bg);
+    border: 1px solid var(--pill-border);
+    box-shadow: var(--pill-shadow);
+    backdrop-filter: blur(18px) saturate(150%);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    font-family: var(--jd-font-sans);
+  }
+
+  .pill-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--text-primary);
+    padding: 4px 8px 4px 4px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
+
+  .seal-logo {
+    --seal-bg: #171614;
+    --seal-ring: transparent;
+    --seal-ring-width: 0px;
+    --seal-body: #F9F7F2;
+    --seal-scarf: #B84A39;
+    --seal-scarf-hover: #D45843;
+    --seal-scarf-tail: #983526;
+    --seal-scarf-tail-hover: #B84533;
+    --seal-face: #171614;
+    --seal-glint: #F9F7F2;
+
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(23, 22, 20, 0.14);
+    transition: transform 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  [data-theme="dark"] .seal-logo,
+  .dark .seal-logo {
+    --seal-bg: #1C1D20;
+    --seal-ring: rgba(243, 239, 230, 0.34);
+    --seal-ring-width: 1.6px;
+    --seal-body: #F3EFE6;
+    --seal-scarf: #E26650;
+    --seal-scarf-hover: #F27862;
+    --seal-scarf-tail: #BD4B38;
+    --seal-scarf-tail-hover: #D45A45;
+    --seal-face: #141517;
+    --seal-glint: #FFFFFF;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.42);
+  }
+
+  .seal-logo svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .seal-logo .seal-badge {
+    fill: var(--seal-bg);
+    stroke: var(--seal-ring);
+    stroke-width: var(--seal-ring-width);
+    transition: fill 0.28s ease, stroke 0.28s ease;
+  }
+
+  .seal-logo .seal-character {
+    transform-box: fill-box;
+    transform-origin: 54% 58%;
+    transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .seal-logo .seal-body { fill: var(--seal-body); transition: fill 0.28s ease; }
+  .seal-logo .seal-scarf { fill: var(--seal-scarf); transition: fill 0.24s ease; }
+  .seal-logo .seal-scarf-tail { fill: var(--seal-scarf-tail); transition: fill 0.24s ease; }
+  .seal-logo .seal-face { fill: var(--seal-face); transition: fill 0.28s ease; }
+  .seal-logo .seal-glint { fill: var(--seal-glint); }
+
+  .pill-logo:hover .seal-logo { transform: scale(1.05); }
+  .pill-logo:hover .seal-logo .seal-character { transform: rotate(-6deg) translateY(-0.5px); }
+  .pill-logo:hover .seal-logo .seal-scarf { fill: var(--seal-scarf-hover); }
+  .pill-logo:hover .seal-logo .seal-scarf-tail { fill: var(--seal-scarf-tail-hover); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seal-logo,
+    .seal-logo .seal-character { transition: none !important; }
+    .pill-logo:hover .seal-logo,
+    .pill-logo:hover .seal-logo .seal-character { transform: none !important; }
+  }
+
+  .logo-text {
+    font-family: var(--jd-font-serif);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1;
+  }
+
+  .pill-links {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    flex-wrap: nowrap;
+  }
+
+  .pill-link {
+    display: inline-flex;
+    align-items: center;
+    height: 34px;
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 0 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: color 0.2s ease, background-color 0.2s ease;
+  }
+
+  @media (max-width: 1120px) and (min-width: 861px) {
+    .glass-pill-nav { gap: 6px; padding: 0 8px 0 10px; }
+    .pill-links { gap: 1px; }
+    .pill-link { font-size: 13px; padding: 0 8px; }
+  }
+
+  .pill-link:hover {
+    color: var(--text-primary);
+    background: rgba(23, 22, 20, 0.06);
+  }
+
+  [data-theme="dark"] .pill-link:hover {
+    color: #FFFFFF;
+    background: rgba(249, 247, 242, 0.08);
+  }
+
+  .pill-link.is-active {
+    color: var(--brand);
+    background: var(--brand-soft);
+    font-weight: 600;
+  }
+
+  [data-theme="dark"] .pill-link.is-active {
+    color: #D9624F;
+  }
+
+  .pill-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .theme-switch-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong-alpha);
+    background: transparent;
+    color: var(--text-primary);
+    font-family: var(--jd-font-sans);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .theme-switch-btn:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+    background: var(--brand-soft);
+  }
+
+  .pill-mobile-menu {
+    display: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border-strong-alpha);
+    background: transparent;
+    color: var(--text-primary);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .pill-mobile-menu span {
+    display: block;
+    width: 14px;
+    height: 1.5px;
+    background: currentColor;
+    border-radius: 2px;
+  }
+
+  .mobile-nav-drawer {
+    display: none;
+    position: fixed;
+    top: 76px;
+    left: 16px;
+    right: 16px;
+    z-index: 119;
+    padding: 12px;
+    border-radius: 20px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-strong-alpha);
+    box-shadow: var(--ring-elevated);
+    flex-direction: column;
+    gap: 4px;
+    font-family: var(--jd-font-sans);
+  }
+
+  .mobile-nav-drawer.is-open {
+    display: flex;
+  }
+
+  .mobile-nav-drawer a {
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .mobile-nav-drawer a.is-active {
+    color: var(--brand);
+    background: var(--brand-soft);
+  }
+
+  /* 顶栏下方独立「锁定退出」与专栏定位副条 */
+  .hero-meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 12px;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-soft);
+    font-family: var(--jd-font-mono);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    letter-spacing: 0.06em;
+  }
+
+  .hero-meta-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .back-home-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--border-soft);
+    background: var(--bg-surface);
+    font-family: var(--jd-font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .back-home-pill:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+  }
+
+  .back-home-pill.is-accent {
+    color: var(--brand);
+    border-color: rgba(184, 74, 57, 0.32);
+    background: var(--brand-soft);
+  }
+
+  .back-home-pill.is-accent:hover {
+    border-color: var(--brand);
+  }
+
+  /* 夜刊模式卡片、宣言框、表格与 SVG 图解可读性保护 */
+  [data-theme="dark"] .manifesto,
+  [data-theme="dark"] .diag-out {
+    background: #1A1B20;
+    border: 1px solid rgba(243, 239, 230, 0.14);
+    color: #F3EFE6;
+  }
+
+  [data-theme="dark"] .case-card.pro {
+    background: rgba(88, 184, 142, 0.10);
+    border-color: rgba(88, 184, 142, 0.32);
+  }
+
+  [data-theme="dark"] .case-card.con {
+    background: rgba(217, 98, 79, 0.10);
+    border-color: rgba(217, 98, 79, 0.34);
+  }
+
+  [data-theme="dark"] .diag-row.checked {
+    background: rgba(217, 98, 79, 0.14);
+    border-color: var(--red);
+  }
+
+  [data-theme="dark"] .lbl-ochre {
+    color: #F2C26B;
+  }
+
+  [data-theme="dark"] tbody tr:hover td {
+    background: rgba(243, 239, 230, 0.04);
+  }
+
+  [data-theme="dark"] .svg-box {
+    background: #F9F6F0;
+    border-radius: 8px;
+    padding: 10px;
+    filter: brightness(0.93) contrast(0.99);
+  }
+
+  @media (max-width: 860px) {
+    .pill-links {
+      display: none;
+    }
+    .pill-mobile-menu {
+      display: inline-flex;
+    }
+    .theme-label {
+      display: none;
+    }
+    .theme-switch-btn {
+      padding: 0 9px;
+    }
+  }
+
+  @media (max-width: 820px) {
+    .wrap {
+      padding: 86px 16px 72px;
+    }
+    .hero-meta-bar {
+      font-size: 11px;
+    }
+  }
+  </style>
+</head>
+<body>
+  <div class="film-grain-overlay" aria-hidden="true"></div>
+  <div class="progress" id="pbar"></div>
+
+  <!-- 全站统一居中悬浮磨砂玻璃药丸顶栏（Floating Glass Pill Nav） -->
+  <header class="floating-pill-header">
+    <nav class="glass-pill-nav" aria-label="全站主导航">
+      <a class="pill-logo" href="/" aria-label="返回 Junday 首页">
+        <span class="seal-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="30" height="30" fill="none" focusable="false">
+            <circle class="seal-badge" cx="32" cy="32" r="30" />
+            <g class="seal-character">
+              <g transform="translate(32 32) scale(1.04) translate(-32 -32)">
+                <path class="seal-body" d="M13.8 34.0C16.6 33.1 19.8 35.0 21.8 37.8C24.8 37.5 27.3 36.4 29.2 34.7C25.5 33.3 23.1 30.0 23.1 25.8C23.1 19.6 27.4 15.1 34.1 15.1C42.3 15.1 48.3 22.0 48.3 31.6C48.3 42.7 40.9 49.5 30.1 49.5C21.5 49.5 16.4 46.2 15.8 41.3C13.6 39.4 12.4 36.1 13.8 34.0Z" />
+                <path class="seal-scarf-tail" d="M40.6 32.6C43.3 33.2 45.6 35.4 46.7 39.0C45.0 40.2 42.9 40.5 41.2 39.7C40.7 37.6 40.3 35.1 40.6 32.6Z" />
+                <path class="seal-scarf" d="M27.4 31.4C32.3 33.5 38.8 33.4 44.2 30.5C45.1 32.5 45.3 34.6 44.7 36.4C38.8 39.2 31.8 38.9 26.3 36.3C26.4 34.5 26.8 32.8 27.4 31.4Z" />
+                <circle class="seal-face" cx="33.1" cy="22.9" r="2.4" />
+                <circle class="seal-glint" cx="33.85" cy="22.1" r="0.78" />
+                <ellipse class="seal-face" cx="27.3" cy="25.7" rx="1.95" ry="1.42" />
+              </g>
+            </g>
+          </svg>
+        </span>
+        <span class="logo-text">Junday</span>
+      </a>
+
+      <div class="pill-links">
+        <a href="/" class="pill-link">首页</a>
+        <a href="/guide/" class="pill-link is-active" aria-current="page">AI 研究</a>
+        <a href="/strategy/" class="pill-link">战略研究</a>
+        <a href="/product-selection" class="pill-link">选品与爆品</a>
+        <a href="/consumer/" class="pill-link">消费者研究</a>
+        <a href="/content-science" class="pill-link">内容科学</a>
+        <a href="/brand/" class="pill-link">品牌研究</a>
+      </div>
+
+      <div class="pill-actions">
+        <button class="theme-switch-btn" id="themeToggle" type="button" aria-label="切换日刊或夜刊主题">
+          <span id="themeIcon" style="display:inline-flex;align-items:center;"></span>
+          <span id="themeText" class="theme-label">日刊</span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="pill-mobile-menu" aria-label="展开全站导航" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
+    <a href="/">首页</a>
+    <a href="/guide/">AI 研究 · 商业指南总览</a>
+    <a href="/ai-org/">AI 研究 · 组织与工具哲学（8 篇）</a>
+    <a href="/ai-native-org">AI Native 组织全景深度报告（私享）</a>
+    <a href="/ai-company-evolution" class="is-active">小公司 AI 时代进化五律（私享）</a>
+    <a href="/strategy/">战略研究 · 23 篇知识库</a>
+    <a href="/product-selection">选品与爆品 · 选品量化体检</a>
+    <a href="/consumer/">消费者研究 · 12 篇行为心理与定量验证</a>
+    <a href="/content-science">内容科学</a>
+    <a href="/brand/">品牌研究 · 10 篇资产手册</a>
+  </nav>
+
+  <main class="wrap">
+    <!-- 顶栏下方独立「锁定退出」与专栏副条 -->
+    <div class="hero-meta-bar">
+      <span>专栏 01 · AI 研究 · 私享深度总纲 ｜ JUNDAY · AI 驱动的消费品创新公司</span>
+      <div class="hero-meta-actions">
+        <a href="/ai-org/" class="back-home-pill is-accent">进入 AI 组织哲学 8 篇专栏 →</a>
+        <a href="/ai-native-org" class="back-home-pill">AI Native 全景报告</a>
+        <button type="button" id="gateLockBtn" class="back-home-pill" aria-label="锁定并退出私享访问">
+          <svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true">
+            <rect x="4" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.6" />
+            <path d="M7 9V6.8a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <span>锁定退出</span>
+        </button>
+        <a href="/" class="back-home-pill">← 返回首页</a>
+      </div>
+    </div>
+
+  <!-- 刊头 -->
+  <header class="masthead">
+    <div class="meta">
+      <span class="pill">COMPANY EVOLUTION MANIFESTO · 2025–2026</span>
+      <span>FIVE LAWS FOR AI-ERA SMALL COMPANIES</span>
+    </div>
+    <h1>小公司 AI 时代进化五律</h1>
+    <p class="lead">
+      不堆砌零散的工具清单，也不照搬大厂的官僚转型报告。这篇总纲只立 <strong>5 条经得起推敲、环环相扣的铁律</strong>——每一条都有真实正反案例与底层方法论撑腰，按严格先后顺序回答一个核心问题：<strong>一家 3–30 人的小公司，到底怎么一步步长成 AI 时代的高利润物种？</strong>
+    </p>
+  </header>
+
+  <!-- 导航 -->
+  <nav class="toc" aria-label="五律导航">
+    <a href="#law1">第一律 · 先立秩序</a>
+    <a href="#law2">第二律 · 重写小队</a>
+    <a href="#law3">第三律 · 必改分钱</a>
+    <a href="#law4">第四律 · 选准战场</a>
+    <a href="#law5">第五律 · 稳步跃迁</a>
+    <a href="#selfcheck">五关自测</a>
+  </nav>
+
+  <!-- 总纲宣言 -->
+  <div class="manifesto">
+    <div class="kicker">MASTER THESIS · 全篇唯一总纲</div>
+    <div class="headline">
+      决定小公司生死的，不是谁先买到最贵的模型，而是能不能按顺序打穿五道生死关：<br>
+      先立秩序 → 再改组织 → 立改分钱 → 选准战场 → 80/20 稳步跃迁。
+    </div>
+    <p class="sub">
+      <strong>顺序一旦颠倒，步步皆坑：</strong>没立秩序就上 Agent，只会以 100 倍速度批量造垃圾；没改组织就喊提效，旧科层瞬间吞掉红利；没改分钱就推自动化，员工一定会暗中抵制；没把杠杆砸进有壁垒的新战场，内部效率越高、在红海里死得越快。
+    </p>
+  </div>
+
+  <!-- 图 1：总纲五律因果链全景图 -->
+  <div class="fig">
+    <div class="fig-head">
+      <div class="fig-title">图 1 · 小公司 AI 时代进化总纲：五律因果链与 L1→L5 跃迁坐标</div>
+      <div class="fig-tag">MASTER CAUSAL CHAIN · ORDER MATTERS</div>
+    </div>
+    <div class="svg-box">
+      <svg viewBox="0 0 900 268" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="小公司AI时代进化五律因果链全景图">
+        <defs>
+          <marker id="ar-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8432E"/>
+          </marker>
+        </defs>
+
+        <!-- 五张递进卡片 -->
+        <!-- 1 -->
+        <rect x="10" y="24" width="158" height="170" rx="8" fill="#FFFDF9" stroke="#CFC2AE" stroke-width="1.3"/>
+        <rect x="10" y="24" width="158" height="30" rx="8" fill="#F1EAE0"/>
+        <text x="89" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#1C1A18">LAW 01 · L1→L2</text>
+        <text x="89" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1C1A18">先立秩序</text>
+        <text x="89" y="98" text-anchor="middle" font-size="11" fill="#4B443D">经验变成 Spec 与</text>
+        <text x="89" y="114" text-anchor="middle" font-size="11" fill="#4B443D">共享 Context 底座</text>
+        <line x1="24" y1="130" x2="154" y2="130" stroke="#E4DBC9"/>
+        <text x="89" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
+        <text x="89" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">百倍速造垃圾与</text>
+        <text x="89" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">陷入单机陷阱</text>
+
+        <line x1="168" y1="108" x2="188" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
+
+        <!-- 2 -->
+        <rect x="191" y="24" width="158" height="170" rx="8" fill="#FFFDF9" stroke="#CFC2AE" stroke-width="1.3"/>
+        <rect x="191" y="24" width="158" height="30" rx="8" fill="#F5E8D7"/>
+        <text x="270" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#8A5114">LAW 02 · L2→L3</text>
+        <text x="270" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1C1A18">重写小队</text>
+        <text x="270" y="98" text-anchor="middle" font-size="11" fill="#4B443D">3–5 人+N Agent</text>
+        <text x="270" y="114" text-anchor="middle" font-size="11" fill="#4B443D">招人熔断 + 三阶护栏</text>
+        <line x1="205" y1="130" x2="335" y2="130" stroke="#E4DBC9"/>
+        <text x="270" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
+        <text x="270" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">旧审批“驯化AI”</text>
+        <text x="270" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">效率红利全内耗</text>
+
+        <line x1="349" y1="108" x2="369" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
+
+        <!-- 3 -->
+        <rect x="372" y="24" width="158" height="170" rx="8" fill="#FDF7F4" stroke="#B8432E" stroke-width="1.6"/>
+        <rect x="372" y="24" width="158" height="30" rx="8" fill="#B8432E"/>
+        <text x="451" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#FFFDF9">LAW 03 · 利润拐点</text>
+        <text x="451" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#8F2F1F">必改分钱</text>
+        <text x="451" y="98" text-anchor="middle" font-size="11" fill="#4B443D">高底薪 + 10–20%</text>
+        <text x="451" y="114" text-anchor="middle" font-size="11" fill="#4B443D">经营净利季度分润</text>
+        <line x1="386" y1="130" x2="516" y2="130" stroke="#E5C2B8"/>
+        <text x="451" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
+        <text x="451" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">员工怕丢饭碗</text>
+        <text x="451" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">转型阳奉阴违</text>
+
+        <line x1="530" y1="108" x2="550" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
+
+        <!-- 4 -->
+        <rect x="553" y="24" width="158" height="170" rx="8" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.4"/>
+        <rect x="553" y="24" width="158" height="30" rx="8" fill="#2D5A4C"/>
+        <text x="632" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#FFFDF9">LAW 04 · L4→L5</text>
+        <text x="632" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#2D5A4C">选准战场</text>
+        <text x="632" y="98" text-anchor="middle" font-size="11" fill="#4B443D">AI 消费品软硬闭环</text>
+        <text x="632" y="114" text-anchor="middle" font-size="11" fill="#4B443D">或垂直结果付费</text>
+        <line x1="567" y1="130" x2="697" y2="130" stroke="#C4D8D1"/>
+        <text x="632" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
+        <text x="632" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">白牌两周抄穿</text>
+        <text x="632" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">或被大厂吞噬</text>
+
+        <line x1="711" y1="108" x2="731" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
+
+        <!-- 5 -->
+        <rect x="734" y="24" width="156" height="170" rx="8" fill="#1C1A18"/>
+        <rect x="734" y="24" width="156" height="30" rx="8" fill="#322E2A"/>
+        <text x="812" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#E4A08E">LAW 05 · 节奏总控</text>
+        <text x="812" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF9">稳步跃迁</text>
+        <text x="812" y="98" text-anchor="middle" font-size="11" fill="#D5CBBF">80% 守现金流主场</text>
+        <text x="812" y="114" text-anchor="middle" font-size="11" fill="#D5CBBF">20% 逐关真单验证</text>
+        <line x1="748" y1="130" x2="876" y2="130" stroke="#45403A"/>
+        <text x="812" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E4A08E">跳过此关的后果：</text>
+        <text x="812" y="167" text-anchor="middle" font-size="10.5" fill="#B5ABA0">盲目 All in 休克</text>
+        <text x="812" y="182" text-anchor="middle" font-size="10.5" fill="#B5ABA0">现金流断裂出局</text>
+
+        <!-- 底部跨度说明条 -->
+        <rect x="10" y="214" width="520" height="36" rx="6" fill="#F5ECE4" stroke="#E4DBC9"/>
+        <text x="270" y="237" text-anchor="middle" font-size="12" font-weight="700" fill="#8F2F1F">前三律解决“修内功”：把一家 10 人小公司改造成 50 人战力的高毛利引擎</text>
+        <rect x="553" y="214" width="337" height="36" rx="6" fill="#DFEBE6" stroke="#C4D8D1"/>
+        <text x="721" y="237" text-anchor="middle" font-size="12" font-weight="700" fill="#2D5A4C">后两律解决“打胜仗”：把战力砸向有复利的真战场</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 第一律 -->
+  <!-- ========================================================= -->
+  <section class="law" id="law1">
+    <div class="law-header">
+      <div class="law-eyebrow">
+        <span>LAW 01 · 破局前提</span>
+        <span class="stage-chip">跨越 L1 → L2</span>
+      </div>
+      <h2>不要急着上工具：先把“脑子里的模糊经验”，变成“机器可读的秩序”</h2>
+      <div class="law-claim">
+        锐评：AI 不是来替你解决管理混乱的，它是把你的标准放大 100 倍的机器——标准清晰，它放大 100 倍利润；标准模糊，它以 100 倍速度制造垃圾与返工。
+      </div>
+    </div>
+
+    <div class="method-box">
+      <span class="box-label lbl-ink">底层方法论 · 泰勒标准化的重生 + 单机陷阱诊断</span>
+      <p>
+        很多人误以为工业时代的“标准化管理”过时了，恰恰相反：<strong>沃顿商学院教授 Ethan Mollick 指出，70% 企业停留在“Single-Player Trap（单机陷阱）”</strong>——给每个员工买大模型账号，各自聊对话框。个人看起来快了一点，但经验全锁在个人聊天记录里，人走茶凉，公司利润表纹丝不动。
+      </p>
+      <p>
+        真正的解法，是把工业时代的泰勒标准化与丰田质检，重写为 AI 时代的三件套：<strong>Spec（把任务边界、禁止项与验收标准书面化）</strong>、<strong>Context Engineering（企业即文档：把产品、客户差评、踩坑教训建成全员和 Agent 共用的上下文库）</strong>、<strong>Evals（把老专家的“好坏直觉”写成可自动检验的评测标尺）</strong>。
+      </p>
+    </div>
+
+    <div class="cases">
+      <div class="case-card con">
+        <span class="box-label lbl-red">反面铁证 · 70% 企业的“单机空转”与 Vibe Coding 地狱</span>
+        <h3>全员买了账号，为何 80% 拿不到利润增长？</h3>
+        <p>
+          McKinsey 与 BCG 2025–2026 联合实证显示：超过 <strong>70%–80%</strong> 的企业已引入生成式 AI，但仅有约 <strong>20%</strong> 真正重写了标准与工作流的企业获得了显著 EBIT（息税前利润）提升。
+        </p>
+        <p>
+          软件行业同样踩过巨坑：早期团队流行无约束的“Vibe Coding（随手 Prompt 写代码）”，代码产量暴涨，但代码审查与修 Bug 的时间爆炸式反超，最终整体交付反而变慢。
+        </p>
+      </div>
+      <div class="case-card pro">
+        <span class="box-label lbl-sage">正面标杆 · OpenAI / Anthropic / Linear 的 Spec-Driven 秩序</span>
+        <h3>先写清 1 页规范，再让 Agent 干 100 倍的活</h3>
+        <p>
+          一线 AI Native 团队（如 OpenAI、Anthropic、Linear）彻底反转了工作流：不再让员工写含糊工单，而是先由资深人类写清 <strong>Markdown Spec（数据契约、边界条件、安全红线）</strong>，并把代码库和业务知识按“大模型易读”结构重构（Repository as a Prompt）。
+        </p>
+        <p>
+          结果是：Agent 接单自动执行、先过自动化 Evals 语义评测、合格再交人类终审。<strong>小公司没有历史包袱，反而比大厂快 10 倍建成这份共享秩序。</strong>
+        </p>
+      </div>
+    </div>
+
+    <div class="action-strip">
+      <strong>小公司第一律唯一硬动作：</strong>由老板（一号位）亲手牵头，用两周时间建立全公司唯一的<strong>共享上下文库（产品真卖点、高频客诉、选品/设计红线、踩坑复盘）</strong>，并挑出最耗人工的 2 条高频流程，强制固化成统一 Spec 与质检标准。
+    </div>
+    <div class="bridge">
+      <strong>因果衔接 →</strong> 当共享秩序和标准流跑通后，你会立刻撞上第二堵墙：AI 1 分钟干完的活，卡在旧部门墙和审批流里等了三天——这就逼出了第二律。
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 第二律 -->
+  <!-- ========================================================= -->
+  <section class="law" id="law2">
+    <div class="law-header">
+      <div class="law-eyebrow">
+        <span>LAW 02 · 组织重写</span>
+        <span class="stage-chip">跨越 L2 → L3</span>
+      </div>
+      <h2>别在旧金字塔里“塞 AI”：用“3–5 人混合小队 + 招人熔断令”重写最小执行单元</h2>
+      <div class="law-claim">
+        锐评：把 AI 硬塞进旧科层、旧部门墙里，叫做“驯化 AI”——你用人类官僚的速度，亲手阉割了 AI 十倍的杠杆。
+      </div>
+    </div>
+
+    <div class="method-box">
+      <span class="box-label lbl-ink">底层方法论 · Frontier Firm 演进 + 最小执行单元重构 + 三阶护栏</span>
+      <p>
+        传统公司之所以有五六层管理、有“产品部/运营部/客服部”的森严壁垒，本质是<strong>格拉丘纳斯管理跨度限制</strong>（一个人最多盯 6–10 个人，信息靠中层层层传话）。在微软《2025 Work Trend Index》定义的 <strong>Frontier Firm（前沿企业）</strong> 中，中层“传话与汇表”被共享上下文和 Agent 接管，企业的最小作战单元重写为 <strong>3–5 名高密度人类 + N 个专用 Agent 的端到端小队（Mission Pod）</strong>。
+      </p>
+      <p>
+        风控不再靠领导熬夜签字，而是写成<strong>三阶权限护栏（Approval Ladder）</strong>：<strong>Tier 1 只读洞察</strong>（全自主巡检/抓差评）→ <strong>Tier 2 草稿方案</strong>（一键人审定品味）→ <strong>Tier 3 资金与生产执行</strong>（绑死预算上限与自动回滚）。
+      </p>
+    </div>
+
+    <div class="cases">
+      <div class="case-card pro">
+        <span class="box-label lbl-sage">正面标杆 · Shopify 招人熔断令 &amp; Cursor / Midjourney 极致小队</span>
+        <h3>“申请新增任何编制前，先证明 AI 做不到”</h3>
+        <p>
+          2025 年，Shopify CEO <strong>Tobi Lütke</strong> 在全员信中立下硬规矩：任何团队想加人（HC），必须先证明为什么不能用 AI 和现有小队完成。这条铁律直接切断了组织膨胀惯性。
+        </p>
+        <p>
+          结果差距是量级式的：传统上市 SaaS 人均 ARR 仅 <strong>$300K–$400K</strong>；而采用高密度小队的 <strong>Cursor</strong> 跑出 <strong>$3.3M–$6.7M+</strong> 人均 ARR，<strong>Midjourney</strong> 更以极小团队冲出 <strong>$3M–$12.5M+</strong>；在电商界，5–8 人混合小队已能通过六大业务 Agent 运转过去 30–50 人的多店铺矩阵。
+        </p>
+      </div>
+      <div class="case-card con">
+        <span class="box-label lbl-red">反面铁证 · Klarna 激进“零人工”回调的深刻教训</span>
+        <h3>AI Native 不是裁光人类，而是重划人机边界</h3>
+        <p>
+          瑞典金融巨头 <strong>Klarna</strong> 曾因用 AI 替代相当于 700 名全职客服的工作量轰动全球，但很快在复杂争议和高情感诉求场景中遭遇体验滑坡，最终不得不<strong>重新回调招聘人类客服</strong>。
+        </p>
+        <p>
+          <strong>铁律边界：</strong>AI 吃掉的是 <strong>80% 标准化、高并发执行</strong>；人类必须死守 <strong>20% 关键高地</strong>——定义问题、审美把关、建立情感信任与极端异常兜底。
+        </p>
+      </div>
+    </div>
+
+    <div class="action-strip">
+      <strong>小公司第二律唯一硬动作：</strong>立即施行<strong>“招人熔断令”</strong>（暂停一切机械执行岗招聘），同时从现有骨干中抽 3–5 人打破部门墙，组建公司第一个端到端<strong>样板间混合小队</strong>，配齐三阶权限护栏独立闭环一条业务线。
+    </div>
+    <div class="bridge">
+      <strong>因果衔接 →</strong> 小队画好了、工具配齐了，但往往跑两个月就卡壳——因为只要利益没改，最懂业务的老员工反而最怕把自己的经验教给 AI。这就必须立刻打穿第三律。
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 第三律 -->
+  <!-- ========================================================= -->
+  <section class="law" id="law3">
+    <div class="law-header">
+      <div class="law-eyebrow">
+        <span>LAW 03 · 人性破冰</span>
+        <span class="stage-chip">真正的利润拐点</span>
+      </div>
+      <h2>工具的普及是免费的，秩序的重建是昂贵的：不改“分钱机制”，转型必烂尾</h2>
+      <div class="law-claim">
+        锐评：如果员工用 AI 把自己效率提升 5 倍，换来的不是收入暴涨而是“加活或裁员焦虑”，正常人一定会消极抵制甚至暗中破坏自动化。
+      </div>
+    </div>
+
+    <div class="method-box">
+      <span class="box-label lbl-ink">底层方法论 · 激励相容原理（Incentive Compatibility）</span>
+      <p>
+        2026 年最新组织调研揭示了最残酷的现实：<strong>超过 70% 的企业没有把 AI 纳入绩效体系，敢于因 AI 调整评级、奖金和分润的企业仅占约四分之一。</strong> 传统薪酬是按“人头 × 工时 × 管理层级”定薪——这种旧制度天生惩罚自动化（把团队从 10 人缩成 3 人，中层反而丢了管理头衔）。
+      </p>
+      <p>
+        AI 时代的分钱底层逻辑必须倒转：<strong>把 AI 省下来的人头预算（Headcount Budget）拿出一大部分，通过“高底薪 + 净利润分润池”直接回馈给建起自动化系统的核心小队</strong>，让员工的个人财富与公司 AI 杠杆率完全同向绑定。
+      </p>
+    </div>
+
+    <!-- 图 2：组织与分钱双轮驱动图 -->
+    <div class="fig">
+      <div class="fig-head">
+        <div class="fig-title">图 2 · 组织重写与分钱激励双轮引擎（破解“员工抵触 AI”的人性死结）</div>
+        <div class="fig-tag">INCENTIVE COMPATIBILITY · COMPENSATION ARCHITECTURE</div>
+      </div>
+      <div class="svg-box">
+        <svg viewBox="0 0 900 284" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="组织重写与分钱激励双轮引擎图解">
+          <!-- 左：旧死结 -->
+          <rect x="12" y="14" width="386" height="254" rx="10" fill="#FDF7F4" stroke="#E5C2B8" stroke-width="1.3"/>
+          <text x="32" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#8F2F1F">旧分钱死结（70% 转型烂尾的根源）</text>
+
+          <rect x="32" y="60" width="346" height="44" rx="6" fill="#FFFDF9" stroke="#E5C2B8"/>
+          <text x="205" y="80" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1C1A18">老板行政施压：“全员必须用 AI 提效”</text>
+          <text x="205" y="96" text-anchor="middle" font-size="10.5" fill="#82786D">薪酬仍按考勤、工时、带多少人头算</text>
+
+          <text x="205" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#B8432E">↓</text>
+
+          <rect x="32" y="129" width="346" height="50" rx="6" fill="#F3DFD9"/>
+          <text x="205" y="150" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8F2F1F">理性员工的真实心理博弈</text>
+          <text x="205" y="168" text-anchor="middle" font-size="11" fill="#4B443D">“我把经验写成 Agent，明年我就没价值被裁了”</text>
+
+          <text x="205" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#B8432E">↓</text>
+
+          <rect x="32" y="204" width="346" height="46" rx="6" fill="#1C1A18"/>
+          <text x="205" y="224" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFDF9">结局：藏私不共享 · 表面应付 · 转型彻底烂尾</text>
+          <text x="205" y="241" text-anchor="middle" font-size="10.5" fill="#D5CBBF">典型警示：纯行政强压易引发组织反弹</text>
+
+          <!-- 右：新飞轮 -->
+          <rect x="418" y="14" width="470" height="254" rx="10" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.4"/>
+          <text x="438" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2D5A4C">AI Native 分钱飞轮（小公司 5–20 人实操公式）</text>
+
+          <rect x="438" y="58" width="208" height="74" rx="7" fill="#FFFDF9" stroke="#2D5A4C"/>
+          <text x="452" y="80" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">01 · 底薪结构（Ravio 基准）</text>
+          <text x="452" y="100" font-size="12.5" font-weight="700" fill="#1C1A18">少招 30% 人，底薪高 30%</text>
+          <text x="452" y="119" font-size="10.5" fill="#4B443D">3 个 3 万顶级杠杆手 &gt; 10 个普通人</text>
+
+          <rect x="660" y="58" width="208" height="74" rx="7" fill="#FFFDF9" stroke="#B8432E"/>
+          <text x="674" y="80" font-family="monospace" font-size="11" font-weight="700" fill="#8F2F1F">02 · 利润池（真金白银）</text>
+          <text x="674" y="100" font-size="12.5" font-weight="700" fill="#1C1A18">10%–20% 经营净利季度分</text>
+          <text x="674" y="119" font-size="10.5" fill="#4B443D">省下的人头费回馈给超级小队</text>
+
+          <rect x="438" y="144" width="430" height="58" rx="7" fill="#DFEBE6"/>
+          <text x="454" y="166" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">03 · 三把新绩效标尺（彻底废除唯工时论）</text>
+          <text x="454" y="188" font-size="12" fill="#1C1A18"><tspan font-weight="700">60%</tspan> 真实净结果（毛利/转化） + <tspan font-weight="700">25%</tspan> AI 资产溢出（被团队复用） + <tspan font-weight="700">15%</tspan> 纠偏兜底</text>
+
+          <rect x="438" y="212" width="430" height="40" rx="7" fill="#2D5A4C"/>
+          <text x="653" y="237" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFDF9">正循环：越主动把重复活自动化、把经验沉淀成公共资产 → 个人分钱越多</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="cases">
+      <div class="case-card con">
+        <span class="box-label lbl-red">反面警示 · Duolingo 的文化摩擦</span>
+        <h3>把 AI 当“监工与裁员大棒”，换来信任撕裂</h3>
+        <p>
+          Duolingo 在推进“AI-First”时大幅提速了课程生成，但因管理层以强硬行政口吻将 AI 推进直接与缩减外包和硬性考核挂钩，引发内部抵触与外部口碑争议，迫使管理层事后紧急灭火修补。
+        </p>
+      </div>
+      <div class="case-card pro">
+        <span class="box-label lbl-sage">正面标杆 · Ramp 的 99.5% 渗透 &amp; Ravio 小公司薪酬模型</span>
+        <h3>把 AI 变成员工赚钱的杠杆，自发渗透率逼近 100%</h3>
+        <p>
+          金融科技独角兽 <strong>Ramp</strong> 没有靠口号逼员工，而是重塑日常工具栈、设立 AI 试错容错区并重奖提效成果，实现了 <strong>99.5% 员工自发高频使用</strong>。
+        </p>
+        <p>
+          与此同时，Ravio 2025–2026 科技薪酬基准证实：头部 AI Native 创业公司同阶段<strong>雇佣人数少 30%，但全岗位底薪高出 30%</strong>，配合 <strong>10%–20% 经营净利分润池</strong>，死死锁住了高密度超级个体。
+        </p>
+      </div>
+    </div>
+
+    <div class="action-strip">
+      <strong>小公司第三律唯一硬动作：</strong>向核心团队公开宣布一份简单透明的<strong>“超级小队分润契约”</strong>——明确“省下的人头预算拿出 10%–20% 经营净利按季分润”，并重奖把个人技巧沉淀为全公司复用 Agent/SOP 的人，同时设立非资金事故的“AI 试错安全区”。
+    </div>
+    <div class="bridge">
+      <strong>因果衔接 →</strong> 当秩序、小队、分钱三轮咬合，你的 10 人小公司已经跑出了传统 50 人的战力。但最残酷的问题来了：这把十倍杠杆该砸向哪里？——进入第四律。
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 第四律 -->
+  <!-- ========================================================= -->
+  <section class="law" id="law4">
+    <div class="law-header">
+      <div class="law-eyebrow">
+        <span>LAW 04 · 增长选战</span>
+        <span class="stage-chip">跨越 L4 → L5</span>
+      </div>
+      <h2>效率本身不是护城河：把十倍杠杆砸向“实体入口 / 闭环数据 / 结果付费”的细分战场</h2>
+      <div class="law-claim">
+        锐评：当所有同行都能用 AI 出图、写代码、做客服，内部提效很快会沦为行业标配。小公司真正的大机会，不在跟大厂拼通用软件，而在用 AI 杠杆收割“大厂嫌碎、白牌难抄”的实体与服务蓝海。
+      </div>
+    </div>
+
+    <div class="method-box">
+      <span class="box-label lbl-ink">底层方法论 · 《小池大鱼》利基哲学 × 6× 服务预算 × 硬件做门订阅做房</span>
+      <p>
+        综合 YC、Sequoia 与 a16z 的 2025–2026 投资共识，小公司的结构性大机会只有一个公式：<strong>巨头看不上的细分现场 × AI 十倍重构 × 物理/数据/信任护城河</strong>。由此收敛出三大高胜率主战场：
+      </p>
+      <p>
+        <strong>① AI 消费品创新（高度适配“电商+软件”小公司）</strong>——以高频场景轻硬件做物理入口、叠高毛利 AI 订阅（Hardware as the Door, Subscription as the House），或借 AI 极效运转高信任/高复购细分实物品牌；<strong>② 垂直行业端到端 AI 员工（AaaS）</strong>——直接吃掉比传统软件预算大 <strong>6 倍</strong>的人力外包服务预算，按结果付费；<strong>③ 传统低效行业改造与能力外溢</strong>——用 AI 拉高分散传统业务净利，再将验证过的系统能力向外输出。
+      </p>
+    </div>
+
+    <!-- 图 3：AI 消费品“硬件做门、订阅做房”双曲线与战场选择图 -->
+    <div class="fig">
+      <div class="fig-head">
+        <div class="fig-title">图 3 · 为什么“AI 消费品软硬闭环”是小公司最肥的战场？（盈利曲线对比）</div>
+        <div class="fig-tag">DEVICE-AS-AN-ONRAMP · UNIT ECONOMICS</div>
+      </div>
+      <div class="svg-box">
+        <svg viewBox="0 0 900 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="纯硬件、纯AI软件与硬件加AI订阅累计毛利曲线对比图">
+          <!-- 左：坐标系曲线 -->
+          <rect x="12" y="14" width="490" height="252" rx="10" fill="#FFFDF9" stroke="#CFC2AE"/>
+          <text x="32" y="42" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1C1A18">单客户 24 个月累计毛利对比（LTV 拐点）</text>
+
+          <line x1="66" y1="224" x2="474" y2="224" stroke="#4B443D" stroke-width="1.2"/>
+          <line x1="66" y1="72" x2="66" y2="224" stroke="#4B443D" stroke-width="1.2"/>
+          <text x="60" y="78" text-anchor="end" font-size="10.5" fill="#82786D">累计毛利</text>
+          <text x="115" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 1 月（首购）</text>
+          <text x="270" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 12 月</text>
+          <text x="435" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 24 月</text>
+
+          <!-- 曲线 1：传统纯硬件 -->
+          <path d="M 66 206 L 118 168 L 456 168" fill="none" stroke="#9E9487" stroke-width="2" stroke-dasharray="5,4"/>
+          <text x="454" y="160" text-anchor="end" font-size="10.5" fill="#82786D">传统纯硬件：一锤子买卖，毛利停滞</text>
+
+          <!-- 曲线 2：纯消费 AI 软件 -->
+          <path d="M 66 222 Q 180 208 270 198 T 456 194" fill="none" stroke="#B56E24" stroke-width="2"/>
+          <text x="454" y="212" text-anchor="end" font-size="10.5" fill="#8A5114">纯 AI 消费软件：获客贵、零切换成本高流失</text>
+
+          <!-- 曲线 3：硬件做门 + AI 订阅做房 -->
+          <path d="M 66 206 L 118 168 Q 245 130 456 80" fill="none" stroke="#B8432E" stroke-width="3.2"/>
+          <circle cx="118" cy="168" r="4.5" fill="#B8432E"/>
+          <circle cx="456" cy="80" r="5" fill="#B8432E"/>
+          <text x="242" y="96" font-size="12" font-weight="700" fill="#8F2F1F">场景轻硬件 + AI 订阅（双引擎复利）</text>
+          <text x="242" y="114" font-size="10.5" fill="#4B443D">实体锁住高频场景 → 第 2 年毛利全面翻转为 SaaS 级</text>
+
+          <!-- 右：中国小公司的三大护城河红线 -->
+          <rect x="520" y="14" width="368" height="252" rx="10" fill="#F9F6F0" stroke="#CFC2AE"/>
+          <text x="540" y="42" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1C1A18">防白牌 &amp; 防大厂的三道硬护城河</text>
+
+          <rect x="540" y="58" width="328" height="58" rx="7" fill="#FFFDF9" stroke="#B8432E"/>
+          <text x="554" y="79" font-size="12.5" font-weight="700" fill="#8F2F1F">1. 物理形态 + 珠三角/长三角快反供应链</text>
+          <text x="554" y="100" font-size="11" fill="#4B443D">全球 70%+ 消费级 AI 硬件制造在中国，60 天可迭代</text>
+
+          <rect x="540" y="126" width="328" height="58" rx="7" fill="#FFFDF9" stroke="#2D5A4C"/>
+          <text x="554" y="147" font-size="12.5" font-weight="700" fill="#2D5A4C">2. 高信任/高复购门槛（避开低价标品）</text>
+          <text x="554" y="168" font-size="11" fill="#4B443D">锚定办公、陪伴、宠物、母婴、银发等试错成本高场景</text>
+
+          <rect x="540" y="194" width="328" height="58" rx="7" fill="#FFFDF9" stroke="#B56E24"/>
+          <text x="554" y="215" font-size="12.5" font-weight="700" fill="#8A5114">3. GEO 结构化资产 + 真实场景数据飞轮</text>
+          <text x="554" y="236" font-size="11" fill="#4B443D">让 Rufus / ChatGPT 购物代理首推，并沉淀专属用户数据</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="cases">
+      <div class="case-card pro">
+        <span class="box-label lbl-sage">正面标杆 · Plaud / BubblePal / 安克创新 / 森马能力外溢</span>
+        <h3>把 AI 长进高频日常物件里，吃下硬件+软件双份利润</h3>
+        <p>
+          <strong>Plaud（AI 录音卡）：</strong>硬件定价 $159–$189（毛利 ~25%），出货超 <strong>200 万台</strong>，却硬生生跑出 <strong>~50% 的付费订阅转化率</strong>（年费 $99–$240），单软件订阅 ARR 已破 <strong>$1 亿美元</strong>。<strong>跃然创新（BubblePal）</strong>将 AI 挂件扣在普通毛绒玩具上，轻硬件毛利高达 <strong>50%–65%</strong>。
+        </p>
+        <p>
+          而在成熟消费品侧，<strong>安克创新</strong>用 AI 挖掘跨平台差评反哺硬件微创新并重构 GEO 适配 AI 导购；<strong>森马</strong>则将自家跑通的 AI 电商视觉与企划能力独立孵化为<strong>“森创启睿”</strong>向外输出，长出第二增长曲线。
+        </p>
+      </div>
+      <div class="case-card con">
+        <span class="box-label lbl-red">反面铁证 · Rabbit R1 &amp; Humane AI Pin 伪需求崩盘</span>
+        <h3>试图“取代手机”的纯概念 AI 硬件，死路一条</h3>
+        <p>
+          2024–2025 年，融资数亿美元的 <strong>Humane AI Pin</strong> 与 <strong>Rabbit R1</strong> 试图用无屏纯语音独立硬件取代智能手机，结果因违背高频使用习惯、体验割裂、退货率畸高而迅速溃败。
+        </p>
+        <p>
+          <strong>血泪铁律：</strong>消费者绝不会为了“AI 概念”买一个新负担；他们只愿意为了一个<strong>无感嵌入现有习惯、立刻省时间或给情绪价值</strong>的顺手物件买单。
+        </p>
+      </div>
+    </div>
+
+    <div class="action-strip">
+      <strong>小公司第四律唯一硬动作：</strong>用 4 周做“解剖麻雀”一线调研（盯住细分品类 1–3 星差评 + 深访 5–10 位一线活人），锁定 <strong>1 个</strong>满足“高频痛点 + 物理/信任壁垒 + 可叠加订阅或高复购”的切口，<strong>先收真实预售/定金，不收钱不开模、不重仓研发</strong>。
+    </div>
+    <div class="bridge">
+      <strong>因果衔接 →</strong> 四大铁律全部看清，但小公司命只有一条——最后一道生死关，是如何不死在转型的剧烈震荡里。
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 第五律 -->
+  <!-- ========================================================= -->
+  <section class="law" id="law5">
+    <div class="law-header">
+      <div class="law-eyebrow">
+        <span>LAW 05 · 进化节奏</span>
+        <span class="stage-chip">12 个月 80/20 稳健跃迁</span>
+      </div>
+      <h2>绝不赌命休克转型：用“80/20 固本 + 四阶真单验证”走完公司进化</h2>
+      <div class="law-claim">
+        锐评：小公司转型最常见的死法不是太保守，而是老板听完一场风口课就停掉老现金流、All in 一个没收到过一分钱的新概念。
+      </div>
+    </div>
+
+    <div class="method-box">
+      <span class="box-label lbl-ink">底层方法论 · 《毛选》固守根据地 + 《小池大鱼》“做一点，卖一点，再多做一点”</span>
+      <p>
+        《毛选》讲根据地是活下去的本钱；小林制药把新品早期试销明确算作<strong>“小额开发投资”</strong>，卖得好才扩产、卖不动立刻撤退。将前四律串成一张 <strong>12 个月 80/20 进化总表</strong>——永远用 <strong>80% 兵力稳住主场现金流</strong>，只抽 <strong>20% 精锐力量</strong>按季度闯关，每一关拿不到硬指标绝不盲目扩军：
+      </p>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:15%;">进化阶段</th>
+            <th style="width:27%;">对应铁律与核心动作</th>
+            <th style="width:30%;">业务与商业验证（20% 精锐兵力）</th>
+            <th style="width:28%;">通关硬标尺（过关再进下一阶）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="hl">第一关<br>Day 1–90<br>(L1 → L2)</td>
+            <td><strong>落第一律（立秩序）</strong><br>一号位亲建共享 Context 库；把 2 条最痛高频流写成统一 Spec 与 SOP。</td>
+            <td>砍掉主场纯内卷亏钱项；用 4 周一线访谈与差评洞察，筛出 1 个高胜率新切口（AI 消费品或垂直结果付费）。</td>
+            <td class="shl">① 2 条高频流降本/提速 &gt;50%<br>② 共享库新人可直接上手<br>③ 候选方向拿到首批真实意向</td>
+          </tr>
+          <tr>
+            <td class="hl">第二关<br>Day 90–180<br>(L2 → L3)</td>
+            <td><strong>落第二律（改小队）</strong><br>实行“招人熔断令”；抽 3–5 人建首个端到端样板人机 Pod；上 Evals 与三阶护栏。</td>
+            <td>围绕选定的 1 个单品/项目，坚持“做一点、卖一点”：极简打样/MVP + 预售/种子客户真实收款。</td>
+            <td class="shl">① 样板小队人均毛利达传统 2–3×<br>② 核心 Agent 稳定无重大事故<br>③ 新方向跑通首笔正向现金流</td>
+          </tr>
+          <tr>
+            <td class="hl">第三关<br>Day 180–270<br>(L3 → L4)</td>
+            <td><strong>落第三律（改分钱）</strong><br>正式推行“高底薪 + 10%–20% 净利季度分润池”；废除唯工时考核，重奖 AI 资产溢出。</td>
+            <td>打通数据回流（差评/客户反馈自动反哺产品与补货），让核心业务线彻底脱离线性招人。</td>
+            <td class="shl">① 骨干主动用 AI 消灭重复活<br>② 营收翻倍时人数增幅 &lt;20%<br>③ 核心 SOP 与评测集资产化</td>
+          </tr>
+          <tr>
+            <td class="hl">第四关<br>Day 270–365<br>(L4 → L5)</td>
+            <td><strong>落第四律（打歼灭战）</strong><br>按高密度 5–15 人精锐结构定型，将 80% 优势兵力转向已验证的复利新主场。</td>
+            <td>放大已跑通的 AI 消费品（硬件做门+订阅/高复购耗材）或结果付费服务；若切出海则借船/合伙落地 GEO。</td>
+            <td class="shl">① 净利率显著高于传统同行<br>② 拥有实体/数据/订阅复利壁垒<br>③ 具备能力外溢第二曲线潜力</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 交互式五道生死关自测器 -->
+    <div class="diag" id="selfcheck">
+      <div class="diag-head">
+        <h3>五道生死关自测：你家公司现在卡在哪一律？</h3>
+        <span class="box-label lbl-red">勾选已真实做到的项</span>
+      </div>
+      <div class="diag-list" id="diagList">
+        <label class="diag-row"><input type="checkbox" data-law="1"><span><strong>第一律（立秩序）：</strong>公司已有全员和 Agent 共用的结构化上下文库（产品/客诉/红线/复盘），且至少 2 条高频流已固化 Spec 与质检标尺。</span></label>
+        <label class="diag-row"><input type="checkbox" data-law="2"><span><strong>第二律（改小队）：</strong>已实行“新增 HC 前先测 AI”熔断令，并跑通至少 1 个 3–5 人+N Agent 的端到端混合小队与三阶权限护栏。</span></label>
+        <label class="diag-row"><input type="checkbox" data-law="3"><span><strong>第三律（改分钱）：</strong>考核已废除唯工时论，明确拿出经营净利分润或高弹性激励奖励 AI 杠杆与公共 SOP 沉淀，团队自发推动自动化。</span></label>
+        <label class="diag-row"><input type="checkbox" data-law="4"><span><strong>第四律（选战场）：</strong>核心业务已避开纯套壳与低价白牌红海，具备“场景轻硬件+订阅 / 高信任复购 / 按结果付费”之一并收到真实付款。</span></label>
+        <label class="diag-row"><input type="checkbox" data-law="5"><span><strong>第五律（稳跃迁）：</strong>转型保持了健康现金流（80/20 节奏），营收增长已与人头增长脱钩，进入持续复利扩张。</span></label>
+      </div>
+      <div class="diag-out" id="diagOut">
+        <div class="stage" id="diagStage">当前定位：尚未打穿第一律（停留在 L0–L1 单机区）</div>
+        <div class="msg" id="diagMsg">请先别碰复杂 Agent 编排，也别急着 All in 新方向——明天就从第一律开始：一号位亲手建一个全公司共用的上下文文档库，并固化最耗人工的 2 条高频工作流。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参考来源 -->
+  <section class="refs">
+    <h3>核心案例与理论依据索引（2025–2026）</h3>
+    <div class="refs-grid">
+      <div>1. Ethan Mollick（Wharton）&amp; HBR：Single-Player Trap、Domesticating AI 与人机协同框架</div>
+      <div>2. Microsoft《2025 Work Trend Index: Frontier Firm》三阶段组织演进报告</div>
+      <div>3. McKinsey &amp; BCG（2025–2026）：企业 AI 采用率与 EBIT 真实兑现差距实证</div>
+      <div>4. Shopify CEO Tobi Lütke 2025 内部公开信 &amp; Klarna / Duolingo / Ramp 组织实践</div>
+      <div>5. Ravio（2025–2026）AI Native 创业公司薪酬与精简编制基准报告</div>
+      <div>6. a16z &amp; Sequoia：Outcome-Based Pricing（6× 服务市场）与 Vertical AI 研报</div>
+      <div>7. Plaud（TechCrunch / Sacra $100M+ ARR）、BubblePal、Rabbit R1 / Humane AI Pin 硬件复盘</div>
+      <div>8. 中国标杆实践：安克创新、SHEIN、森马（森创启睿）及《小池大鱼》《毛选》方法论</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>FIVE LAWS FOR AI-ERA SMALL COMPANIES · MASTER PLAYBOOK</span>
+    <span>COMPILED 2026-12-16 · JUNDAY EDITORIAL EDITION</span>
+  </footer>
+  </main>
+
+  <script>
+  (function () {
+    // 顶部进度条
+    var bar = document.getElementById('pbar');
+    function onScroll() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (dh > 0 ? Math.min(100, Math.max(0, (st / dh) * 100)) : 0) + '%';
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // 导航随动高亮
+    var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+    var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    function hlToc() {
+      var pos = (window.scrollY || document.documentElement.scrollTop) + 140;
+      var cur = null;
+      targets.forEach(function (t) { if (t.offsetTop <= pos) cur = t.id; });
+      links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur); });
+    }
+    window.addEventListener('scroll', hlToc, { passive: true });
+    hlToc();
+
+    // 五关精准卡点诊断（按第一道未打穿的关口提示，体现严格先后顺序！）
+    var adviceMap = {
+      1: {
+        stage: '当前最核心卡点：第一律【先立秩序】（L0–L1 单机陷阱）',
+        msg: '别急着买更多工具或上复杂 Agent。你现在最值钱的动作是回看第一律：一号位亲手把核心经验、客诉与红线沉淀成全公司共享的上下文库，先把 2 条最痛的高频流程写清 Spec 跑顺。'
+      },
+      2: {
+        stage: '当前最核心卡点：第二律【重写小队】（L2 单点局部提效）',
+        msg: '秩序已起步，但旧部门墙正在吞掉速度红利。立刻回看第二律：下达“招人熔断令”，抽 3–5 名骨干组建第一个端到端混合小队，并用三阶权限护栏替代人工层层审批。'
+      },
+      3: {
+        stage: '当前最核心卡点：第三律【必改分钱】（转型最易烂尾的临界点）',
+        msg: '最危险的瓶颈到了——如果不改分钱，骨干绝不会真心把绝活教给 AI。立刻回看第三律：推出 10%–20% 经营净利分润池，把考核对齐净结果与公共 AI 资产溢出。'
+      },
+      4: {
+        stage: '当前最核心卡点：第四律【选准战场】（内功已成，亟待切入复利主战场）',
+        msg: '你们的内部战力已经大幅领先同行，但效率本身不是护城河。立刻回看第四律：用 4 周一线调研锁死 1 个带物理入口/高信任壁垒的 AI 消费品或结果付费细分赛道，先收真实预售/定金。'
+      },
+      5: {
+        stage: '当前最核心卡点：第五律【稳步跃迁】（L4 向 L5 规模复利冲刺）',
+        msg: '前四关已全面贯通！守住第五律的 80/20 现金流纪律，用“做一点、卖一点、再多做一点”稳步放大已验证的复利业务，绝不因早期成功盲目跨界。'
+      },
+      6: {
+        stage: '全面通关：你已是一家真正意义上的 AI Native 高杠杆公司（L5）',
+        msg: '五道生死关全部打穿！接下来唯一的敌人是组织自满与基础模型迭代带来的边界侵蚀——请持续加厚专有场景数据闭环、高质量 Evals 与品牌信任壁垒。'
+      }
+    };
+
+    var list = document.getElementById('diagList');
+    var stEl = document.getElementById('diagStage');
+    var msgEl = document.getElementById('diagMsg');
+
+    function updateDiag() {
+      var boxes = Array.prototype.slice.call(list.querySelectorAll('input[type="checkbox"]'));
+      var firstMissing = 6;
+      boxes.forEach(function (cb) {
+        var row = cb.closest('.diag-row');
+        if (cb.checked) {
+          row.classList.add('checked');
+        } else {
+          row.classList.remove('checked');
+          var lawNum = parseInt(cb.getAttribute('data-law'), 10);
+          if (lawNum < firstMissing) firstMissing = lawNum;
+        }
+      });
+      var res = adviceMap[firstMissing];
+      stEl.textContent = res.stage;
+      msgEl.textContent = res.msg;
+    }
+
+    list.addEventListener('change', updateDiag);
+    updateDiag();
+  })();
+
+    // ============================================================
+    // 全站统一日刊 / 夜刊主题切换 + 移动端导航抽屉
+    // ============================================================
+    (function initJundayChrome() {
+      var THEME_KEY = 'junday-theme';
+      var VP_THEME_KEY = 'vitepress-theme-appearance';
+      var SUN_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="3.8" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M15.5 4.5l-1.1 1.1M5.6 14.4l-1.1 1.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
+      var MOON_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><path d="M15.6 12.2A6.2 6.2 0 0 1 7.8 4.4a6.4 6.4 0 1 0 7.8 7.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+
+      var themeToggle = document.getElementById('themeToggle');
+      var themeText = document.getElementById('themeText');
+      var themeIcon = document.getElementById('themeIcon');
+
+      function readUnifiedTheme() {
+        try {
+          var v = localStorage.getItem(THEME_KEY);
+          if (v === 'night' || v === 'day') return v;
+          var vp = localStorage.getItem(VP_THEME_KEY);
+          if (vp === 'dark') return 'night';
+          if (vp === 'light') return 'day';
+        } catch (e) {}
+        return 'day';
+      }
+
+      function applyTheme(dark, persist) {
+        document.documentElement.classList.toggle('dark', dark);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        if (themeText) themeText.textContent = dark ? '夜刊' : '日刊';
+        if (themeIcon) themeIcon.innerHTML = dark ? SUN_SVG : MOON_SVG;
+        if (persist) {
+          try {
+            localStorage.setItem(THEME_KEY, dark ? 'night' : 'day');
+            localStorage.setItem(VP_THEME_KEY, dark ? 'dark' : 'light');
+          } catch (e) {}
+        }
+      }
+
+      applyTheme(readUnifiedTheme() === 'night', true);
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          applyTheme(!isDark, true);
+        });
+      }
+
+      window.addEventListener('storage', function (e) {
+        if (e.key === THEME_KEY || e.key === VP_THEME_KEY) {
+          applyTheme(readUnifiedTheme() === 'night', false);
+        }
+      });
+
+      var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      var mobileNavDrawer = document.getElementById('mobileNavDrawer');
+      if (mobileMenuBtn && mobileNavDrawer) {
+        mobileMenuBtn.addEventListener('click', function () {
+          var open = mobileNavDrawer.classList.toggle('is-open');
+          mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        });
+        document.addEventListener('click', function (e) {
+          if (!mobileNavDrawer.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+            mobileNavDrawer.classList.remove('is-open');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+
+    // ============================================================
+    // 边缘鉴权同步 + 本地静态预览兜底门控（不含任何明文密码）
+    // ============================================================
+    (function initGateGuard() {
+      var EXPECTED_HASH = "c57a6d4b7e81be4d7882f75ce1cc623bf75abfdb31237bef4da43a6253d957dc";
+      var FALLBACK_TOKEN = "ebd8c51e4970c97055786c400a64071ac4b99675f4cdef226c6ceecdc77b2902";
+      var FALLBACK_KEY = "junday_gate_fallback_v1";
+
+      function hasFallbackUnlock() {
+        try {
+          return sessionStorage.getItem(FALLBACK_KEY) === FALLBACK_TOKEN || localStorage.getItem(FALLBACK_KEY) === FALLBACK_TOKEN;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function clearFallbackUnlock() {
+        try {
+          sessionStorage.removeItem(FALLBACK_KEY);
+          localStorage.removeItem(FALLBACK_KEY);
+        } catch (e) {}
+      }
+
+      function saveFallbackUnlock() {
+        try {
+          sessionStorage.setItem(FALLBACK_KEY, FALLBACK_TOKEN);
+          localStorage.setItem(FALLBACK_KEY, FALLBACK_TOKEN);
+        } catch (e) {}
+      }
+
+      async function sha256Hex(str) {
+        var bytes = new TextEncoder().encode(str);
+        var digest = await crypto.subtle.digest("SHA-256", bytes);
+        return Array.from(new Uint8Array(digest)).map(function (b) {
+          return b.toString(16).padStart(2, "0");
+        }).join("");
+      }
+
+      function mountLocalGateOverlay() {
+        if (document.getElementById("jdLocalGateOverlay")) return;
+        var overlay = document.createElement("div");
+        overlay.id = "jdLocalGateOverlay";
+        overlay.setAttribute("role", "dialog");
+        overlay.setAttribute("aria-modal", "true");
+        overlay.style.cssText =
+          "position:fixed;inset:0;z-index:99999;background:var(--bg-page);color:var(--text-primary);display:flex;align-items:center;justify-content:center;padding:24px 16px;";
+        overlay.innerHTML =
+          '<div style="width:100%;max-width:430px;background:var(--bg-surface);border:1px solid var(--border-soft);border-radius:20px;padding:34px 28px 26px;box-shadow:0 24px 60px -24px rgba(0,0,0,.22);text-align:center;">' +
+            '<div style="display:inline-flex;margin-bottom:14px;">' +
+              '<svg viewBox="0 0 64 64" width="58" height="58" fill="none" aria-hidden="true">' +
+                '<circle cx="32" cy="32" r="30" fill="#171614" />' +
+                '<g transform="translate(32 32) scale(1.04) translate(-32 -32)">' +
+                  '<path d="M13.8 34.0C16.6 33.1 19.8 35.0 21.8 37.8C24.8 37.5 27.3 36.4 29.2 34.7C25.5 33.3 23.1 30.0 23.1 25.8C23.1 19.6 27.4 15.1 34.1 15.1C42.3 15.1 48.3 22.0 48.3 31.6C48.3 42.7 40.9 49.5 30.1 49.5C21.5 49.5 16.4 46.2 15.8 41.3C13.6 39.4 12.4 36.1 13.8 34.0Z" fill="#F9F7F2" />' +
+                  '<path d="M40.6 32.6C43.3 33.2 45.6 35.4 46.7 39.0C45.0 40.2 42.9 40.5 41.2 39.7C40.7 37.6 40.3 35.1 40.6 32.6Z" fill="#983526" />' +
+                  '<path d="M27.4 31.4C32.3 33.5 38.8 33.4 44.2 30.5C45.1 32.5 45.3 34.6 44.7 36.4C38.8 39.2 31.8 38.9 26.3 36.3C26.4 34.5 26.8 32.8 27.4 31.4Z" fill="#B84A39" />' +
+                  '<circle cx="33.1" cy="22.9" r="2.4" fill="#171614" />' +
+                  '<circle cx="33.85" cy="22.1" r="0.78" fill="#F9F7F2" />' +
+                  '<ellipse cx="27.3" cy="25.7" rx="1.95" ry="1.42" fill="#171614" />' +
+                '</g>' +
+              '</svg>' +
+            '</div>' +
+            '<div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:600;color:var(--brand);letter-spacing:.06em;margin-bottom:10px;">PRIVATE ACCESS · AI COMPANY EVOLUTION</div>' +
+            '<h2 style="margin:0 0 8px;font-family:var(--jd-font-serif);font-size:23px;color:var(--text-primary);">小公司 AI 时代进化五律 · 私享访问</h2>' +
+            '<p style="margin:0 0 20px;font-size:13.5px;line-height:1.6;color:var(--text-secondary);">请输入私享访问密码解锁进入。</p>' +
+            '<form id="jdLocalGateForm" style="display:flex;flex-direction:column;gap:12px;text-align:left;">' +
+              '<input id="jdLocalGateInput" type="password" placeholder="请输入访问密码" autocomplete="current-password" required style="height:46px;padding:0 14px;border-radius:11px;border:1px solid var(--border-strong-alpha);background:var(--bg-subtle);color:var(--text-primary);font-family:var(--jd-font-mono);font-size:15px;outline:none;" />' +
+              '<div id="jdLocalGateErr" style="display:none;color:#B83A2D;font-size:13px;font-weight:500;"></div>' +
+              '<button type="submit" style="height:46px;border:none;border-radius:11px;background:var(--brand);color:#fff;font-size:15px;font-weight:600;cursor:pointer;">解锁进入</button>' +
+            '</form>' +
+            '<div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border-soft);display:flex;justify-content:space-between;font-size:13px;">' +
+              '<a href="/" style="color:var(--text-secondary);text-decoration:none;">← 返回首页</a>' +
+              '<a href="/#connect" style="color:var(--brand);text-decoration:none;">联系 Junday →</a>' +
+            '</div>' +
+          '</div>';
+        document.body.appendChild(overlay);
+        document.body.style.overflow = "hidden";
+        var form = document.getElementById("jdLocalGateForm");
+        var input = document.getElementById("jdLocalGateInput");
+        var err = document.getElementById("jdLocalGateErr");
+        if (input) input.focus();
+        if (form && input) {
+          form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+            var h = await sha256Hex(input.value || "");
+            if (h === EXPECTED_HASH) {
+              saveFallbackUnlock();
+              overlay.remove();
+              document.body.style.overflow = "";
+            } else if (err) {
+              err.textContent = "访问密码不正确，请重试";
+              err.style.display = "block";
+              input.focus();
+              input.select();
+            }
+          });
+        }
+      }
+
+      async function verifyAccess() {
+        try {
+          var res = await fetch("/_gate/status", {
+            method: "GET",
+            credentials: "same-origin",
+            cache: "no-store",
+            headers: { Accept: "application/json" }
+          });
+          var ct = (res.headers.get("content-type") || "").toLowerCase();
+          if (res.ok && ct.includes("application/json")) {
+            var data = await res.json();
+            if (data && data.edge === true) {
+              if (!data.unlocked) {
+                document.documentElement.style.visibility = "hidden";
+                window.location.reload();
+              }
+              return;
+            }
+          }
+        } catch (e) {}
+        if (!hasFallbackUnlock()) {
+          mountLocalGateOverlay();
+        }
+      }
+
+      var lockBtn = document.getElementById("gateLockBtn");
+      if (lockBtn) {
+        lockBtn.addEventListener("click", async function () {
+          clearFallbackUnlock();
+          try {
+            await fetch("/_gate/logout", {
+              method: "POST",
+              credentials: "same-origin",
+              headers: { Accept: "application/json", "X-Requested-With": "fetch" }
+            });
+          } catch (e) {}
+          window.location.reload();
+        });
+      }
+
+      verifyAccess();
+      window.addEventListener("pageshow", function (ev) {
+        if (ev.persisted) verifyAccess();
+      });
+    })();
+  </script>
+</body>
+</html>

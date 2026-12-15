@@ -70,6 +70,12 @@ const STANDALONE_PAGES = [
     pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
     isStandalone: true,
   },
+  {
+    route: '/ai-company-evolution',
+    title: '小公司 AI 时代进化五律：从管理重构到商业破局的总纲（私享）',
+    pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
+    isStandalone: true,
+  },
 ]
 
 const PILLAR_ORDER = {
@@ -104,7 +110,7 @@ function getPillar(route) {
   if (route.startsWith('/brand/')) {
     return { id: 'brand', label: '品牌研究', isPrivate: true }
   }
-  if (route === '/ai-native-org') {
+  if (route === '/ai-native-org' || route === '/ai-company-evolution') {
     return { id: 'ai', label: 'AI 组织报告', isPrivate: true }
   }
   if (route.startsWith('/ai-org/')) {

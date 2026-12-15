@@ -64,3 +64,11 @@
 /ai-native-org*
   Cache-Control: private, no-store, no-cache, must-revalidate
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/ai-company-evolution
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/ai-company-evolution*
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex

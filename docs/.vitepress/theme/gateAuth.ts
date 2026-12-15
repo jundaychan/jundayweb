@@ -91,7 +91,10 @@ export function isAnyProtectedRoute(rawPath: string): boolean {
     p.startsWith('/brand/') ||
     p === '/ai-native-org' ||
     p === '/ai-native-org.html' ||
-    p.startsWith('/ai-native-org/')
+    p.startsWith('/ai-native-org/') ||
+    p === '/ai-company-evolution' ||
+    p === '/ai-company-evolution.html' ||
+    p.startsWith('/ai-company-evolution/')
   )
 }
 
