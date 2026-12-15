@@ -178,8 +178,8 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
   <div style="padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-soft);display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
     <div>
       <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.08em;color:#B84A39;">MASTER PLAYBOOK · 私享进化总纲（2025–2026）</div>
-      <div style="font-family:var(--jd-font-serif),serif;font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 6px;">小公司 AI 时代进化五律：从管理重构到商业破局的总纲</div>
-      <div style="font-size:13.5px;color:var(--vp-c-text-2);line-height:1.65;">为 3–30 人小公司立下 5 条环环相扣的生死铁律：先立秩序、重写小队、必改分钱、选准战场、80/20 稳步跃迁。内含 3 张原创概念图解与交互式五关自测诊断器（受全站私享密码保护，一次解锁全站通用）。</div>
+      <div style="font-family:var(--jd-font-serif),serif;font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 6px;">小公司 AI 时代进化五律（草蛇灰线实证版）</div>
+      <div style="font-size:13.5px;color:var(--vp-c-text-2);line-height:1.65;">用招聘 JD、连续三年财报人头与一线实操血泪验证的 3–30 人小公司总纲：先立秩序、重写小队、必改分钱、选准战场、80/20 稳步跃迁。内含序章草蛇灰线透视镜、4 张原创图解与升级版五关精准自测器（受全站私享密码保护，一次解锁全站通用）。</div>
     </div>
     <div>
       <a href="/ai-company-evolution" rel="external" target="_self" style="display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;background:#B84A39;color:#FFFFFF;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;">进入进化五律总纲 ↗</a>
@@ -215,7 +215,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 
 - 立即进入下一篇：[拆解 Orca：老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？](/ai-org/orca-agent-fleet)
 - 延伸精读（私享深度报告）：<a href="/ai-native-org" rel="external" target="_self">AI Native 组织、电商与软件公司全景深度报告（2025–2026）↗</a>
-- 延伸精读（私享进化总纲）：<a href="/ai-company-evolution" rel="external" target="_self">小公司 AI 时代进化五律：从管理重构到商业破局的总纲 ↗</a>
+- 延伸精读（私享进化总纲）：<a href="/ai-company-evolution" rel="external" target="_self">小公司 AI 时代进化五律：用招聘 JD、财报人头与一线血泪验证的发展总纲 ↗</a>
 - 回到全站全景路线图：<a href="/methodology" rel="external" target="_self">一页看透：从 0 到 10 亿 · 7 步全景方法论 ↗</a>
 
 <!-- BACKLINKS:START -->

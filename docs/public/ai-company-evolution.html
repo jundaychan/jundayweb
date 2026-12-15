@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
   <meta name="baiduspider" content="noindex, nofollow" />
-  <title>小公司 AI 时代进化五律：从管理重构到商业破局的总纲 | Junday</title>
-  <meta name="description" content="为 3–30 人小公司打造的 AI 时代进化总纲：先立秩序、重写小队、必改分钱、选准战场、80/20 稳步跃迁。内含 3 张原创概念图解与交互式五道生死关自测诊断器。" />
+  <title>小公司 AI 时代进化五律：用招聘 JD、财报人头与一线血泪验证的发展总纲 | Junday</title>
+  <meta name="description" content="基于全球与中国招聘 JD、连续三年财报人头与一线实操血泪验证的 3–30 人小公司进化总纲：先立秩序、重写小队、必改分钱、选准战场、80/20 稳步跃迁。内含序章草蛇灰线透视镜、4 张原创自适应 SVG 图解与升级版五关精准自测器。" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -84,7 +84,7 @@
   }
 
   .wrap {
-    max-width: 960px;
+    max-width: 980px;
     margin: 0 auto;
     padding: 96px 24px 96px;
   }
@@ -94,7 +94,7 @@
     border-top: 3px solid var(--ink);
     border-bottom: 1px solid var(--border-strong);
     padding: 28px 0 32px;
-    margin-bottom: 30px;
+    margin-bottom: 28px;
   }
   .meta {
     display: flex;
@@ -117,17 +117,17 @@
   }
   .masthead h1 {
     font-family: var(--serif);
-    font-size: clamp(30px, 4.5vw, 44px);
+    font-size: clamp(29px, 4.4vw, 43px);
     line-height: 1.24;
     color: var(--ink);
     margin-bottom: 16px;
     letter-spacing: -0.01em;
   }
   .masthead .lead {
-    font-size: 17px;
-    line-height: 1.75;
+    font-size: 16.5px;
+    line-height: 1.78;
     color: var(--ink-2);
-    max-width: 820px;
+    max-width: 840px;
   }
 
   /* 极简章节导航 */
@@ -139,7 +139,7 @@
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    margin-bottom: 34px;
+    margin-bottom: 32px;
     box-shadow: var(--shadow-sm);
   }
   .toc a {
@@ -163,7 +163,7 @@
     color: #F9F6F0;
     border-radius: var(--radius);
     padding: 28px 30px;
-    margin-bottom: 36px;
+    margin-bottom: 34px;
     box-shadow: var(--shadow-md);
   }
   .manifesto .kicker {
@@ -177,13 +177,13 @@
   .manifesto .headline {
     font-family: var(--serif);
     font-size: clamp(19px, 2.4vw, 23px);
-    line-height: 1.55;
+    line-height: 1.56;
     color: #FFFDF9;
     margin-bottom: 14px;
   }
   .manifesto .sub {
     font-size: 14.5px;
-    line-height: 1.72;
+    line-height: 1.75;
     color: #D2C8BC;
     margin: 0;
   }
@@ -191,13 +191,50 @@
     color: #FFFDF9;
   }
 
-  /* 概念图框 */
+  /* 序章：草蛇灰线情报三连击 */
+  .intel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 18px 0 28px;
+  }
+  .intel-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--red);
+    border-radius: var(--radius);
+    padding: 18px 18px 16px;
+    box-shadow: var(--shadow-sm);
+  }
+  .intel-card.sage { border-top-color: var(--sage); }
+  .intel-card.ochre { border-top-color: var(--ochre); }
+  .intel-card .tag {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+  .intel-card .stat {
+    font-family: var(--mono);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--red-dark);
+    line-height: 1.25;
+    margin-bottom: 8px;
+  }
+  .intel-card.sage .stat { color: var(--sage); }
+  .intel-card.ochre .stat { color: #8A5114; }
+  .intel-card p { font-size: 13.5px; line-height: 1.65; color: var(--ink-2); margin: 0; }
+
+  /* 图框 */
   .fig {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: var(--radius);
     padding: 20px 20px 16px;
-    margin: 26px 0 34px;
+    margin: 24px 0 34px;
     box-shadow: var(--shadow-md);
   }
   .fig-head {
@@ -216,7 +253,7 @@
   .svg-box svg { display: block; width: 100%; height: auto; min-width: 660px; }
   .fig-cap { margin-top: 12px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 
-  /* 每一律主区块 */
+  /* 每一律 */
   section.law {
     margin-bottom: 64px;
     scroll-margin-top: 96px;
@@ -237,7 +274,7 @@
     color: var(--red);
     margin-bottom: 8px;
   }
-  .law-eyebrow .stage-chip {
+  .stage-chip {
     background: var(--subtle);
     color: var(--ink-2);
     padding: 2px 8px;
@@ -262,8 +299,15 @@
 
   p { margin-bottom: 14px; font-size: 15.5px; color: var(--ink-2); }
   strong { color: var(--ink); font-weight: 600; }
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--subtle);
+    color: var(--ink);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
 
-  /* 方法论底座块 */
   .method-box {
     background: var(--card);
     border: 1px solid var(--border);
@@ -276,7 +320,7 @@
     font-family: var(--mono);
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.07em;
     text-transform: uppercase;
     margin-bottom: 8px;
     display: inline-block;
@@ -287,10 +331,8 @@
   .lbl-red { background: var(--red-soft); color: var(--red-dark); }
   .lbl-sage { background: var(--sage-soft); color: var(--sage); }
   .lbl-ochre { background: var(--ochre-soft); color: #8A5114; }
-
   .method-box p:last-child { margin-bottom: 0; }
 
-  /* 正反案例双栏 */
   .cases {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -313,10 +355,22 @@
     margin: 4px 0 9px;
     line-height: 1.38;
   }
-  .case-card p { font-size: 14px; line-height: 1.7; margin-bottom: 8px; }
+  .case-card p { font-size: 14px; line-height: 1.7; margin-bottom: 9px; }
   .case-card p:last-child { margin-bottom: 0; }
 
-  /* 唯一硬动作 + 因果过渡 */
+  /* 招聘/一线实证条 */
+  .signal-bar {
+    background: var(--card);
+    border: 1px dashed var(--border-strong);
+    border-radius: 8px;
+    padding: 13px 16px;
+    margin: 14px 0 18px;
+    font-size: 13.8px;
+    line-height: 1.68;
+    color: var(--ink-2);
+  }
+  .signal-bar strong { color: var(--red-dark); }
+
   .action-strip {
     background: var(--warm);
     border: 1px solid var(--border-strong);
@@ -340,7 +394,7 @@
   }
   .bridge strong { color: var(--red-dark); font-style: normal; white-space: nowrap; }
 
-  /* 进化路线表 */
+  /* 表格 */
   .tbl-wrap {
     width: 100%;
     overflow-x: auto;
@@ -350,7 +404,7 @@
     background: var(--card);
     box-shadow: var(--shadow-sm);
   }
-  table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 13.8px; }
   th {
     background: var(--subtle);
     color: var(--ink);
@@ -360,7 +414,7 @@
     border-bottom: 2px solid var(--border-strong);
   }
   td {
-    padding: 13px 14px;
+    padding: 12px 14px;
     border-bottom: 1px solid var(--border);
     color: var(--ink-2);
     vertical-align: top;
@@ -371,7 +425,7 @@
   td.hl { color: var(--red-dark); font-weight: 700; }
   td.shl { color: var(--sage); font-weight: 600; }
 
-  /* 五道关自测器 */
+  /* 五关自测 */
   .diag {
     background: var(--card);
     border: 1.5px solid var(--border-strong);
@@ -423,9 +477,8 @@
     font-weight: 700;
     margin-bottom: 6px;
   }
-  .diag-out .msg { font-size: 14.5px; line-height: 1.7; color: #EFE8DE; }
+  .diag-out .msg { font-size: 14.5px; line-height: 1.72; color: #EFE8DE; }
 
-  /* 参考文献 */
   .refs {
     margin-top: 48px;
     padding-top: 22px;
@@ -452,11 +505,6 @@
     font-family: var(--mono);
     font-size: 12px;
     color: var(--muted);
-  }
-
-  @media (max-width: 780px) {
-    .cases, .refs-grid { grid-template-columns: 1fr; }
-    .manifesto { padding: 22px 20px; }
   }
 
   /* ============================================================
@@ -891,8 +939,14 @@
     border-color: var(--red);
   }
 
-  [data-theme="dark"] .lbl-ochre {
+  [data-theme="dark"] .lbl-ochre,
+  [data-theme="dark"] .intel-card.ochre .stat {
     color: #F2C26B;
+  }
+
+  [data-theme="dark"] code {
+    background: rgba(243, 239, 230, 0.10);
+    color: #F3EFE6;
   }
 
   [data-theme="dark"] tbody tr:hover td {
@@ -922,8 +976,14 @@
   }
 
   @media (max-width: 820px) {
+    .intel-grid, .cases, .refs-grid {
+      grid-template-columns: 1fr;
+    }
     .wrap {
       padding: 86px 16px 72px;
+    }
+    .manifesto {
+      padding: 22px 20px;
     }
     .hero-meta-bar {
       font-size: 11px;
@@ -1011,558 +1071,659 @@
       </div>
     </div>
 
-  <!-- 刊头 -->
-  <header class="masthead">
-    <div class="meta">
-      <span class="pill">COMPANY EVOLUTION MANIFESTO · 2025–2026</span>
-      <span>FIVE LAWS FOR AI-ERA SMALL COMPANIES</span>
-    </div>
-    <h1>小公司 AI 时代进化五律</h1>
-    <p class="lead">
-      不堆砌零散的工具清单，也不照搬大厂的官僚转型报告。这篇总纲只立 <strong>5 条经得起推敲、环环相扣的铁律</strong>——每一条都有真实正反案例与底层方法论撑腰，按严格先后顺序回答一个核心问题：<strong>一家 3–30 人的小公司，到底怎么一步步长成 AI 时代的高利润物种？</strong>
-    </p>
-  </header>
-
-  <!-- 导航 -->
-  <nav class="toc" aria-label="五律导航">
-    <a href="#law1">第一律 · 先立秩序</a>
-    <a href="#law2">第二律 · 重写小队</a>
-    <a href="#law3">第三律 · 必改分钱</a>
-    <a href="#law4">第四律 · 选准战场</a>
-    <a href="#law5">第五律 · 稳步跃迁</a>
-    <a href="#selfcheck">五关自测</a>
-  </nav>
-
-  <!-- 总纲宣言 -->
-  <div class="manifesto">
-    <div class="kicker">MASTER THESIS · 全篇唯一总纲</div>
-    <div class="headline">
-      决定小公司生死的，不是谁先买到最贵的模型，而是能不能按顺序打穿五道生死关：<br>
-      先立秩序 → 再改组织 → 立改分钱 → 选准战场 → 80/20 稳步跃迁。
-    </div>
-    <p class="sub">
-      <strong>顺序一旦颠倒，步步皆坑：</strong>没立秩序就上 Agent，只会以 100 倍速度批量造垃圾；没改组织就喊提效，旧科层瞬间吞掉红利；没改分钱就推自动化，员工一定会暗中抵制；没把杠杆砸进有壁垒的新战场，内部效率越高、在红海里死得越快。
-    </p>
-  </div>
-
-  <!-- 图 1：总纲五律因果链全景图 -->
-  <div class="fig">
-    <div class="fig-head">
-      <div class="fig-title">图 1 · 小公司 AI 时代进化总纲：五律因果链与 L1→L5 跃迁坐标</div>
-      <div class="fig-tag">MASTER CAUSAL CHAIN · ORDER MATTERS</div>
-    </div>
-    <div class="svg-box">
-      <svg viewBox="0 0 900 268" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="小公司AI时代进化五律因果链全景图">
-        <defs>
-          <marker id="ar-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8432E"/>
-          </marker>
-        </defs>
-
-        <!-- 五张递进卡片 -->
-        <!-- 1 -->
-        <rect x="10" y="24" width="158" height="170" rx="8" fill="#FFFDF9" stroke="#CFC2AE" stroke-width="1.3"/>
-        <rect x="10" y="24" width="158" height="30" rx="8" fill="#F1EAE0"/>
-        <text x="89" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#1C1A18">LAW 01 · L1→L2</text>
-        <text x="89" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1C1A18">先立秩序</text>
-        <text x="89" y="98" text-anchor="middle" font-size="11" fill="#4B443D">经验变成 Spec 与</text>
-        <text x="89" y="114" text-anchor="middle" font-size="11" fill="#4B443D">共享 Context 底座</text>
-        <line x1="24" y1="130" x2="154" y2="130" stroke="#E4DBC9"/>
-        <text x="89" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
-        <text x="89" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">百倍速造垃圾与</text>
-        <text x="89" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">陷入单机陷阱</text>
-
-        <line x1="168" y1="108" x2="188" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
-
-        <!-- 2 -->
-        <rect x="191" y="24" width="158" height="170" rx="8" fill="#FFFDF9" stroke="#CFC2AE" stroke-width="1.3"/>
-        <rect x="191" y="24" width="158" height="30" rx="8" fill="#F5E8D7"/>
-        <text x="270" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#8A5114">LAW 02 · L2→L3</text>
-        <text x="270" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#1C1A18">重写小队</text>
-        <text x="270" y="98" text-anchor="middle" font-size="11" fill="#4B443D">3–5 人+N Agent</text>
-        <text x="270" y="114" text-anchor="middle" font-size="11" fill="#4B443D">招人熔断 + 三阶护栏</text>
-        <line x1="205" y1="130" x2="335" y2="130" stroke="#E4DBC9"/>
-        <text x="270" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
-        <text x="270" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">旧审批“驯化AI”</text>
-        <text x="270" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">效率红利全内耗</text>
-
-        <line x1="349" y1="108" x2="369" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
-
-        <!-- 3 -->
-        <rect x="372" y="24" width="158" height="170" rx="8" fill="#FDF7F4" stroke="#B8432E" stroke-width="1.6"/>
-        <rect x="372" y="24" width="158" height="30" rx="8" fill="#B8432E"/>
-        <text x="451" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#FFFDF9">LAW 03 · 利润拐点</text>
-        <text x="451" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#8F2F1F">必改分钱</text>
-        <text x="451" y="98" text-anchor="middle" font-size="11" fill="#4B443D">高底薪 + 10–20%</text>
-        <text x="451" y="114" text-anchor="middle" font-size="11" fill="#4B443D">经营净利季度分润</text>
-        <line x1="386" y1="130" x2="516" y2="130" stroke="#E5C2B8"/>
-        <text x="451" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
-        <text x="451" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">员工怕丢饭碗</text>
-        <text x="451" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">转型阳奉阴违</text>
-
-        <line x1="530" y1="108" x2="550" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
-
-        <!-- 4 -->
-        <rect x="553" y="24" width="158" height="170" rx="8" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.4"/>
-        <rect x="553" y="24" width="158" height="30" rx="8" fill="#2D5A4C"/>
-        <text x="632" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#FFFDF9">LAW 04 · L4→L5</text>
-        <text x="632" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#2D5A4C">选准战场</text>
-        <text x="632" y="98" text-anchor="middle" font-size="11" fill="#4B443D">AI 消费品软硬闭环</text>
-        <text x="632" y="114" text-anchor="middle" font-size="11" fill="#4B443D">或垂直结果付费</text>
-        <line x1="567" y1="130" x2="697" y2="130" stroke="#C4D8D1"/>
-        <text x="632" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8F2F1F">跳过此关的后果：</text>
-        <text x="632" y="167" text-anchor="middle" font-size="10.5" fill="#82786D">白牌两周抄穿</text>
-        <text x="632" y="182" text-anchor="middle" font-size="10.5" fill="#82786D">或被大厂吞噬</text>
-
-        <line x1="711" y1="108" x2="731" y2="108" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-r)"/>
-
-        <!-- 5 -->
-        <rect x="734" y="24" width="156" height="170" rx="8" fill="#1C1A18"/>
-        <rect x="734" y="24" width="156" height="30" rx="8" fill="#322E2A"/>
-        <text x="812" y="44" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#E4A08E">LAW 05 · 节奏总控</text>
-        <text x="812" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFDF9">稳步跃迁</text>
-        <text x="812" y="98" text-anchor="middle" font-size="11" fill="#D5CBBF">80% 守现金流主场</text>
-        <text x="812" y="114" text-anchor="middle" font-size="11" fill="#D5CBBF">20% 逐关真单验证</text>
-        <line x1="748" y1="130" x2="876" y2="130" stroke="#45403A"/>
-        <text x="812" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E4A08E">跳过此关的后果：</text>
-        <text x="812" y="167" text-anchor="middle" font-size="10.5" fill="#B5ABA0">盲目 All in 休克</text>
-        <text x="812" y="182" text-anchor="middle" font-size="10.5" fill="#B5ABA0">现金流断裂出局</text>
-
-        <!-- 底部跨度说明条 -->
-        <rect x="10" y="214" width="520" height="36" rx="6" fill="#F5ECE4" stroke="#E4DBC9"/>
-        <text x="270" y="237" text-anchor="middle" font-size="12" font-weight="700" fill="#8F2F1F">前三律解决“修内功”：把一家 10 人小公司改造成 50 人战力的高毛利引擎</text>
-        <rect x="553" y="214" width="337" height="36" rx="6" fill="#DFEBE6" stroke="#C4D8D1"/>
-        <text x="721" y="237" text-anchor="middle" font-size="12" font-weight="700" fill="#2D5A4C">后两律解决“打胜仗”：把战力砸向有复利的真战场</text>
-      </svg>
-    </div>
-  </div>
-
-  <!-- ========================================================= -->
-  <!-- 第一律 -->
-  <!-- ========================================================= -->
-  <section class="law" id="law1">
-    <div class="law-header">
-      <div class="law-eyebrow">
-        <span>LAW 01 · 破局前提</span>
-        <span class="stage-chip">跨越 L1 → L2</span>
+    <!-- 刊头 -->
+    <header class="masthead">
+      <div class="meta">
+        <span class="pill">FIELD INTELLIGENCE · MASTER PLAYBOOK · 2025–2026</span>
+        <span>HIRING JD · SEC/ANNUAL REPORTS · X / HN / REDDIT / MAIMAI</span>
       </div>
-      <h2>不要急着上工具：先把“脑子里的模糊经验”，变成“机器可读的秩序”</h2>
-      <div class="law-claim">
-        锐评：AI 不是来替你解决管理混乱的，它是把你的标准放大 100 倍的机器——标准清晰，它放大 100 倍利润；标准模糊，它以 100 倍速度制造垃圾与返工。
-      </div>
-    </div>
-
-    <div class="method-box">
-      <span class="box-label lbl-ink">底层方法论 · 泰勒标准化的重生 + 单机陷阱诊断</span>
-      <p>
-        很多人误以为工业时代的“标准化管理”过时了，恰恰相反：<strong>沃顿商学院教授 Ethan Mollick 指出，70% 企业停留在“Single-Player Trap（单机陷阱）”</strong>——给每个员工买大模型账号，各自聊对话框。个人看起来快了一点，但经验全锁在个人聊天记录里，人走茶凉，公司利润表纹丝不动。
+      <h1>小公司 AI 时代进化五律：草蛇灰线验证的发展总纲</h1>
+      <p class="lead">
+        文章和发布会可以吹牛，但<strong>招聘 JD、连续三年财报人头、毛利率账本和一线实操者的血泪吐槽从不说谎</strong>。本总纲彻底剔除二手公关口水，基于全球与中国真实公司的一手信号，只立 <strong>5 条环环相扣、顺序绝不能颠倒的铁律</strong>——回答一家 3–30 人的小公司，今天到底该怎么一步步活成 AI 时代的高利润物种。
       </p>
-      <p>
-        真正的解法，是把工业时代的泰勒标准化与丰田质检，重写为 AI 时代的三件套：<strong>Spec（把任务边界、禁止项与验收标准书面化）</strong>、<strong>Context Engineering（企业即文档：把产品、客户差评、踩坑教训建成全员和 Agent 共用的上下文库）</strong>、<strong>Evals（把老专家的“好坏直觉”写成可自动检验的评测标尺）</strong>。
+    </header>
+
+    <!-- 导航 -->
+    <nav class="toc" aria-label="总纲导航">
+      <a href="#intel">序章 · 草蛇灰线打假</a>
+      <a href="#law1">第一律 · 先立秩序</a>
+      <a href="#law2">第二律 · 重写小队</a>
+      <a href="#law3">第三律 · 必改分钱</a>
+      <a href="#law4">第四律 · 选准战场</a>
+      <a href="#law5">第五律 · 稳步跃迁</a>
+      <a href="#selfcheck">五关自测</a>
+    </nav>
+
+    <!-- 总纲宣言 -->
+    <div class="manifesto">
+      <div class="kicker">MASTER THESIS · 全篇唯一总纲</div>
+      <div class="headline">
+        决定小公司生死的，不是谁先买到最贵的模型，而是能不能按严格顺序打穿五道生死关：<br>
+        先立秩序 → 再改小队 → 必改分钱 → 选准战场 → 80/20 稳步跃迁。
+      </div>
+      <p class="sub">
+        <strong>顺序一旦颠倒，步步皆坑：</strong>没立秩序就上 Agent，只会以 100 倍速度造垃圾甚至大促自动误发几十万赔偿券；没改小队就喊提效，旧部门墙把红利全耗光；没改分钱就推自动化，68% 提效不涨薪的员工一定会暗中抵制；没选准带物理/信任/数据护城河的战场，效率越高、在白牌和算力账单里死得越快。
       </p>
     </div>
 
-    <div class="cases">
-      <div class="case-card con">
-        <span class="box-label lbl-red">反面铁证 · 70% 企业的“单机空转”与 Vibe Coding 地狱</span>
-        <h3>全员买了账号，为何 80% 拿不到利润增长？</h3>
+    <!-- ========================================================= -->
+    <!-- 序章：草蛇灰线透视镜 -->
+    <!-- ========================================================= -->
+    <section class="law" id="intel" style="margin-bottom:52px;">
+      <div class="law-header">
+        <div class="law-eyebrow">
+          <span>PROLOGUE · 草蛇灰线透视镜</span>
+          <span class="stage-chip">2025–2026 真实水位线</span>
+        </div>
+        <h2>别听 CEO 发布会怎么吹：招聘板、财报人头与一线吐槽已经把真相写死了</h2>
+      </div>
+
+      <div class="intel-grid">
+        <div class="intel-card">
+          <div class="tag">信号 01 · 招聘板两端撕裂</div>
+          <div class="stat">初级 -65% vs FDE +800%</div>
+          <p>SignalFire/Ravio 实证大厂与初创初级开发岗较 2019 暴跌 <strong>65%–76%</strong>；但 OpenAI/Anthropic 正以 <strong>$440k–$700k+</strong> 疯抢 FDE 前线部署工程师，Mercor 以 <strong>$100–$450/h</strong> 雇顶尖专家喂评测（ARR 破 $20 亿）。<strong>企业 AI 离“开箱即用”还差得远。</strong></p>
+        </div>
+        <div class="intel-card sage">
+          <div class="tag">信号 02 · 财报人头打假</div>
+          <div class="stat">55% 借 AI 裁员已后悔</div>
+          <p>Shopify 控编 <strong>-8.4%</strong>、赛维时代减员 <strong>-17.6%</strong> 跑出真剪刀差；而 Salesforce 砍 4,000 客服总人头反涨至 <strong>8.3 万</strong>，安克 AI 解决 70% 客诉但员工两年暴增 <strong>+57%</strong> 拼研发。Forrester 实测 <strong>55%</strong> 借 AI 裁员雇主已后悔。</p>
+        </div>
+        <div class="intel-card ochre">
+          <div class="tag">信号 03 · 算力与一线祛魅</div>
+          <div class="stat">89% Agent 月任务 &lt;1 万</div>
+          <p>AI 应用层平均毛利被推理算力压至 <strong>45%–55%</strong>（传统 SaaS 75%–85%）；METR 随机对照试验资深开发<strong>主观快 20%、实测慢 19%</strong>；YC 宣称上线的 Agent 中 <strong>89%</strong> 月调用不到 1 万次。<strong>生成归零，校验成灾。</strong></p>
+        </div>
+      </div>
+
+      <!-- 图 1：财报人头打假矩阵 & 进化五律坐标 -->
+      <div class="fig">
+        <div class="fig-head">
+          <div class="fig-title">图 1 · 2023–2026 真实公司财报人头剪刀差打假图（谁真提效，谁在腾挪，谁在洗裁员）</div>
+          <div class="fig-tag">SEC 10-K / A-SHARE ANNUAL REPORTS VERIFIED</div>
+        </div>
+        <div class="svg-box">
+          <svg viewBox="0 0 920 286" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2023到2026全球与中国真实公司财报人头与营收剪刀差矩阵图">
+            <!-- 四大阵营卡片 -->
+            <!-- 阵营 1 -->
+            <rect x="10" y="14" width="218" height="256" rx="8" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.5"/>
+            <rect x="10" y="14" width="218" height="32" rx="8" fill="#2D5A4C"/>
+            <text x="119" y="35" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFDF9">① 真·正向剪刀差（缩编+暴涨）</text>
+
+            <text x="24" y="68" font-size="12.5" font-weight="700" fill="#1C1A18">Shopify（23→25 内生）</text>
+            <text x="24" y="86" font-size="11" fill="#4B443D">员工 8,300 → 7,600（-8.4%）</text>
+            <text x="24" y="102" font-size="11" fill="#2D5A4C" font-weight="700">营收 +63.7% · 人均 $152 万</text>
+
+            <line x1="24" y1="118" x2="214" y2="118" stroke="#C4D8D1"/>
+
+            <text x="24" y="138" font-size="12.5" font-weight="700" fill="#1C1A18">赛维时代（2025 逆转）</text>
+            <text x="24" y="156" font-size="11" fill="#4B443D">净减员 578 人（-17.6%）</text>
+            <text x="24" y="172" font-size="11" fill="#2D5A4C" font-weight="700">净利 +32.2% · 人均 436.7 万</text>
+
+            <line x1="24" y1="188" x2="214" y2="188" stroke="#C4D8D1"/>
+
+            <text x="24" y="208" font-size="12.5" font-weight="700" fill="#1C1A18">Duolingo（23→25）</text>
+            <text x="24" y="226" font-size="11" fill="#4B443D">砍外包 · 正式工微增至 900</text>
+            <text x="24" y="242" font-size="11" fill="#2D5A4C" font-weight="700">AI 1 年做 148 门课（=12年）</text>
+
+            <!-- 阵营 2 -->
+            <rect x="238" y="14" width="218" height="256" rx="8" fill="#FFFDF9" stroke="#B56E24" stroke-width="1.3"/>
+            <rect x="238" y="14" width="218" height="32" rx="8" fill="#B56E24"/>
+            <text x="347" y="35" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFDF9">② 后台换血 · 前端补血</text>
+
+            <text x="252" y="68" font-size="12.5" font-weight="700" fill="#1C1A18">安克创新（23→25 年报）</text>
+            <text x="252" y="86" font-size="11" fill="#4B443D">AI 接管 ~70% 海外多语客服</text>
+            <text x="252" y="102" font-size="11" fill="#8A5114" font-weight="700">员工反增 +57%（研发占56%）</text>
+
+            <line x1="252" y1="118" x2="442" y2="118" stroke="#E4DBC9"/>
+
+            <text x="252" y="138" font-size="12.5" font-weight="700" fill="#1C1A18">Salesforce（FY26）</text>
+            <text x="252" y="156" font-size="11" fill="#4B443D">冻结 SWE + 砍 4,000 客服</text>
+            <text x="252" y="172" font-size="11" fill="#8A5114" font-weight="700">狂招销售+并购→总人头 +9%</text>
+
+            <line x1="252" y1="188" x2="442" y2="188" stroke="#E4DBC9"/>
+
+            <text x="252" y="208" font-size="12.5" font-weight="700" fill="#1C1A18">IBM（2025）</text>
+            <text x="252" y="226" font-size="11" fill="#4B443D">AskHR 替代 ~200 名 HR</text>
+            <text x="252" y="242" font-size="11" fill="#8A5114" font-weight="700">省的预算全去扩招研发与销售</text>
+
+            <!-- 阵营 3 -->
+            <rect x="466" y="14" width="218" height="256" rx="8" fill="#FDF7F4" stroke="#B8432E" stroke-width="1.3"/>
+            <rect x="466" y="14" width="218" height="32" rx="8" fill="#B8432E"/>
+            <text x="575" y="35" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFDF9">③ 矫枉过正 / AI-Washing</text>
+
+            <text x="480" y="68" font-size="12.5" font-weight="700" fill="#1C1A18">Klarna（2025.05 认错）</text>
+            <text x="480" y="86" font-size="11" fill="#4B443D">缩编 -47% · 客服省 $5,900 万</text>
+            <text x="480" y="102" font-size="11" fill="#8F2F1F" font-weight="700">体验崩塌→重启弹性人类客服</text>
+
+            <line x1="480" y1="118" x2="670" y2="118" stroke="#E5C2B8"/>
+
+            <text x="480" y="138" font-size="12.5" font-weight="700" fill="#1C1A18">Block（2026.02 裁四成）</text>
+            <text x="480" y="156" font-size="11" fill="#4B443D">两年营收停滞在 ~$241 亿</text>
+            <text x="480" y="172" font-size="11" fill="#8F2F1F" font-weight="700">被质疑借 AI 洗疫情 3× 臃肿</text>
+
+            <line x1="480" y1="188" x2="670" y2="188" stroke="#E5C2B8"/>
+
+            <text x="480" y="208" font-size="12.5" font-weight="700" fill="#1C1A18">全行业回聘潮警报</text>
+            <text x="480" y="226" font-size="11" fill="#4B443D">Forrester：55% 裁员雇主后悔</text>
+            <text x="480" y="242" font-size="11" fill="#8F2F1F" font-weight="700">Gartner：50% 将被迫回聘</text>
+
+            <!-- 阵营 4 -->
+            <rect x="694" y="14" width="216" height="256" rx="8" fill="#1C1A18"/>
+            <rect x="694" y="14" width="216" height="32" rx="8" fill="#322E2A"/>
+            <text x="802" y="35" text-anchor="middle" font-size="12" font-weight="700" fill="#E4A08E">④ 人均神话 vs 算力抽血</text>
+
+            <text x="708" y="68" font-size="12.5" font-weight="700" fill="#FFFDF9">Cursor / Lovable / 模型厂</text>
+            <text x="708" y="86" font-size="11" fill="#D5CBBF">人均 ARR $277万–$1000万+</text>
+            <text x="708" y="102" font-size="11" fill="#E4A08E" font-weight="700">但推理成本压低毛利至 40–55%</text>
+
+            <line x1="708" y1="118" x2="896" y2="118" stroke="#45403A"/>
+
+            <text x="708" y="138" font-size="12.5" font-weight="700" fill="#FFFDF9">异类破局者 ① Midjourney</text>
+            <text x="708" y="156" font-size="11" fill="#D5CBBF">砍免费层+自研模型+零投放</text>
+            <text x="708" y="172" font-size="11" fill="#8CC5B3" font-weight="700">~百人团队持续高毛利高净利</text>
+
+            <line x1="708" y1="188" x2="896" y2="188" stroke="#45403A"/>
+
+            <text x="708" y="208" font-size="12.5" font-weight="700" fill="#FFFDF9">异类破局者 ② Plaud.AI</text>
+            <text x="708" y="226" font-size="11" fill="#D5CBBF">200 万台录音硬件做物理入口</text>
+            <text x="708" y="242" font-size="11" fill="#8CC5B3" font-weight="700">~50% 订阅转化 · $100M+ ARR</text>
+          </svg>
+        </div>
+        <div class="fig-cap">
+          一句话结论：AI 并没有自动把公司变轻、变暴利；只有按正确顺序重构“秩序 → 组织 → 分钱 → 战场”的极少数公司，才真正吃到了人均毛利复利。
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 第一律 -->
+    <!-- ========================================================= -->
+    <section class="law" id="law1">
+      <div class="law-header">
+        <div class="law-eyebrow">
+          <span>LAW 01 · 破局前提</span>
+          <span class="stage-chip">跨越 L1 → L2</span>
+        </div>
+        <h2>先立秩序再上 Agent：把“脑子里的模糊经验”，写成机器可读的 Spec 与质检闸门</h2>
+        <div class="law-claim">
+          锐评：AI 已经把“生成”的成本打到归零，但它把瓶颈残酷地推向了“校验与确定性”——没有清晰标准与护栏，AI 只是一门声音更响的“垃圾炮（Slop Cannon）”。
+        </div>
+      </div>
+
+      <div class="method-box">
+        <span class="box-label lbl-ink">底层方法论 · 泰勒标准化的重生 + 瓶颈大转移定律</span>
         <p>
-          McKinsey 与 BCG 2025–2026 联合实证显示：超过 <strong>70%–80%</strong> 的企业已引入生成式 AI，但仅有约 <strong>20%</strong> 真正重写了标准与工作流的企业获得了显著 EBIT（息税前利润）提升。
+          沃顿商学院教授 Ethan Mollick 拆穿了 70% 企业停滞的根因——<strong>“单机陷阱（Single-Player Trap）”</strong>：给全员买大模型账号，大家各自在聊天框里干活，上下文碎在个人窗口里，离职即清零。更致命的是 Zapier CEO Wade Foster 总结的 <strong>“垃圾炮（Slop Cannon）vs 涡轮大脑（Turbo Brain）”</strong>：缺乏业务上下文与确定性护栏就放飞 Agent，产出越快、返工与事故越惨。
         </p>
         <p>
-          软件行业同样踩过巨坑：早期团队流行无约束的“Vibe Coding（随手 Prompt 写代码）”，代码产量暴涨，但代码审查与修 Bug 的时间爆炸式反超，最终整体交付反而变慢。
+          因此，工业时代最硬核的“标准化”与“品控”不仅没死，反而放大 10 倍，重写为 AI 时代三件套：<strong>Spec（书面边界与禁止项）</strong>、<strong>共享 Context（Enterprise as Code）</strong>、<strong>Evals（自动化质检与确定性闸门）</strong>。
         </p>
       </div>
-      <div class="case-card pro">
-        <span class="box-label lbl-sage">正面标杆 · OpenAI / Anthropic / Linear 的 Spec-Driven 秩序</span>
-        <h3>先写清 1 页规范，再让 Agent 干 100 倍的活</h3>
-        <p>
-          一线 AI Native 团队（如 OpenAI、Anthropic、Linear）彻底反转了工作流：不再让员工写含糊工单，而是先由资深人类写清 <strong>Markdown Spec（数据契约、边界条件、安全红线）</strong>，并把代码库和业务知识按“大模型易读”结构重构（Repository as a Prompt）。
-        </p>
-        <p>
-          结果是：Agent 接单自动执行、先过自动化 Evals 语义评测、合格再交人类终审。<strong>小公司没有历史包袱，反而比大厂快 10 倍建成这份共享秩序。</strong>
-        </p>
-      </div>
-    </div>
 
-    <div class="action-strip">
-      <strong>小公司第一律唯一硬动作：</strong>由老板（一号位）亲手牵头，用两周时间建立全公司唯一的<strong>共享上下文库（产品真卖点、高频客诉、选品/设计红线、踩坑复盘）</strong>，并挑出最耗人工的 2 条高频流程，强制固化成统一 Spec 与质检标准。
-    </div>
-    <div class="bridge">
-      <strong>因果衔接 →</strong> 当共享秩序和标准流跑通后，你会立刻撞上第二堵墙：AI 1 分钟干完的活，卡在旧部门墙和审批流里等了三天——这就逼出了第二律。
-    </div>
-  </section>
-
-  <!-- ========================================================= -->
-  <!-- 第二律 -->
-  <!-- ========================================================= -->
-  <section class="law" id="law2">
-    <div class="law-header">
-      <div class="law-eyebrow">
-        <span>LAW 02 · 组织重写</span>
-        <span class="stage-chip">跨越 L2 → L3</span>
+      <div class="cases">
+        <div class="case-card con">
+          <span class="box-label lbl-red">草蛇灰线反证 · METR 试验、Vibe Coding 灾难与大促 2 小时误发几十万</span>
+          <h3>体感快 20% 实测慢 19%，无护栏自动化一夜赔穿</h3>
+          <p>
+            <strong>METR 2025 随机对照试验</strong>（HN/Reddit 现象级讨论）：熟悉代码库的资深开发者用 AI，主观感觉快了 20%，<strong>秒表实测反而慢了 19%</strong>——审幻觉代码与修隐性 Bug 吃掉了净收益。Reddit 频繁爆出非技术 Vibe Coding 线上灾难（数据库 RLS 全裸奔、Stripe 漏单死循环）。
+          </p>
+          <p>
+            <strong>中国中小电商血泪案例（脉脉/小红书一线）</strong>：某团队裁光初审客服只留 1 人管 Dify 自动化，结果大促遇系统 Bug，<strong>2 小时内自动批量发出巨额错误赔偿券，直接亏损几十万</strong>。
+          </p>
+        </div>
+        <div class="case-card pro">
+          <span class="box-label lbl-sage">草蛇灰线正证 · Stripe「绿灯陷阱」、Zapier V2 与 Anthropic 实践</span>
+          <h3>头部公司招聘真正在考的，不是会 Prompt，是“校验与问责”</h3>
+          <p>
+            <strong>Stripe AI 面试「绿灯陷阱」</strong>：故意让沙盒 AI 写出“4/4 测试全绿”却暗藏幂等性漏洞、竞态条件与多租户越权的代码，专杀只懂复制粘贴、不懂 <strong>Prompt-Verify-Recover</strong> 的人。
+          </p>
+          <p>
+            <strong>Zapier 2026 V2 评分量表</strong>硬性新增 <strong>Accountability（工作可委派 AI，责任不可委派）</strong>；<strong>Anthropic Claude Code 负责人 Boris Cherny</strong> 虽单月交 259 PR，靠的绝非瞎聊，而是严苛的 <code>CLAUDE.md</code> 规范文件与自动验证 hooks。
+          </p>
+        </div>
       </div>
-      <h2>别在旧金字塔里“塞 AI”：用“3–5 人混合小队 + 招人熔断令”重写最小执行单元</h2>
-      <div class="law-claim">
-        锐评：把 AI 硬塞进旧科层、旧部门墙里，叫做“驯化 AI”——你用人类官僚的速度，亲手阉割了 AI 十倍的杠杆。
-      </div>
-    </div>
 
-    <div class="method-box">
-      <span class="box-label lbl-ink">底层方法论 · Frontier Firm 演进 + 最小执行单元重构 + 三阶护栏</span>
-      <p>
-        传统公司之所以有五六层管理、有“产品部/运营部/客服部”的森严壁垒，本质是<strong>格拉丘纳斯管理跨度限制</strong>（一个人最多盯 6–10 个人，信息靠中层层层传话）。在微软《2025 Work Trend Index》定义的 <strong>Frontier Firm（前沿企业）</strong> 中，中层“传话与汇表”被共享上下文和 Agent 接管，企业的最小作战单元重写为 <strong>3–5 名高密度人类 + N 个专用 Agent 的端到端小队（Mission Pod）</strong>。
-      </p>
-      <p>
-        风控不再靠领导熬夜签字，而是写成<strong>三阶权限护栏（Approval Ladder）</strong>：<strong>Tier 1 只读洞察</strong>（全自主巡检/抓差评）→ <strong>Tier 2 草稿方案</strong>（一键人审定品味）→ <strong>Tier 3 资金与生产执行</strong>（绑死预算上限与自动回滚）。
-      </p>
-    </div>
-
-    <div class="cases">
-      <div class="case-card pro">
-        <span class="box-label lbl-sage">正面标杆 · Shopify 招人熔断令 &amp; Cursor / Midjourney 极致小队</span>
-        <h3>“申请新增任何编制前，先证明 AI 做不到”</h3>
-        <p>
-          2025 年，Shopify CEO <strong>Tobi Lütke</strong> 在全员信中立下硬规矩：任何团队想加人（HC），必须先证明为什么不能用 AI 和现有小队完成。这条铁律直接切断了组织膨胀惯性。
-        </p>
-        <p>
-          结果差距是量级式的：传统上市 SaaS 人均 ARR 仅 <strong>$300K–$400K</strong>；而采用高密度小队的 <strong>Cursor</strong> 跑出 <strong>$3.3M–$6.7M+</strong> 人均 ARR，<strong>Midjourney</strong> 更以极小团队冲出 <strong>$3M–$12.5M+</strong>；在电商界，5–8 人混合小队已能通过六大业务 Agent 运转过去 30–50 人的多店铺矩阵。
-        </p>
+      <div class="action-strip">
+        <strong>小公司第一律唯一硬动作：</strong>由老板（一号位）亲手牵头，用两周建成全公司唯一的<strong>共享上下文库（产品真卖点、高频差评、视觉/代码红线、踩坑复盘）</strong>，把最耗人工的 2 条高频流写成 Spec + 确定性防错闸门（例如退款/发券硬设金额熔断）。
       </div>
-      <div class="case-card con">
-        <span class="box-label lbl-red">反面铁证 · Klarna 激进“零人工”回调的深刻教训</span>
-        <h3>AI Native 不是裁光人类，而是重划人机边界</h3>
+      <div class="bridge">
+        <strong>因果衔接 →</strong> 当共享秩序与防错闸门立好后，你会立刻撞上第二堵墙：AI 一分钟干完的活，卡在旧部门墙里等三天，或产出大量垃圾压垮审核者——这就逼出了第二律。
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 第二律 -->
+    <!-- ========================================================= -->
+    <section class="law" id="law2">
+      <div class="law-header">
+        <div class="law-eyebrow">
+          <span>LAW 02 · 组织重写</span>
+          <span class="stage-chip">跨越 L2 → L3</span>
+        </div>
+        <h2>别在旧金字塔里“驯化 AI”：用“3–5 人混合小队 + 招人熔断令”重写最小执行单元</h2>
+        <div class="law-claim">
+          锐评：代码与文案都变便宜了，唯一越来越贵的是“人类注意力”。组织重构不是招更多人或裁光所有人，而是砍掉纯传话中层与底层重复岗，组建极高密度的端到端小队。
+        </div>
+      </div>
+
+      <div class="method-box">
+        <span class="box-label lbl-ink">底层方法论 · Frontier Firm 演进 + “两头重构、中间塌陷”规律</span>
         <p>
-          瑞典金融巨头 <strong>Klarna</strong> 曾因用 AI 替代相当于 700 名全职客服的工作量轰动全球，但很快在复杂争议和高情感诉求场景中遭遇体验滑坡，最终不得不<strong>重新回调招聘人类客服</strong>。
+          把 AI 塞进旧部门墙与多级审批里，叫做<strong>“驯化 AI（Domesticating AI）”</strong>。从全球招聘板看，AI 并没有消灭岗位，而是重写了组织几何形状：<strong>SignalFire 实证大厂与初创初级开发招聘暴跌 65%–76%，PM:SWE 比例从 1:6–1:10 坍缩至 1:3 甚至 1:1</strong>；传统“画完原型丢给研发、写完文案丢给美工”的接力赛正在消失，取而代之的是 <strong>3–5 名多面手骨干（Builder PM / Design Engineer / 全栈 AI 操盘手）+ N 个专用 Agent</strong> 的端到端小队。
         </p>
         <p>
-          <strong>铁律边界：</strong>AI 吃掉的是 <strong>80% 标准化、高并发执行</strong>；人类必须死守 <strong>20% 关键高地</strong>——定义问题、审美把关、建立情感信任与极端异常兜底。
+          同时必须警惕 Linear CEO <strong>Karri Saarinen</strong> 的警告（反击 Stripe Minions 每周 1,000 PR 被 HN 批为“对人类注意力的 DDoS”）：<strong>不能为了追求 AI 产出量而淹没人类判断力</strong>；风控必须落成<strong>三阶权限护栏</strong>（只读自主 → 草稿人审 → 资金/生产硬上限）。
         </p>
       </div>
-    </div>
 
-    <div class="action-strip">
-      <strong>小公司第二律唯一硬动作：</strong>立即施行<strong>“招人熔断令”</strong>（暂停一切机械执行岗招聘），同时从现有骨干中抽 3–5 人打破部门墙，组建公司第一个端到端<strong>样板间混合小队</strong>，配齐三阶权限护栏独立闭环一条业务线。
-    </div>
-    <div class="bridge">
-      <strong>因果衔接 →</strong> 小队画好了、工具配齐了，但往往跑两个月就卡壳——因为只要利益没改，最懂业务的老员工反而最怕把自己的经验教给 AI。这就必须立刻打穿第三律。
-    </div>
-  </section>
-
-  <!-- ========================================================= -->
-  <!-- 第三律 -->
-  <!-- ========================================================= -->
-  <section class="law" id="law3">
-    <div class="law-header">
-      <div class="law-eyebrow">
-        <span>LAW 03 · 人性破冰</span>
-        <span class="stage-chip">真正的利润拐点</span>
+      <div class="cases">
+        <div class="case-card pro">
+          <span class="box-label lbl-sage">财报正证 · Shopify 控编铁律、赛维时代瘦身逆转 &amp; 美妆 MCN 6→1</span>
+          <h3>真正跑出反向人头剪刀差的公司，都管住了编制开关</h3>
+          <p>
+            <strong>Shopify（SEC 10-K）</strong>：2023→2025 员工从 ~8,300 逆势缩至 <strong>~7,600（-8.4%）</strong>，同期营收暴涨 <strong>+63.7%</strong> 至 $115.56 亿、人均创收 <strong>$152 万</strong>，靠的就是 CEO Tobi Lütke 铁律——“申请新增任何 HC 前，先书面证明 AI 干不了”。
+          </p>
+          <p>
+            <strong>赛维时代（A 股年报）</strong>：2024 扩编 +58% 致净利暴跌 -36.2%；2025 痛定思痛推进 AI 选品/商拍/智能投放并净减员 <strong>578 人（-17.6%）</strong>，人均营收跳涨 +39.6% 至 <strong>436.7 万</strong>、净利反增 <strong>+32.2%</strong>。中小团队里，也有美妆 MCN 用“飞书多维表格+Coze+n8n”把达人建联商务从 <strong>6 人砍至 1 人</strong>、效率反翻 3 倍。
+          </p>
+        </div>
+        <div class="case-card con">
+          <span class="box-label lbl-red">财报反证 · Klarna 回调、AI SDR 惨败与 Salesforce 腾挪</span>
+          <h3>砍掉 80% 标准化很爽，砍掉最后 20% 真人兜底立刻翻车</h3>
+          <p>
+            <strong>Klarna</strong> 借 AI 客服 2024 实省 $3,900 万、2025 省 $5,900 万，总人数砍 47%，但 2025 年 5 月 CEO 公开认错“降本矫枉过正”，因复杂客诉体验崩盘，重启 <strong>Uber 式弹性远程人类客服</strong>。
+          </p>
+          <p>
+            <strong>AI SDR 泡沫破灭</strong>：40%–60% 全自动 AI SDR 在 90 天内失败、冷邮件回复率跌破 <strong>3.5%</strong>；极具讽刺的是，<strong>OpenAI、Anthropic、Clay 自己都在大力招人类 SDR</strong>。Salesforce 砍 4,000 客服同时狂招大客户销售，总人数反涨至 8.3 万。
+          </p>
+        </div>
       </div>
-      <h2>工具的普及是免费的，秩序的重建是昂贵的：不改“分钱机制”，转型必烂尾</h2>
-      <div class="law-claim">
-        锐评：如果员工用 AI 把自己效率提升 5 倍，换来的不是收入暴涨而是“加活或裁员焦虑”，正常人一定会消极抵制甚至暗中破坏自动化。
+
+      <div class="action-strip">
+        <strong>小公司第二律唯一硬动作：</strong>立即施行<strong>“招人熔断令”</strong>（暂停初级美工/基础客服/纯执行运营助理招聘），抽 3–5 名最强骨干打破部门墙建首个端到端混合小队；把 80% 常规单交 Agent，明确保留 20% 高信任、复杂客诉与审美终审的真人兜底通道。
       </div>
-    </div>
-
-    <div class="method-box">
-      <span class="box-label lbl-ink">底层方法论 · 激励相容原理（Incentive Compatibility）</span>
-      <p>
-        2026 年最新组织调研揭示了最残酷的现实：<strong>超过 70% 的企业没有把 AI 纳入绩效体系，敢于因 AI 调整评级、奖金和分润的企业仅占约四分之一。</strong> 传统薪酬是按“人头 × 工时 × 管理层级”定薪——这种旧制度天生惩罚自动化（把团队从 10 人缩成 3 人，中层反而丢了管理头衔）。
-      </p>
-      <p>
-        AI 时代的分钱底层逻辑必须倒转：<strong>把 AI 省下来的人头预算（Headcount Budget）拿出一大部分，通过“高底薪 + 净利润分润池”直接回馈给建起自动化系统的核心小队</strong>，让员工的个人财富与公司 AI 杠杆率完全同向绑定。
-      </p>
-    </div>
-
-    <!-- 图 2：组织与分钱双轮驱动图 -->
-    <div class="fig">
-      <div class="fig-head">
-        <div class="fig-title">图 2 · 组织重写与分钱激励双轮引擎（破解“员工抵触 AI”的人性死结）</div>
-        <div class="fig-tag">INCENTIVE COMPATIBILITY · COMPENSATION ARCHITECTURE</div>
+      <div class="bridge">
+        <strong>因果衔接 →</strong> 小队画好了、人头控住了，但如果员工发现“把活自动化之后，自己工资没涨反倒天天修报错、还怕明年被优化”，转型必死于消极怠工——这就必须立刻打穿第三律。
       </div>
-      <div class="svg-box">
-        <svg viewBox="0 0 900 284" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="组织重写与分钱激励双轮引擎图解">
-          <!-- 左：旧死结 -->
-          <rect x="12" y="14" width="386" height="254" rx="10" fill="#FDF7F4" stroke="#E5C2B8" stroke-width="1.3"/>
-          <text x="32" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#8F2F1F">旧分钱死结（70% 转型烂尾的根源）</text>
+    </section>
 
-          <rect x="32" y="60" width="346" height="44" rx="6" fill="#FFFDF9" stroke="#E5C2B8"/>
-          <text x="205" y="80" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1C1A18">老板行政施压：“全员必须用 AI 提效”</text>
-          <text x="205" y="96" text-anchor="middle" font-size="10.5" fill="#82786D">薪酬仍按考勤、工时、带多少人头算</text>
-
-          <text x="205" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#B8432E">↓</text>
-
-          <rect x="32" y="129" width="346" height="50" rx="6" fill="#F3DFD9"/>
-          <text x="205" y="150" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8F2F1F">理性员工的真实心理博弈</text>
-          <text x="205" y="168" text-anchor="middle" font-size="11" fill="#4B443D">“我把经验写成 Agent，明年我就没价值被裁了”</text>
-
-          <text x="205" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#B8432E">↓</text>
-
-          <rect x="32" y="204" width="346" height="46" rx="6" fill="#1C1A18"/>
-          <text x="205" y="224" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFDF9">结局：藏私不共享 · 表面应付 · 转型彻底烂尾</text>
-          <text x="205" y="241" text-anchor="middle" font-size="10.5" fill="#D5CBBF">典型警示：纯行政强压易引发组织反弹</text>
-
-          <!-- 右：新飞轮 -->
-          <rect x="418" y="14" width="470" height="254" rx="10" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.4"/>
-          <text x="438" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2D5A4C">AI Native 分钱飞轮（小公司 5–20 人实操公式）</text>
-
-          <rect x="438" y="58" width="208" height="74" rx="7" fill="#FFFDF9" stroke="#2D5A4C"/>
-          <text x="452" y="80" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">01 · 底薪结构（Ravio 基准）</text>
-          <text x="452" y="100" font-size="12.5" font-weight="700" fill="#1C1A18">少招 30% 人，底薪高 30%</text>
-          <text x="452" y="119" font-size="10.5" fill="#4B443D">3 个 3 万顶级杠杆手 &gt; 10 个普通人</text>
-
-          <rect x="660" y="58" width="208" height="74" rx="7" fill="#FFFDF9" stroke="#B8432E"/>
-          <text x="674" y="80" font-family="monospace" font-size="11" font-weight="700" fill="#8F2F1F">02 · 利润池（真金白银）</text>
-          <text x="674" y="100" font-size="12.5" font-weight="700" fill="#1C1A18">10%–20% 经营净利季度分</text>
-          <text x="674" y="119" font-size="10.5" fill="#4B443D">省下的人头费回馈给超级小队</text>
-
-          <rect x="438" y="144" width="430" height="58" rx="7" fill="#DFEBE6"/>
-          <text x="454" y="166" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">03 · 三把新绩效标尺（彻底废除唯工时论）</text>
-          <text x="454" y="188" font-size="12" fill="#1C1A18"><tspan font-weight="700">60%</tspan> 真实净结果（毛利/转化） + <tspan font-weight="700">25%</tspan> AI 资产溢出（被团队复用） + <tspan font-weight="700">15%</tspan> 纠偏兜底</text>
-
-          <rect x="438" y="212" width="430" height="40" rx="7" fill="#2D5A4C"/>
-          <text x="653" y="237" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFDF9">正循环：越主动把重复活自动化、把经验沉淀成公共资产 → 个人分钱越多</text>
-        </svg>
+    <!-- ========================================================= -->
+    <!-- 第三律 -->
+    <!-- ========================================================= -->
+    <section class="law" id="law3">
+      <div class="law-header">
+        <div class="law-eyebrow">
+          <span>LAW 03 · 人性破冰</span>
+          <span class="stage-chip">真正的利润拐点</span>
+        </div>
+        <h2>工具的普及是免费的，秩序的重建是昂贵的：不改“分钱机制”，转型必烂尾</h2>
+        <div class="law-claim">
+          锐评：智联招聘 2026 调查显示，近 60% 企业启用了数字员工，但 68% 职场人用 AI 提效后薪酬持平——老板只想“零预算白嫖 AI”，留任骨干沦为“AI 修表匠”，这种转型撑不过半年。
+        </div>
       </div>
-    </div>
 
-    <div class="cases">
-      <div class="case-card con">
-        <span class="box-label lbl-red">反面警示 · Duolingo 的文化摩擦</span>
-        <h3>把 AI 当“监工与裁员大棒”，换来信任撕裂</h3>
+      <div class="method-box">
+        <span class="box-label lbl-ink">底层方法论 · 激励相容原理（Incentive Compatibility）</span>
         <p>
-          Duolingo 在推进“AI-First”时大幅提速了课程生成，但因管理层以强硬行政口吻将 AI 推进直接与缩减外包和硬性考核挂钩，引发内部抵触与外部口碑争议，迫使管理层事后紧急灭火修补。
+          传统公司按“工时、资历、带多少人头”发工资，这套规则天生在<strong>惩罚自动化</strong>。要把员工从“藏私防被裁”变成“主动用 AI 消灭重复劳动”，唯一办法是重构利益分配：<strong>把 AI 省下的人头预算拿出一大部分，通过“高底薪 + 10%–20% 经营净利润分润池”回馈给超级小队</strong>，并把“沉淀可复用的公共 SOP/Agent/评测集”直接写进核心奖金权重。
         </p>
       </div>
-      <div class="case-card pro">
-        <span class="box-label lbl-sage">正面标杆 · Ramp 的 99.5% 渗透 &amp; Ravio 小公司薪酬模型</span>
-        <h3>把 AI 变成员工赚钱的杠杆，自发渗透率逼近 100%</h3>
+
+      <!-- 图 2：分钱死结 vs 激励相容飞轮 -->
+      <div class="fig">
+        <div class="fig-head">
+          <div class="fig-title">图 2 · 破解“68% 提效不涨薪”的人性死结：小公司 AI 时代分钱飞轮</div>
+          <div class="fig-tag">INCENTIVE COMPATIBILITY · RAVIO &amp; ANKER BENCHMARK</div>
+        </div>
+        <div class="svg-box">
+          <svg viewBox="0 0 900 282" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="旧分钱死结与AI时代高底薪加净利分润飞轮对比图">
+            <!-- 左：旧死结 -->
+            <rect x="12" y="14" width="388" height="252" rx="10" fill="#FDF7F4" stroke="#E5C2B8" stroke-width="1.3"/>
+            <text x="30" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#8F2F1F">现实死结：老板零预算白嫖 + 员工藏私</text>
+
+            <rect x="30" y="58" width="352" height="48" rx="6" fill="#FFFDF9" stroke="#E5C2B8"/>
+            <text x="206" y="79" text-anchor="middle" font-size="12" font-weight="700" fill="#1C1A18">一线高频吐槽（脉脉 / 智联 2026）</text>
+            <text x="206" y="96" text-anchor="middle" font-size="10.5" fill="#82786D">68% 提效不涨薪 · 老板不批云算力却要千款 SKU 上 AI</text>
+
+            <text x="206" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#B8432E">↓</text>
+
+            <rect x="30" y="130" width="352" height="48" rx="6" fill="#F3DFD9"/>
+            <text x="206" y="151" text-anchor="middle" font-size="12" font-weight="700" fill="#8F2F1F">理性员工的防御选择</text>
+            <text x="206" y="168" text-anchor="middle" font-size="10.5" fill="#4B443D">“经验教给 Agent 就被裁，留下也变修报错表匠”</text>
+
+            <text x="206" y="194" text-anchor="middle" font-size="14" font-weight="700" fill="#B8432E">↓</text>
+
+            <rect x="30" y="202" width="352" height="46" rx="6" fill="#1C1A18"/>
+            <text x="206" y="222" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFDF9">结局：表面配合 · 暗中磨洋工 · 转型烂尾</text>
+            <text x="206" y="239" text-anchor="middle" font-size="10.5" fill="#D5CBBF">实证：Duolingo 强推 AI 绩效打分遭反弹被迫撤回</text>
+
+            <!-- 右：新飞轮 -->
+            <rect x="418" y="14" width="470" height="252" rx="10" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.4"/>
+            <text x="438" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2D5A4C">AI Native 分钱飞轮（小公司 5–20 人实操公式）</text>
+
+            <rect x="438" y="58" width="208" height="72" rx="7" fill="#FFFDF9" stroke="#2D5A4C"/>
+            <text x="452" y="79" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">01 · 高密度底薪（Ravio）</text>
+            <text x="452" y="99" font-size="12.5" font-weight="700" fill="#1C1A18">少招 30% 人，底薪高 30%</text>
+            <text x="452" y="117" font-size="10.5" fill="#4B443D">安克薪酬占营收 8%→13% 抢密度</text>
+
+            <rect x="660" y="58" width="208" height="72" rx="7" fill="#FFFDF9" stroke="#B8432E"/>
+            <text x="674" y="79" font-family="monospace" font-size="11" font-weight="700" fill="#8F2F1F">02 · 净利分润池</text>
+            <text x="674" y="99" font-size="12.5" font-weight="700" fill="#1C1A18">10%–20% 经营净利季度分</text>
+            <text x="674" y="117" font-size="10.5" fill="#4B443D">省下的人头费直接反哺超级小队</text>
+
+            <rect x="438" y="142" width="430" height="58" rx="7" fill="#DFEBE6"/>
+            <text x="454" y="164" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">03 · 新考核权重（配套算力预算 + 容错安全区）</text>
+            <text x="454" y="186" font-size="12" fill="#1C1A18"><tspan font-weight="700">60%</tspan> 真实净结果 + <tspan font-weight="700">25%</tspan> 公共 Agent/SOP 溢出 + <tspan font-weight="700">15%</tspan> 纠偏兜底</text>
+
+            <rect x="438" y="210" width="430" height="40" rx="7" fill="#2D5A4C"/>
+            <text x="653" y="235" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FFFDF9">正循环：越主动自动化、越共享好工作流 → 个人现金分润越高</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cases">
+        <div class="case-card con">
+          <span class="box-label lbl-red">反面警示 · Duolingo 撤回绩效打分 &amp; 中小公司“零预算白嫖症”</span>
+          <h3>既不给算力预算、又不改分钱，只会逼走最聪明的人</h3>
+          <p>
+            <strong>Duolingo</strong> 2025 年 4 月发全员信强推“AI 使用进绩效”并挂钩外包削减，遭内外部剧烈反弹，被迫撤回绩效打分条款并公开灭火。
+          </p>
+          <p>
+            国内中小电商一线最常见死法：老板逼全员拿核显电脑跑 ComfyUI、连按小时计费的云显卡报销都卡，裁完两人后让留任者白干三份运维杂活——最终顶级人才跳去给 20K–35K 的大卖，只剩磨洋工的员工。
+          </p>
+        </div>
+        <div class="case-card pro">
+          <span class="box-label lbl-sage">正面标杆 · 安克“人才密度重奖”、Ramp 99.5% 渗透与 Ravio 薪酬公式</span>
+          <h3>舍得把省下的人头钱分给顶尖杠杆手，系统才会自转</h3>
+          <p>
+            <strong>安克创新</strong> 2025 营收 305 亿，阳萌直指最大瓶颈是“人才密度”：主动把薪酬占营收比例从早期 8% 抬升至 <strong>~13%</strong>，配海量前沿 Token 额度让员工自研出近千款内部 Agent，2026 披露近千人年包过百万。
+          </p>
+          <p>
+            <strong>Ramp</strong> 靠工具栈重构与正向激励实现 <strong>99.5%</strong> 员工自发高频用 AI；<strong>Ravio 基准</strong>印证高成长 AI 小公司普遍<strong>少招 30% 人、底薪高 30%</strong>，叠加 <strong>10%–20% 经营净利季度分润池</strong>，牢牢锁住超级个体。
+          </p>
+        </div>
+      </div>
+
+      <div class="action-strip">
+        <strong>小公司第三律唯一硬动作：</strong>批出独立的<strong>云算力/模型工具专项预算</strong>，同时向骨干公开签署透明的<strong>“10%–20% 经营净利季度分润契约”</strong>——明文重奖把个人技巧沉淀为全公司复用工作流的人，并划定非资金事故的“AI 试错安全区”。
+      </div>
+      <div class="bridge">
+        <strong>因果衔接 →</strong> 内功修齐、小队轻装、骨干拼命，你已经握有同行 3–5 倍战力。但最致命的一问来了：这把杠杆砸向哪块战场才不会在算力账单和白牌价格战里亏光？——进入第四律。
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 第四律 -->
+    <!-- ========================================================= -->
+    <section class="law" id="law4">
+      <div class="law-header">
+        <div class="law-eyebrow">
+          <span>LAW 04 · 增长选战</span>
+          <span class="stage-chip">跨越 L4 → L5</span>
+        </div>
+        <h2>效率本身不是护城河：避开“算力抽血”与“白牌绞杀”，把杠杆砸向物理入口与闭环复利</h2>
+        <div class="law-claim">
+          锐评：2026 年最残酷的商业祛魅是——“人均千万 ARR”不等于高毛利（推理算力会把纯应用毛利压到 45%），全 AI 电商视觉在消费者眼里等于“骗子铺货站”。小公司真正能赢的大机会，藏在“实体/供应链 + 高信任场景 + AI 订阅或结果付费”的交汇处。
+        </div>
+      </div>
+
+      <div class="method-box">
+        <span class="box-label lbl-ink">底层方法论 · 推理成本定律 × 信任溢价定律 × 硬件做门订阅做房</span>
         <p>
-          金融科技独角兽 <strong>Ramp</strong> 没有靠口号逼员工，而是重塑日常工具栈、设立 AI 试错容错区并重奖提效成果，实现了 <strong>99.5% 员工自发高频使用</strong>。
-        </p>
-        <p>
-          与此同时，Ravio 2025–2026 科技薪酬基准证实：头部 AI Native 创业公司同阶段<strong>雇佣人数少 30%，但全岗位底薪高出 30%</strong>，配合 <strong>10%–20% 经营净利分润池</strong>，死死锁住了高密度超级个体。
-        </p>
-      </div>
-    </div>
-
-    <div class="action-strip">
-      <strong>小公司第三律唯一硬动作：</strong>向核心团队公开宣布一份简单透明的<strong>“超级小队分润契约”</strong>——明确“省下的人头预算拿出 10%–20% 经营净利按季分润”，并重奖把个人技巧沉淀为全公司复用 Agent/SOP 的人，同时设立非资金事故的“AI 试错安全区”。
-    </div>
-    <div class="bridge">
-      <strong>因果衔接 →</strong> 当秩序、小队、分钱三轮咬合，你的 10 人小公司已经跑出了传统 50 人的战力。但最残酷的问题来了：这把十倍杠杆该砸向哪里？——进入第四律。
-    </div>
-  </section>
-
-  <!-- ========================================================= -->
-  <!-- 第四律 -->
-  <!-- ========================================================= -->
-  <section class="law" id="law4">
-    <div class="law-header">
-      <div class="law-eyebrow">
-        <span>LAW 04 · 增长选战</span>
-        <span class="stage-chip">跨越 L4 → L5</span>
-      </div>
-      <h2>效率本身不是护城河：把十倍杠杆砸向“实体入口 / 闭环数据 / 结果付费”的细分战场</h2>
-      <div class="law-claim">
-        锐评：当所有同行都能用 AI 出图、写代码、做客服，内部提效很快会沦为行业标配。小公司真正的大机会，不在跟大厂拼通用软件，而在用 AI 杠杆收割“大厂嫌碎、白牌难抄”的实体与服务蓝海。
-      </div>
-    </div>
-
-    <div class="method-box">
-      <span class="box-label lbl-ink">底层方法论 · 《小池大鱼》利基哲学 × 6× 服务预算 × 硬件做门订阅做房</span>
-      <p>
-        综合 YC、Sequoia 与 a16z 的 2025–2026 投资共识，小公司的结构性大机会只有一个公式：<strong>巨头看不上的细分现场 × AI 十倍重构 × 物理/数据/信任护城河</strong>。由此收敛出三大高胜率主战场：
-      </p>
-      <p>
-        <strong>① AI 消费品创新（高度适配“电商+软件”小公司）</strong>——以高频场景轻硬件做物理入口、叠高毛利 AI 订阅（Hardware as the Door, Subscription as the House），或借 AI 极效运转高信任/高复购细分实物品牌；<strong>② 垂直行业端到端 AI 员工（AaaS）</strong>——直接吃掉比传统软件预算大 <strong>6 倍</strong>的人力外包服务预算，按结果付费；<strong>③ 传统低效行业改造与能力外溢</strong>——用 AI 拉高分散传统业务净利，再将验证过的系统能力向外输出。
-      </p>
-    </div>
-
-    <!-- 图 3：AI 消费品“硬件做门、订阅做房”双曲线与战场选择图 -->
-    <div class="fig">
-      <div class="fig-head">
-        <div class="fig-title">图 3 · 为什么“AI 消费品软硬闭环”是小公司最肥的战场？（盈利曲线对比）</div>
-        <div class="fig-tag">DEVICE-AS-AN-ONRAMP · UNIT ECONOMICS</div>
-      </div>
-      <div class="svg-box">
-        <svg viewBox="0 0 900 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="纯硬件、纯AI软件与硬件加AI订阅累计毛利曲线对比图">
-          <!-- 左：坐标系曲线 -->
-          <rect x="12" y="14" width="490" height="252" rx="10" fill="#FFFDF9" stroke="#CFC2AE"/>
-          <text x="32" y="42" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1C1A18">单客户 24 个月累计毛利对比（LTV 拐点）</text>
-
-          <line x1="66" y1="224" x2="474" y2="224" stroke="#4B443D" stroke-width="1.2"/>
-          <line x1="66" y1="72" x2="66" y2="224" stroke="#4B443D" stroke-width="1.2"/>
-          <text x="60" y="78" text-anchor="end" font-size="10.5" fill="#82786D">累计毛利</text>
-          <text x="115" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 1 月（首购）</text>
-          <text x="270" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 12 月</text>
-          <text x="435" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 24 月</text>
-
-          <!-- 曲线 1：传统纯硬件 -->
-          <path d="M 66 206 L 118 168 L 456 168" fill="none" stroke="#9E9487" stroke-width="2" stroke-dasharray="5,4"/>
-          <text x="454" y="160" text-anchor="end" font-size="10.5" fill="#82786D">传统纯硬件：一锤子买卖，毛利停滞</text>
-
-          <!-- 曲线 2：纯消费 AI 软件 -->
-          <path d="M 66 222 Q 180 208 270 198 T 456 194" fill="none" stroke="#B56E24" stroke-width="2"/>
-          <text x="454" y="212" text-anchor="end" font-size="10.5" fill="#8A5114">纯 AI 消费软件：获客贵、零切换成本高流失</text>
-
-          <!-- 曲线 3：硬件做门 + AI 订阅做房 -->
-          <path d="M 66 206 L 118 168 Q 245 130 456 80" fill="none" stroke="#B8432E" stroke-width="3.2"/>
-          <circle cx="118" cy="168" r="4.5" fill="#B8432E"/>
-          <circle cx="456" cy="80" r="5" fill="#B8432E"/>
-          <text x="242" y="96" font-size="12" font-weight="700" fill="#8F2F1F">场景轻硬件 + AI 订阅（双引擎复利）</text>
-          <text x="242" y="114" font-size="10.5" fill="#4B443D">实体锁住高频场景 → 第 2 年毛利全面翻转为 SaaS 级</text>
-
-          <!-- 右：中国小公司的三大护城河红线 -->
-          <rect x="520" y="14" width="368" height="252" rx="10" fill="#F9F6F0" stroke="#CFC2AE"/>
-          <text x="540" y="42" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1C1A18">防白牌 &amp; 防大厂的三道硬护城河</text>
-
-          <rect x="540" y="58" width="328" height="58" rx="7" fill="#FFFDF9" stroke="#B8432E"/>
-          <text x="554" y="79" font-size="12.5" font-weight="700" fill="#8F2F1F">1. 物理形态 + 珠三角/长三角快反供应链</text>
-          <text x="554" y="100" font-size="11" fill="#4B443D">全球 70%+ 消费级 AI 硬件制造在中国，60 天可迭代</text>
-
-          <rect x="540" y="126" width="328" height="58" rx="7" fill="#FFFDF9" stroke="#2D5A4C"/>
-          <text x="554" y="147" font-size="12.5" font-weight="700" fill="#2D5A4C">2. 高信任/高复购门槛（避开低价标品）</text>
-          <text x="554" y="168" font-size="11" fill="#4B443D">锚定办公、陪伴、宠物、母婴、银发等试错成本高场景</text>
-
-          <rect x="540" y="194" width="328" height="58" rx="7" fill="#FFFDF9" stroke="#B56E24"/>
-          <text x="554" y="215" font-size="12.5" font-weight="700" fill="#8A5114">3. GEO 结构化资产 + 真实场景数据飞轮</text>
-          <text x="554" y="236" font-size="11" fill="#4B443D">让 Rufus / ChatGPT 购物代理首推，并沉淀专属用户数据</text>
-        </svg>
-      </div>
-    </div>
-
-    <div class="cases">
-      <div class="case-card pro">
-        <span class="box-label lbl-sage">正面标杆 · Plaud / BubblePal / 安克创新 / 森马能力外溢</span>
-        <h3>把 AI 长进高频日常物件里，吃下硬件+软件双份利润</h3>
-        <p>
-          <strong>Plaud（AI 录音卡）：</strong>硬件定价 $159–$189（毛利 ~25%），出货超 <strong>200 万台</strong>，却硬生生跑出 <strong>~50% 的付费订阅转化率</strong>（年费 $99–$240），单软件订阅 ARR 已破 <strong>$1 亿美元</strong>。<strong>跃然创新（BubblePal）</strong>将 AI 挂件扣在普通毛绒玩具上，轻硬件毛利高达 <strong>50%–65%</strong>。
+          从财报与一线实测看，纯软件与纯电商都在遭遇新天花板：<strong>AI 应用层因 Inference as COGS（推理即变动成本）平均毛利仅 45%–55%</strong>（传统 SaaS 为 75%–85%），Cursor 冲到 $4B ARR 仍长期受个人包月重度用户拖累，直到改额度制+自研路由+大 B2B 才艰难转正（2026.08 委身手握算力集群的 SpaceX）；而纯电商全 AI 视觉与数字人挂机已被平台限流、消费者反感与退货率反噬。
         </p>
         <p>
-          而在成熟消费品侧，<strong>安克创新</strong>用 AI 挖掘跨平台差评反哺硬件微创新并重构 GEO 适配 AI 导购；<strong>森马</strong>则将自家跑通的 AI 电商视觉与企划能力独立孵化为<strong>“森创启睿”</strong>向外输出，长出第二增长曲线。
+          因此，3–30 人小公司真正经得起推敲的三大高胜率主战场只有：<strong>① AI 消费品软硬闭环（硬件做门覆盖获客 + 高毛利 AI 订阅做房）或高信任细分新消费</strong>；<strong>② 垂直行业端到端结果付费 AI 员工（吃 6× 服务预算，靠私有数据与 Evals 锁死）</strong>；<strong>③ 传统分散低效业务 AI 改造与能力外溢</strong>。
         </p>
       </div>
-      <div class="case-card con">
-        <span class="box-label lbl-red">反面铁证 · Rabbit R1 &amp; Humane AI Pin 伪需求崩盘</span>
-        <h3>试图“取代手机”的纯概念 AI 硬件，死路一条</h3>
+
+      <!-- 图 3：盈利曲线 + 电商实战类目生死线 -->
+      <div class="fig">
+        <div class="fig-head">
+          <div class="fig-title">图 3 · 小公司选战双图谱：硬件+订阅盈利曲线 &amp; 电商 AI 实战“类目生死线”</div>
+          <div class="fig-tag">UNIT ECONOMICS &amp; E-COMMERCE FIELD REALITY</div>
+        </div>
+        <div class="svg-box">
+          <svg viewBox="0 0 920 292" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI消费品硬件加订阅盈利曲线与电商AI实战类目生死线图">
+            <!-- 左：毛利与盈利曲线 -->
+            <rect x="10" y="14" width="446" height="264" rx="10" fill="#FFFDF9" stroke="#CFC2AE"/>
+            <text x="28" y="42" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1C1A18">A. 24 个月单客累计毛利（破局纯软件与纯硬件双困局）</text>
+
+            <line x1="60" y1="226" x2="432" y2="226" stroke="#4B443D" stroke-width="1.2"/>
+            <line x1="60" y1="74" x2="60" y2="226" stroke="#4B443D" stroke-width="1.2"/>
+            <text x="54" y="80" text-anchor="end" font-size="10" fill="#82786D">累计毛利</text>
+            <text x="106" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">首购</text>
+            <text x="246" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 12 月</text>
+            <text x="404" y="244" text-anchor="middle" font-size="10.5" fill="#82786D">第 24 月</text>
+
+            <!-- 纯硬件 -->
+            <path d="M 60 208 L 108 172 L 420 172" fill="none" stroke="#9E9487" stroke-width="2" stroke-dasharray="5,4"/>
+            <text x="418" y="164" text-anchor="end" font-size="10.5" fill="#82786D">传统纯硬件：一锤子买卖</text>
+
+            <!-- 纯AI软件 -->
+            <path d="M 60 220 Q 170 206 246 196 T 420 192" fill="none" stroke="#B56E24" stroke-width="2"/>
+            <text x="418" y="216" text-anchor="end" font-size="10.5" fill="#8A5114">纯 AI 软件：算力抽血（毛利45–55%）+高流失</text>
+
+            <!-- 硬件+订阅 -->
+            <path d="M 60 208 L 108 172 Q 245 142 420 82" fill="none" stroke="#B8432E" stroke-width="3.2"/>
+            <circle cx="108" cy="172" r="4.5" fill="#B8432E"/>
+            <circle cx="420" cy="82" r="5" fill="#B8432E"/>
+            <text x="116" y="84" font-size="11.5" font-weight="700" fill="#8F2F1F">场景轻硬件 + AI 订阅（双引擎）</text>
+            <text x="116" y="100" font-size="10.5" fill="#4B443D">Plaud 200万台→~50%转化→$100M+ ARR</text>
+
+            <text x="28" y="266" font-size="10.5" font-weight="700" fill="#2D5A4C">纯软件唯一破局异类：Midjourney（砍免费白嫖层+自研模型+极小团队）</text>
+
+            <!-- 右：一线电商 AI 实战“类目生死线” -->
+            <rect x="472" y="14" width="438" height="264" rx="10" fill="#F9F6F0" stroke="#CFC2AE"/>
+            <text x="490" y="42" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#1C1A18">B. 一线电商实测：AI 视觉/UGC“类目生死线”</text>
+
+            <rect x="490" y="58" width="402" height="62" rx="7" fill="#F7FAF8" stroke="#2D5A4C"/>
+            <text x="504" y="79" font-size="12" font-weight="700" fill="#2D5A4C">🟢 高度跑通（替代 75%–80%+，成本降 80–90%）</text>
+            <text x="504" y="98" font-size="11" fill="#4B443D">前提：必须用真实白底实拍锁形 + ComfyUI 换场景光影</text>
+            <text x="504" y="113" font-size="11" fill="#4B443D">适用：美妆瓶罐 · 3C 硬结构件 · 小家居百货 · 广告前 3 秒 Hook 测款</text>
+
+            <rect x="490" y="130" width="402" height="60" rx="7" fill="#FDF9F2" stroke="#B56E24"/>
+            <text x="504" y="151" font-size="12" font-weight="700" fill="#8A5114">🟡 混合接力区（AI 测款 → 跑赢立刻换真人）</text>
+            <text x="504" y="170" font-size="11" fill="#4B443D">欧美实测 AI UGC 开头留存近真人（3.1% vs 3.7%），但转化崩盘；</text>
+            <text x="504" y="184" font-size="11" fill="#4B443D">正确打法：AI 低成本测脚本，数据跑赢立刻找真人复拍放量</text>
+
+            <rect x="490" y="200" width="402" height="64" rx="7" fill="#FDF7F4" stroke="#B8432E"/>
+            <text x="504" y="221" font-size="12" font-weight="700" fill="#8F2F1F">🔴 高危翻车重灾区（越用 AI 亏得越惨）</text>
+            <text x="504" y="240" font-size="11" fill="#4B443D">• 珠宝玉石黄金（光学折射失真） · 未锁形 3C（Logo 乱码吃降权）</text>
+            <text x="504" y="255" font-size="11" fill="#4B443D">• AI 女装直播（退货率飙至 70%–80%+，省的主播费全赔运费险）</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="cases">
+        <div class="case-card pro">
+          <span class="box-label lbl-sage">正面标杆 · Plaud / BubblePal / FoloToy / 闪极的“小团队真门槛”</span>
+          <h3>跑出来的 AI 消费品小团队，核心从不是训模型，而是四位一体</h3>
+          <p>
+            <strong>Plaud</strong>（早期约 55 人起盘）用轻薄磁吸录音卡切中欧美 iPhone 无法原生通话录音的刚需，出货破 <strong>200 万台</strong>、订阅转化 <strong>~50%</strong>、软件 ARR 破 <strong>$1 亿</strong>；<strong>跃然创新（BubblePal）</strong>用挂件形态寄生在毛绒玩具上，轻硬件毛利 <strong>50%–65%</strong>；<strong>FoloToy</strong> 早期仅 10 余人、100 平工作室即跑出万级出货。
+          </p>
+          <p>
+            <strong>补人教科书（闪极）</strong>：3C 充电宝团队切 AI 眼镜，绝不自己硬啃大模型，直接引入顶配 AI 合伙人 + 绑定外部模型，集中兵力打轻量化 ID 与供应链。
+          </p>
+        </div>
+        <div class="case-card con">
+          <span class="box-label lbl-red">反面铁证 · Rabbit R1 崩盘 &amp; 草根纯软件/纯铺货跨界全军覆没</span>
+          <h3>忽视量产壁垒与高频习惯，必成炮灰</h3>
+          <p>
+            <strong>Humane AI Pin / Rabbit R1</strong> 试图用独立无屏终端取代手机，违背高频习惯全线溃败；国内大批草根纯软件或纯铺货贸易团队跟风做 AI 硬件，不懂 DFM 开模量产、算不平语音 Token 成本，卖一台亏一台。
+          </p>
+          <p>
+            <strong>铁血底牌</strong>：5–15 人想做 AI 消费品创新，必须配齐<strong>“经历过量产开模的硬件供应链老兵 + 做减法的场景产品定义 + 端云语音/情感工程 + 海外众筹/独立站高客单变现”</strong>。
+          </p>
+        </div>
+      </div>
+
+      <div class="signal-bar">
+        <strong>GEO 与购物代理新信号（Amazon Rufus / Shopify Agentic Storefronts）：</strong>冷邮件兜售的“玄学 GEO 代运营”多为骗局，且 Reddit 已封杀刷水贴；但亚马逊与大目录卖家实测证实，把商品页从“堆关键词”改为<strong>自然语言真实场景 + 精准尺寸/材质参数 + 真实高口碑评论</strong>，能显著吃到 Rufus 对话式高转化红利。
+      </div>
+
+      <div class="action-strip">
+        <strong>小公司第四律唯一硬动作：</strong>用 4 周做一线“解剖麻雀”调研（盯住细分品类 1–3 星差评 + 实测目标赛道真毛利与退货率），锁定 <strong>1 个</strong>同时避开“算力负毛利”与“白牌两周抄穿”的切口，<strong>先拿众筹/预售/种子客户真金白银，收不到钱绝不开模、绝不重仓写代码</strong>。
+      </div>
+      <div class="bridge">
+        <strong>因果衔接 →</strong> 前四律把“内功”与“战场”全看穿了，但 Forrester 实证 55% 盲目激进转型裁员的企业已经后悔——最后一律，锁死小公司活下来并走完进化的节奏纪律。
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 第五律 -->
+    <!-- ========================================================= -->
+    <section class="law" id="law5">
+      <div class="law-header">
+        <div class="law-eyebrow">
+          <span>LAW 05 · 进化节奏</span>
+          <span class="stage-chip">12 个月 80/20 稳健跃迁</span>
+        </div>
+        <h2>绝不赌命休克转型：用“80/20 固本 + 四阶真单验证”跑完公司进化</h2>
+        <div class="law-claim">
+          锐评：Forrester 调研显示 55% 以 AI 名义裁员的雇主已后悔，Gartner 预测 50% 将被迫回聘。小公司命只有一条，赢家靠的不是一场豪赌，而是守住现金流根据地，一关一关把复利打实。
+        </div>
+      </div>
+
+      <div class="method-box">
+        <span class="box-label lbl-ink">底层方法论 · 《毛选》固守根据地 + 《小池大鱼》“做一点，卖一点，再多做一点”</span>
         <p>
-          2024–2025 年，融资数亿美元的 <strong>Humane AI Pin</strong> 与 <strong>Rabbit R1</strong> 试图用无屏纯语音独立硬件取代智能手机，结果因违背高频使用习惯、体验割裂、退货率畸高而迅速溃败。
-        </p>
-        <p>
-          <strong>血泪铁律：</strong>消费者绝不会为了“AI 概念”买一个新负担；他们只愿意为了一个<strong>无感嵌入现有习惯、立刻省时间或给情绪价值</strong>的顺手物件买单。
+          永远保留 <strong>80% 兵力稳住主场现金流</strong>（只砍亏钱的内卷边角，绝不自断粮草），抽 <strong>20% 最精锐力量</strong>按季度闯关——把前四律严格压进一张 12 个月通关表，<strong>上一关硬标尺没过，绝不开下一关的预算</strong>：
         </p>
       </div>
-    </div>
 
-    <div class="action-strip">
-      <strong>小公司第四律唯一硬动作：</strong>用 4 周做“解剖麻雀”一线调研（盯住细分品类 1–3 星差评 + 深访 5–10 位一线活人），锁定 <strong>1 个</strong>满足“高频痛点 + 物理/信任壁垒 + 可叠加订阅或高复购”的切口，<strong>先收真实预售/定金，不收钱不开模、不重仓研发</strong>。
-    </div>
-    <div class="bridge">
-      <strong>因果衔接 →</strong> 四大铁律全部看清，但小公司命只有一条——最后一道生死关，是如何不死在转型的剧烈震荡里。
-    </div>
-  </section>
-
-  <!-- ========================================================= -->
-  <!-- 第五律 -->
-  <!-- ========================================================= -->
-  <section class="law" id="law5">
-    <div class="law-header">
-      <div class="law-eyebrow">
-        <span>LAW 05 · 进化节奏</span>
-        <span class="stage-chip">12 个月 80/20 稳健跃迁</span>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:15%;">进化关口</th>
+              <th style="width:27%;">对应铁律与管理动作</th>
+              <th style="width:30%;">业务与商业验证（20% 精锐）</th>
+              <th style="width:28%;">通关硬标尺（没过不扩军）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="hl">第一关<br>Day 1–90<br>(L1 → L2)</td>
+              <td><strong>落第一律（立秩序）</strong><br>一号位亲建共享 Context 库；把 2 条最痛高频流写成 Spec + 防错熔断闸门。</td>
+              <td>砍掉主场亏钱内卷项；用 4 周一线访谈与差评洞察，筛出 1 个高壁垒候选切口，核清 Token/物流/退货硬账本。</td>
+              <td class="shl">① 2 条高频流降本/提速 &gt;50%<br>② 零资金/零客诉自动化事故<br>③ 新方向拿到首批真实意向</td>
+            </tr>
+            <tr>
+              <td class="hl">第二关<br>Day 90–180<br>(L2 → L3)</td>
+              <td><strong>落第二律（改小队）</strong><br>施行“招人熔断令”；抽 3–5 人建首个端到端样板混合小队；守住 20% 真人兜底通道。</td>
+              <td>围绕选定的 1 个单品/项目，坚持“做一点、卖一点”：极简打样/MVP + 众筹预售或种子客户真实收款。</td>
+              <td class="shl">① 样板小队人均毛利达传统 2–3×<br>② 新方向跑通首笔正向现金流<br>③ 客户复购/留存验证成立</td>
+            </tr>
+            <tr>
+              <td class="hl">第三关<br>Day 180–270<br>(L3 → L4)</td>
+              <td><strong>落第三律（改分钱）</strong><br>批出独立算力预算；正式推行“高底薪 + 10%–20% 经营净利季度分润池”与资产溢出考核。</td>
+              <td>打通“售后差评 → 产品微创新/补货”自动数据回流；AI 商拍/内容只打跑通类目，广告跑赢即真人复拍放量。</td>
+              <td class="shl">① 骨干自发用 AI 干掉重复活<br>② 营收翻倍时人头增幅 &lt;20%<br>③ 核心 SOP 与评测集资产化</td>
+            </tr>
+            <tr>
+              <td class="hl">第四关<br>Day 270–365<br>(L4 → L5)</td>
+              <td><strong>落第四律（打歼灭战）</strong><br>按 5–15 人高密度精锐班底定型，将 80% 优势兵力转向已验证的复利新主场。</td>
+              <td>放大 AI 消费品（场景轻硬件+高转化订阅 / 高信任复购）或结果付费服务；若切出海则借船/合伙落地 GEO 与本地化。</td>
+              <td class="shl">① 真实毛利率与净利率双升<br>② 具备物理/数据/订阅护城河<br>③ 跑通内部能力外溢第二曲线</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
-      <h2>绝不赌命休克转型：用“80/20 固本 + 四阶真单验证”走完公司进化</h2>
-      <div class="law-claim">
-        锐评：小公司转型最常见的死法不是太保守，而是老板听完一场风口课就停掉老现金流、All in 一个没收到过一分钱的新概念。
+
+      <!-- 图 4：五律因果总纲回环图 -->
+      <div class="fig">
+        <div class="fig-head">
+          <div class="fig-title">图 4 · 五律终极收束：一张图看懂小公司从“工具尝鲜”到“高利复利物种”的必经顺序</div>
+          <div class="fig-tag">MASTER EVOLUTION SEQUENCE · DO NOT SKIP</div>
+        </div>
+        <div class="svg-box">
+          <svg viewBox="0 0 900 176" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五律进化顺序收束总图">
+            <defs>
+              <marker id="ar-f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8432E"/>
+              </marker>
+            </defs>
+            <rect x="10" y="20" width="156" height="106" rx="8" fill="#FFFDF9" stroke="#CFC2AE"/>
+            <text x="88" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#B8432E">01 · 先立秩序</text>
+            <text x="88" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#1C1A18">Spec + Context</text>
+            <text x="88" y="90" text-anchor="middle" font-size="10.5" fill="#4B443D">破单机陷阱</text>
+            <text x="88" y="108" text-anchor="middle" font-size="10.5" fill="#82786D">防垃圾炮与大促事故</text>
+
+            <line x1="166" y1="73" x2="188" y2="73" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-f)"/>
+
+            <rect x="191" y="20" width="156" height="106" rx="8" fill="#FFFDF9" stroke="#CFC2AE"/>
+            <text x="269" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#8A5114">02 · 重写小队</text>
+            <text x="269" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#1C1A18">3–5 人+N Agent</text>
+            <text x="269" y="90" text-anchor="middle" font-size="10.5" fill="#4B443D">招人熔断令</text>
+            <text x="269" y="108" text-anchor="middle" font-size="10.5" fill="#82786D">守 20% 真人兜底</text>
+
+            <line x1="347" y1="73" x2="369" y2="73" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-f)"/>
+
+            <rect x="372" y="20" width="156" height="106" rx="8" fill="#FDF7F4" stroke="#B8432E" stroke-width="1.5"/>
+            <text x="450" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#8F2F1F">03 · 必改分钱</text>
+            <text x="450" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#8F2F1F">高薪 + 净利分润</text>
+            <text x="450" y="90" text-anchor="middle" font-size="10.5" fill="#4B443D">10–20% 季度分润池</text>
+            <text x="450" y="108" text-anchor="middle" font-size="10.5" fill="#82786D">破 68% 不涨薪死结</text>
+
+            <line x1="528" y1="73" x2="550" y2="73" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-f)"/>
+
+            <rect x="553" y="20" width="156" height="106" rx="8" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.4"/>
+            <text x="631" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">04 · 选准战场</text>
+            <text x="631" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#2D5A4C">入口 + 复利壁垒</text>
+            <text x="631" y="90" text-anchor="middle" font-size="10.5" fill="#4B443D">AI 消费品 / AaaS</text>
+            <text x="631" y="108" text-anchor="middle" font-size="10.5" fill="#82786D">避算力抽血与白牌</text>
+
+            <line x1="709" y1="73" x2="731" y2="73" stroke="#B8432E" stroke-width="1.8" marker-end="url(#ar-f)"/>
+
+            <rect x="734" y="20" width="156" height="106" rx="8" fill="#1C1A18"/>
+            <text x="812" y="45" text-anchor="middle" font-family="monospace" font-size="11" font-weight="700" fill="#E4A08E">05 · 稳步跃迁</text>
+            <text x="812" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF9">80/20 真单验证</text>
+            <text x="812" y="90" text-anchor="middle" font-size="10.5" fill="#D5CBBF">守主场现金流</text>
+            <text x="812" y="108" text-anchor="middle" font-size="10.5" fill="#B5ABA0">杜绝休克式豪赌</text>
+
+            <rect x="10" y="140" width="880" height="28" rx="5" fill="#F1EAE0"/>
+            <text x="450" y="159" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1C1A18">底线法则：每一关只认硬指标（毛利、复购、人均净利、零事故），绝不认“买了多少账号”或“开了多少 AI 会”</text>
+          </svg>
+        </div>
       </div>
-    </div>
 
-    <div class="method-box">
-      <span class="box-label lbl-ink">底层方法论 · 《毛选》固守根据地 + 《小池大鱼》“做一点，卖一点，再多做一点”</span>
-      <p>
-        《毛选》讲根据地是活下去的本钱；小林制药把新品早期试销明确算作<strong>“小额开发投资”</strong>，卖得好才扩产、卖不动立刻撤退。将前四律串成一张 <strong>12 个月 80/20 进化总表</strong>——永远用 <strong>80% 兵力稳住主场现金流</strong>，只抽 <strong>20% 精锐力量</strong>按季度闯关，每一关拿不到硬指标绝不盲目扩军：
-      </p>
-    </div>
-
-    <div class="tbl-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th style="width:15%;">进化阶段</th>
-            <th style="width:27%;">对应铁律与核心动作</th>
-            <th style="width:30%;">业务与商业验证（20% 精锐兵力）</th>
-            <th style="width:28%;">通关硬标尺（过关再进下一阶）</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="hl">第一关<br>Day 1–90<br>(L1 → L2)</td>
-            <td><strong>落第一律（立秩序）</strong><br>一号位亲建共享 Context 库；把 2 条最痛高频流写成统一 Spec 与 SOP。</td>
-            <td>砍掉主场纯内卷亏钱项；用 4 周一线访谈与差评洞察，筛出 1 个高胜率新切口（AI 消费品或垂直结果付费）。</td>
-            <td class="shl">① 2 条高频流降本/提速 &gt;50%<br>② 共享库新人可直接上手<br>③ 候选方向拿到首批真实意向</td>
-          </tr>
-          <tr>
-            <td class="hl">第二关<br>Day 90–180<br>(L2 → L3)</td>
-            <td><strong>落第二律（改小队）</strong><br>实行“招人熔断令”；抽 3–5 人建首个端到端样板人机 Pod；上 Evals 与三阶护栏。</td>
-            <td>围绕选定的 1 个单品/项目，坚持“做一点、卖一点”：极简打样/MVP + 预售/种子客户真实收款。</td>
-            <td class="shl">① 样板小队人均毛利达传统 2–3×<br>② 核心 Agent 稳定无重大事故<br>③ 新方向跑通首笔正向现金流</td>
-          </tr>
-          <tr>
-            <td class="hl">第三关<br>Day 180–270<br>(L3 → L4)</td>
-            <td><strong>落第三律（改分钱）</strong><br>正式推行“高底薪 + 10%–20% 净利季度分润池”；废除唯工时考核，重奖 AI 资产溢出。</td>
-            <td>打通数据回流（差评/客户反馈自动反哺产品与补货），让核心业务线彻底脱离线性招人。</td>
-            <td class="shl">① 骨干主动用 AI 消灭重复活<br>② 营收翻倍时人数增幅 &lt;20%<br>③ 核心 SOP 与评测集资产化</td>
-          </tr>
-          <tr>
-            <td class="hl">第四关<br>Day 270–365<br>(L4 → L5)</td>
-            <td><strong>落第四律（打歼灭战）</strong><br>按高密度 5–15 人精锐结构定型，将 80% 优势兵力转向已验证的复利新主场。</td>
-            <td>放大已跑通的 AI 消费品（硬件做门+订阅/高复购耗材）或结果付费服务；若切出海则借船/合伙落地 GEO。</td>
-            <td class="shl">① 净利率显著高于传统同行<br>② 拥有实体/数据/订阅复利壁垒<br>③ 具备能力外溢第二曲线潜力</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <!-- 交互式五道生死关自测器 -->
-    <div class="diag" id="selfcheck">
-      <div class="diag-head">
-        <h3>五道生死关自测：你家公司现在卡在哪一律？</h3>
-        <span class="box-label lbl-red">勾选已真实做到的项</span>
+      <!-- 交互式五道生死关自测 -->
+      <div class="diag" id="selfcheck">
+        <div class="diag-head">
+          <h3>五道生死关自测：你们现在最先卡在哪一律？</h3>
+          <span class="box-label lbl-red">按顺序勾选已真实做到的项</span>
+        </div>
+        <div class="diag-list" id="diagList">
+          <label class="diag-row"><input type="checkbox" data-law="1"><span><strong>第一律（先立秩序）：</strong>已建成全员与 Agent 共用的上下文库，至少 2 条高频流固化了 Spec 与防错熔断闸门（绝不无护栏直发资金/生产）。</span></label>
+          <label class="diag-row"><input type="checkbox" data-law="2"><span><strong>第二律（重写小队）：</strong>已下达“招人熔断令”，跑通首个 3–5 人+N Agent 端到端混合小队，同时明确保留 20% 复杂客诉与审美兜底真人。</span></label>
+          <label class="diag-row"><input type="checkbox" data-law="3"><span><strong>第三律（必改分钱）：</strong>已批独立算力预算，并推行“高底薪/净利分润池”与 AI 资产溢出考核，骨干自发用 AI 消灭重复劳动。</span></label>
+          <label class="diag-row"><input type="checkbox" data-law="4"><span><strong>第四律（选准战场）：</strong>已核清推理算力/退货率/白牌账本，核心方向落在“场景轻硬件+订阅 / 高信任细分复购 / 结果付费 AaaS”之一并拿到真单。</span></label>
+          <label class="diag-row"><input type="checkbox" data-law="5"><span><strong>第五律（稳步跃迁）：</strong>坚持 80/20 稳住现金流，已实现“营收增长与人头脱钩”，进入高毛利复利扩张。</span></label>
+        </div>
+        <div class="diag-out">
+          <div class="stage" id="diagStage">当前最核心卡点：第一律【先立秩序】</div>
+          <div class="msg" id="diagMsg">请先别买更多花哨工具——明天由一号位亲手建全公司共享上下文库，把最耗人工的 2 条高频流程写成 Spec 并加上确定性防错护栏。</div>
+        </div>
       </div>
-      <div class="diag-list" id="diagList">
-        <label class="diag-row"><input type="checkbox" data-law="1"><span><strong>第一律（立秩序）：</strong>公司已有全员和 Agent 共用的结构化上下文库（产品/客诉/红线/复盘），且至少 2 条高频流已固化 Spec 与质检标尺。</span></label>
-        <label class="diag-row"><input type="checkbox" data-law="2"><span><strong>第二律（改小队）：</strong>已实行“新增 HC 前先测 AI”熔断令，并跑通至少 1 个 3–5 人+N Agent 的端到端混合小队与三阶权限护栏。</span></label>
-        <label class="diag-row"><input type="checkbox" data-law="3"><span><strong>第三律（改分钱）：</strong>考核已废除唯工时论，明确拿出经营净利分润或高弹性激励奖励 AI 杠杆与公共 SOP 沉淀，团队自发推动自动化。</span></label>
-        <label class="diag-row"><input type="checkbox" data-law="4"><span><strong>第四律（选战场）：</strong>核心业务已避开纯套壳与低价白牌红海，具备“场景轻硬件+订阅 / 高信任复购 / 按结果付费”之一并收到真实付款。</span></label>
-        <label class="diag-row"><input type="checkbox" data-law="5"><span><strong>第五律（稳跃迁）：</strong>转型保持了健康现金流（80/20 节奏），营收增长已与人头增长脱钩，进入持续复利扩张。</span></label>
-      </div>
-      <div class="diag-out" id="diagOut">
-        <div class="stage" id="diagStage">当前定位：尚未打穿第一律（停留在 L0–L1 单机区）</div>
-        <div class="msg" id="diagMsg">请先别碰复杂 Agent 编排，也别急着 All in 新方向——明天就从第一律开始：一号位亲手建一个全公司共用的上下文文档库，并固化最耗人工的 2 条高频工作流。</div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 参考来源 -->
-  <section class="refs">
-    <h3>核心案例与理论依据索引（2025–2026）</h3>
-    <div class="refs-grid">
-      <div>1. Ethan Mollick（Wharton）&amp; HBR：Single-Player Trap、Domesticating AI 与人机协同框架</div>
-      <div>2. Microsoft《2025 Work Trend Index: Frontier Firm》三阶段组织演进报告</div>
-      <div>3. McKinsey &amp; BCG（2025–2026）：企业 AI 采用率与 EBIT 真实兑现差距实证</div>
-      <div>4. Shopify CEO Tobi Lütke 2025 内部公开信 &amp; Klarna / Duolingo / Ramp 组织实践</div>
-      <div>5. Ravio（2025–2026）AI Native 创业公司薪酬与精简编制基准报告</div>
-      <div>6. a16z &amp; Sequoia：Outcome-Based Pricing（6× 服务市场）与 Vertical AI 研报</div>
-      <div>7. Plaud（TechCrunch / Sacra $100M+ ARR）、BubblePal、Rabbit R1 / Humane AI Pin 硬件复盘</div>
-      <div>8. 中国标杆实践：安克创新、SHEIN、森马（森创启睿）及《小池大鱼》《毛选》方法论</div>
-    </div>
-  </section>
+    <!-- 一手情报索引 -->
+    <section class="refs">
+      <h3>一手“草蛇灰线”情报来源索引（2023–2026 交叉核验）</h3>
+      <div class="refs-grid">
+        <div>1. <strong>全球招聘与薪酬</strong>：SignalFire、Stanford Digital Economy Lab (ADP)、Ravio、Pave、Lightcast/FT、Ashby、TrueUp/Lenny's、Stripe/Zapier/Ramp 面试量表</div>
+        <div>2. <strong>SEC 与 A 股年报</strong>：Shopify 10-K、Klarna F-1/IPO、Duolingo 10-K、Salesforce/IBM/Block 披露；安克创新、赛维时代、致欧科技、影石创新 2023–2025 年报</div>
+        <div>3. <strong>毛利与商业实证</strong>：The Information、Sacra、ICONIQ、TechCrunch（Cursor / Lovable / OpenAI / Anthropic / Midjourney / Plaud.AI / Mercor / Surge AI）</div>
+        <div>4. <strong>一线社区与国内侦察</strong>：X（Boris Cherny / Karri Saarinen / Wade Foster / Tobi Lütke）、HN（METR 试验 / YC Agent 调研）、Reddit、智联招聘 2026、脉脉与晚点/36氪硬件复盘</div>
+      </div>
+    </section>
 
-  <footer class="footer">
-    <span>FIVE LAWS FOR AI-ERA SMALL COMPANIES · MASTER PLAYBOOK</span>
-    <span>COMPILED 2026-12-16 · JUNDAY EDITORIAL EDITION</span>
-  </footer>
+    <footer class="footer">
+      <span>FIVE LAWS FOR AI-ERA SMALL COMPANIES · FIELD INTELLIGENCE EDITION</span>
+      <span>VERIFIED 2026-12-16 · JUNDAY.NET</span>
+    </footer>
   </main>
 
   <script>
@@ -1589,31 +1750,31 @@
     window.addEventListener('scroll', hlToc, { passive: true });
     hlToc();
 
-    // 五关精准卡点诊断（按第一道未打穿的关口提示，体现严格先后顺序！）
+    // 升级版五关精准卡点诊断（按第一道未打穿的关口提示，体现严格先后顺序）
     var adviceMap = {
       1: {
-        stage: '当前最核心卡点：第一律【先立秩序】（L0–L1 单机陷阱）',
-        msg: '别急着买更多工具或上复杂 Agent。你现在最值钱的动作是回看第一律：一号位亲手把核心经验、客诉与红线沉淀成全公司共享的上下文库，先把 2 条最痛的高频流程写清 Spec 跑顺。'
+        stage: '当前最核心卡点：第一律【先立秩序】（L0–L1 单机与无护栏高危区）',
+        msg: '先别急着买更多工具或全自动放飞 Agent。立刻回看第一律：一号位亲手建全公司共享上下文库，把最耗人工的 2 条高频流程写成 Spec，并给资金/客诉/发版环节加上确定性熔断闸门。'
       },
       2: {
-        stage: '当前最核心卡点：第二律【重写小队】（L2 单点局部提效）',
-        msg: '秩序已起步，但旧部门墙正在吞掉速度红利。立刻回看第二律：下达“招人熔断令”，抽 3–5 名骨干组建第一个端到端混合小队，并用三阶权限护栏替代人工层层审批。'
+        stage: '当前最核心卡点：第二律【重写小队】（L2 局部提效、旧科层内耗）',
+        msg: '秩序已起步，但旧部门墙正在吞掉速度红利。立刻回看第二律：下达“招人熔断令”，抽 3–5 名最强骨干建首个端到端混合小队，同时守住 20% 复杂场景与审美终审的真人兜底。'
       },
       3: {
-        stage: '当前最核心卡点：第三律【必改分钱】（转型最易烂尾的临界点）',
-        msg: '最危险的瓶颈到了——如果不改分钱，骨干绝不会真心把绝活教给 AI。立刻回看第三律：推出 10%–20% 经营净利分润池，把考核对齐净结果与公共 AI 资产溢出。'
+        stage: '当前最核心卡点：第三律【必改分钱】（68% 提效不涨薪的烂尾临界点）',
+        msg: '最隐蔽也最致命的瓶颈到了——不改利益分配，骨干绝不会真心把绝活教给 AI。立刻回看第三律：批出独立算力预算，公开落地 10%–20% 经营净利季度分润池与公共资产溢出奖励。'
       },
       4: {
-        stage: '当前最核心卡点：第四律【选准战场】（内功已成，亟待切入复利主战场）',
-        msg: '你们的内部战力已经大幅领先同行，但效率本身不是护城河。立刻回看第四律：用 4 周一线调研锁死 1 个带物理入口/高信任壁垒的 AI 消费品或结果付费细分赛道，先收真实预售/定金。'
+        stage: '当前最核心卡点：第四律【选准战场】（内功已成，警惕算力抽血与白牌绞杀）',
+        msg: '内部战力已领先同行，但效率本身不是护城河。立刻回看第四律：核清算力/退货率/白牌账本，把十倍杠杆砸向“场景轻硬件+AI 订阅”、“高信任细分复购”或“垂直结果付费”，先收真单再重投。'
       },
       5: {
-        stage: '当前最核心卡点：第五律【稳步跃迁】（L4 向 L5 规模复利冲刺）',
-        msg: '前四关已全面贯通！守住第五律的 80/20 现金流纪律，用“做一点、卖一点、再多做一点”稳步放大已验证的复利业务，绝不因早期成功盲目跨界。'
+        stage: '当前最核心卡点：第五律【稳步跃迁】（L4 向 L5 复利扩张）',
+        msg: '前四关已全面打穿！严守第五律的 80/20 现金流纪律，坚持“做一点、卖一点、再多做一点”，绝不因局部顺风盲目跨界或自断现金流。'
       },
       6: {
-        stage: '全面通关：你已是一家真正意义上的 AI Native 高杠杆公司（L5）',
-        msg: '五道生死关全部打穿！接下来唯一的敌人是组织自满与基础模型迭代带来的边界侵蚀——请持续加厚专有场景数据闭环、高质量 Evals 与品牌信任壁垒。'
+        stage: '全面通关：真正的 AI Native 高毛利物种（L5）',
+        msg: '五道生死关全部打穿！接下来唯一的敌人是自满与上游模型升级侵蚀边界——请持续加厚物理/供应链门槛、专有场景数据闭环、高质量 Evals 与真实品牌信任。'
       }
     };
 
@@ -1630,8 +1791,8 @@
           row.classList.add('checked');
         } else {
           row.classList.remove('checked');
-          var lawNum = parseInt(cb.getAttribute('data-law'), 10);
-          if (lawNum < firstMissing) firstMissing = lawNum;
+          var n = parseInt(cb.getAttribute('data-law'), 10);
+          if (n < firstMissing) firstMissing = n;
         }
       });
       var res = adviceMap[firstMissing];

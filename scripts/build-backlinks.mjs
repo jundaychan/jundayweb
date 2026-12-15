@@ -72,7 +72,7 @@ const STANDALONE_PAGES = [
   },
   {
     route: '/ai-company-evolution',
-    title: '小公司 AI 时代进化五律：从管理重构到商业破局的总纲（私享）',
+    title: '小公司 AI 时代进化五律：草蛇灰线实证版总纲（私享）',
     pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
     isStandalone: true,
   },
