@@ -36,6 +36,14 @@ const inputRef = ref<HTMLInputElement | null>(null)
 
 const sectionCopy = computed(() => {
   const normalized = normalizeRoutePath(props.targetPath || '/content/')
+  if (normalized.startsWith('/ai-product-launch')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · AI PRODUCT LAUNCH',
+      title: '消费品研发与极速上新全路径 · 私享访问',
+      subtitle:
+        '《消费品项目级研发与极速上新全路径：从想法到首批爆单的四道生死门控》融合珠三角/长三角工厂一手交期账本、L1/L2/L3 轻 IPD 分级、2025–2026 合规借道与双份金样 AQL 品控，并附交互式周期与资金估算器，仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/ai-consumer-brand')) {
     return {
       eyebrow: 'PRIVATE ACCESS · AI CONSUMER BRAND',

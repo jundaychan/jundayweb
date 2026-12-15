@@ -49,7 +49,7 @@ function navigateSecondary(href: string) {
 }
 
 const STANDALONE_STATIC_HREF_RE =
-  /^\/(methodology|product-selection|min-profit-model|content-science|ai-native-org|ai-company-evolution|ai-consumer-brand)(\.html)?\/?(?:[?#].*)?$/i
+  /^\/(methodology|product-selection|min-profit-model|content-science|ai-native-org|ai-company-evolution|ai-consumer-brand|ai-product-launch)(\.html)?\/?(?:[?#].*)?$/i
 
 function isStandaloneHref(href?: string): boolean {
   return Boolean(href && STANDALONE_STATIC_HREF_RE.test(href.trim()))

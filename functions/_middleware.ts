@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Functions 全局边缘安全中间件
  * 1. 全站防爬虫：下发 X-Robots-Tag 响应头，并主动拦截已知搜索/AI 爬虫 UA（放行 /robots.txt）
- * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、消费者研究（/consumer*）、内容科学（/content-science*、/content*）、品牌研究（/brand*）与 AI 组织私享深度报告（/ai-native-org*、/ai-company-evolution*、/ai-consumer-brand*）私享板块及对应 VitePress chunk
+ * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、消费者研究（/consumer*）、内容科学（/content-science*、/content*）、品牌研究（/brand*）与 AI 组织私享深度报告（/ai-native-org*、/ai-company-evolution*、/ai-consumer-brand*、/ai-product-launch*）私享板块及对应 VitePress chunk
  *    实施 HttpOnly Cookie 边缘门控，未解锁直接返回 401 与 Junday Journal 小海豹解锁页，绝不泄露正文。
  */
 
@@ -225,6 +225,13 @@ function isProtectedPagePath(normalizedPath: string): boolean {
   ) {
     return true
   }
+  if (
+    normalizedPath === '/ai-product-launch' ||
+    normalizedPath === '/ai-product-launch.html' ||
+    normalizedPath.startsWith('/ai-product-launch/')
+  ) {
+    return true
+  }
   return false
 }
 
@@ -302,6 +309,14 @@ function getSectionCopy(targetPath: string): {
   subtitle: string
 } {
   const normalized = normalizePath(targetPath.split('?')[0].split('#')[0])
+  if (normalized.startsWith('/ai-product-launch')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · AI PRODUCT LAUNCH',
+      title: '消费品研发与极速上新全路径 · 私享访问',
+      subtitle:
+        '《消费品项目级研发与极速上新全路径：从想法到首批爆单的四道生死门控》融合珠三角/长三角工厂一手交期账本、L1/L2/L3 轻 IPD 分级、2025–2026 合规借道与双份金样 AQL 品控，并附交互式周期与资金估算器，仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/ai-consumer-brand')) {
     return {
       eyebrow: 'PRIVATE ACCESS · AI CONSUMER BRAND',

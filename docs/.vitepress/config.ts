@@ -61,6 +61,7 @@ export default defineConfig({
               { text: 'AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
               { text: '小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
               { text: '用 AI 重做一遍消费品公司（私享）', link: '/ai-consumer-brand', target: '_self', rel: 'external' },
+              { text: '消费品研发与极速上新全路径（私享）', link: '/ai-product-launch', target: '_self', rel: 'external' },
             ],
           },
           {
@@ -220,6 +221,7 @@ export default defineConfig({
             { text: '↗ AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
             { text: '↗ 小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
             { text: '↗ 用 AI 重做一遍消费品公司（私享）', link: '/ai-consumer-brand', target: '_self', rel: 'external' },
+            { text: '↗ 消费品研发与极速上新全路径（私享）', link: '/ai-product-launch', target: '_self', rel: 'external' },
           ],
         },
         {
@@ -583,6 +585,7 @@ export default defineConfig({
             { text: '↗ AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
             { text: '↗ 小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
             { text: '↗ 用 AI 重做一遍消费品公司（私享）', link: '/ai-consumer-brand', target: '_self', rel: 'external' },
+            { text: '↗ 消费品研发与极速上新全路径（私享）', link: '/ai-product-launch', target: '_self', rel: 'external' },
           ],
         },
         {
@@ -621,6 +624,7 @@ export default defineConfig({
             { text: '↗ AI Native 组织全景深度报告（私享）', link: '/ai-native-org', target: '_self', rel: 'external' },
             { text: '↗ 小公司 AI 时代进化五律（私享）', link: '/ai-company-evolution', target: '_self', rel: 'external' },
             { text: '↗ 用 AI 重做一遍消费品公司（私享）', link: '/ai-consumer-brand', target: '_self', rel: 'external' },
+            { text: '↗ 消费品研发与极速上新全路径（私享）', link: '/ai-product-launch', target: '_self', rel: 'external' },
           ],
         },
         {

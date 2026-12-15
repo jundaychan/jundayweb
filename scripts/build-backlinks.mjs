@@ -82,6 +82,12 @@ const STANDALONE_PAGES = [
     pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
     isStandalone: true,
   },
+  {
+    route: '/ai-product-launch',
+    title: '消费品项目级研发与极速上新全路径：四道生死门控（私享）',
+    pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
+    isStandalone: true,
+  },
 ]
 
 const PILLAR_ORDER = {
@@ -119,7 +125,8 @@ function getPillar(route) {
   if (
     route === '/ai-native-org' ||
     route === '/ai-company-evolution' ||
-    route === '/ai-consumer-brand'
+    route === '/ai-consumer-brand' ||
+    route === '/ai-product-launch'
   ) {
     return { id: 'ai', label: 'AI 组织报告', isPrivate: true }
   }

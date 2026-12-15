@@ -11,7 +11,7 @@ import {
 import './style.css'
 
 const STANDALONE_STATIC_PAGE_RE =
-  /^\/(methodology|product-selection|min-profit-model|content-science|ai-native-org|ai-company-evolution|ai-consumer-brand)(\.html)?\/?$/i
+  /^\/(methodology|product-selection|min-profit-model|content-science|ai-native-org|ai-company-evolution|ai-consumer-brand|ai-product-launch)(\.html)?\/?$/i
 
 export function isStandaloneStaticPage(rawPath: string): boolean {
   if (!rawPath) return false

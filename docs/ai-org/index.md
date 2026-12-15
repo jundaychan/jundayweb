@@ -195,6 +195,16 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
       <a href="/ai-consumer-brand" rel="external" target="_self" style="display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;background:#B84A39;color:#FFFFFF;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;">进入消费品实战专篇 ↗</a>
     </div>
   </div>
+  <div style="padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-soft);display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+    <div>
+      <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.08em;color:#B84A39;">NPD PLAYBOOK · 消费品三部曲收官篇（四道生死门控）</div>
+      <div style="font-family:var(--jd-font-serif),serif;font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 6px;">消费品项目级研发与极速上新全路径</div>
+      <div style="font-size:13.5px;color:var(--vp-c-text-2);line-height:1.65;">与《进化五律》《用 AI 重做消费品公司》组成完整三部曲：融合珠三角/长三角工厂账本、假门测款、L1/L2/L3 轻 IPD、合规借道与双份金样 AQL 验货，内含 3 张原创 SVG 图解与交互式「周期/资金估算器」（受全站私享密码保护，一次解锁全站通用）。</div>
+    </div>
+    <div>
+      <a href="/ai-product-launch" rel="external" target="_self" style="display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;background:#B84A39;color:#FFFFFF;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;">进入极速上新全路径 ↗</a>
+    </div>
+  </div>
 </div>
 
 ---
@@ -227,6 +237,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 - 延伸精读（私享深度报告）：<a href="/ai-native-org" rel="external" target="_self">AI Native 组织、电商与软件公司全景深度报告（2025–2026）↗</a>
 - 延伸精读（私享进化总纲）：<a href="/ai-company-evolution" rel="external" target="_self">小公司 AI 时代进化五律：用招聘 JD、财报人头与一线血泪验证的发展总纲 ↗</a>
 - 延伸精读（私享消费品专篇）：<a href="/ai-consumer-brand" rel="external" target="_self">用 AI 重做一遍消费品公司：5–8 人打穿小池塘的全链路总纲 ↗</a>
+- 延伸精读（私享研发与上新总纲）：<a href="/ai-product-launch" rel="external" target="_self">消费品项目级研发与极速上新全路径：从想法到首批爆单的四道生死门控 ↗</a>
 - 回到全站全景路线图：<a href="/methodology" rel="external" target="_self">一页看透：从 0 到 10 亿 · 7 步全景方法论 ↗</a>
 
 <!-- BACKLINKS:START -->
