@@ -36,6 +36,14 @@ const inputRef = ref<HTMLInputElement | null>(null)
 
 const sectionCopy = computed(() => {
   const normalized = normalizeRoutePath(props.targetPath || '/content/')
+  if (normalized.startsWith('/ai-native-org')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · AI NATIVE ORG REPORT',
+      title: 'AI Native 组织全景深度报告 · 私享访问',
+      subtitle:
+        '《AI Native 组织、电商与软件公司全景深度报告（2025–2026）》深度拆解 Frontier Firm、Agentic Commerce 与 Spec-Driven 软件工程范式，仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/consumer')) {
     return {
       eyebrow: 'PRIVATE ACCESS · CONSUMER RESEARCH OS',

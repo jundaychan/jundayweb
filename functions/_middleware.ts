@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Functions 全局边缘安全中间件
  * 1. 全站防爬虫：下发 X-Robots-Tag 响应头，并主动拦截已知搜索/AI 爬虫 UA（放行 /robots.txt）
- * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、消费者研究（/consumer*）、内容科学（/content-science*、/content*）与品牌研究（/brand*）五大私享支柱及对应 VitePress chunk
+ * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、消费者研究（/consumer*）、内容科学（/content-science*、/content*）、品牌研究（/brand*）与 AI 组织全景深度报告（/ai-native-org*）私享板块及对应 VitePress chunk
  *    实施 HttpOnly Cookie 边缘门控，未解锁直接返回 401 与 Junday Journal 小海豹解锁页，绝不泄露正文。
  */
 
@@ -204,6 +204,13 @@ function isProtectedPagePath(normalizedPath: string): boolean {
   ) {
     return true
   }
+  if (
+    normalizedPath === '/ai-native-org' ||
+    normalizedPath === '/ai-native-org.html' ||
+    normalizedPath.startsWith('/ai-native-org/')
+  ) {
+    return true
+  }
   return false
 }
 
@@ -281,6 +288,14 @@ function getSectionCopy(targetPath: string): {
   subtitle: string
 } {
   const normalized = normalizePath(targetPath.split('?')[0].split('#')[0])
+  if (normalized.startsWith('/ai-native-org')) {
+    return {
+      eyebrow: 'PRIVATE ACCESS · AI NATIVE ORG REPORT',
+      title: 'AI Native 组织全景深度报告 · 私享访问',
+      subtitle:
+        '《AI Native 组织、电商与软件公司全景深度报告（2025–2026）》深度拆解 Frontier Firm、Agentic Commerce 与 Spec-Driven 软件工程范式，仅向受邀读者开放，请输入访问密码解锁进入。',
+    }
+  }
   if (normalized.startsWith('/consumer')) {
     return {
       eyebrow: 'PRIVATE ACCESS · CONSUMER RESEARCH OS',

@@ -64,6 +64,12 @@ const STANDALONE_PAGES = [
     pillar: { id: 'content', label: '内容科学', isPrivate: true },
     isStandalone: true,
   },
+  {
+    route: '/ai-native-org',
+    title: 'AI Native 组织、电商与软件公司全景深度报告（私享）',
+    pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
+    isStandalone: true,
+  },
 ]
 
 const PILLAR_ORDER = {
@@ -97,6 +103,9 @@ function getPillar(route) {
   }
   if (route.startsWith('/brand/')) {
     return { id: 'brand', label: '品牌研究', isPrivate: true }
+  }
+  if (route === '/ai-native-org') {
+    return { id: 'ai', label: 'AI 组织报告', isPrivate: true }
   }
   if (route.startsWith('/ai-org/')) {
     return { id: 'ai', label: 'AI 研究', isPrivate: false }

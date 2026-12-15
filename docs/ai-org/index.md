@@ -164,6 +164,15 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
   </div>
 </div>
 
+<div style="margin:18px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+  <div style="flex:1 1 360px;">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.08em;color:#B84A39;">SPECIAL REPORT · 私享深度报告（2025–2026）</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 6px;">AI Native 组织、电商与软件公司全景深度报告</div>
+    <div style="font-size:13.5px;color:var(--vp-c-text-2);line-height:1.65;">横跨 Frontier Firm、Agentic Commerce 与 Spec-Driven 软件工程三大战场，内含 7 张原创架构图解、全球标杆数据对比与 90/180/365 天务实演进路线图（受全站私享密码保护，一次解锁全站通用）。</div>
+  </div>
+  <a href="/ai-native-org" rel="external" target="_self" style="display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:#B84A39;color:#FFFFFF;font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap;">进入私享深度报告 ↗</a>
+</div>
+
 ---
 
 ## 五、怎么配合本站「AI 研究术层」与其他业务支柱一起读？
@@ -191,6 +200,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 准备好了？下一篇，我们直接把第一个全球顶尖工具翻开：看 <strong>Orca</strong> 是如何把「老板一个人跟 AI 聊天」，变成「统帅一支零冲突并行的 AI 部门舰队」的。
 
 - 立即进入下一篇：[拆解 Orca：老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？](/ai-org/orca-agent-fleet)
+- 延伸精读（私享深度报告）：<a href="/ai-native-org" rel="external" target="_self">AI Native 组织、电商与软件公司全景深度报告（2025–2026）↗</a>
 - 回到全站全景路线图：<a href="/methodology" rel="external" target="_self">一页看透：从 0 到 10 亿 · 7 步全景方法论 ↗</a>
 
 <!-- BACKLINKS:START -->
@@ -212,7 +222,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 <a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
 <a class="jd-backlink-chip" href="/ai-org/consumer-company-blueprint"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">落地消费品公司蓝图：20 人小团队怎么用这套工具哲学干出 200 人的战斗力？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
-<a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
+<a class="jd-backlink-chip" href="/ai-native-org" rel="external" target="_self"><span class="jd-backlink-pillar">AI 组织报告</span><span class="jd-backlink-name">AI Native 组织、电商与软件公司全景深度报告（私享）</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
