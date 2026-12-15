@@ -76,6 +76,12 @@ const STANDALONE_PAGES = [
     pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
     isStandalone: true,
   },
+  {
+    route: '/ai-consumer-brand',
+    title: '用 AI 重做一遍消费品公司：5–8 人打穿小池塘的全链路总纲（私享）',
+    pillar: { id: 'ai', label: 'AI 组织报告', isPrivate: true },
+    isStandalone: true,
+  },
 ]
 
 const PILLAR_ORDER = {
@@ -110,7 +116,11 @@ function getPillar(route) {
   if (route.startsWith('/brand/')) {
     return { id: 'brand', label: '品牌研究', isPrivate: true }
   }
-  if (route === '/ai-native-org' || route === '/ai-company-evolution') {
+  if (
+    route === '/ai-native-org' ||
+    route === '/ai-company-evolution' ||
+    route === '/ai-consumer-brand'
+  ) {
     return { id: 'ai', label: 'AI 组织报告', isPrivate: true }
   }
   if (route.startsWith('/ai-org/')) {

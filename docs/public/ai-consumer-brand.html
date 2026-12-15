@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="baiduspider" content="noindex, nofollow" />
+  <title>用 AI 重做一遍消费品公司：5–8 人打穿小池塘的全链路总纲 | Junday</title>
+  <meta name="description" content="不造带芯片的智能硬件，用 AI Native 的 5–8 人组织与私有软件工作流重做普通实体消费品公司：打穿盈亏平衡点 70%、类目红黑生死线、六大环节 80/20 真人红线与私有数据飞轮。内含 3 张原创自适应 SVG 图解与实时滑块小池塘消费品盈亏测算器。" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap"
+  />
+  <script>
+    (function () {
+      try {
+        var k = 'junday-theme', v = localStorage.getItem(k);
+        if (v !== 'night' && v !== 'day') {
+          var vp = localStorage.getItem('vitepress-theme-appearance');
+          if (vp === 'dark') v = 'night';
+          else if (vp === 'light') v = 'day';
+          else {
+            var legacy = localStorage.getItem('mpm_theme') || localStorage.getItem('junday_editorial_theme_v3') || localStorage.getItem('junday_ps_theme_v1');
+            v = (legacy === 'night' || legacy === 'dark') ? 'night' : 'day';
+          }
+        }
+        var isNight = v === 'night';
+        localStorage.setItem(k, v);
+        localStorage.setItem('vitepress-theme-appearance', isNight ? 'dark' : 'light');
+        document.documentElement.classList.toggle('dark', isNight);
+        document.documentElement.setAttribute('data-theme', isNight ? 'dark' : 'light');
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+:root {
+    --paper: #F9F6F0;
+    --card: #FFFDF9;
+    --subtle: #F1EAE0;
+    --warm: #F5ECE4;
+    --ink: #1C1A18;
+    --ink-2: #4B443D;
+    --muted: #82786D;
+    --red: #B8432E;
+    --red-dark: #8F2F1F;
+    --red-soft: #F3DFD9;
+    --ochre: #B56E24;
+    --ochre-soft: #F6E9D8;
+    --sage: #2D5A4C;
+    --sage-soft: #DFEBE6;
+    --border: #E4DBC9;
+    --border-strong: #CEC0AA;
+    --shadow-sm: 0 2px 8px rgba(28, 26, 24, 0.04);
+    --shadow-md: 0 10px 30px rgba(28, 26, 24, 0.06);
+    --serif: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --radius: 10px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.82;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .progress {
+    position: fixed;
+    top: 0; left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--red), var(--ochre));
+    z-index: 130;
+    transition: width 0.08s linear;
+  }
+
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 96px 24px 96px;
+  }
+
+  .masthead {
+    border-top: 3px solid var(--ink);
+    border-bottom: 1px solid var(--border-strong);
+    padding: 28px 0 32px;
+    margin-bottom: 28px;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--red);
+    margin-bottom: 16px;
+  }
+  .pill {
+    background: var(--red-soft);
+    color: var(--red-dark);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  .masthead h1 {
+    font-family: var(--serif);
+    font-size: clamp(29px, 4.4vw, 43px);
+    line-height: 1.24;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  .masthead .lead {
+    font-size: 16.5px;
+    line-height: 1.78;
+    color: var(--ink-2);
+    max-width: 840px;
+  }
+
+  .toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 32px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc a {
+    font-size: 13.5px;
+    color: var(--ink-2);
+    text-decoration: none;
+    padding: 5px 11px;
+    border-radius: 6px;
+    background: var(--subtle);
+    font-weight: 500;
+    transition: all 0.15s;
+  }
+  .toc a:hover, .toc a.active { background: var(--red); color: #FFFDF9; }
+
+  .manifesto {
+    background: var(--ink);
+    color: #F9F6F0;
+    border-radius: var(--radius);
+    padding: 28px 30px;
+    margin-bottom: 36px;
+    box-shadow: var(--shadow-md);
+  }
+  .manifesto .kicker {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.12em;
+    color: #E4A08E;
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .manifesto .headline {
+    font-family: var(--serif);
+    font-size: clamp(19px, 2.4vw, 23px);
+    line-height: 1.56;
+    color: #FFFDF9;
+    margin-bottom: 14px;
+  }
+  .manifesto .sub {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: #D2C8BC;
+    margin: 0;
+  }
+
+  section.cut {
+    margin-bottom: 64px;
+    scroll-margin-top: 96px;
+  }
+  .cut-head {
+    border-top: 2.5px solid var(--ink);
+    padding-top: 18px;
+    margin-bottom: 20px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--red);
+    margin-bottom: 8px;
+  }
+  .chip {
+    background: var(--subtle);
+    color: var(--ink-2);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+  }
+  .cut-head h2 {
+    font-family: var(--serif);
+    font-size: clamp(23px, 3.1vw, 31px);
+    line-height: 1.32;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .claim {
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--red-dark);
+    padding-left: 14px;
+    border-left: 3px solid var(--red);
+  }
+
+  p { margin-bottom: 14px; font-size: 15.5px; color: var(--ink-2); }
+  strong { color: var(--ink); font-weight: 600; }
+
+  .method-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin: 18px 0 22px;
+    box-shadow: var(--shadow-sm);
+  }
+  .lbl, .box-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .lbl-ink { background: var(--subtle); color: var(--ink); }
+  .lbl-red { background: var(--red-soft); color: var(--red-dark); }
+  .lbl-sage { background: var(--sage-soft); color: var(--sage); }
+  .lbl-ochre { background: var(--ochre-soft); color: #8A5114; }
+  .method-box p:last-child { margin-bottom: 0; }
+
+  .fig {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 20px 16px;
+    margin: 24px 0 32px;
+    box-shadow: var(--shadow-md);
+  }
+  .fig-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .fig-title { font-family: var(--serif); font-size: 16.5px; font-weight: 700; color: var(--ink); }
+  .fig-tag { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.05em; }
+  .svg-box { width: 100%; overflow-x: auto; }
+  .svg-box svg { display: block; width: 100%; height: auto; min-width: 660px; }
+  .fig-cap { margin-top: 12px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+
+  .cases {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 18px 0 22px;
+  }
+  .case-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 19px 20px;
+    box-shadow: var(--shadow-sm);
+  }
+  .case-card.pro { background: #F7FAF8; border-color: #C4D8D1; }
+  .case-card.con { background: #FDF7F4; border-color: #E5C2B8; }
+  .case-card h3 { font-family: var(--serif); font-size: 17px; color: var(--ink); margin: 4px 0 9px; line-height: 1.38; }
+  .case-card p { font-size: 14px; line-height: 1.7; margin-bottom: 9px; }
+  .case-card p:last-child { margin-bottom: 0; }
+
+  .tbl-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 18px 0 26px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--card);
+    box-shadow: var(--shadow-sm);
+  }
+  table { width: 100%; border-collapse: collapse; min-width: 660px; font-size: 13.8px; }
+  th {
+    background: var(--subtle);
+    color: var(--ink);
+    font-weight: 700;
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 2px solid var(--border-strong);
+  }
+  td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--ink-2);
+    vertical-align: top;
+    line-height: 1.65;
+  }
+  tr:last-child td { border-bottom: none; }
+  tbody tr:hover td { background: #FAF5EC; }
+  td.hl { color: var(--red-dark); font-weight: 700; }
+  td.shl { color: var(--sage); font-weight: 600; }
+
+  .action-strip {
+    background: var(--warm);
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid var(--ochre);
+    border-radius: var(--radius);
+    padding: 15px 20px;
+    margin: 18px 0 14px;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+  .bridge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13.5px;
+    color: var(--muted);
+    padding: 10px 14px;
+    background: var(--subtle);
+    border-radius: 6px;
+    font-style: italic;
+  }
+  .bridge strong { color: var(--red-dark); font-style: normal; white-space: nowrap; }
+
+  /* 交互式小池塘盈亏测算器 */
+  .calc {
+    scroll-margin-top: 96px;
+    background: var(--card);
+    border: 1.5px solid var(--border-strong);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin: 28px 0 24px;
+    box-shadow: var(--shadow-md);
+  }
+  .calc-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 1px dashed var(--border);
+  }
+  .calc-head h3 { font-family: var(--serif); font-size: 19px; color: var(--ink); }
+  .calc-inputs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  .ctrl {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .ctrl label span { font-family: var(--mono); color: var(--red-dark); }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--red); cursor: pointer; }
+  .calc-compare {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .calc-col {
+    border-radius: 8px;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+  }
+  .calc-col.legacy { background: #FDF7F4; border-color: #E5C2B8; }
+  .calc-col.ainative { background: #F7FAF8; border-color: #2D5A4C; }
+  .calc-col h4 { font-family: var(--serif); font-size: 16.5px; margin-bottom: 12px; color: var(--ink); }
+  .metric-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 13.5px;
+    padding: 6px 0;
+    border-bottom: 1px dashed var(--border);
+    color: var(--ink-2);
+  }
+  .metric-row:last-child { border-bottom: none; padding-top: 10px; font-weight: 700; font-size: 15px; }
+  .metric-row strong { font-family: var(--mono); white-space: nowrap; flex-shrink: 0; text-align: right; }
+  .neg { color: var(--red-dark); }
+  .pos { color: var(--sage); }
+
+  .refs {
+    margin-top: 46px;
+    padding-top: 20px;
+    border-top: 2px solid var(--ink);
+  }
+  .refs h3 { font-family: var(--serif); font-size: 17px; margin-bottom: 10px; color: var(--ink); }
+  .refs p { font-size: 13px; color: var(--muted); line-height: 1.7; margin: 0; }
+
+  .footer {
+    margin-top: 38px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  
+
+  /* ============================================================
+     Junday Journal 全站统一变量、悬浮玻璃药丸顶栏与日/夜刊主题适配
+     ============================================================ */
+  :root {
+    --jd-font-serif: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', 'STSong', Georgia, serif;
+    --jd-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    --jd-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --bg-page: #F9F7F2;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F1EAE0;
+    --text-primary: #171614;
+    --text-secondary: #5E5A53;
+    --text-muted: #8A847A;
+    --border-soft: rgba(23, 22, 20, 0.10);
+    --border-strong-alpha: rgba(23, 22, 20, 0.20);
+    --ring-elevated: 0 0 0 1px rgba(23, 22, 20, 0.12), 0 16px 38px -16px rgba(23, 22, 20, 0.14);
+    --brand: #B84A39;
+    --brand-soft: rgba(184, 74, 57, 0.10);
+    --pill-bg: rgba(249, 247, 242, 0.84);
+    --pill-border: rgba(23, 22, 20, 0.12);
+    --pill-shadow: 0 12px 34px rgba(23, 22, 20, 0.09);
+    --nav-height: 76px;
+  }
+
+  html.dark,
+  [data-theme="dark"] {
+    --bg-page: #0E0F11;
+    --bg-surface: #1C1D20;
+    --bg-subtle: #1D1F24;
+    --text-primary: #F3EFE6;
+    --text-secondary: #A49E94;
+    --text-muted: #7C776E;
+    --border-soft: rgba(249, 247, 242, 0.10);
+    --border-strong-alpha: rgba(249, 247, 242, 0.20);
+    --ring-elevated: 0 0 0 1px rgba(249, 247, 242, 0.14), 0 18px 42px -14px rgba(0, 0, 0, 0.65);
+    --brand: #D9624F;
+    --brand-soft: rgba(217, 98, 79, 0.16);
+    --pill-bg: rgba(23, 24, 27, 0.84);
+    --pill-border: rgba(249, 247, 242, 0.13);
+    --pill-shadow: 0 14px 36px rgba(0, 0, 0, 0.46);
+
+    /* 原报告变量夜刊适配 */
+    --paper: #0E0F11;
+    --card: #16171B;
+    --subtle: #1D1F24;
+    --warm: #211C19;
+    --ink: #F3EFE6;
+    --ink-2: #B9B2A7;
+    --muted: #8A847A;
+    --red: #D9624F;
+    --red-dark: #F08A78;
+    --red-soft: rgba(217, 98, 79, 0.18);
+    --ochre: #E5A93C;
+    --ochre-soft: rgba(229, 169, 60, 0.18);
+    --sage: #58B88E;
+    --sage-soft: rgba(88, 184, 142, 0.18);
+    --border: rgba(243, 239, 230, 0.12);
+    --border-strong: rgba(243, 239, 230, 0.22);
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.32);
+    --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.46);
+  }
+
+  html {
+    scroll-padding-top: 96px;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  /* 胶片微噪点层 */
+  .film-grain-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    pointer-events: none;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  [data-theme="dark"] .film-grain-overlay {
+    opacity: 0.04;
+  }
+
+  /* 全站统一居中悬浮磨砂玻璃药丸顶栏（7 项锁死 54px） */
+  .floating-pill-header {
+    position: fixed;
+    top: 16px;
+    left: 0;
+    right: 0;
+    z-index: 120;
+    display: flex;
+    justify-content: center;
+    padding: 0 16px;
+    pointer-events: none;
+  }
+
+  .glass-pill-nav {
+    pointer-events: all;
+    width: min(1080px, calc(100vw - 24px));
+    max-width: 1080px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 0 10px 0 12px;
+    border-radius: 999px;
+    background: var(--pill-bg);
+    border: 1px solid var(--pill-border);
+    box-shadow: var(--pill-shadow);
+    backdrop-filter: blur(18px) saturate(150%);
+    -webkit-backdrop-filter: blur(18px) saturate(150%);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    font-family: var(--jd-font-sans);
+  }
+
+  .pill-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--text-primary);
+    padding: 4px 8px 4px 4px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
+
+  .seal-logo {
+    --seal-bg: #171614;
+    --seal-ring: transparent;
+    --seal-ring-width: 0px;
+    --seal-body: #F9F7F2;
+    --seal-scarf: #B84A39;
+    --seal-scarf-hover: #D45843;
+    --seal-scarf-tail: #983526;
+    --seal-scarf-tail-hover: #B84533;
+    --seal-face: #171614;
+    --seal-glint: #F9F7F2;
+
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(23, 22, 20, 0.14);
+    transition: transform 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  [data-theme="dark"] .seal-logo,
+  .dark .seal-logo {
+    --seal-bg: #1C1D20;
+    --seal-ring: rgba(243, 239, 230, 0.34);
+    --seal-ring-width: 1.6px;
+    --seal-body: #F3EFE6;
+    --seal-scarf: #E26650;
+    --seal-scarf-hover: #F27862;
+    --seal-scarf-tail: #BD4B38;
+    --seal-scarf-tail-hover: #D45A45;
+    --seal-face: #141517;
+    --seal-glint: #FFFFFF;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.42);
+  }
+
+  .seal-logo svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+
+  .seal-logo .seal-badge {
+    fill: var(--seal-bg);
+    stroke: var(--seal-ring);
+    stroke-width: var(--seal-ring-width);
+    transition: fill 0.28s ease, stroke 0.28s ease;
+  }
+
+  .seal-logo .seal-character {
+    transform-box: fill-box;
+    transform-origin: 54% 58%;
+    transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .seal-logo .seal-body { fill: var(--seal-body); transition: fill 0.28s ease; }
+  .seal-logo .seal-scarf { fill: var(--seal-scarf); transition: fill 0.24s ease; }
+  .seal-logo .seal-scarf-tail { fill: var(--seal-scarf-tail); transition: fill 0.24s ease; }
+  .seal-logo .seal-face { fill: var(--seal-face); transition: fill 0.28s ease; }
+  .seal-logo .seal-glint { fill: var(--seal-glint); }
+
+  .pill-logo:hover .seal-logo { transform: scale(1.05); }
+  .pill-logo:hover .seal-logo .seal-character { transform: rotate(-6deg) translateY(-0.5px); }
+  .pill-logo:hover .seal-logo .seal-scarf { fill: var(--seal-scarf-hover); }
+  .pill-logo:hover .seal-logo .seal-scarf-tail { fill: var(--seal-scarf-tail-hover); }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seal-logo,
+    .seal-logo .seal-character { transition: none !important; }
+    .pill-logo:hover .seal-logo,
+    .pill-logo:hover .seal-logo .seal-character { transform: none !important; }
+  }
+
+  .logo-text {
+    font-family: var(--jd-font-serif);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1;
+  }
+
+  .pill-links {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    flex-wrap: nowrap;
+  }
+
+  .pill-link {
+    display: inline-flex;
+    align-items: center;
+    height: 34px;
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 0 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: color 0.2s ease, background-color 0.2s ease;
+  }
+
+  @media (max-width: 1120px) and (min-width: 861px) {
+    .glass-pill-nav { gap: 6px; padding: 0 8px 0 10px; }
+    .pill-links { gap: 1px; }
+    .pill-link { font-size: 13px; padding: 0 8px; }
+  }
+
+  .pill-link:hover {
+    color: var(--text-primary);
+    background: rgba(23, 22, 20, 0.06);
+  }
+
+  [data-theme="dark"] .pill-link:hover {
+    color: #FFFFFF;
+    background: rgba(249, 247, 242, 0.08);
+  }
+
+  .pill-link.is-active {
+    color: var(--brand);
+    background: var(--brand-soft);
+    font-weight: 600;
+  }
+
+  [data-theme="dark"] .pill-link.is-active {
+    color: #D9624F;
+  }
+
+  .pill-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .theme-switch-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border-strong-alpha);
+    background: transparent;
+    color: var(--text-primary);
+    font-family: var(--jd-font-sans);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .theme-switch-btn:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+    background: var(--brand-soft);
+  }
+
+  .pill-mobile-menu {
+    display: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border-strong-alpha);
+    background: transparent;
+    color: var(--text-primary);
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .pill-mobile-menu span {
+    display: block;
+    width: 14px;
+    height: 1.5px;
+    background: currentColor;
+    border-radius: 2px;
+  }
+
+  .mobile-nav-drawer {
+    display: none;
+    position: fixed;
+    top: 76px;
+    left: 16px;
+    right: 16px;
+    z-index: 119;
+    padding: 12px;
+    border-radius: 20px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-strong-alpha);
+    box-shadow: var(--ring-elevated);
+    flex-direction: column;
+    gap: 4px;
+    font-family: var(--jd-font-sans);
+  }
+
+  .mobile-nav-drawer.is-open {
+    display: flex;
+  }
+
+  .mobile-nav-drawer a {
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .mobile-nav-drawer a.is-active {
+    color: var(--brand);
+    background: var(--brand-soft);
+  }
+
+  /* 顶栏下方独立「锁定退出」与专栏定位副条 */
+  .hero-meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 12px;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--border-soft);
+    font-family: var(--jd-font-mono);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    letter-spacing: 0.06em;
+  }
+
+  .hero-meta-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .back-home-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--text-secondary);
+    padding: 4px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--border-soft);
+    background: var(--bg-surface);
+    font-family: var(--jd-font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .back-home-pill:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+  }
+
+  .back-home-pill.is-accent {
+    color: var(--brand);
+    border-color: rgba(184, 74, 57, 0.32);
+    background: var(--brand-soft);
+  }
+
+  .back-home-pill.is-accent:hover {
+    border-color: var(--brand);
+  }
+
+  /* 夜刊模式卡片、宣言框、表格与 SVG 图解可读性保护 */
+  [data-theme="dark"] .manifesto,
+  [data-theme="dark"] .diag-out {
+    background: #1A1B20;
+    border: 1px solid rgba(243, 239, 230, 0.14);
+    color: #F3EFE6;
+  }
+
+  [data-theme="dark"] .case-card.pro {
+    background: rgba(88, 184, 142, 0.10);
+    border-color: rgba(88, 184, 142, 0.32);
+  }
+
+  [data-theme="dark"] .case-card.con {
+    background: rgba(217, 98, 79, 0.10);
+    border-color: rgba(217, 98, 79, 0.34);
+  }
+
+  [data-theme="dark"] .diag-row.checked {
+    background: rgba(217, 98, 79, 0.14);
+    border-color: var(--red);
+  }
+
+  [data-theme="dark"] .lbl-ochre,
+  [data-theme="dark"] .intel-card.ochre .stat {
+    color: #F2C26B;
+  }
+
+  [data-theme="dark"] code {
+    background: rgba(243, 239, 230, 0.10);
+    color: #F3EFE6;
+  }
+
+  [data-theme="dark"] tbody tr:hover td {
+    background: rgba(243, 239, 230, 0.04);
+  }
+
+  [data-theme="dark"] .svg-box {
+    background: #F9F6F0;
+    border-radius: 8px;
+    padding: 10px;
+    filter: brightness(0.93) contrast(0.99);
+  }
+
+  @media (max-width: 860px) {
+    .pill-links {
+      display: none;
+    }
+    .pill-mobile-menu {
+      display: inline-flex;
+    }
+    .theme-label {
+      display: none;
+    }
+    .theme-switch-btn {
+      padding: 0 9px;
+    }
+  }
+
+  @media (max-width: 820px) {
+    .intel-grid, .cases, .refs-grid {
+      grid-template-columns: 1fr;
+    }
+    .wrap {
+      padding: 86px 16px 72px;
+    }
+    .manifesto {
+      padding: 22px 20px;
+    }
+    .hero-meta-bar {
+      font-size: 11px;
+    }
+  }
+  /* ai-consumer-brand 测算器夜刊适配与移动端栅格 */
+  [data-theme="dark"] .calc-col.legacy {
+    background: rgba(217, 98, 79, 0.10);
+    border-color: rgba(217, 98, 79, 0.34);
+  }
+  [data-theme="dark"] .calc-col.ainative {
+    background: rgba(88, 184, 142, 0.10);
+    border-color: rgba(88, 184, 142, 0.36);
+  }
+  [data-theme="dark"] .ctrl {
+    background: rgba(243, 239, 230, 0.04);
+  }
+  @media (max-width: 820px) {
+    .calc-inputs, .calc-compare {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  </style>
+</head>
+<body>
+  <div class="film-grain-overlay" aria-hidden="true"></div>
+  <div class="progress" id="pbar"></div>
+
+  <!-- 全站统一居中悬浮磨砂玻璃药丸顶栏（Floating Glass Pill Nav） -->
+  <header class="floating-pill-header">
+    <nav class="glass-pill-nav" aria-label="全站主导航">
+      <a class="pill-logo" href="/" aria-label="返回 Junday 首页">
+        <span class="seal-logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="30" height="30" fill="none" focusable="false">
+            <circle class="seal-badge" cx="32" cy="32" r="30" />
+            <g class="seal-character">
+              <g transform="translate(32 32) scale(1.04) translate(-32 -32)">
+                <path class="seal-body" d="M13.8 34.0C16.6 33.1 19.8 35.0 21.8 37.8C24.8 37.5 27.3 36.4 29.2 34.7C25.5 33.3 23.1 30.0 23.1 25.8C23.1 19.6 27.4 15.1 34.1 15.1C42.3 15.1 48.3 22.0 48.3 31.6C48.3 42.7 40.9 49.5 30.1 49.5C21.5 49.5 16.4 46.2 15.8 41.3C13.6 39.4 12.4 36.1 13.8 34.0Z" />
+                <path class="seal-scarf-tail" d="M40.6 32.6C43.3 33.2 45.6 35.4 46.7 39.0C45.0 40.2 42.9 40.5 41.2 39.7C40.7 37.6 40.3 35.1 40.6 32.6Z" />
+                <path class="seal-scarf" d="M27.4 31.4C32.3 33.5 38.8 33.4 44.2 30.5C45.1 32.5 45.3 34.6 44.7 36.4C38.8 39.2 31.8 38.9 26.3 36.3C26.4 34.5 26.8 32.8 27.4 31.4Z" />
+                <circle class="seal-face" cx="33.1" cy="22.9" r="2.4" />
+                <circle class="seal-glint" cx="33.85" cy="22.1" r="0.78" />
+                <ellipse class="seal-face" cx="27.3" cy="25.7" rx="1.95" ry="1.42" />
+              </g>
+            </g>
+          </svg>
+        </span>
+        <span class="logo-text">Junday</span>
+      </a>
+
+      <div class="pill-links">
+        <a href="/" class="pill-link">首页</a>
+        <a href="/guide/" class="pill-link is-active" aria-current="page">AI 研究</a>
+        <a href="/strategy/" class="pill-link">战略研究</a>
+        <a href="/product-selection" class="pill-link">选品与爆品</a>
+        <a href="/consumer/" class="pill-link">消费者研究</a>
+        <a href="/content-science" class="pill-link">内容科学</a>
+        <a href="/brand/" class="pill-link">品牌研究</a>
+      </div>
+
+      <div class="pill-actions">
+        <button class="theme-switch-btn" id="themeToggle" type="button" aria-label="切换日刊或夜刊主题">
+          <span id="themeIcon" style="display:inline-flex;align-items:center;"></span>
+          <span id="themeText" class="theme-label">日刊</span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="pill-mobile-menu" aria-label="展开全站导航" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="移动端主导航">
+    <a href="/">首页</a>
+    <a href="/guide/">AI 研究 · 商业指南总览</a>
+    <a href="/ai-org/">AI 研究 · 组织与工具哲学（8 篇）</a>
+    <a href="/ai-native-org">AI Native 组织全景深度报告（私享）</a>
+    <a href="/ai-company-evolution">小公司 AI 时代进化五律（私享）</a>
+    <a href="/ai-consumer-brand" class="is-active">用 AI 重做一遍消费品公司（私享）</a>
+    <a href="/strategy/">战略研究 · 23 篇知识库</a>
+    <a href="/product-selection">选品与爆品 · 选品量化体检</a>
+    <a href="/consumer/">消费者研究 · 12 篇行为心理与定量验证</a>
+    <a href="/content-science">内容科学</a>
+    <a href="/brand/">品牌研究 · 10 篇资产手册</a>
+  </nav>
+
+  <main class="wrap">
+    <!-- 顶栏下方独立「锁定退出」与专栏副条 -->
+    <div class="hero-meta-bar">
+      <span>专栏 01 · AI 研究 · 私享实战专篇 ｜ JUNDAY · AI 驱动的消费品创新公司</span>
+      <div class="hero-meta-actions">
+        <a href="/ai-org/" class="back-home-pill is-accent">进入 AI 组织哲学 8 篇专栏 →</a>
+        <a href="/ai-company-evolution" class="back-home-pill">进化五律总纲</a>
+        <a href="/ai-native-org" class="back-home-pill">AI Native 全景报告</a>
+        <button type="button" id="gateLockBtn" class="back-home-pill" aria-label="锁定并退出私享访问">
+          <svg viewBox="0 0 20 20" width="12" height="12" fill="none" aria-hidden="true">
+            <rect x="4" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.6" />
+            <path d="M7 9V6.8a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <span>锁定退出</span>
+        </button>
+        <a href="/" class="back-home-pill">← 返回首页</a>
+      </div>
+    </div>
+
+  <!-- 刊头 -->
+  <header class="masthead">
+    <div class="meta">
+      <span class="pill">PRACTICAL PLAYBOOK · AI-NATIVE CONSUMER BRAND</span>
+      <span>NOT AI HARDWARE · REBUILDING CONSUMER E-COMMERCE WITH AI</span>
+    </div>
+    <h1>用 AI 重做一遍消费品公司：5–8 人打穿小池塘的全链路总纲</h1>
+    <p class="lead">
+      不造带芯片的智能硬件，卖的就是<strong>普通实体消费品</strong>——但用 AI Native 的 5–8 人组织和自建软件工作流，把传统 25 人消费品公司的<strong>选品、商拍、投放、客服与改款</strong>彻底重写一遍。这篇专篇只立 <strong>4 刀严密递进的硬逻辑</strong>，专为有“电商 + 软件”底牌的小公司而写。
+    </p>
+  </header>
+
+  <!-- 导航 -->
+  <nav class="toc" aria-label="专篇导航">
+    <a href="#cut1">第一刀 · 打穿盈亏平衡点</a>
+    <a href="#cut2">第二刀 · 类目生死线与 VOC</a>
+    <a href="#cut3">第三刀 · 六大环节 80/20 红线</a>
+    <a href="#cut4">第四刀 · 私有软件飞轮与 90 天</a>
+    <a href="#calculator">小池塘盈亏测算器</a>
+  </nav>
+
+  <!-- 总纲宣言 -->
+  <div class="manifesto">
+    <div class="kicker">CORE THESIS · 全篇唯一总纲</div>
+    <div class="headline">
+      用 AI 重做消费品，核心绝不是“省几个美工和客服工资”，而是把固定费用与测款成本打穿 70%——<br>
+      让传统 25 人公司做了必亏的 1,000 万–2,000 万细分小池塘，变成 5–8 人小团队的 25% 净利印钞机。
+    </div>
+    <p class="sub">
+      <strong>四刀递进顺序：</strong>先算清盈亏平衡点革命（第一刀）→ 避开 AI 翻车类目、用 VOC 锁死高信任小池（第二刀）→ 在六大运营环节划死 80% AI 提效与 20% 真人兜底红线（第三刀）→ 用“懂软件”的杀手锏焊死别人买不到的私有数据飞轮（第四刀）。
+    </p>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- 第一刀 -->
+  <!-- ========================================================= -->
+  <section class="cut" id="cut1">
+    <div class="cut-head">
+      <div class="eyebrow">
+        <span>CUT 01 · 财务底盘革命</span>
+        <span class="chip">为什么 AI 重做能把“小生意”做成“高利生意”</span>
+      </div>
+      <h2>别盯着“省几万块工资”：AI 真正的威力，是把消费品公司的盈亏平衡点往下打穿 70%</h2>
+      <div class="claim">
+        锐评：传统消费品公司被迫卷大爆款、打价格战，不是因为老板爱内卷，而是 25 人团队的固定工资与测款沉没成本，逼得年销不到 3,000 万就必然亏钱。
+      </div>
+    </div>
+
+    <div class="method-box">
+      <span class="lbl lbl-ink">底层方法论 · 《小池大鱼》高毛利算账逻辑 × 固定成本坍缩</span>
+      <p>
+        小林制药《小池大鱼》最经典的账本是：与其在百亿红海拿 5% 份额赔钱内卷，不如在十亿细分小池拿 50% 份额吃 60% 高毛利。换到中国消费品市场，传统公司做不动 1,000 万–2,000 万的小池塘，核心障碍是<strong>人力与内容固定开支太重</strong>（选品、美工、摄影、文案、投手、客服、数据动辄 20–30 人，月固定开销 35–45 万，单品测款花数万等 1 个月）。
+      </p>
+      <p>
+        用 AI Native 方式重做一遍后，<strong>5–8 人精锐小队</strong>借助全链路工作流，月固定开销压至 <strong>12–16 万</strong>，单品测款周期从 1 个月压到 <strong>3 天、几千元</strong>——这意味着你们能以传统同行 1/3 的盘子实现极高净利，且一年可以低成本连测 10 个细分小池塘，试错容错率提高 5 倍。
+      </p>
+    </div>
+
+    <!-- 图 1：财务账本对照图 -->
+    <div class="fig">
+      <div class="fig-head">
+        <div class="fig-title">图 1 · 同一条 1,500 万细分消费品赛道：传统 22 人公司 vs AI 重做 6 人公司账本对比</div>
+        <div class="fig-tag">UNIT ECONOMICS · BREAKEVEN COLLAPSE</div>
+      </div>
+      <div class="svg-box">
+        <svg viewBox="0 0 900 264" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="传统22人消费品公司与AI重做6人公司财务账本对比图">
+          <!-- 左：传统 22 人 -->
+          <rect x="12" y="14" width="424" height="236" rx="10" fill="#FDF7F4" stroke="#E5C2B8" stroke-width="1.3"/>
+          <text x="30" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#8F2F1F">传统消费品公司（22 人固定班底）</text>
+          <text x="30" y="61" font-size="11.5" fill="#82786D">假设：年销 1,500 万 · 毛利率 60% · 营销+履约变动费率 32%</text>
+
+          <text x="30" y="92" font-size="12.5" fill="#4B443D">年贡献毛利（1,500万 × 28% 边际净贡献）</text>
+          <text x="416" y="92" text-anchor="end" font-family="monospace" font-size="13" font-weight="700" fill="#1C1A18">420 万</text>
+          <line x1="30" y1="103" x2="416" y2="103" stroke="#E5C2B8" stroke-dasharray="3,3"/>
+
+          <text x="30" y="125" font-size="12.5" fill="#4B443D">年固定人力 + 商拍外包 + 办公（~38 万/月）</text>
+          <text x="416" y="125" text-anchor="end" font-family="monospace" font-size="13" font-weight="700" fill="#8F2F1F">-456 万</text>
+          <line x1="30" y1="136" x2="416" y2="136" stroke="#E5C2B8" stroke-dasharray="3,3"/>
+
+          <text x="30" y="158" font-size="12.5" fill="#4B443D">单品测款周期 &amp; 沉没成本</text>
+          <text x="416" y="158" text-anchor="end" font-family="monospace" font-size="12.5" font-weight="600" fill="#8F2F1F">30 天 / 3–5 万</text>
+
+          <rect x="30" y="178" width="386" height="54" rx="7" fill="#1C1A18"/>
+          <text x="223" y="201" text-anchor="middle" font-size="13" font-weight="700" fill="#E4A08E">结局：年亏损 -36 万（盈亏平衡线高达 1,629 万）</text>
+          <text x="223" y="220" text-anchor="middle" font-size="11" fill="#D5CBBF">做小池塘必亏，只能被迫去大红海砸钱拼规模</text>
+
+          <!-- 右：AI 重做 6 人 -->
+          <rect x="464" y="14" width="424" height="236" rx="10" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.5"/>
+          <text x="482" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2D5A4C">AI 重做的消费品公司（6 人精锐 + Agent）</text>
+          <text x="482" y="61" font-size="11.5" fill="#4B443D">完全同赛道同销量：年销 1,500 万 · 边际净贡献 28%</text>
+
+          <text x="482" y="92" font-size="12.5" fill="#4B443D">年贡献毛利（1,500万 × 28% 边际净贡献）</text>
+          <text x="868" y="92" text-anchor="end" font-family="monospace" font-size="13" font-weight="700" fill="#1C1A18">420 万</text>
+          <line x1="482" y1="103" x2="868" y2="103" stroke="#C4D8D1" stroke-dasharray="3,3"/>
+
+          <text x="482" y="125" font-size="12.5" fill="#4B443D">高底薪 6 人 + 算力/工具/办公（~15 万/月）</text>
+          <text x="868" y="125" text-anchor="end" font-family="monospace" font-size="13" font-weight="700" fill="#2D5A4C">-180 万</text>
+          <line x1="482" y1="136" x2="868" y2="136" stroke="#C4D8D1" stroke-dasharray="3,3"/>
+
+          <text x="482" y="158" font-size="12.5" fill="#4B443D">单品测款周期 &amp; 沉没成本（实拍锁形 + AI 测 Hook）</text>
+          <text x="868" y="158" text-anchor="end" font-family="monospace" font-size="12.5" font-weight="600" fill="#2D5A4C">3 天 / 3–5 千</text>
+
+          <rect x="482" y="178" width="386" height="54" rx="7" fill="#2D5A4C"/>
+          <text x="675" y="201" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF9">结局：年净利 +240 万（净利率 16%，保本线仅 643 万）</text>
+          <text x="675" y="220" text-anchor="middle" font-size="11" fill="#DFEBE6">拿出 20%（48 万）分润给 6 人团队，人人年多拿 8 万现金</text>
+        </svg>
+      </div>
+      <div class="fig-cap">
+        实证对照：赛维时代 2024 堆人扩编 +58% 导致净利暴跌 -36.2%；2025 用 AIGC 商拍 + 多模态选品 + 智能投放净减员 578 人（-17.6%），人均营收跳涨 +39.6% 至 436.7 万、归母净利反涨 +32.2%。致欧科技上线 100+ AI Agent 精准控编，2025 人均营收稳步攀升至 509.4 万。
+      </div>
+    </div>
+
+    <div class="bridge">
+      <strong>因果衔接 →</strong> 盈亏平衡点打穿后，最容易踩的第二个大坑是“以为任何消费品都能用 AI 重做一遍”——结果一头扎进高退货、强白牌的类目里把利润赔光。进入第二刀。
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 第二刀 -->
+  <!-- ========================================================= -->
+  <section class="cut" id="cut2">
+    <div class="cut-head">
+      <div class="eyebrow">
+        <span>CUT 02 · 选品与类目生死线</span>
+        <span class="chip">用 AI 挖真痛点，同时死守防翻车与防白牌红线</span>
+      </div>
+      <h2>AI 救不了错的类目：把 VOC 差评挖掘自动化 100 倍，但只打“易锁形 + 高信任复购”的绿区</h2>
+      <div class="claim">
+        锐评：在国内，AI 只是 10 倍效率放大器，不是防抄袭壁垒。选错类目（如珠宝、非标女装、无差异低价标品），AI 跑得越快、退货和白牌把你绞杀得越快。
+      </div>
+    </div>
+
+    <div class="method-box">
+      <span class="lbl lbl-ink">底层方法论 · 《小池大鱼》倾听顾客之声（VOC）× 信任溢价定律</span>
+      <p>
+        小林一雅强调“真正的需求藏在消费者的日常抱怨与不便里”。过去人工看几百条评论就眼花；现在用 AI 一次性抓取目标类目在天猫、京东、小红书、抖音或 Amazon 上的<strong>数万条 1–3 星差评与问大家</strong>，半天就能聚出高频未解决痛点（例如“瓶口老漏液”、“猫砂除臭撑不过三天”、“收纳盒卡扣易断”），再配以《小池大鱼》“一秒看懂用途”的直白命名与微创新改款。
+      </p>
+      <p>
+        但进场前必须过<strong>两道生死滤网</strong>：① <strong>AI 视觉适配度</strong>（主体结构是否硬朗、不易穿帮、退货率低）；② <strong>防白牌壁垒</strong>（用户试错成本高不高、愿不愿意为安全/功效/复购付溢价，而不敢随便买拼多多白牌）。
+      </p>
+    </div>
+
+    <!-- 图 2：消费品类目红黑榜 -->
+    <div class="fig">
+      <div class="fig-head">
+        <div class="fig-title">图 2 · 一线实战验证：用 AI 重做消费品的“类目红黑生死榜”</div>
+        <div class="fig-tag">CATEGORY SELECTION MATRIX · FIELD VERIFIED 2025–2026</div>
+      </div>
+      <div class="svg-box">
+        <svg viewBox="0 0 900 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI重做消费品类目绿区黄区红区生死榜">
+          <!-- 绿区 -->
+          <rect x="10" y="14" width="286" height="250" rx="9" fill="#F7FAF8" stroke="#2D5A4C" stroke-width="1.5"/>
+          <rect x="10" y="14" width="286" height="34" rx="9" fill="#2D5A4C"/>
+          <text x="153" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF9">🟢 绿区 · 高胜率首选（直接开打）</text>
+
+          <text x="26" y="72" font-size="12.5" font-weight="700" fill="#1C1A18">1. 功效个护 / 美妆瓶罐</text>
+          <text x="26" y="90" font-size="11" fill="#4B443D">瓶身硬结构极易锁形，高毛利强复购</text>
+
+          <text x="26" y="118" font-size="12.5" font-weight="700" fill="#1C1A18">2. 宠物护理与健康消耗品</text>
+          <text x="26" y="136" font-size="11" fill="#4B443D">主人不敢乱买白牌，泪痕/除臭/营养高频</text>
+
+          <text x="26" y="164" font-size="12.5" font-weight="700" fill="#1C1A18">3. 母婴细分 / 银发居家辅具</text>
+          <text x="26" y="182" font-size="11" fill="#4B443D">信任门槛极高，痛点清晰、退货率极低</text>
+
+          <text x="26" y="210" font-size="12.5" font-weight="700" fill="#1C1A18">4. 小家居收纳 / 3C 硬结构配件</text>
+          <text x="26" y="228" font-size="11" fill="#4B443D">ComfyUI 实拍锁形替代率 75%–80%+</text>
+
+          <text x="153" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A4C">共性：易锁形 + 退货低 + 强信任/复购</text>
+
+          <!-- 黄区 -->
+          <rect x="307" y="14" width="286" height="250" rx="9" fill="#FDF9F2" stroke="#B56E24" stroke-width="1.3"/>
+          <rect x="307" y="14" width="286" height="34" rx="9" fill="#B56E24"/>
+          <text x="450" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF9">🟡 黄区 · 谨慎局部用 AI（防翻车）</text>
+
+          <text x="323" y="72" font-size="12.5" font-weight="700" fill="#1C1A18">1. 标准基础款服饰 / 鞋帽</text>
+          <text x="323" y="90" font-size="11" fill="#4B443D">仅可真人平铺实拍换背景；复杂垂坠感易假</text>
+
+          <text x="323" y="122" font-size="12.5" font-weight="700" fill="#1C1A18">2. 大件家居 / 家具</text>
+          <text x="323" y="140" font-size="11" fill="#4B443D">实木纹与大空间透视易穿帮，需 3D/实拍辅助</text>
+          <text x="323" y="156" font-size="11" fill="#4B443D">且海运/物流刚性成本极高（见致欧净利率）</text>
+
+          <text x="323" y="188" font-size="12.5" font-weight="700" fill="#1C1A18">3. 细分食品 / 保健代餐</text>
+          <text x="323" y="206" font-size="11" fill="#4B443D">复购极好，但受强合规广告法与食安红线约束</text>
+
+          <text x="450" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#8A5114">原则：AI 辅助测款，关键素材必须真人实拍</text>
+
+          <!-- 红区 -->
+          <rect x="604" y="14" width="286" height="250" rx="9" fill="#FDF7F4" stroke="#B8432E" stroke-width="1.5"/>
+          <rect x="604" y="14" width="286" height="34" rx="9" fill="#B8432E"/>
+          <text x="747" y="36" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFDF9">🔴 红区 · 高危死坑（坚决避开）</text>
+
+          <text x="620" y="72" font-size="12.5" font-weight="700" fill="#8F2F1F">1. 非标快时尚女装 + 数字人直播</text>
+          <text x="620" y="90" font-size="11" fill="#4B443D">AI 滤镜拉大买家秀落差，退货率飙至 70–80%+</text>
+          <text x="620" y="106" font-size="11" fill="#8F2F1F">省下的主播费全赔给运费险与退货折旧</text>
+
+          <text x="620" y="138" font-size="12.5" font-weight="700" fill="#8F2F1F">2. 珠宝玉石 / 黄金 / 强反光材质</text>
+          <text x="620" y="156" font-size="11" fill="#4B443D">AI 不懂真实光学折射，钻石像玻璃弹珠必翻车</text>
+
+          <text x="620" y="188" font-size="12.5" font-weight="700" fill="#8F2F1F">3. 无差异低价一次性标品</text>
+          <text x="620" y="206" font-size="11" fill="#4B443D">刚花钱教育完市场，1688 白牌两周打穿 1/3 价</text>
+
+          <text x="747" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#8F2F1F">教训：越用 AI 跑量，亏得越快</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="action-strip">
+      <strong>第二刀硬动作：</strong>在绿区挑 2–3 个你们最熟悉的细分品类，用 AI 扫完头部竞品近一年所有 1–3 星差评，筛出<strong>同时满足“高频真实抱怨 + 能微改款解决 + 用户试错成本高不敢买廉价白牌”</strong>的 1 个首发小池单品。
+    </div>
+    <div class="bridge">
+      <strong>因果衔接 →</strong> 选对绿区单品后，怎么用 5–8 人把全链路跑起来、又绝不踩进“AI 塑料感伤转化”和“自动化乱赔钱”的坑？进入第三刀。
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 第三刀 -->
+  <!-- ========================================================= -->
+  <section class="cut" id="cut3">
+    <div class="cut-head">
+      <div class="eyebrow">
+        <span>CUT 03 · 六大环节 80/20 真人铁律</span>
+        <span class="chip">哪些放手给 AI 降本 80%，哪些敢用 AI 立刻翻车</span>
+      </div>
+      <h2>全链路人机分工：AI 吃掉 80% 标准化与测款，真人死守 20% 信任、放量与资金熔断</h2>
+      <div class="claim">
+        锐评：2026 年消费者对“AI 垃圾（AI Slop）”的耐受度已跌至冰点——全站 AI 视觉等于“骗子铺货站”，全自动无熔断客服等于“大促提款机”。真正的 AI Native 消费品公司，赢在精准切分人机边界。
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:14%;">业务环节</th>
+            <th style="width:30%;">🟢 放手给 AI（降本 70%–90%）</th>
+            <th style="width:30%;">🔴 必须留给真人（绝不能省）</th>
+            <th style="width:26%;">一线血泪红线 / 实测锚点</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="hl">01 选品与微创新</td>
+            <td>全网抓取跨平台差评、问大家与社媒趋势，自动聚类痛点并输出改良提案。</td>
+            <td>拍板产品定义、核算真实毛利与复购账本、去工厂盯打样与材质手感。</td>
+            <td>安克创新用跨平台评论情感挖掘直接反哺新品微创新，缩短立项周期。</td>
+          </tr>
+          <tr>
+            <td class="hl">02 商拍与视觉</td>
+            <td><strong>底图必须为真实白底实拍</strong>，用 ComfyUI（ControlNet/Inpaint）锁死商品形态批量换场景光影。</td>
+            <td>品牌整体视觉审美把关、主图首图核心构图定调、精修包装文字与 Logo。</td>
+            <td class="hl">严禁纯“文生图”生商品！Logo 乱码或多长零件会直接吃平台虚假宣传降权。</td>
+          </tr>
+          <tr>
+            <td class="hl">03 广告与内容</td>
+            <td>用 AI 廉价批量生成脚本变体、多语言翻译、测广告<strong>前 3 秒 Hook 完播率</strong>。</td>
+            <td>一旦 Hook 数据跑赢，<strong>立刻找真人/达人复拍放量</strong>；创始人/真实口碑背书。</td>
+            <td class="shl">欧美实测：AI UGC 开头留存近真人（3.1% vs 3.7%），但漏斗底部转化崩盘。</td>
+          </tr>
+          <tr>
+            <td class="hl">04 详情页与 GEO</td>
+            <td>生成自然语言真实使用场景描述、精确尺寸/材质参数表、覆盖高频痛点 QA。</td>
+            <td>把控产品真实承诺边界（不夸大功效防退货与职业打假），沉淀真实站外口碑。</td>
+            <td>Amazon Rufus 与 AI 导购跳过空洞形容词，只认结构化硬参数与真实评论。</td>
+          </tr>
+          <tr>
+            <td class="hl">05 客服与售后</td>
+            <td>RAG 知识库接管 <strong>80%</strong> 查物流、改地址、常规用法与标准规则退换货。</td>
+            <td>高客单挽留、复杂破损理赔、情绪激动客诉；<strong>明面保留一键转真人入口</strong>。</td>
+            <td class="hl">某团队裁光初审留 1 人管 Dify，大促 Bug 2 小时自动误发几十万赔偿券！必须设金额硬熔断。</td>
+          </tr>
+          <tr>
+            <td class="hl">06 供应链与改款</td>
+            <td>多仓动销预测、自动起草小单补货建议、把售后差评按原因归类推送改款单。</td>
+            <td>供应商账期与独家工艺谈判、首批大货抽检品控、滞销单品果断撤退止损。</td>
+            <td>严格执行小林制药“做一点、卖一点、再多做一点”，绝不靠 AI 预测盲目压大货。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bridge">
+      <strong>因果衔接 →</strong> 如果你只是去买市面上人人一样的 AI 软件，上面六步同行很快也能学会——你们“懂电商 + 懂软件”的真正核武器，藏在第四刀里。
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 第四刀 -->
+  <!-- ========================================================= -->
+  <section class="cut" id="cut4">
+    <div class="cut-head">
+      <div class="eyebrow">
+        <span>CUT 04 · 私有软件飞轮 &amp; 90 天开跑</span>
+        <span class="chip">把“懂电商 + 懂软件”拧成别人抄不走的壁垒</span>
+      </div>
+      <h2>别只买别人同款 SaaS：用 5–8 人 + 私有数据中台，把消费品公司做成“持续打穿小池塘的机器”</h2>
+      <div class="claim">
+        锐评：白牌能两周抄走你的单个爆品，但抄不走你 6 个人 + 私有数据工作流“3 天测款、15 天迭代、售后差评自动回流改款”的组织机器——甚至这套系统成熟后还能像森马一样外溢变现。
+      </div>
+    </div>
+
+    <!-- 图 3：5-8 人团队配置 + 私有软件飞轮 -->
+    <div class="fig">
+      <div class="fig-head">
+        <div class="fig-title">图 3 · 5–8 人 AI Native 消费品公司标准班底 &amp; 私有软件数据飞轮</div>
+        <div class="fig-tag">5–8 PERSON POD + PROPRIETARY WORKFLOW ENGINE</div>
+      </div>
+      <div class="svg-box">
+        <svg viewBox="0 0 920 318" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="5到8人AI Native消费品公司岗位配置与私有软件飞轮架构图">
+          <!-- 左：5-8人班底 -->
+          <rect x="10" y="14" width="388" height="290" rx="10" fill="#FFFDF9" stroke="#CFC2AE"/>
+          <text x="28" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#1C1A18">A. 5–8 人精锐班底（严控编制，高薪+分润）</text>
+
+          <rect x="28" y="58" width="352" height="44" rx="6" fill="#1C1A18"/>
+          <text x="42" y="77" font-size="12" font-weight="700" fill="#FFFDF9">1. 一号位 / 产品与选品定义（1 人）</text>
+          <text x="42" y="94" font-size="10.5" fill="#D5CBBF">定小池切口、抓品味红线、当首席 AI 用户</text>
+
+          <rect x="28" y="109" width="352" height="44" rx="6" fill="#F3DFD9"/>
+          <text x="42" y="128" font-size="12" font-weight="700" fill="#8F2F1F">2. 私有工作流 / AI 软件工程（1–2 人）★ 王牌</text>
+          <text x="42" y="145" font-size="10.5" fill="#4B443D">焊通 VOC 爬虫 + Dify + n8n + ERP/店铺数据流</text>
+
+          <rect x="28" y="160" width="352" height="44" rx="6" fill="#DFEBE6"/>
+          <text x="42" y="179" font-size="12" font-weight="700" fill="#2D5A4C">3. AI 视觉与增长编排手（1–2 人）</text>
+          <text x="42" y="196" font-size="10.5" fill="#4B443D">ComfyUI 锁形出图 + AI 测 Hook + 真人达人建联放量</text>
+
+          <rect x="28" y="211" width="352" height="40" rx="6" fill="#F5E8D7"/>
+          <text x="42" y="229" font-size="12" font-weight="700" fill="#8A5114">4. 供应链与小单品控主理（1 人）</text>
+          <text x="42" y="244" font-size="10.5" fill="#4B443D">管工厂打样、小单快反、微创新模具与大货质检</text>
+
+          <rect x="28" y="257" width="352" height="36" rx="6" fill="#F1EAE0"/>
+          <text x="42" y="274" font-size="12" font-weight="700" fill="#1C1A18">5. 高阶客诉兜底与私域复购（1 人）</text>
+          <text x="42" y="288" font-size="10.5" fill="#4B443D">接管 20% 复杂客诉 + 运营老客复购与口碑沉淀</text>
+
+          <!-- 右：私有软件数据飞轮 -->
+          <rect x="416" y="14" width="494" height="290" rx="10" fill="#F9F6F0" stroke="#2D5A4C" stroke-width="1.4"/>
+          <text x="436" y="42" font-family="Georgia, serif" font-size="15.5" font-weight="700" fill="#2D5A4C">B. “懂软件”专属护城河：轻量私有数据飞轮</text>
+          <text x="436" y="61" font-size="11.5" fill="#4B443D">核心栈：飞书多维表格/轻中台 + Dify（低幻觉 SOP）+ n8n（接口胶水）+ 自研脚本</text>
+
+          <!-- 四个闭环节点 -->
+          <rect x="436" y="78" width="214" height="74" rx="7" fill="#FFFDF9" stroke="#CFC2AE"/>
+          <text x="450" y="99" font-family="monospace" font-size="11" font-weight="700" fill="#B8432E">LOOP 01 · VOC 雷达</text>
+          <text x="450" y="119" font-size="12" font-weight="700" fill="#1C1A18">自动抓竞品差评 &amp; 社媒抱怨</text>
+          <text x="450" y="138" font-size="10.5" fill="#4B443D">每日推送痛点聚类 → 触发新品提案</text>
+
+          <rect x="676" y="78" width="214" height="74" rx="7" fill="#FFFDF9" stroke="#CFC2AE"/>
+          <text x="690" y="99" font-family="monospace" font-size="11" font-weight="700" fill="#8A5114">LOOP 02 · 极速测款流</text>
+          <text x="690" y="119" font-size="12" font-weight="700" fill="#1C1A18">实拍锁形出图 + 达人自动建联</text>
+          <text x="690" y="138" font-size="10.5" fill="#4B443D">AI 测 Hook → 跑赢自动触发达人寄样</text>
+
+          <rect x="676" y="176" width="214" height="74" rx="7" fill="#FFFDF9" stroke="#CFC2AE"/>
+          <text x="690" y="197" font-family="monospace" font-size="11" font-weight="700" fill="#2D5A4C">LOOP 03 · 熔断履约</text>
+          <text x="690" y="217" font-size="12" font-weight="700" fill="#1C1A18">Dify 客服 + 订单/库存同步</text>
+          <text x="690" y="236" font-size="10.5" fill="#4B443D">80% 常规秒解 + 硬金额上限熔断</text>
+
+          <rect x="436" y="176" width="214" height="74" rx="7" fill="#FDF7F4" stroke="#B8432E"/>
+          <text x="450" y="197" font-family="monospace" font-size="11" font-weight="700" fill="#8F2F1F">LOOP 04 · 差评反哺改款</text>
+          <text x="450" y="217" font-size="12" font-weight="700" fill="#8F2F1F">退货/客诉自动归因进产品库</text>
+          <text x="450" y="236" font-size="10.5" fill="#4B443D">15 天驱动工厂下一批小单微改款</text>
+
+          <!-- 循环箭头文字 -->
+          <text x="663" y="120" text-anchor="middle" font-size="16" font-weight="700" fill="#B8432E">→</text>
+          <text x="783" y="169" text-anchor="middle" font-size="15" font-weight="700" fill="#B8432E">↓</text>
+          <text x="663" y="218" text-anchor="middle" font-size="16" font-weight="700" fill="#B8432E">←</text>
+          <text x="543" y="169" text-anchor="middle" font-size="15" font-weight="700" fill="#B8432E">↑</text>
+
+          <rect x="436" y="262" width="454" height="30" rx="5" fill="#2D5A4C"/>
+          <text x="663" y="281" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFDF9">外溢潜力：自家跑通这套消费品 AI 中台后，还可向同行业输出（如森马“森创启睿”）</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="cases">
+      <div class="case-card pro">
+        <span class="box-label lbl-sage">90 天不赌命开跑清单（用 20% 精锐试水）</span>
+        <h3>按 30 / 60 / 90 天三步拿到真实复购账本</h3>
+        <p><strong>Day 1–30（建雷达与出图流）：</strong>写好 VOC 差评抓取脚本 + 跑通“实拍白底锁形 ComfyUI”出图流；在绿区锁死 1 个高信任小池单品，批出独立云算力预算。</p>
+        <p><strong>Day 31–60（小单测款 + 真人放量）：</strong>工厂做最小起订量打样，AI 测前 3 秒 Hook 跑通即找真人复拍放量；上线带金额熔断的 Dify 客服。</p>
+        <p><strong>Day 61–90（算净利 + 复制小池）：</strong>确认单品正向净利与复购后，落地 10%–20% 经营净利季度分润，用同一套软件中台横向复制第 2、第 3 个细分小池塘。</p>
+      </div>
+      <div class="case-card con">
+        <span class="box-label lbl-red">最易踩的三个隐形坑（务必贴在墙上）</span>
+        <h3>绝不要在胜利前夜死于低级错误</h3>
+        <p><strong>1. 严禁逼非技术运营手写 JSON/Webhook：</strong>胶水编排由你们的软件工程师封装成一键按钮，让运营专心盯商品和转化，别把骨干变成“AI 修表匠”。</p>
+        <p><strong>2. 绝不放过“赔付/改价/停广告”硬熔断：</strong>任何涉及资金和库存的自动化动作必须走 Tier 3 强门控。</p>
+        <p><strong>3. 不靠 AI 预测压大货：</strong>永远先收真单、小单快反，活下来比一次做大重要一百倍。</p>
+      </div>
+    </div>
+
+    <!-- 交互式小池塘消费品盈亏测算器 -->
+    <div class="calc" id="calculator">
+      <div class="calc-head">
+        <h3>实战测算器：同一个小池塘，传统 22 人 vs AI 重做 6 人到底差多少净利？</h3>
+        <span class="lbl lbl-red">拖动滑块实时算账</span>
+      </div>
+      <div class="calc-inputs">
+        <div class="ctrl">
+          <label>年销售额（小池盘子）<span id="vRev">1,500 万</span></label>
+          <input type="range" id="inRev" min="500" max="5000" step="100" value="1500">
+        </div>
+        <div class="ctrl">
+          <label>商品毛利率<span id="vGm">60%</span></label>
+          <input type="range" id="inGm" min="35" max="80" step="1" value="60">
+        </div>
+        <div class="ctrl">
+          <label>投流+平台+物流变动费率<span id="vVar">32%</span></label>
+          <input type="range" id="inVar" min="15" max="50" step="1" value="32">
+        </div>
+      </div>
+      <div class="calc-compare">
+        <div class="calc-col legacy">
+          <h4>传统消费品公司（22 人固定班底）</h4>
+          <div class="metric-row"><span>年固定开支（人力+商拍+办公）</span><strong>456 万/年</strong></div>
+          <div class="metric-row"><span>盈亏平衡所需年销售额</span><strong id="legBe">1,629 万</strong></div>
+          <div class="metric-row"><span>单品测款沉没成本</span><strong>3–5 万 / 30 天</strong></div>
+          <div class="metric-row"><span>预计年度净利润（净利率）</span><strong id="legNet" class="neg">-36 万 (-2.4%)</strong></div>
+        </div>
+        <div class="calc-col ainative">
+          <h4>AI 重做的消费品公司（6 人精锐 + Agent）</h4>
+          <div class="metric-row"><span>年固定开支（高底薪6人+算力+办公）</span><strong>180 万/年</strong></div>
+          <div class="metric-row"><span>盈亏平衡所需年销售额</span><strong id="aiBe">643 万</strong></div>
+          <div class="metric-row"><span>单品测款沉没成本</span><strong>3–5 千 / 3 天</strong></div>
+          <div class="metric-row"><span>预计年度净利润（净利率）</span><strong id="aiNet" class="pos">+240 万 (16.0%)</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="refs">
+    <h3>延伸阅读与一手依据</h3>
+    <p>
+      本专篇为 <a href="/ai-company-evolution" style="color:var(--red-dark);font-weight:700;">《小公司 AI 时代进化五律》</a> 与 <a href="/ai-native-org" style="color:var(--red-dark);font-weight:700;">《AI Native 组织、电商与软件公司全景报告》</a> 的垂直消费品实战篇。核心数据综合赛维时代/致欧科技/安克创新 2023–2025 年报、国内 ComfyUI/飞书/Dify/n8n 电商一线实操复盘、欧美 DTC AI UGC A/B 测试、Amazon Rufus/GEO 演化及小林制药《小池大鱼》原书方法论。
+    </p>
+  </section>
+
+  <footer class="footer">
+    <span>REBUILDING CONSUMER BRANDS WITH AI · 5–8 PERSON PLAYBOOK</span>
+    <span>COMPILED 2026-12-16 · JUNDAY.NET</span>
+  </footer>
+  </main>
+
+  <script>
+(function () {
+    var bar = document.getElementById('pbar');
+    function onScroll() {
+      var st = window.scrollY || document.documentElement.scrollTop;
+      var dh = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (dh > 0 ? Math.min(100, Math.max(0, (st / dh) * 100)) : 0) + '%';
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+    var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    function hlToc() {
+      var pos = (window.scrollY || document.documentElement.scrollTop) + 140;
+      var cur = null;
+      targets.forEach(function (t) { if (t.offsetTop <= pos) cur = t.id; });
+      links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + cur); });
+    }
+    window.addEventListener('scroll', hlToc, { passive: true });
+    hlToc();
+
+    // 实时盈亏测算器
+    var inRev = document.getElementById('inRev');
+    var inGm = document.getElementById('inGm');
+    var inVar = document.getElementById('inVar');
+    var vRev = document.getElementById('vRev');
+    var vGm = document.getElementById('vGm');
+    var vVar = document.getElementById('vVar');
+    var legBe = document.getElementById('legBe');
+    var aiBe = document.getElementById('aiBe');
+    var legNet = document.getElementById('legNet');
+    var aiNet = document.getElementById('aiNet');
+
+    function fmtNum(n) {
+      return Math.round(n).toLocaleString('zh-CN');
+    }
+
+    function recalc() {
+      var rev = parseFloat(inRev.value);
+      var gm = parseFloat(inGm.value) / 100;
+      var vf = parseFloat(inVar.value) / 100;
+      var cm = gm - vf; // 边际贡献率
+
+      vRev.textContent = fmtNum(rev) + ' 万';
+      vGm.textContent = Math.round(gm * 100) + '%';
+      vVar.textContent = Math.round(vf * 100) + '%';
+
+      var legFix = 456;
+      var aiFix = 180;
+
+      if (cm <= 0.01) {
+        legBe.textContent = '边际倒挂';
+        aiBe.textContent = '边际倒挂';
+      } else {
+        legBe.textContent = fmtNum(legFix / cm) + ' 万';
+        aiBe.textContent = fmtNum(aiFix / cm) + ' 万';
+      }
+
+      var lProfit = rev * cm - legFix;
+      var aProfit = rev * cm - aiFix;
+      var lRate = (lProfit / rev) * 100;
+      var aRate = (aProfit / rev) * 100;
+
+      legNet.textContent = (lProfit >= 0 ? '+' : '') + fmtNum(lProfit) + ' 万 (' + lRate.toFixed(1) + '%)';
+      legNet.className = lProfit >= 0 ? 'pos' : 'neg';
+
+      aiNet.textContent = (aProfit >= 0 ? '+' : '') + fmtNum(aProfit) + ' 万 (' + aRate.toFixed(1) + '%)';
+      aiNet.className = aProfit >= 0 ? 'pos' : 'neg';
+    }
+
+    inRev.addEventListener('input', recalc);
+    inGm.addEventListener('input', recalc);
+    inVar.addEventListener('input', recalc);
+    recalc();
+  })();
+
+    // ============================================================
+    // 全站统一日刊 / 夜刊主题切换 + 移动端导航抽屉
+    // ============================================================
+    (function initJundayChrome() {
+      var THEME_KEY = 'junday-theme';
+      var VP_THEME_KEY = 'vitepress-theme-appearance';
+      var SUN_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="3.8" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.2v1.6M10 16.2v1.6M2.2 10h1.6M16.2 10h1.6M4.5 4.5l1.1 1.1M14.4 14.4l1.1 1.1M15.5 4.5l-1.1 1.1M5.6 14.4l-1.1 1.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>';
+      var MOON_SVG = '<svg viewBox="0 0 20 20" width="14" height="14" fill="none" aria-hidden="true"><path d="M15.6 12.2A6.2 6.2 0 0 1 7.8 4.4a6.4 6.4 0 1 0 7.8 7.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+
+      var themeToggle = document.getElementById('themeToggle');
+      var themeText = document.getElementById('themeText');
+      var themeIcon = document.getElementById('themeIcon');
+
+      function readUnifiedTheme() {
+        try {
+          var v = localStorage.getItem(THEME_KEY);
+          if (v === 'night' || v === 'day') return v;
+          var vp = localStorage.getItem(VP_THEME_KEY);
+          if (vp === 'dark') return 'night';
+          if (vp === 'light') return 'day';
+        } catch (e) {}
+        return 'day';
+      }
+
+      function applyTheme(dark, persist) {
+        document.documentElement.classList.toggle('dark', dark);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        if (themeText) themeText.textContent = dark ? '夜刊' : '日刊';
+        if (themeIcon) themeIcon.innerHTML = dark ? SUN_SVG : MOON_SVG;
+        if (persist) {
+          try {
+            localStorage.setItem(THEME_KEY, dark ? 'night' : 'day');
+            localStorage.setItem(VP_THEME_KEY, dark ? 'dark' : 'light');
+          } catch (e) {}
+        }
+      }
+
+      applyTheme(readUnifiedTheme() === 'night', true);
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          applyTheme(!isDark, true);
+        });
+      }
+
+      window.addEventListener('storage', function (e) {
+        if (e.key === THEME_KEY || e.key === VP_THEME_KEY) {
+          applyTheme(readUnifiedTheme() === 'night', false);
+        }
+      });
+
+      var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      var mobileNavDrawer = document.getElementById('mobileNavDrawer');
+      if (mobileMenuBtn && mobileNavDrawer) {
+        mobileMenuBtn.addEventListener('click', function () {
+          var open = mobileNavDrawer.classList.toggle('is-open');
+          mobileMenuBtn.setAttribute('aria-expanded', String(open));
+        });
+        document.addEventListener('click', function (e) {
+          if (!mobileNavDrawer.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+            mobileNavDrawer.classList.remove('is-open');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+
+    // ============================================================
+    // 边缘鉴权同步 + 本地静态预览兜底门控（不含任何明文密码）
+    // ============================================================
+    (function initGateGuard() {
+      var EXPECTED_HASH = "c57a6d4b7e81be4d7882f75ce1cc623bf75abfdb31237bef4da43a6253d957dc";
+      var FALLBACK_TOKEN = "ebd8c51e4970c97055786c400a64071ac4b99675f4cdef226c6ceecdc77b2902";
+      var FALLBACK_KEY = "junday_gate_fallback_v1";
+
+      function hasFallbackUnlock() {
+        try {
+          return sessionStorage.getItem(FALLBACK_KEY) === FALLBACK_TOKEN || localStorage.getItem(FALLBACK_KEY) === FALLBACK_TOKEN;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function clearFallbackUnlock() {
+        try {
+          sessionStorage.removeItem(FALLBACK_KEY);
+          localStorage.removeItem(FALLBACK_KEY);
+        } catch (e) {}
+      }
+
+      function saveFallbackUnlock() {
+        try {
+          sessionStorage.setItem(FALLBACK_KEY, FALLBACK_TOKEN);
+          localStorage.setItem(FALLBACK_KEY, FALLBACK_TOKEN);
+        } catch (e) {}
+      }
+
+      async function sha256Hex(str) {
+        var bytes = new TextEncoder().encode(str);
+        var digest = await crypto.subtle.digest("SHA-256", bytes);
+        return Array.from(new Uint8Array(digest)).map(function (b) {
+          return b.toString(16).padStart(2, "0");
+        }).join("");
+      }
+
+      function mountLocalGateOverlay() {
+        if (document.getElementById("jdLocalGateOverlay")) return;
+        var overlay = document.createElement("div");
+        overlay.id = "jdLocalGateOverlay";
+        overlay.setAttribute("role", "dialog");
+        overlay.setAttribute("aria-modal", "true");
+        overlay.style.cssText =
+          "position:fixed;inset:0;z-index:99999;background:var(--bg-page);color:var(--text-primary);display:flex;align-items:center;justify-content:center;padding:24px 16px;";
+        overlay.innerHTML =
+          '<div style="width:100%;max-width:430px;background:var(--bg-surface);border:1px solid var(--border-soft);border-radius:20px;padding:34px 28px 26px;box-shadow:0 24px 60px -24px rgba(0,0,0,.22);text-align:center;">' +
+            '<div style="display:inline-flex;margin-bottom:14px;">' +
+              '<svg viewBox="0 0 64 64" width="58" height="58" fill="none" aria-hidden="true">' +
+                '<circle cx="32" cy="32" r="30" fill="#171614" />' +
+                '<g transform="translate(32 32) scale(1.04) translate(-32 -32)">' +
+                  '<path d="M13.8 34.0C16.6 33.1 19.8 35.0 21.8 37.8C24.8 37.5 27.3 36.4 29.2 34.7C25.5 33.3 23.1 30.0 23.1 25.8C23.1 19.6 27.4 15.1 34.1 15.1C42.3 15.1 48.3 22.0 48.3 31.6C48.3 42.7 40.9 49.5 30.1 49.5C21.5 49.5 16.4 46.2 15.8 41.3C13.6 39.4 12.4 36.1 13.8 34.0Z" fill="#F9F7F2" />' +
+                  '<path d="M40.6 32.6C43.3 33.2 45.6 35.4 46.7 39.0C45.0 40.2 42.9 40.5 41.2 39.7C40.7 37.6 40.3 35.1 40.6 32.6Z" fill="#983526" />' +
+                  '<path d="M27.4 31.4C32.3 33.5 38.8 33.4 44.2 30.5C45.1 32.5 45.3 34.6 44.7 36.4C38.8 39.2 31.8 38.9 26.3 36.3C26.4 34.5 26.8 32.8 27.4 31.4Z" fill="#B84A39" />' +
+                  '<circle cx="33.1" cy="22.9" r="2.4" fill="#171614" />' +
+                  '<circle cx="33.85" cy="22.1" r="0.78" fill="#F9F7F2" />' +
+                  '<ellipse cx="27.3" cy="25.7" rx="1.95" ry="1.42" fill="#171614" />' +
+                '</g>' +
+              '</svg>' +
+            '</div>' +
+            '<div style="font-family:var(--jd-font-mono);font-size:11px;font-weight:600;color:var(--brand);letter-spacing:.06em;margin-bottom:10px;">PRIVATE ACCESS · AI CONSUMER BRAND</div>' +
+            '<h2 style="margin:0 0 8px;font-family:var(--jd-font-serif);font-size:23px;color:var(--text-primary);">用 AI 重做一遍消费品公司 · 私享访问</h2>' +
+            '<p style="margin:0 0 20px;font-size:13.5px;line-height:1.6;color:var(--text-secondary);">请输入私享访问密码解锁进入。</p>' +
+            '<form id="jdLocalGateForm" style="display:flex;flex-direction:column;gap:12px;text-align:left;">' +
+              '<input id="jdLocalGateInput" type="password" placeholder="请输入访问密码" autocomplete="current-password" required style="height:46px;padding:0 14px;border-radius:11px;border:1px solid var(--border-strong-alpha);background:var(--bg-subtle);color:var(--text-primary);font-family:var(--jd-font-mono);font-size:15px;outline:none;" />' +
+              '<div id="jdLocalGateErr" style="display:none;color:#B83A2D;font-size:13px;font-weight:500;"></div>' +
+              '<button type="submit" style="height:46px;border:none;border-radius:11px;background:var(--brand);color:#fff;font-size:15px;font-weight:600;cursor:pointer;">解锁进入</button>' +
+            '</form>' +
+            '<div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--border-soft);display:flex;justify-content:space-between;font-size:13px;">' +
+              '<a href="/" style="color:var(--text-secondary);text-decoration:none;">← 返回首页</a>' +
+              '<a href="/#connect" style="color:var(--brand);text-decoration:none;">联系 Junday →</a>' +
+            '</div>' +
+          '</div>';
+        document.body.appendChild(overlay);
+        document.body.style.overflow = "hidden";
+        var form = document.getElementById("jdLocalGateForm");
+        var input = document.getElementById("jdLocalGateInput");
+        var err = document.getElementById("jdLocalGateErr");
+        if (input) input.focus();
+        if (form && input) {
+          form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+            var h = await sha256Hex(input.value || "");
+            if (h === EXPECTED_HASH) {
+              saveFallbackUnlock();
+              overlay.remove();
+              document.body.style.overflow = "";
+            } else if (err) {
+              err.textContent = "访问密码不正确，请重试";
+              err.style.display = "block";
+              input.focus();
+              input.select();
+            }
+          });
+        }
+      }
+
+      async function verifyAccess() {
+        try {
+          var res = await fetch("/_gate/status", {
+            method: "GET",
+            credentials: "same-origin",
+            cache: "no-store",
+            headers: { Accept: "application/json" }
+          });
+          var ct = (res.headers.get("content-type") || "").toLowerCase();
+          if (res.ok && ct.includes("application/json")) {
+            var data = await res.json();
+            if (data && data.edge === true) {
+              if (!data.unlocked) {
+                document.documentElement.style.visibility = "hidden";
+                window.location.reload();
+              }
+              return;
+            }
+          }
+        } catch (e) {}
+        if (!hasFallbackUnlock()) {
+          mountLocalGateOverlay();
+        }
+      }
+
+      var lockBtn = document.getElementById("gateLockBtn");
+      if (lockBtn) {
+        lockBtn.addEventListener("click", async function () {
+          clearFallbackUnlock();
+          try {
+            await fetch("/_gate/logout", {
+              method: "POST",
+              credentials: "same-origin",
+              headers: { Accept: "application/json", "X-Requested-With": "fetch" }
+            });
+          } catch (e) {}
+          window.location.reload();
+        });
+      }
+
+      verifyAccess();
+      window.addEventListener("pageshow", function (ev) {
+        if (ev.persisted) verifyAccess();
+      });
+    })();
+  </script>
+</body>
+</html>
