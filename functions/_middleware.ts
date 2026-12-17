@@ -3,11 +3,15 @@
  * 1. 全站防爬虫：下发 X-Robots-Tag 响应头，并主动拦截已知搜索/AI 爬虫 UA（放行 /robots.txt）
  * 2. 边缘真鉴权：对战略研究（/strategy*、/min-profit-model*）、选品与爆品（/product-selection*、/selection*）、消费者研究（/consumer*）、内容科学（/content-science*、/content*）、品牌研究（/brand*）与 AI 组织私享深度报告（/ai-native-org*、/ai-company-evolution*、/ai-consumer-brand*、/ai-product-launch*）私享板块及对应 VitePress chunk
  *    实施 HttpOnly Cookie 边缘门控，未解锁直接返回 401 与 Junday Journal 小海豹解锁页，绝不泄露正文。
+ * 3. 独立加密域（zhongcao）：对「种草实训（/zhongcao* 与所有 /assets/*zhongcao* chunk）」实施独立环境变量（ZHONGCAO_ACCESS_PASSWORD）、独立 Cookie（jd_zc_auth）与独立端点（/_gate/zhongcao-*），与主站私享区严格单向权限隔离。
  */
 
 interface GateEnv {
   JUNDAY_GATE_PASSWORD?: string
+  ZHONGCAO_ACCESS_PASSWORD?: string
 }
+
+type GateZone = 'main' | 'zhongcao'
 
 interface PagesContext {
   request: Request
@@ -16,6 +20,7 @@ interface PagesContext {
 }
 
 const COOKIE_NAME = 'junday_access'
+const ZHONGCAO_COOKIE_NAME = 'jd_zc_auth'
 const COOKIE_MAX_AGE = 2592000 // 30 days
 const ROBOTS_HEADER = 'noindex, nofollow, noarchive, nosnippet, noimageindex'
 const NO_STORE_HEADER = 'private, no-store, no-cache, must-revalidate'
@@ -76,6 +81,23 @@ async function sha256Hex(input: string): Promise<string> {
   return hex
 }
 
+async function hmacSha256Hex(secret: string, message: string): Promise<string> {
+  const key = await crypto.subtle.importKey(
+    'raw',
+    encoder.encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign'],
+  )
+  const signature = await crypto.subtle.sign('HMAC', key, encoder.encode(message))
+  const bytes = new Uint8Array(signature)
+  let hex = ''
+  for (let i = 0; i < bytes.length; i++) {
+    hex += bytes[i].toString(16).padStart(2, '0')
+  }
+  return hex
+}
+
 function timingSafeEqual(a: string, b: string): boolean {
   if (a.length !== b.length) return false
   let diff = 0
@@ -96,6 +118,31 @@ async function resolveExpectedSecrets(env: GateEnv): Promise<{
       : DEFAULT_PASSWORD_HASH
   const cookieToken = await sha256Hex(`junday-gate-v1:${passwordHash}`)
   return { passwordHash, cookieToken }
+}
+
+async function resolveZhongcaoSecrets(env: GateEnv): Promise<{
+  configured: boolean
+  secret: string
+  expectedPasswordMac: string
+  cookieToken: string
+}> {
+  const secret = env?.ZHONGCAO_ACCESS_PASSWORD
+  if (typeof secret !== 'string' || secret.length === 0) {
+    return {
+      configured: false,
+      secret: '',
+      expectedPasswordMac: '',
+      cookieToken: '',
+    }
+  }
+  const expectedPasswordMac = await hmacSha256Hex(secret, `junday-zhongcao-pwd-v1:${secret}`)
+  const cookieToken = await hmacSha256Hex(secret, 'junday-zhongcao-auth-v1')
+  return {
+    configured: true,
+    secret,
+    expectedPasswordMac,
+    cookieToken,
+  }
 }
 
 function parseCookie(cookieHeader: string | null, name: string): string | null {
@@ -120,6 +167,18 @@ function normalizePath(rawPathname: string): string {
     decoded = rawPathname
   }
   return decoded.replace(/\/{2,}/g, '/').toLowerCase()
+}
+
+function isZhongcaoAssetPath(normalizedPath: string): boolean {
+  return normalizedPath.startsWith('/assets/') && normalizedPath.includes('zhongcao')
+}
+
+function isZhongcaoPagePath(normalizedPath: string): boolean {
+  return (
+    normalizedPath === '/zhongcao' ||
+    normalizedPath === '/zhongcao.html' ||
+    normalizedPath.startsWith('/zhongcao/')
+  )
 }
 
 function isProtectedAssetPath(normalizedPath: string): boolean {
@@ -263,9 +322,14 @@ function escapeHtml(input: string): string {
     .replace(/'/g, '&#39;')
 }
 
-function buildCookieHeader(value: string, maxAge: number, isHttps: boolean): string {
+function buildCookieHeader(
+  value: string,
+  maxAge: number,
+  isHttps: boolean,
+  cookieName = COOKIE_NAME,
+): string {
   const parts = [
-    `${COOKIE_NAME}=${value}`,
+    `${cookieName}=${value}`,
     'HttpOnly',
     'SameSite=Lax',
     'Path=/',
@@ -303,14 +367,37 @@ function jsonResponse(
   return new Response(JSON.stringify(payload), { status, headers })
 }
 
-function getSectionCopy(targetPath: string): {
+function getSectionCopy(targetPath: string, zone: GateZone = 'main'): {
   eyebrow: string
   title: string
   subtitle: string
+  hint: string
+  colophon: string
+  unlockAction: string
+  fallbackNext: string
 } {
+  if (zone === 'zhongcao') {
+    return {
+      eyebrow: 'PRIVATE TRAINING · INDEPENDENT ACCESS',
+      title: '种草实训 · 私享门控',
+      subtitle:
+        '小马宋 × 万牛会《2026 小红书卖货与种草实训营》两天 4 场全实录（7 篇深度重做手册 + 866 页原版高清 PPT 图库 + 14 张原创体系图解）。本专栏采用独立边缘密码门控，请输入专属访问密码解锁进入。',
+      hint: '独立权限凭证，30 天内畅通《种草实训》全部 9 篇手册与 866 页图库（与主站其他私享区严格隔离）',
+      colophon: 'JUNDAY JOURNAL · ZHONGCAO INDEPENDENT GATE',
+      unlockAction: '/_gate/zhongcao-unlock',
+      fallbackNext: '/zhongcao/',
+    }
+  }
+  const mainMeta = {
+    hint: '解锁一次，30 天内畅通战略研究、选品与爆品、消费者研究、内容科学与品牌研究全部五大私享板块',
+    colophon: 'JUNDAY JOURNAL · EDGE ACCESS PROTECTION',
+    unlockAction: '/_gate/unlock',
+    fallbackNext: '/product-selection',
+  }
   const normalized = normalizePath(targetPath.split('?')[0].split('#')[0])
   if (normalized.startsWith('/ai-product-launch')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · AI PRODUCT LAUNCH',
       title: '消费品研发与极速上新全路径 · 私享访问',
       subtitle:
@@ -319,6 +406,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/ai-consumer-brand')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · AI CONSUMER BRAND',
       title: '用 AI 重做一遍消费品公司 · 私享访问',
       subtitle:
@@ -327,6 +415,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/ai-company-evolution')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · AI COMPANY EVOLUTION',
       title: '小公司 AI 时代进化五律 · 私享访问',
       subtitle:
@@ -335,6 +424,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/ai-native-org')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · AI NATIVE ORG REPORT',
       title: 'AI Native 组织全景深度报告 · 私享访问',
       subtitle:
@@ -343,6 +433,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/consumer')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · CONSUMER RESEARCH OS',
       title: '消费者研究与科学验证体系 · 私享访问',
       subtitle:
@@ -351,6 +442,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/brand')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · BRAND RESEARCH & ASSET OS',
       title: '品牌研究与资产操作系统 · 私享访问',
       subtitle:
@@ -359,6 +451,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/selection')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
       title: '选品与爆品产品学知识库 · 私享访问',
       subtitle:
@@ -367,6 +460,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · STRATEGY & OPERATING OS',
       title: '战略研究与经营操作系统 · 私享访问',
       subtitle:
@@ -375,6 +469,7 @@ function getSectionCopy(targetPath: string): {
   }
   if (normalized.startsWith('/product-selection')) {
     return {
+      ...mainMeta,
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION OS',
       title: '选品量化体检系统 · 私享访问',
       subtitle:
@@ -382,6 +477,7 @@ function getSectionCopy(targetPath: string): {
     }
   }
   return {
+    ...mainMeta,
     eyebrow: 'PRIVATE ACCESS · CONTENT SCIENCE',
     title: '内容营销科学体系 · 私享访问',
     subtitle:
@@ -389,11 +485,13 @@ function getSectionCopy(targetPath: string): {
   }
 }
 
-function renderGateHtml(nextPath: string, errorMessage = ''): string {
-  const safeNext = sanitizeNext(nextPath, '/product-selection')
-  const copy = getSectionCopy(safeNext)
+function renderGateHtml(nextPath: string, errorMessage = '', zone: GateZone = 'main'): string {
+  const defaultNext = zone === 'zhongcao' ? '/zhongcao/' : '/product-selection'
+  const safeNext = sanitizeNext(nextPath, defaultNext)
+  const copy = getSectionCopy(safeNext, zone)
   const escapedNext = escapeHtml(safeNext)
   const escapedError = escapeHtml(errorMessage)
+  const escapedAction = escapeHtml(copy.unlockAction)
   const hasError = Boolean(errorMessage)
 
   return `<!DOCTYPE html>
@@ -941,7 +1039,7 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
       <p class="gate-subtitle">${escapeHtml(copy.subtitle)}</p>
     </div>
 
-    <form id="gateForm" class="gate-form" method="POST" action="/_gate/unlock" novalidate>
+    <form id="gateForm" class="gate-form" method="POST" action="${escapedAction}" novalidate>
       <input type="hidden" name="next" id="gateNext" value="${escapedNext}" />
 
       <div>
@@ -990,7 +1088,7 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
         <span id="gateSubmitLabel">解锁进入</span>
       </button>
 
-      <p class="gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、消费者研究、内容科学与品牌研究全部五大私享板块</p>
+      <p class="gate-hint">${escapeHtml(copy.hint)}</p>
     </form>
 
     <div class="gate-footer">
@@ -999,7 +1097,7 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
     </div>
   </main>
 
-  <p class="site-colophon">JUNDAY JOURNAL · EDGE ACCESS PROTECTION</p>
+  <p class="site-colophon">${escapeHtml(copy.colophon)}</p>
 
   <script>
     (function () {
@@ -1066,8 +1164,8 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
           submitBtn.disabled = true;
           if (submitLabel) submitLabel.textContent = '验证中...';
 
-          var nextVal = (nextInput && nextInput.value) || '/product-selection';
-          fetch('/_gate/unlock', {
+          var nextVal = (nextInput && nextInput.value) || '${escapeHtml(copy.fallbackNext)}';
+          fetch('${escapedAction}', {
             method: 'POST',
             credentials: 'same-origin',
             headers: {
@@ -1107,6 +1205,7 @@ function renderGateHtml(nextPath: string, errorMessage = ''): string {
 
 async function parseUnlockPayload(
   request: Request,
+  fallbackNext = '/product-selection',
 ): Promise<{ password: string; next: string }> {
   const contentType = (request.headers.get('content-type') || '').toLowerCase()
   if (contentType.includes('application/json')) {
@@ -1114,10 +1213,10 @@ async function parseUnlockPayload(
       const body = (await request.json()) as Record<string, unknown>
       return {
         password: typeof body?.password === 'string' ? body.password : '',
-        next: sanitizeNext(body?.next, '/product-selection'),
+        next: sanitizeNext(body?.next, fallbackNext),
       }
     } catch {
-      return { password: '', next: '/product-selection' }
+      return { password: '', next: fallbackNext }
     }
   }
 
@@ -1131,10 +1230,10 @@ async function parseUnlockPayload(
       const next = form.get('next')
       return {
         password: typeof password === 'string' ? password : '',
-        next: sanitizeNext(next, '/product-selection'),
+        next: sanitizeNext(next, fallbackNext),
       }
     } catch {
-      return { password: '', next: '/product-selection' }
+      return { password: '', next: fallbackNext }
     }
   }
 
@@ -1143,10 +1242,10 @@ async function parseUnlockPayload(
     const params = new URLSearchParams(raw)
     return {
       password: params.get('password') || '',
-      next: sanitizeNext(params.get('next'), '/product-selection'),
+      next: sanitizeNext(params.get('next'), fallbackNext),
     }
   } catch {
-    return { password: '', next: '/product-selection' }
+    return { password: '', next: fallbackNext }
   }
 }
 
@@ -1201,7 +1300,103 @@ export async function onRequest(context: PagesContext): Promise<Response> {
   const existingToken = parseCookie(request.headers.get('cookie'), COOKIE_NAME)
   const isUnlocked = existingToken !== null && timingSafeEqual(existingToken, cookieToken)
 
-  // 3. 边缘鉴权 API 端点
+  const zcSecrets = await resolveZhongcaoSecrets(env)
+  const existingZcToken = parseCookie(request.headers.get('cookie'), ZHONGCAO_COOKIE_NAME)
+  const isZhongcaoUnlocked =
+    zcSecrets.configured &&
+    existingZcToken !== null &&
+    timingSafeEqual(existingZcToken, zcSecrets.cookieToken)
+
+  // 3A. 种草实训独立加密域边缘鉴权端点（与主站权限完全隔离）
+  if (normalizedPath === '/_gate/zhongcao-status') {
+    if (request.method !== 'GET' && request.method !== 'HEAD') {
+      return jsonResponse({ error: 'Method Not Allowed' }, 405)
+    }
+    return jsonResponse({ unlocked: isZhongcaoUnlocked, edge: true, zone: 'zhongcao' }, 200)
+  }
+
+  if (normalizedPath === '/_gate/zhongcao-unlock') {
+    if (request.method !== 'POST') {
+      return jsonResponse({ error: 'Method Not Allowed' }, 405)
+    }
+
+    const isJson = wantsJsonResponse(request)
+    const { password, next } = await parseUnlockPayload(request, '/zhongcao/')
+    const safeZcNext = isZhongcaoPagePath(normalizePath(next.split('?')[0].split('#')[0]))
+      ? next
+      : '/zhongcao/'
+
+    let valid = false
+    if (zcSecrets.configured && password.length > 0) {
+      const providedMac = await hmacSha256Hex(
+        zcSecrets.secret,
+        `junday-zhongcao-pwd-v1:${password}`,
+      )
+      valid = timingSafeEqual(providedMac, zcSecrets.expectedPasswordMac)
+    }
+
+    if (!valid) {
+      const errorMsg = zcSecrets.configured
+        ? '种草实训访问密码不正确，请重试'
+        : '独立门控尚未配置访问口令，请联系管理员'
+      if (isJson) {
+        return jsonResponse({ ok: false, error: errorMsg }, 401)
+      }
+      return new Response(renderGateHtml(safeZcNext, errorMsg, 'zhongcao'), {
+        status: 401,
+        headers: {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': NO_STORE_HEADER,
+          'X-Robots-Tag': ROBOTS_HEADER,
+          Vary: 'Cookie',
+        },
+      })
+    }
+
+    const zcCookieHeader = buildCookieHeader(
+      zcSecrets.cookieToken,
+      COOKIE_MAX_AGE,
+      isHttps,
+      ZHONGCAO_COOKIE_NAME,
+    )
+    if (isJson) {
+      return jsonResponse({ ok: true, redirect: safeZcNext, zone: 'zhongcao' }, 200, {
+        'Set-Cookie': zcCookieHeader,
+      })
+    }
+
+    return new Response(null, {
+      status: 303,
+      headers: {
+        Location: safeZcNext,
+        'Set-Cookie': zcCookieHeader,
+        'Cache-Control': NO_STORE_HEADER,
+        'X-Robots-Tag': ROBOTS_HEADER,
+        Vary: 'Cookie',
+      },
+    })
+  }
+
+  if (normalizedPath === '/_gate/zhongcao-logout') {
+    if (request.method !== 'POST') {
+      return jsonResponse({ error: 'Method Not Allowed' }, 405)
+    }
+    const clearZcCookie = buildCookieHeader('', 0, isHttps, ZHONGCAO_COOKIE_NAME)
+    if (wantsJsonResponse(request)) {
+      return jsonResponse({ ok: true, zone: 'zhongcao' }, 200, { 'Set-Cookie': clearZcCookie })
+    }
+    return new Response(null, {
+      status: 303,
+      headers: {
+        Location: '/zhongcao/',
+        'Set-Cookie': clearZcCookie,
+        'Cache-Control': NO_STORE_HEADER,
+        'X-Robots-Tag': ROBOTS_HEADER,
+      },
+    })
+  }
+
+  // 3B. 主站边缘鉴权 API 端点
   if (normalizedPath === '/_gate/status') {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return jsonResponse({ error: 'Method Not Allowed' }, 405)
@@ -1273,7 +1468,36 @@ export async function onRequest(context: PagesContext): Promise<Response> {
     })
   }
 
-  // 4. 受保护资产（VitePress 内容营销 chunk 防绕过）
+  // 4A. 种草实训独立加密域资产与页面拦截（绝不接受主站 Cookie，严格单向隔离）
+  if (isZhongcaoAssetPath(normalizedPath)) {
+    if (!isZhongcaoUnlocked) {
+      return jsonResponse({ error: 'locked', zone: 'zhongcao' }, 401)
+    }
+    const resp = await context.next()
+    return attachSecurityHeaders(resp, true)
+  }
+
+  if (isZhongcaoPagePath(normalizedPath)) {
+    if (!isZhongcaoUnlocked) {
+      if (wantsJsonResponse(request)) {
+        return jsonResponse({ error: 'locked', zone: 'zhongcao' }, 401)
+      }
+      const nextTarget = sanitizeNext(url.pathname + url.search, '/zhongcao/')
+      return new Response(renderGateHtml(nextTarget, '', 'zhongcao'), {
+        status: 401,
+        headers: {
+          'Content-Type': 'text/html; charset=utf-8',
+          'Cache-Control': NO_STORE_HEADER,
+          'X-Robots-Tag': ROBOTS_HEADER,
+          Vary: 'Cookie',
+        },
+      })
+    }
+    const resp = await context.next()
+    return attachSecurityHeaders(resp, true)
+  }
+
+  // 4B. 主站受保护资产（VitePress 私享板块 chunk 防绕过）
   if (isProtectedAssetPath(normalizedPath)) {
     if (!isUnlocked) {
       return jsonResponse({ error: 'locked' }, 401)

@@ -2,18 +2,20 @@
 import { computed, nextTick, onMounted, ref } from 'vue'
 import { useData } from 'vitepress'
 import JundaySealLogo from './JundaySealLogo.vue'
-import { normalizeRoutePath, unlockGate } from '../gateAuth'
+import { normalizeRoutePath, unlockGate, unlockZhongcaoGate } from '../gateAuth'
 import { persistTheme } from '../themeSync'
 
 const props = withDefaults(
   defineProps<{
     targetPath?: string
+    zone?: 'main' | 'zhongcao'
     checking?: boolean
     closable?: boolean
     hardNavigate?: boolean
   }>(),
   {
     targetPath: '/content/',
+    zone: 'main',
     checking: false,
     closable: false,
     hardNavigate: false,
@@ -36,8 +38,23 @@ const inputRef = ref<HTMLInputElement | null>(null)
 
 const sectionCopy = computed(() => {
   const normalized = normalizeRoutePath(props.targetPath || '/content/')
+  if (props.zone === 'zhongcao' || normalized.startsWith('/zhongcao')) {
+    return {
+      eyebrow: 'PRIVATE TRAINING · INDEPENDENT ACCESS',
+      title: '种草实训 · 私享门控',
+      subtitle:
+        '小马宋 × 万牛会《2026 小红书卖货与种草实训营》两天 4 场全实录（7 篇深度重做手册 + 866 页原版高清 PPT 图库 + 14 张原创体系图解）。本专栏采用独立边缘密码门控，请输入专属访问密码解锁进入。',
+      hint: '独立权限凭证，30 天内畅通《种草实训》全部 9 篇手册与 866 页图库（与主站其他私享区严格隔离）',
+      colophon: 'JUNDAY JOURNAL · ZHONGCAO INDEPENDENT GATE',
+    }
+  }
+  const mainFooter = {
+    hint: '解锁一次，30 天内畅通战略研究、选品与爆品、消费者研究、内容科学与品牌研究全部五大私享板块',
+    colophon: 'JUNDAY JOURNAL · PRIVATE ACCESS GATE',
+  }
   if (normalized.startsWith('/ai-product-launch')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · AI PRODUCT LAUNCH',
       title: '消费品研发与极速上新全路径 · 私享访问',
       subtitle:
@@ -46,6 +63,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/ai-consumer-brand')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · AI CONSUMER BRAND',
       title: '用 AI 重做一遍消费品公司 · 私享访问',
       subtitle:
@@ -54,6 +72,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/ai-company-evolution')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · AI COMPANY EVOLUTION',
       title: '小公司 AI 时代进化五律 · 私享访问',
       subtitle:
@@ -62,6 +81,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/ai-native-org')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · AI NATIVE ORG REPORT',
       title: 'AI Native 组织全景深度报告 · 私享访问',
       subtitle:
@@ -70,6 +90,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/consumer')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · CONSUMER RESEARCH OS',
       title: '消费者研究与科学验证体系 · 私享访问',
       subtitle:
@@ -78,6 +99,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/brand')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · BRAND RESEARCH & ASSET OS',
       title: '品牌研究与资产操作系统 · 私享访问',
       subtitle:
@@ -86,6 +108,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/selection')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
       title: '选品与爆品产品学知识库 · 私享访问',
       subtitle:
@@ -94,6 +117,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · STRATEGY & OPERATING OS',
       title: '战略研究与经营操作系统 · 私享访问',
       subtitle:
@@ -102,6 +126,7 @@ const sectionCopy = computed(() => {
   }
   if (normalized.startsWith('/product-selection')) {
     return {
+      ...mainFooter,
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION OS',
       title: '选品量化体检系统 · 私享访问',
       subtitle:
@@ -109,6 +134,7 @@ const sectionCopy = computed(() => {
     }
   }
   return {
+    ...mainFooter,
     eyebrow: 'PRIVATE ACCESS · CONTENT SCIENCE',
     title: '内容营销科学体系 · 私享访问',
     subtitle:
@@ -140,7 +166,12 @@ async function handleSubmit() {
   errorMessage.value = ''
   submitting.value = true
   try {
-    const result = await unlockGate(password.value, props.targetPath || '/content/')
+    const isZc =
+      props.zone === 'zhongcao' ||
+      normalizeRoutePath(props.targetPath || '').startsWith('/zhongcao')
+    const result = isZc
+      ? await unlockZhongcaoGate(password.value, props.targetPath || '/zhongcao/')
+      : await unlockGate(password.value, props.targetPath || '/content/')
     if (result.ok) {
       if (props.hardNavigate && typeof window !== 'undefined') {
         window.location.href = result.redirect
@@ -289,7 +320,7 @@ onMounted(() => {
           {{ submitting ? '验证中...' : '解锁进入' }}
         </button>
 
-        <p class="jd-gate-hint">解锁一次，30 天内畅通战略研究、选品与爆品、消费者研究、内容科学与品牌研究全部五大私享板块</p>
+        <p class="jd-gate-hint">{{ sectionCopy.hint }}</p>
       </form>
 
       <div class="jd-gate-footer">
@@ -298,7 +329,7 @@ onMounted(() => {
       </div>
     </main>
 
-    <p class="jd-gate-colophon">JUNDAY JOURNAL · PRIVATE ACCESS GATE</p>
+    <p class="jd-gate-colophon">{{ sectionCopy.colophon }}</p>
   </div>
 </template>
 

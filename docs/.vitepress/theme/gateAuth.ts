@@ -30,6 +30,20 @@ export const gateState = reactive<GateState>({
   pendingPath: '/content/',
 })
 
+export const zhongcaoGateState = reactive<GateState>({
+  checked: false,
+  checking: false,
+  unlocked: false,
+  edge: true,
+  modalOpen: false,
+  pendingPath: '/zhongcao/',
+})
+
+export function isZhongcaoRoute(rawPath: string): boolean {
+  const p = normalizeRoutePath(rawPath)
+  return p === '/zhongcao' || p === '/zhongcao.html' || p.startsWith('/zhongcao/')
+}
+
 export function normalizeRoutePath(rawPath: string): string {
   const pathOnly = rawPath.split('?')[0].split('#')[0]
   let decoded = pathOnly
@@ -285,6 +299,146 @@ export async function logoutGate(): Promise<void> {
   gateState.checked = true
   try {
     await fetch('/_gate/logout', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: {
+        Accept: 'application/json',
+        'X-Requested-With': 'fetch',
+      },
+    })
+  } catch {
+    // 忽略本地预览无端点错误
+  }
+}
+
+let inFlightZhongcaoCheck: Promise<{ unlocked: boolean; edge: boolean }> | null = null
+
+export async function checkZhongcaoGateStatus(force = false): Promise<{
+  unlocked: boolean
+  edge: boolean
+}> {
+  if (typeof window === 'undefined') {
+    return { unlocked: false, edge: true }
+  }
+  if (!force && zhongcaoGateState.checked) {
+    return { unlocked: zhongcaoGateState.unlocked, edge: zhongcaoGateState.edge }
+  }
+  if (inFlightZhongcaoCheck) return inFlightZhongcaoCheck
+
+  zhongcaoGateState.checking = true
+  inFlightZhongcaoCheck = (async () => {
+    const controller = new AbortController()
+    const timer = window.setTimeout(() => controller.abort(), 3500)
+    try {
+      const res = await fetch('/_gate/zhongcao-status', {
+        method: 'GET',
+        credentials: 'same-origin',
+        cache: 'no-store',
+        headers: { Accept: 'application/json' },
+        signal: controller.signal,
+      })
+      window.clearTimeout(timer)
+      const contentType = (res.headers.get('content-type') || '').toLowerCase()
+      if (res.ok && contentType.includes('application/json')) {
+        const data = (await res.json()) as { unlocked?: boolean; edge?: boolean }
+        if (data && data.edge === true) {
+          zhongcaoGateState.edge = true
+          zhongcaoGateState.unlocked = Boolean(data.unlocked)
+          zhongcaoGateState.checked = true
+          return { unlocked: zhongcaoGateState.unlocked, edge: true }
+        }
+      }
+    } catch {
+      window.clearTimeout(timer)
+    }
+
+    // 独立加密域前端严禁内置任何口令或摘要，无边缘服务时保持未解锁态
+    zhongcaoGateState.edge = false
+    zhongcaoGateState.unlocked = false
+    zhongcaoGateState.checked = true
+    return { unlocked: false, edge: false }
+  })().finally(() => {
+    zhongcaoGateState.checking = false
+    inFlightZhongcaoCheck = null
+  })
+
+  return inFlightZhongcaoCheck
+}
+
+export async function unlockZhongcaoGate(
+  password: string,
+  nextPath: string,
+): Promise<{
+  ok: boolean
+  edge: boolean
+  redirect: string
+  error?: string
+}> {
+  const safeNext = sanitizeInternalPath(nextPath, '/zhongcao/')
+  if (!password) {
+    return {
+      ok: false,
+      edge: zhongcaoGateState.edge,
+      redirect: safeNext,
+      error: '请输入种草实训专属访问密码',
+    }
+  }
+
+  try {
+    const res = await fetch('/_gate/zhongcao-unlock', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        'X-Requested-With': 'fetch',
+      },
+      body: JSON.stringify({ password, next: safeNext }),
+    })
+
+    const contentType = (res.headers.get('content-type') || '').toLowerCase()
+    if (contentType.includes('application/json')) {
+      const data = (await res.json()) as {
+        ok?: boolean
+        redirect?: string
+        error?: string
+      }
+      if (res.ok && data.ok) {
+        zhongcaoGateState.edge = true
+        zhongcaoGateState.unlocked = true
+        zhongcaoGateState.checked = true
+        return {
+          ok: true,
+          edge: true,
+          redirect: sanitizeInternalPath(data.redirect || safeNext, '/zhongcao/'),
+        }
+      }
+      if (res.status === 401 || res.status === 403) {
+        return {
+          ok: false,
+          edge: true,
+          redirect: safeNext,
+          error: data.error || '种草实训访问密码不正确，请重试',
+        }
+      }
+    }
+  } catch {
+    // 边缘不可达
+  }
+
+  return {
+    ok: false,
+    edge: false,
+    redirect: safeNext,
+    error: '独立边缘鉴权服务暂不可达，请在线上环境验证解锁',
+  }
+}
+
+export async function logoutZhongcaoGate(): Promise<void> {
+  zhongcaoGateState.unlocked = false
+  zhongcaoGateState.checked = true
+  try {
+    await fetch('/_gate/zhongcao-logout', {
       method: 'POST',
       credentials: 'same-origin',
       headers: {

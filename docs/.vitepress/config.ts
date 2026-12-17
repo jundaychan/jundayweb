@@ -175,10 +175,11 @@ export default defineConfig({
       },
       {
         text: '内容科学',
-        activeMatch: '^/content',
+        activeMatch: '^/(content|zhongcao)',
         items: [
           { text: '交互总控台', link: '/content-science', target: '_self', rel: 'external' },
           { text: '完整 52 篇图文知识库', link: '/content/', target: '_self' },
+          { text: '万牛会·种草实训营 🔒', link: '/zhongcao/', target: '_self' },
           { text: '双平台实证与权重对照', link: '/content/overview/dual-platform-science', target: '_self' },
           { text: '一页速查卡', link: '/content/overview/quick-card', target: '_self' },
           { text: '14 要素字典', link: '/content/overview/dictionary', target: '_self' },
@@ -942,6 +943,37 @@ export default defineConfig({
         },
       ],
 
+      // === 种草实训 · 小马宋 × 万牛会 2026 独立加密专栏（9 篇全量侧边栏） ===
+      '/zhongcao/': [
+        {
+          text: '总览与 866 页原版 PPT 图库',
+          collapsed: false,
+          items: [
+            { text: '总纲导览（两天 4 场全实录）', link: '/zhongcao/' },
+            { text: '866 页全量原版 PPT 截屏图库', link: '/zhongcao/slides-archive' },
+          ],
+        },
+        {
+          text: 'Day 1 · 营销策略、官号与 SEO 笔记 AI',
+          collapsed: false,
+          items: [
+            { text: '01 · 营销战略与种草底层打法', link: '/zhongcao/d1-am-marketing-strategy' },
+            { text: '02 · 官号跃迁与郑州帮 7 年反逻辑', link: '/zhongcao/d1-pm-official-and-zhengzhou' },
+            { text: '03 · 搜索 SEO、笔记六大要素与 AI 生产', link: '/zhongcao/d1-pm-seo-and-notes-ai' },
+          ],
+        },
+        {
+          text: 'Day 2 · 账号矩阵、风控、GEO 与中台薪酬',
+          collapsed: false,
+          items: [
+            { text: '04 · 账号矩阵、10 秒一码 UGC 与导流', link: '/zhongcao/d2-am-account-matrix' },
+            { text: '05 · 平台风控排雷与 16:30 养号提权 SOP', link: '/zhongcao/d2-am-risk-and-warmup-sop' },
+            { text: '06 · GEO 问一问/点点控词与商销投流', link: '/zhongcao/d2-pm-geo-and-paid-ads' },
+            { text: '07 · 数据经营、6 人中台与薪酬防刷', link: '/zhongcao/d2-pm-data-and-org-system' },
+          ],
+        },
+      ],
+
       // === 品牌研究 · 长期资产与心智溢价体系（10 篇全量侧边栏） ===
       '/brand/': [
         {
@@ -973,13 +1005,14 @@ export default defineConfig({
       provider: 'local',
       options: {
         _render(src, env, md) {
-          // 排除受密码保护的五大私享目录（/content/、/strategy/、/brand/、/selection/、/consumer/），防止经公开搜索索引泄露正文
+          // 排除受密码保护的六大私享目录（/content/、/strategy/、/brand/、/selection/、/consumer/、/zhongcao/），防止经公开搜索索引泄露正文
           if (
             env.relativePath.startsWith('content/') ||
             env.relativePath.startsWith('strategy/') ||
             env.relativePath.startsWith('brand/') ||
             env.relativePath.startsWith('selection/') ||
-            env.relativePath.startsWith('consumer/')
+            env.relativePath.startsWith('consumer/') ||
+            env.relativePath.startsWith('zhongcao/')
           ) {
             return ''
           }

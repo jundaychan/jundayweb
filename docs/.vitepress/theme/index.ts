@@ -3,10 +3,13 @@ import type { Theme } from 'vitepress'
 import Layout from './Layout.vue'
 import {
   checkGateStatus,
+  checkZhongcaoGateStatus,
   gateState,
   isProtectedContentRoute,
+  isZhongcaoRoute,
   normalizeRoutePath,
   sanitizeInternalPath,
+  zhongcaoGateState,
 } from './gateAuth'
 import './style.css'
 
@@ -43,15 +46,20 @@ const theme: Theme = {
       head.__jdPrefetchGuard = true
       const origAppendChild = head.appendChild.bind(head)
       head.appendChild = ((node: Node) => {
-        if (
-          !gateState.unlocked &&
-          node instanceof HTMLLinkElement &&
-          node.rel === 'prefetch' &&
-          /\/assets\/(?:chunks\/)?(?:content|strategy|brand|selection|consumer)[_-]/i.test(
-            node.getAttribute('href') || '',
-          )
-        ) {
-          return node
+        if (node instanceof HTMLLinkElement && node.rel === 'prefetch') {
+          const href = node.getAttribute('href') || ''
+          if (
+            !zhongcaoGateState.unlocked &&
+            /\/assets\/.*zhongcao/i.test(href)
+          ) {
+            return node
+          }
+          if (
+            !gateState.unlocked &&
+            /\/assets\/(?:chunks\/)?(?:content|strategy|brand|selection|consumer)[_-]/i.test(href)
+          ) {
+            return node
+          }
         }
         return origAppendChild(node)
       }) as typeof head.appendChild
@@ -68,6 +76,26 @@ const theme: Theme = {
         window.location.assign(to)
         return false
       }
+
+      if (isZhongcaoRoute(to)) {
+        gateState.modalOpen = false
+        const zcStatus = await checkZhongcaoGateStatus()
+        if (zcStatus.unlocked) {
+          zhongcaoGateState.modalOpen = false
+          return true
+        }
+        const safeZcTarget = sanitizeInternalPath(to, '/zhongcao/')
+        if (zcStatus.edge) {
+          // 线上边缘环境：直接整页硬跳转至边缘 401 种草实训独立门控页，零 chunk 预取泄露
+          window.location.assign(safeZcTarget)
+          return false
+        }
+        zhongcaoGateState.pendingPath = safeZcTarget
+        zhongcaoGateState.modalOpen = true
+        return false
+      }
+
+      zhongcaoGateState.modalOpen = false
 
       if (!isProtectedContentRoute(to)) {
         gateState.modalOpen = false

@@ -11,7 +11,15 @@ import {
 } from './themeSync'
 import JundaySealLogo from './components/JundaySealLogo.vue'
 import PasswordGate from './components/PasswordGate.vue'
-import { checkGateStatus, gateState, isProtectedContentRoute } from './gateAuth'
+import ZhongcaoLogoutBar from './components/ZhongcaoLogoutBar.vue'
+import {
+  checkGateStatus,
+  checkZhongcaoGateStatus,
+  gateState,
+  isProtectedContentRoute,
+  isZhongcaoRoute,
+  zhongcaoGateState,
+} from './gateAuth'
 
 const { Layout } = DefaultTheme
 const { isDark, frontmatter } = useData()
@@ -19,8 +27,12 @@ const route = useRoute()
 
 const isBrandHome = computed(() => frontmatter.value.pageClass === 'junday-brand-page')
 const isProtectedPage = computed(() => isProtectedContentRoute(route.path))
+const isZhongcaoPage = computed(() => isZhongcaoRoute(route.path))
 const shouldShowLockOverlay = computed(
   () => isProtectedPage.value && gateState.checked && !gateState.unlocked,
+)
+const shouldShowZhongcaoLockOverlay = computed(
+  () => isZhongcaoPage.value && zhongcaoGateState.checked && !zhongcaoGateState.unlocked,
 )
 
 function toggleJournalTheme() {
@@ -44,6 +56,13 @@ function handleInlineUnlocked(redirect: string) {
   }
 }
 
+function handleZhongcaoUnlocked(redirect: string) {
+  zhongcaoGateState.modalOpen = false
+  if (typeof window !== 'undefined') {
+    window.location.href = redirect || route.path
+  }
+}
+
 onMounted(() => {
   const mode = readStoredTheme()
   const shouldBeDark = mode === 'night'
@@ -55,6 +74,9 @@ onMounted(() => {
 
   if (isProtectedPage.value) {
     void checkGateStatus(true)
+  }
+  if (isZhongcaoPage.value) {
+    void checkZhongcaoGateStatus(true)
   }
 })
 
@@ -73,6 +95,9 @@ watch(
   (nextPath) => {
     if (isProtectedContentRoute(nextPath) && !gateState.unlocked) {
       void checkGateStatus(true)
+    }
+    if (isZhongcaoRoute(nextPath) && !zhongcaoGateState.unlocked) {
+      void checkZhongcaoGateStatus(true)
     }
   },
 )
@@ -130,10 +155,31 @@ watch(
         <span class="jd-label-night">夜刊</span>
       </button>
     </template>
+    <template #doc-after>
+      <ZhongcaoLogoutBar v-if="isZhongcaoPage" />
+    </template>
   </Layout>
 
   <PasswordGate
-    v-if="shouldShowLockOverlay"
+    v-if="shouldShowZhongcaoLockOverlay"
+    zone="zhongcao"
+    :target-path="route.path"
+    :checking="zhongcaoGateState.checking"
+    :hard-navigate="true"
+    @unlocked="handleZhongcaoUnlocked"
+  />
+
+  <PasswordGate
+    v-else-if="zhongcaoGateState.modalOpen"
+    zone="zhongcao"
+    :target-path="zhongcaoGateState.pendingPath"
+    :closable="true"
+    :hard-navigate="true"
+    @close="zhongcaoGateState.modalOpen = false"
+  />
+
+  <PasswordGate
+    v-else-if="shouldShowLockOverlay"
     :target-path="route.path"
     :checking="gateState.checking"
     @unlocked="handleInlineUnlocked"

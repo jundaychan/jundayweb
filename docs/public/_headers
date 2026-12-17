@@ -88,3 +88,19 @@
 /ai-product-launch*
   Cache-Control: private, no-store, no-cache, must-revalidate
   X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/consumer
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/consumer/*
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/zhongcao
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+
+/zhongcao/*
+  Cache-Control: private, no-store, no-cache, must-revalidate
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
