@@ -1,6 +1,6 @@
 ---
 title: AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理
-description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 Code、Linear、Factory 四大前沿 AI 工程工具，提炼 AI 原生公司的 6 条组织管理铁律与消费品小团队落地蓝图。
+description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 Code、Linear、Factory 四大前沿 AI 工程工具，提炼 AI 原生公司的 6 条组织管理铁律、消费品小团队改造蓝图，以及软件公司与跨境电商 AI 时代管理与治理实操（全 12 篇）。
 ---
 
 # 忘掉「企业 AI 转型」PPT：看懂最牛的 AI 工具，就看懂了未来公司的管理
@@ -86,13 +86,13 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 
 ---
 
-## 四、本专栏 8 篇全景地图：从「拆透四大工具」到「改写公司管理」
+## 四、本专栏 12 篇全景地图：从「拆透四大工具」到「软件与跨境真刀真枪」
 
-本专栏不讲虚头巴脑的未来学，而是严格按<strong>「解剖真实前沿工具 → 抽象共通管理铁律 → 装进消费品/电商小团队 → 重写管理者日常与绩效」</strong>四步走，共 8 篇硬核长文，帮你从「个人会用 AI」彻底跃迁到「带出一支 AI 原生组织」。
+本专栏不讲虚头巴脑的未来学，而是严格按<strong>「解剖真实前沿工具 → 抽象共通管理铁律 → 装进消费品/电商小团队 → 拆透软件公司与跨境电商真刀真枪的财务账本与治理手册」</strong>五步走，共 12 篇硬核长文，帮你从「个人会用 AI」彻底跃迁到「带出一支 AI 原生组织」。
 
 <div style="margin:24px 0;padding:22px 18px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
-  <svg viewBox="0 0 840 436" role="img" aria-label="AI 组织与工具哲学 8 篇专栏全景路线图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <text x="420" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">AI ORG PHILOSOPHY · 从四大前沿工具提炼未来公司操作系统（8 篇全景）</text>
+  <svg viewBox="0 0 840 538" role="img" aria-label="AI 组织与工具哲学 12 篇专栏全景路线图" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
+    <text x="420" y="22" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11" font-weight="700" letter-spacing="1.6" font-family="var(--jd-font-mono),monospace">AI ORG PHILOSOPHY · 从四大前沿工具到软件与跨境实操（12 篇全景）</text>
     <rect x="20" y="38" width="800" height="64" rx="12" fill="rgba(184,74,57,0.09)" stroke="#B84A39" stroke-width="1.4" />
     <text x="38" y="60" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · 总纲定位 · FIRST PRINCIPLES</text>
     <text x="38" y="84" fill="var(--vp-c-text-1)" font-size="13.5" font-weight="700">忘掉「企业 AI 转型」PPT：工具即组织哲学（本篇）</text>
@@ -137,6 +137,16 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
     <text x="448" y="372" fill="#B87A1E" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">08 · 管理重写 · MANAGER PLAYBOOK</text>
     <text x="448" y="394" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">AI 时代管理者的 KPI、日常与用人标准</text>
     <text x="448" y="411" fill="var(--vp-c-text-2)" font-size="11">不再考勤盯工时，改为考核清晰 Spec 与验收把关</text>
+    <path d="M420 422 L420 436" stroke="var(--vp-c-text-3)" stroke-width="1.6" />
+    <polygon points="416,434 420,440 424,434" fill="var(--vp-c-text-3)" />
+    <rect x="20" y="442" width="390" height="82" rx="12" fill="rgba(184,74,57,0.08)" stroke="#B84A39" stroke-width="1.3" />
+    <text x="38" y="464" fill="#B84A39" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">09–10 · 软件公司双篇 · SOFTWARE AI ORG</text>
+    <text x="38" y="486" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">从「雇人写代码」到「管 Agent 工厂」</text>
+    <text x="38" y="504" fill="var(--vp-c-text-2)" font-size="11">财报人效 × Spec 驱动 × 分层审码 × Token 预算与分钱</text>
+    <rect x="430" y="442" width="390" height="82" rx="12" fill="rgba(45,106,79,0.08)" stroke="#2D6A4F" stroke-width="1.3" />
+    <text x="448" y="464" fill="#2D6A4F" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">11–12 · 跨境电商双篇 · CROSS-BORDER AI ORG</text>
+    <text x="448" y="486" fill="var(--vp-c-text-1)" font-size="13" font-weight="700">8–12 人精兵打赢全球多市场（附软件对照）</text>
+    <text x="448" y="504" fill="var(--vp-c-text-2)" font-size="11">40 vs 10 账本 × 比特/原子分野 × VOC/GEO × 工作流版税</text>
   </svg>
 </div>
 
@@ -160,6 +170,24 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
       <a href="/ai-org/six-org-principles">06 六条共通铁律</a> ·
       <a href="/ai-org/consumer-company-blueprint">07 消费品团队蓝图</a> ·
       <a href="/ai-org/manager-playbook">08 管理者新手册</a>
+    </div>
+  </div>
+  <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">PART 03 · 软件公司 AI 管理与治理（2 篇）</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">管 Agent 工厂 × Spec / 审码 / 分钱</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">基于 2025–2026 全球软件公司真实财报人效与正反案例，给 CTO 与创始人周一即可抄作业的 Spec 驱动、分层审码、Token 预算与净利润分钱公式。</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;">
+      <a href="/ai-org/software-company-management">09 软件公司 AI 时代管理</a> ·
+      <a href="/ai-org/software-company-playbook">10 软件公司 AI 治理实操</a>
+    </div>
+  </div>
+  <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B87A1E;letter-spacing:0.08em;">PART 04 · 跨境电商 AI 管理与实操（2 篇）</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">8–12 人精兵账本 × 全链路与工作流版税</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">算清传统 40 人 vs 10 人精兵财务账本，厘清「比特前端 vs 原子后端」与软件公司的生死分野，拆透 VOC、GEO、投流防坑与工作流版税分红。</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;">
+      <a href="/ai-org/crossborder-ecom-management">11 跨境电商 AI 时代管理</a> ·
+      <a href="/ai-org/crossborder-ecom-playbook">12 跨境电商 AI 全链路实操</a>
     </div>
   </div>
 </div>
@@ -234,6 +262,8 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 准备好了？下一篇，我们直接把第一个全球顶尖工具翻开：看 <strong>Orca</strong> 是如何把「老板一个人跟 AI 聊天」，变成「统帅一支零冲突并行的 AI 部门舰队」的。
 
 - 立即进入下一篇：[拆解 Orca：老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？](/ai-org/orca-agent-fleet)
+- 行业深潜（软件公司双篇）：[软件公司的 AI 时代管理：管 Agent 工厂](/ai-org/software-company-management) · [软件公司 AI 治理实操：Spec 驱动、分层审码、Token 预算与分钱机制](/ai-org/software-company-playbook)
+- 行业深潜（跨境电商双篇）：[跨境电商公司的 AI 时代管理：8–12 人精兵账本与软件对照](/ai-org/crossborder-ecom-management) · [跨境电商 AI 全链路实操：VOC、GEO、投流防坑与工作流版税](/ai-org/crossborder-ecom-playbook)
 - 延伸精读（私享深度报告）：<a href="/ai-native-org" rel="external" target="_self">AI Native 组织、电商与软件公司全景深度报告（2025–2026）↗</a>
 - 延伸精读（私享进化总纲）：<a href="/ai-company-evolution" rel="external" target="_self">小公司 AI 时代进化五律：用招聘 JD、财报人头与一线血泪验证的发展总纲 ↗</a>
 - 延伸精读（私享消费品专篇）：<a href="/ai-consumer-brand" rel="external" target="_self">用 AI 重做一遍消费品公司：5–8 人打穿小池塘的全链路总纲 ↗</a>
@@ -259,17 +289,18 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 <a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
 <a class="jd-backlink-chip" href="/ai-org/consumer-company-blueprint"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">落地消费品公司蓝图：20 人小团队怎么用这套工具哲学干出 200 人的战斗力？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
-<a class="jd-backlink-chip" href="/ai-native-org" rel="external" target="_self"><span class="jd-backlink-pillar">AI 组织报告</span><span class="jd-backlink-name">AI Native 组织、电商与软件公司全景深度报告（私享）</span></a>
+<a class="jd-backlink-chip" href="/ai-org/software-company-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司的 AI 时代管理：从“雇人写代码”到“管 Agent 工厂”的组织重构</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/ai-landing/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">企业落地 AI 实战：从工具采购到真实 ROI</span></a>
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/software-company-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司的 AI 时代管理：从“雇人写代码”到“管 Agent 工厂”的组织重构</span></a>
 <a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
 </div>
 </div>

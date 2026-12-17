@@ -62,11 +62,12 @@ FDE 闭环：驻场钻进一线找真痛点 → 设计最小闭环方案 → 动
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/ai-landing/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">企业落地 AI 实战：从工具采购到真实 ROI</span></a>
 <a class="jd-backlink-chip" href="/ai-landing/cases"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">案例篇：全球标杆与消费品中小企业 AI 实录</span></a>
 <a class="jd-backlink-chip" href="/ai-landing/pitfalls"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">避坑篇：95% 企业 AI 项目失败的 10 大模式</span></a>
+<a class="jd-backlink-chip" href="/ai-org/software-company-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司的 AI 时代管理：从“雇人写代码”到“管 Agent 工厂”的组织重构</span></a>
 <a class="jd-backlink-chip" href="/ecommerce/management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">组织管理与智能体：把个人手感沉淀为公司数字资产</span></a>
 </div>
 </div>

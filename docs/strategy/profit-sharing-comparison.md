@@ -314,8 +314,10 @@ description: 老板最纠结的不是「要不要分钱」，而是「该选哪�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-org/crossborder-ecom-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">跨境电商 AI 全链路实操与分钱手册：VOC、GEO、投流防坑与工作流版税</span></a>
+<a class="jd-backlink-chip" href="/ai-org/software-company-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司 AI 治理实操手册：Spec 驱动、分层审码、Token 预算与分钱机制</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
 <a class="jd-backlink-chip" href="/strategy/anti-pitfalls-checklist"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">老板经营避坑总清单：招人、分钱、合伙、绩效与扩张 30 条高频死坑</span></a>
 <a class="jd-backlink-chip" href="/strategy/concepts-glossary"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">30 大核心经营与管理概念词典：战略、财务、激励、组织与用人全解</span></a>

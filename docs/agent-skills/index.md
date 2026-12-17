@@ -120,9 +120,9 @@
 <a class="jd-backlink-chip" href="/ai-landing/pitfalls"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">避坑篇：95% 企业 AI 项目失败的 10 大模式</span></a>
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-org/consumer-company-blueprint"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">落地消费品公司蓝图：20 人小团队怎么用这套工具哲学干出 200 人的战斗力？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/crossborder-ecom-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">跨境电商公司的 AI 时代管理：8–12 人精兵如何打赢全球多市场（附软件 vs 跨境对照）</span></a>
+<a class="jd-backlink-chip" href="/ai-org/crossborder-ecom-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">跨境电商 AI 全链路实操与分钱手册：VOC、GEO、投流防坑与工作流版税</span></a>
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
-<a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
-<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
 </div>
 </div>
 </div>

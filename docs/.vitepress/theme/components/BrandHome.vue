@@ -1289,7 +1289,7 @@ onUnmounted(() => {
           <div class="gallery-master-banner">
             <div class="gallery-master-copy">
               <span class="gallery-master-kicker">MASTER PLAYBOOK · 公开免密</span>
-              <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、181 篇手册与 126 张概念图串成一条不能颠倒的 7 步实战线。</span>
+              <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、185 篇手册与 137 张概念图串成一条不能颠倒的 7 步实战线。</span>
             </div>
             <a href="/methodology" class="gallery-master-cta" rel="external" target="_self">
               <span>一页看透：7 步全景方法论</span>

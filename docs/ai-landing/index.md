@@ -1,6 +1,6 @@
 # 企业落地 AI 实战：从工具采购到真实 ROI
 
-> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：近 90% 的企业都在「买 AI」，但真正拿回可衡量利润的不到 10%——本系列剥离技术黑话与焦虑营销，结合 Anthropic、OpenAI、吴恩达 DeepLearning.AI 与全球标杆企业实录，给创始人一套 **选模型、用 Agent、算账单、设内部 FDE、避开 10 大死坑** 的落地手册。如果你已经跑通单点提效，想从个人用工具的「术」进一步跃迁到拆解 Orca / T3 Code / Linear / Factory 的公司级组织管理之「道」，推荐直接精读重磅新专题 **[AI 组织与工具哲学（8 篇全解）](/ai-org/)**。
+> **板块 01 · AI 研究 · 企业落地** · 最后更新：2026 年 12 月 · **一句话核心价值**：近 90% 的企业都在「买 AI」，但真正拿回可衡量利润的不到 10%——本系列剥离技术黑话与焦虑营销，结合 Anthropic、OpenAI、吴恩达 DeepLearning.AI 与全球标杆企业实录，给创始人一套 **选模型、用 Agent、算账单、设内部 FDE、避开 10 大死坑** 的落地手册。如果你已经跑通单点提效，想从个人用工具的「术」进一步跃迁到拆解 Orca / T3 Code / Linear / Factory 及软件与跨境实操的公司级组织管理之「道」，推荐直接精读重磅新专题 **[AI 组织与工具哲学（12 篇全解）](/ai-org/)**。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-enterprise-roi.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：为什么 95% 企业 AI 项目没有回报？">

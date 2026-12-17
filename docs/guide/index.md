@@ -437,7 +437,7 @@ features:
     <div class="tldr-item tone-moss">
       <div class="tldr-kicker">03 / TAKEAWAY</div>
       <h3>看完立刻能拿走</h3>
-      <p>1 张 2026.12 角色模型抄作业表、4 阶段落地路线图、28 套即拿即用商业提示词，以及<a href="/ai-org/" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;border-bottom:1px solid var(--vp-c-brand-1);">8 篇《AI 组织与工具哲学》</a>——帮你从个人提效的「术」跃迁到拆解 Orca / T3 / Linear / Factory 的公司级「道」。</p>
+      <p>1 张 2026.12 角色模型抄作业表、4 阶段落地路线图、28 套即拿即用商业提示词，以及<a href="/ai-org/" style="color:var(--vp-c-brand-1);font-weight:600;text-decoration:none;border-bottom:1px solid var(--vp-c-brand-1);">12 篇《AI 组织与工具哲学》</a>——帮你从个人提效的「术」跃迁到拆解 Orca / T3 / Linear / Factory 及软件与跨境管理的公司级「道」。</p>
     </div>
   </div>
   <figure class="jd-concept-figure">

@@ -191,7 +191,7 @@ export const nowFocus: {
       code: '01',
       pillarId: 'ai-research',
       title: 'AI 研究',
-      detail: '69 篇《AI 商业指南》含 8 篇《AI 组织与工具哲学》（拆解 Orca / T3 / Linear / Factory）。',
+      detail: '73 篇《AI 商业指南》含 12 篇《AI 组织与工具哲学》（含软件公司 & 跨境电商 AI 管理实操）。',
       href: '/guide/',
       badge: '公开免密',
     },
@@ -339,17 +339,17 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 03',
-    value: 126,
+    value: 137,
     suffix: '',
     label: '张一图讲清概念图解',
     note: '六大支柱与全景总图全覆盖 · 暖米手绘商业信息图 · Cloudflare R2 全球加速',
   },
   {
     code: 'METRIC 04',
-    value: 181,
+    value: 185,
     suffix: '+',
     label: '篇全图文实战手册与工具',
-    note: '69 AI · 23 战略 · 15 选品 · 12 消费者 · 52 内容 · 10 品牌 + 4 大互动全景引擎',
+    note: '73 AI · 23 战略 · 15 选品 · 12 消费者 · 52 内容 · 10 品牌 + 4 大互动全景引擎',
   },
 ]
 
@@ -397,7 +397,7 @@ export const selectedWorks: WorkItem[] = [
     year: '2026.12',
     visualId: 'guide',
     summary:
-      '面向消费品创始人与操盘手的 69 篇 AI 实战与组织哲学体系：上接「工具即组织哲学」（拆解 Orca / T3 Code / Linear / Factory 看懂 20 人干出 200 人战斗力的公司管理之「道」），下接 4 阶段路线、旗舰模型对比、Skills + MCP 与多 Agent 落地。',
+      '面向消费品创始人与操盘手的 73 篇 AI 实战与组织哲学体系：上接「工具即组织哲学」（12 篇拆解 Orca / T3 Code / Linear / Factory 并覆盖软件公司与跨境电商 AI 管理实操），下接 4 阶段路线、旗舰模型对比、Skills + MCP 与多 Agent 落地。',
     tags: ['AI 组织与工具哲学', '4 阶段学习路线', 'Skills + MCP'],
     href: '/guide/',
     external: false,
