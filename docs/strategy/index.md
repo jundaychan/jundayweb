@@ -274,7 +274,7 @@ Junday 战略研究专栏坚持<strong>“第一性原理 × 消费品高周转�
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
 <a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
@@ -289,7 +289,7 @@ Junday 战略研究专栏坚持<strong>“第一性原理 × 消费品高周转�
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>

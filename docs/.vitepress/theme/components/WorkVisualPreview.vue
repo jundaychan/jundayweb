@@ -37,10 +37,10 @@ const xuanpinUeSteps = [
 ]
 
 const xuanpinGates = [
-  { code: 'V1', label: '主干替代', pass: true },
-  { code: 'V4', label: '合规防注水', pass: true },
-  { code: 'V5', label: '定价带', pass: true },
-  { code: 'V6', label: '复购红线', pass: true },
+  { code: 'G1', label: '≤30万资金', pass: true },
+  { code: 'G2', label: 'M_roi≥1.35x', pass: true },
+  { code: 'G3', label: '合规零红线', pass: true },
+  { code: 'AUC', label: '1.00 实证', pass: true },
 ]
 
 const csPyramidLayers = [
@@ -222,12 +222,12 @@ const consumerChecks = [
       </div>
     </div>
 
-    <!-- 02. 《消费品选品量化体检系统》：暗黑 4:3 微缩 V2.0 双轨仪表盘 -->
+    <!-- 02. 《Product Selection OS（V3.0 正交实证版）》：暗黑 4:3 微缩 V3.0 正交仪表盘 -->
     <div v-else-if="visualId === 'xuanpin'" class="xp-board">
       <div class="xp-head">
         <div>
-          <div class="xp-kicker">23 FACTORS · V2.0 ENGINE</div>
-          <div class="xp-title">消费品选品量化体检仪表盘</div>
+          <div class="xp-kicker">V3.0 ORTHOGONAL · 6 PILLARS</div>
+          <div class="xp-title">V3.0 正交实证选品引擎</div>
         </div>
         <div class="xp-dial">
           <div class="xp-grades">
@@ -235,7 +235,7 @@ const consumerChecks = [
             <span class="xp-g-sep">/</span>
             <span class="xp-g-d">D</span>
           </div>
-          <span class="xp-score">86.1 · PASS</span>
+          <span class="xp-score">88.8 · PASS</span>
         </div>
       </div>
 
@@ -270,8 +270,8 @@ const consumerChecks = [
             <span class="xp-meter-redline"></span>
           </div>
           <div class="xp-ltv-chip">
-            <span>12月 LTV 净利</span>
-            <strong>¥189.0</strong>
+            <span>双路线真金门</span>
+            <strong>复利 × 现金牛</strong>
           </div>
         </div>
       </div>

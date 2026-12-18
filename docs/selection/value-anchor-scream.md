@@ -226,7 +226,7 @@ description: 用大白话拆透做产品的底层逻辑：什么是让顾客一�
 <a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
 <a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-cases"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">14 大爆品实战案例大白话速查库：30 万小团队能直接抄啥、千万别碰啥</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>

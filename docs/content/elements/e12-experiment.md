@@ -316,7 +316,7 @@ description: 广义实验是画面版的形容词名词化。升级描述可数�
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-cases"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">14 大爆品实战案例大白话速查库：30 万小团队能直接抄啥、千万别碰啥</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
 <a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>

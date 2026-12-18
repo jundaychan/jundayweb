@@ -230,7 +230,7 @@ description: 用操盘手大白话拆透横跨鞋靴、营养、宠粮、茶饮�
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">2</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/brand/case-consumption-waves"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜消费升级与降级并存周期的品牌跃迁机会</span></a>
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 </div>
 </div>
 </div>

@@ -229,17 +229,18 @@ description: 大白话拆解消费品前 4 中 2 后 1 七道真护城河（13 �
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
 <a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>
 <a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
 <a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
+<a class="jd-backlink-chip" href="/selection/v3-orthogonal-engine"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">V3.0 正交实证选品引擎：从 23 维滑块到 3 道生死门 × 6 大正交主因子</span></a>
+<a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 <a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
-<a class="jd-backlink-chip" href="/selection/visual-crossing-mot"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">视觉穿透与产品 IP：购前 6 秒留住人，把名字配色做成防抄资产</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
@@ -254,7 +255,7 @@ description: 大白话拆解消费品前 4 中 2 后 1 七道真护城河（13 �
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
 <a class="jd-backlink-chip" href="/strategy/strategic-planning"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略规划全流程 · 从环境洞察到超级模型落地</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
 </div>

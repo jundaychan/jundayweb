@@ -208,7 +208,7 @@ description: 52 篇内容科学知识库的顶层地图：去伪存真后的实�
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>
 <a class="jd-backlink-chip" href="/strategy/org-evolution"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">组织架构演化 · 从夫妻店到百人集团的五阶段破局与前中台拓扑</span></a>
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
 <a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/foundations/what-is-element"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">什么是要素</span></a>

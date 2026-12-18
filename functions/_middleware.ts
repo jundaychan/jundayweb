@@ -455,7 +455,7 @@ function getSectionCopy(targetPath: string, zone: GateZone = 'main'): {
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
       title: '选品与爆品产品学知识库 · 私享访问',
       subtitle:
-        '15 篇选品守门 × 爆品进攻双段知识库（23 要素体检、产品定义与战略大单品 14 案例）仅向受邀读者开放，请输入访问密码解锁进入。',
+        '16 篇选品守门 × 爆品进攻双段知识库（V3.0 正交实证引擎、23 要素排雷词典、科学定价四件套与战略大单品 14 案例）仅向受邀读者开放，请输入访问密码解锁进入。',
     }
   }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {
@@ -470,10 +470,10 @@ function getSectionCopy(targetPath: string, zone: GateZone = 'main'): {
   if (normalized.startsWith('/product-selection')) {
     return {
       ...mainMeta,
-      eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION OS',
-      title: '选品量化体检系统 · 私享访问',
+      eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION OS V3.0',
+      title: '选品 V3.0 正交实证体检台 · 私享访问',
       subtitle:
-        '23 维消费品商业基本面图谱与双轨净利测算系统仅向受邀读者开放，请输入访问密码解锁进入。',
+        '3 道硬物理生死门（含投产安全倍数 M_roi）× 6 大正交主因子 × 11 组离散客观查表 × 双路线真金测算引擎仅向受邀读者开放，请输入访问密码解锁进入。',
     }
   }
   return {

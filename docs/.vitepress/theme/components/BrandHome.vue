@@ -1289,7 +1289,7 @@ onUnmounted(() => {
           <div class="gallery-master-banner">
             <div class="gallery-master-copy">
               <span class="gallery-master-kicker">MASTER PLAYBOOK · 公开免密</span>
-              <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、186 篇手册与 141 张概念图串成一条不能颠倒的 7 步实战线。</span>
+              <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、187 篇手册与 145 张概念图串成一条不能颠倒的 7 步实战线。</span>
             </div>
             <a href="/methodology" class="gallery-master-cta" rel="external" target="_self">
               <span>一页看透：7 步全景方法论</span>
@@ -1705,7 +1705,7 @@ onUnmounted(() => {
                   </svg>
                   <span>企业最小盈利模型</span>
                 </a>
-                为首篇沉淀商业底层方法论；在 <strong>03 选品与爆品</strong> 专栏，我打造了 23 维双轨方程
+                为首篇沉淀商业底层方法论；在 <strong>03 选品与爆品</strong> 专栏，我打造了 V3.0 正交实证版
                 <a href="/product-selection" class="inline-badge" rel="external" target="_self">
                   <svg viewBox="0 0 16 16" width="13" height="13" fill="none" aria-hidden="true">
                     <rect x="2.2" y="2.2" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
@@ -1713,7 +1713,7 @@ onUnmounted(() => {
                     <rect x="2.2" y="9" width="4.8" height="4.8" rx="1.1" stroke="currentColor" stroke-width="1.3" />
                     <path d="M9.4 11.4 10.9 12.9 13.8 9.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
                   </svg>
-                  <span>选品量化体检</span>
+                  <span>V3.0 正交选品引擎</span>
                 </a>
                 （生产工作台运行于
                 <a
@@ -2130,13 +2130,13 @@ onUnmounted(() => {
               <div class="side-pillar-group">
                 <span class="mono-label side-pillar-kicker">03 · 选品与爆品</span>
                 <div class="side-asset-links">
-                  <a href="/product-selection" class="side-asset-chip" rel="external" target="_self">选品量化体检系统 ↗</a>
+                  <a href="/product-selection" class="side-asset-chip" rel="external" target="_self">V3.0 正交选品体检台 ↗</a>
                   <button
                     type="button"
                     class="side-asset-chip is-btn"
                     @click="navigateSecondary('/selection/')"
                   >
-                    15 篇选品守门 × 爆品进攻双段知识库 ↗
+                    16 篇选品守门 × 爆品进攻双段知识库 ↗
                   </button>
                   <a
                     href="https://xuanpin.junday.net"

@@ -362,7 +362,7 @@ description: 脚本五要素第一关：显性/隐性痛点冰山图、痛点归
 <a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
 <a class="jd-backlink-chip" href="/consumer/motivation-and-emotion"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">动机与情绪：顾客嘴上说要性价比，到底是什么让他真正掏钱</span></a>
 <a class="jd-backlink-chip" href="/consumer/threshold-and-attention"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">感觉阈限、韦伯定律与注意力突围 · 跨过大脑三道过滤闸门</span></a>
-<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
+<a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-cases"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">14 大爆品实战案例大白话速查库：30 万小团队能直接抄啥、千万别碰啥</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/new-consumer-criteria"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">新消费品牌选品硬标准：说人话教小团队怎么绕开巨头捡肥肉</span></a>

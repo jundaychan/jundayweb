@@ -127,11 +127,12 @@ export default defineConfig({
         activeMatch: '^/selection',
         items: [
           { text: '选品与爆品双段总览', link: '/selection/', target: '_self' },
+          { text: '00 · V3.0 正交实证选品引擎', link: '/selection/v3-orthogonal-engine', target: '_self' },
           { text: '00–04 选品底座与 5 级梯队', link: '/selection/thirteen-lessons', target: '_self' },
           { text: '颈枕产品定义方法论', link: '/selection/product-methodology', target: '_self' },
           { text: '战略大单品爆品锻造', link: '/selection/blockbuster-ccppr', target: '_self' },
           { text: '14 大经典案例库', link: '/selection/blockbuster-cases', target: '_self' },
-          { text: '23 要素量化体检', link: '/product-selection', target: '_self', rel: 'external' },
+          { text: 'V3.0 正交选品体检台', link: '/product-selection', target: '_self', rel: 'external' },
           { text: 'xuanpin 工作台 ↗', link: 'https://xuanpin.junday.net' },
         ],
       },
@@ -750,20 +751,21 @@ export default defineConfig({
         },
       ],
 
-      // === 选品与爆品 · 终极双段体系知识库（15 篇 + 互动页全量侧边栏） ===
+      // === 选品与爆品 · V3.0 正交实证引擎 × 双段体系知识库（16 篇 + 互动页全量侧边栏） ===
       '/selection/': [
         {
           text: '互动体检与总览',
           collapsed: false,
           items: [
-            { text: '↗ 23 要素选品量化体检互动页', link: '/product-selection', target: '_self', rel: 'external' },
+            { text: '↗ V3.0 正交选品体检互动页', link: '/product-selection', target: '_self', rel: 'external' },
             { text: '选品与爆品双段闭环总览', link: '/selection/' },
           ],
         },
         {
-          text: '上半场 · 守门定生死（23 要素升级版 4 篇）',
+          text: '上半场 · 守门定生死（V3.0 引擎 × 23 要素 5 篇）',
           collapsed: false,
           items: [
+            { text: '00 · V3.0 正交实证选品引擎', link: '/selection/v3-orthogonal-engine' },
             { text: '00–04 概率底座与 5 级梯队', link: '/selection/thirteen-lessons' },
             { text: '05–12 消费特质与利益四象限', link: '/selection/traits-and-experience' },
             { text: '13–19 七大竞争壁垒', link: '/selection/seven-moats' },
