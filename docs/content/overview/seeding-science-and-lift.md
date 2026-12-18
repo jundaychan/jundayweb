@@ -7,7 +7,7 @@ description: 内容科学专栏升维总纲：划清“存量截流拔草”与�
 
 <div class="jd-boss-brief" style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
   <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.8;color:var(--vp-c-text-1);"><strong>今天市面上 80% 标榜“全域种草”的服务商与操盘打法，本质干的只是「存量流量截流套利」——抢那些今晚本来就要买的人，顺手赚一波搜索排位差价。</strong> 这种打法早期看着起量快，但只要平台竞价变贵、AI 搜索清理水军或品类大盘触顶，停投一周生意立刻断崖归零！真正能把内容变成长期复利资产的<strong>高维种草科学</strong>，必须同时回答四个硬核问题：① 顾客在什么生活瞬间第一个想起你（<strong>CEPs 品类入口公式</strong>）；② 为什么看懂了却依然不换掉旧品牌（<strong>JTBD 四力成交公式 × 双系统拆焦虑</strong>）；③ 短期转化和长期心智的钱该怎么切才不断血（<strong>品效双轨公式</strong>）；④ 怎么证明销量涨了真是你种草种出来的，而不是碰巧天气转热（<strong>人群反漏斗 × TI 深度种草值 × Incremental Lift 净增量</strong>）。把这四大公式装进<strong>「三明治作战 SOP」</strong>，再用 [双平台算法机制](/content/overview/dual-platform-science) 与 [测新归因实验](/content/workflow/testing-and-attribution) 锁死执行，小团队也能造出可持续、算得清净利盘的增长引擎。</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.8;color:var(--vp-c-text-1);"><strong>今天市面上 80% 标榜“全域种草”的服务商与操盘打法，本质干的只是「存量流量截流套利」——抢那些今晚本来就要买的人，顺手赚一波搜索排位差价。</strong> 这种打法早期看着起量快，但只要平台竞价变贵、AI 搜索清理水军或品类大盘触顶，停投一周生意立刻断崖归零！真正能把内容变成长期复利资产的<strong>高维种草科学</strong>，必须同时回答四个硬核问题：① 顾客在什么生活瞬间第一个想起你（<strong>CEPs 品类入口公式</strong>）；② 为什么看懂了却依然不换掉旧品牌（<strong>JTBD 四力成交公式 × 双系统拆焦虑</strong>）；③ 短期转化和长期心智的钱该怎么切才不断血（<strong>品效双轨公式</strong>）；④ 怎么证明销量涨了真是你种草种出来的，而不是碰巧天气转热（<strong>人群反漏斗 × TI 深度种草值 × Incremental Lift 净增量</strong>）。把这四大公式装进<strong>「三明治作战 SOP」</strong>，再用 <a href="/content/overview/dual-platform-science">双平台算法机制</a> 与 <a href="/content/workflow/testing-and-attribution">测新归因实验</a> 锁死执行，小团队也能造出可持续、算得清净利盘的增长引擎。</div>
 </div>
 
 ---
@@ -89,14 +89,14 @@ description: 内容科学专栏升维总纲：划清“存量截流拔草”与�
     <rect x="452" y="42" width="196" height="32" rx="12" fill="#7A5C43" />
     <text x="550" y="62" text-anchor="middle" fill="#F9F7F2" font-size="11.5" font-weight="700" font-family="var(--jd-font-mono),monospace">LAW 03 · 预算配置层</text>
     <text x="466" y="96" fill="var(--vp-c-text-1)" font-size="14" font-weight="700">品效双轨（长短之道）</text>
-    <text x="466" y="118" fill="#7A5C43" font-size="11" font-weight="700">总增长 = 短期激活</text>
-    <text x="466" y="135" fill="#7A5C43" font-size="11" font-weight="700">＋ 长期心智资产 DBA</text>
+    <text x="466" y="118" fill="#B88456" font-size="11" font-weight="700">总增长 = 短期激活</text>
+    <text x="466" y="135" fill="#B88456" font-size="11" font-weight="700">＋ 长期心智资产 DBA</text>
     <line x1="466" y1="149" x2="634" y2="149" stroke="var(--vp-c-divider)" />
     <text x="466" y="169" fill="var(--vp-c-text-2)" font-size="11">• 0→1 冷启动 80/20 活命</text>
     <text x="466" y="188" fill="var(--vp-c-text-2)" font-size="11">• 1→10 放量 60/40 筑壁垒</text>
     <text x="466" y="207" fill="var(--vp-c-text-2)" font-size="11">• 守住单单真净利底线</text>
     <rect x="464" y="226" width="172" height="56" rx="8" fill="var(--vp-c-bg-elv)" stroke="rgba(122,92,67,0.4)" />
-    <text x="474" y="245" fill="#7A5C43" font-size="10" font-weight="700" font-family="var(--jd-font-mono),monospace">联动主站支柱</text>
+    <text x="474" y="245" fill="#B88456" font-size="10" font-weight="700" font-family="var(--jd-font-mono),monospace">联动主站支柱</text>
     <text x="474" y="262" fill="var(--vp-c-text-2)" font-size="10.5">品牌：定位与心智溢价</text>
     <text x="474" y="276" fill="var(--vp-c-text-2)" font-size="10.5">战略：盈利模型与九大指标</text>
     <path d="M651 168 L663 168" stroke="var(--vp-c-text-3)" stroke-width="1.6" />
@@ -328,3 +328,35 @@ description: 内容科学专栏升维总纲：划清“存量截流拔草”与�
 - [定性洞察 × 定量交叉验证系统](/consumer/qual-quant-validation)
 - [选品与爆品 · 守门体检 × 大单品进攻总地图](/selection/)
 - [企业最小盈利模型深解](/strategy/profit-model)
+
+<!-- BACKLINKS:START -->
+<section class="jd-backlinks" aria-label="概念双向链接网">
+<div class="jd-backlinks-head">
+<span class="jd-backlinks-kicker">CONCEPT GRAPH · 双向链接网</span>
+<h3 class="jd-backlinks-title">概念延伸与反向引用</h3>
+</div>
+<div class="jd-backlinks-grid">
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
+<a class="jd-backlink-chip" href="/strategy/retail-nine-metrics"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">九阴真经：零售自营商品管理的 9 项关键经营指标</span></a>
+<a class="jd-backlink-chip" href="/consumer/qual-quant-validation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">定性洞察 × 定量交叉验证系统 · 15 大营销概念实测总表与 AI 72h 实操</span></a>
+<a class="jd-backlink-chip" href="/consumer/memory-and-retrieval"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">记忆与提取：为什么顾客刷到你 10 次，下单时还是忘了你</span></a>
+<a class="jd-backlink-chip" href="/consumer/threshold-and-attention"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">感觉阈限、韦伯定律与注意力突围 · 跨过大脑三道过滤闸门</span></a>
+<a class="jd-backlink-chip" href="/selection/value-anchor-scream"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">产品核心战：价值锚、尖叫值公式与 10 级防抄护城河</span></a>
+<a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
+<a class="jd-backlink-chip" href="/consumer/involvement-and-risk"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费介入度与感知风险：为什么顾客嫌你贵，却又不敢买便宜货</span></a>
+<a class="jd-backlink-chip" href="/brand/positioning-and-entry"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">新品牌定位、市场切入与高效起名法则</span></a>
+<a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
+</div>
+</div>
+<div class="jd-backlinks-col">
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">1</span></div>
+<div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- BACKLINKS:END -->

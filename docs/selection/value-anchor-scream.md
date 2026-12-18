@@ -217,7 +217,7 @@ description: 用大白话拆透做产品的底层逻辑：什么是让顾客一�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">11</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
 <a class="jd-backlink-chip" href="/consumer/motivation-and-emotion"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">动机与情绪：顾客嘴上说要性价比，到底是什么让他真正掏钱</span></a>
@@ -225,6 +225,7 @@ description: 用大白话拆透做产品的底层逻辑：什么是让顾客一�
 <a class="jd-backlink-chip" href="/brand/case-popmart-and-blindbox"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜泡泡玛特、潮玩盲盒与情绪价值商业模式</span></a>
 <a class="jd-backlink-chip" href="/brand/silver-bullet-and-upgrade"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">银弹产品 · 如何借爆款打穿心智并实现品牌向上延伸</span></a>
 <a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
+<a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · 先守门不亏钱（23 要素体检）× 再进攻打爆款（大单品实战）总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-cases"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">14 大爆品实战案例大白话速查库：30 万小团队能直接抄啥、千万别碰啥</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>

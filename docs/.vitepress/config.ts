@@ -178,7 +178,8 @@ export default defineConfig({
         activeMatch: '^/(content|zhongcao)',
         items: [
           { text: '交互总控台', link: '/content-science', target: '_self', rel: 'external' },
-          { text: '完整 52 篇图文知识库', link: '/content/', target: '_self' },
+          { text: '完整 53 篇图文知识库', link: '/content/', target: '_self' },
+          { text: '高维种草科学总纲（CEP×Lift）', link: '/content/overview/seeding-science-and-lift', target: '_self' },
           { text: '万牛会·种草实训营 🔒', link: '/zhongcao/', target: '_self' },
           { text: '双平台实证与权重对照', link: '/content/overview/dual-platform-science', target: '_self' },
           { text: '一页速查卡', link: '/content/overview/quick-card', target: '_self' },
@@ -833,13 +834,14 @@ export default defineConfig({
         },
       ],
 
-      // === 内容营销科学体系（52 篇全量侧边栏） ===
+      // === 内容营销科学体系（53 篇全量侧边栏） ===
       '/content/': [
         {
-          text: '导览与总览',
+          text: '总览与双平台实证',
           collapsed: false,
           items: [
             { text: '知识库首页', link: '/content/' },
+            { text: '高维种草科学总纲（CEP × JTBD × Lift）', link: '/content/overview/seeding-science-and-lift' },
             { text: '双平台算法机制与要素权重对照（抖音×小红书）', link: '/content/overview/dual-platform-science' },
             { text: '一页速查卡', link: '/content/overview/quick-card' },
             { text: '体系全貌', link: '/content/overview/system-map' },
@@ -943,13 +945,14 @@ export default defineConfig({
         },
       ],
 
-      // === 种草实训 · 小马宋 × 万牛会 2026 独立加密专栏（9 篇全量侧边栏） ===
+      // === 种草实训 · 小马宋 × 万牛会 2026 独立加密专栏（10 篇全量侧边栏） ===
       '/zhongcao/': [
         {
           text: '总览与 866 页原版 PPT 图库',
           collapsed: false,
           items: [
             { text: '总纲导览（两天 4 场全实录）', link: '/zhongcao/' },
+            { text: '第 0 讲 · 高维种草科学与总控导读', link: '/zhongcao/d0-scientific-seeding-framework' },
             { text: '866 页全量原版 PPT 截屏图库', link: '/zhongcao/slides-archive' },
           ],
         },

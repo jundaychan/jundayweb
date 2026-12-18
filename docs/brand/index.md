@@ -248,9 +248,9 @@ description: Junday 品牌研究专栏总览：解构消费品商业底层四流
 <a class="jd-backlink-chip" href="/strategy/stock-market-growth"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">存量市场二次增长：人货场重构与零售商底层思维</span></a>
 <a class="jd-backlink-chip" href="/content/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学 · 知识库总览</span></a>
 <a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
+<a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-org/consumer-company-blueprint"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">落地消费品公司蓝图：20 人小团队怎么用这套工具哲学干出 200 人的战斗力？</span></a>
-<a class="jd-backlink-chip" href="/ai-org/crossborder-ecom-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">跨境电商 AI 全链路实操与分钱手册：VOC、GEO、投流防坑与工作流版税</span></a>
 </div>
 </div>
 </div>

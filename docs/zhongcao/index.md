@@ -1,6 +1,6 @@
 ---
 title: 小马宋 × 万牛会 · 2026 小红书卖货与种草实训营
-description: 独立私享加密专栏：12.35 小时全程实录（10.4 万字口述重编）+ 866 页全量高清智能裁屏 PPT + 14 张原创体系 SVG 图解，完整交付 7 篇小红书战略、官号、SEO、矩阵、风控、GEO 与中台实操手册。
+description: 独立私享加密专栏（共 10 篇）：进营必读「第 0 讲 · 高维种草科学总控导读」+ 12.35 小时全程实录（10.4 万字口述重编，7 篇核心实训手册）+ 866 页全量高清智能裁屏 PPT + 16 张原创体系 SVG 图解与 4 张 R2 概念图。
 search: false
 ---
 
@@ -9,7 +9,7 @@ search: false
 <div class="jd-zc-hero">
 <div class="jd-zc-kicker">PRIVATE TRAINING ARCHIVE · 独立加密实训专栏</div>
 <h2 class="jd-zc-hero-title">小马宋 × 万牛会 · 两天 4 场全实录深度重编</h2>
-<p class="jd-zc-hero-desc">把两天 <strong>12.35 小时</strong>原声实录（<strong>10.4 万字</strong>一手口述）与现场 <strong>866 页</strong>高清智能裁屏 PPT 彻底消化、去噪、重构，全部翻译为<strong>老板听得懂的大白话 + 团队拿走就能照抄的 SOP</strong>，配齐 <strong>14 张原创体系架构图解</strong>与 <strong>164 帧精选现场原图</strong>，再附全量 866 页可检索原版 PPT 档案库。</p>
+<p class="jd-zc-hero-desc">先用<strong>「第 0 讲 · 高维种草科学总控导读」</strong>给团队装上四吸三弃科学免疫系统，再把两天 <strong>12.35 小时</strong>原声实录（<strong>10.4 万字</strong>一手口述）与现场 <strong>866 页</strong>高清智能裁屏 PPT 彻底消化、去噪、重构，全部翻译为<strong>老板听得懂的大白话 + 团队拿走就能照抄的 SOP</strong>，配齐 <strong>16 张原创体系架构图解</strong>、<strong>4 张高维概念图</strong>与 <strong>164 帧精选现场原图</strong>，再附全量 866 页可检索原版 PPT 档案库（专栏共计 <strong>10 篇</strong>）。</p>
 <div class="jd-zc-privacy-banner">
 <span class="jd-zc-lock-tag">独立边缘加密</span>
 <span>本专栏启用独立边缘密码门控（与主站其他私享专栏完全权限隔离，不进入公开搜索索引，不向搜索引擎或 AI 爬虫开放）。阅读完毕可随时在文末点击<strong>「锁定退出」</strong>立即清除授权凭证。</span>
@@ -18,7 +18,7 @@ search: false
 <div class="jd-zc-kpi-card"><div class="jd-zc-kpi-val">12.35h</div><div class="jd-zc-kpi-label">两天 4 场完整实录</div></div>
 <div class="jd-zc-kpi-card"><div class="jd-zc-kpi-val">10.4万+</div><div class="jd-zc-kpi-label">一手口述转写重编</div></div>
 <div class="jd-zc-kpi-card"><div class="jd-zc-kpi-val">866 页</div><div class="jd-zc-kpi-label">全量高清智能裁屏 PPT</div></div>
-<div class="jd-zc-kpi-card"><div class="jd-zc-kpi-val">7 篇 + 14 图</div><div class="jd-zc-kpi-label">核心手册 × 原创体系图解</div></div>
+<div class="jd-zc-kpi-card"><div class="jd-zc-kpi-val">10 篇 + 16 图</div><div class="jd-zc-kpi-label">第 0 讲导读 + 7 实录 + 全景档案</div></div>
 </div>
 </div>
 
@@ -57,9 +57,20 @@ search: false
 
 ---
 
-## 两天 4 场 · 7 篇核心实训手册导航路线图
+## 进营总控路线图 · 专栏 10 篇全览（强烈建议从第 0 讲开读）
 
-建议按时间轴从 Day 1 上午顺序通读；若团队已处于执行卡点，可直接跳至对应模块查阅 SOP 与现场原图。
+建议先读置顶必读的<strong>「第 0 讲（总控导读）」</strong>建立科学免疫系统，再按时间轴从 Day 1 上午顺序通读 7 篇现场实录；若团队已处于执行卡点，可直接跳至对应模块查阅 SOP 与现场原图。
+
+### 进营必读 · 第 0 讲（总控导读 × 高维种草科学免疫系统）
+
+<div class="jd-zc-hub-grid">
+<a class="jd-zc-hub-card" href="/zhongcao/d0-scientific-seeding-framework" style="grid-column:1 / -1;border-color:rgba(184,74,57,0.45);">
+<div class="jd-zc-hub-top"><span class="jd-zc-hub-badge">PRE-READ · 进营必读置顶推荐</span><span class="jd-zc-hub-meta">4 张 R2 概念图 · 2 张原创公式图解</span></div>
+<div class="jd-zc-hub-title">第 0 讲（总控导读）· 透视万牛会与高维种草科学：四大公式、CEP 入口与三明治打法</div>
+<p class="jd-zc-hub-desc">点开 10.4 万字实录前的解毒总开关：先划清「真种草（造增量）」与「截流拔草（抢存量）」物种分水岭，明确万牛会实训里的 4 颗必吸实战真金与 3 个必弃灰产红线，系统讲透 CEPs 品类入口、JTBD 四力公式、品效双轨、人群反漏斗 × TI × Lift 增量闭环，以及 AI 精悍团队「高维降维三明治缝合 SOP」。</p>
+<span class="jd-zc-hub-cta">先读第 0 讲总控导读 →</span>
+</a>
+</div>
 
 ### Day 1 · 底层认知、官号跃迁、郑州帮反逻辑与 SEO 笔记工业化
 

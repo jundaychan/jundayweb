@@ -331,9 +331,9 @@ description: 系统拆解零售自营商品管理的 9 项底层经营指标（�
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
 <a class="jd-backlink-chip" href="/content/growth/launch-media-kol"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品上市期媒体与 KOL 投放方法论：节奏、阶梯与转化闭环</span></a>
+<a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
 <a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
 <a class="jd-backlink-chip" href="/strategy/finance-and-control"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">财务与经营控制 · 成本真相、杜邦三轮、平衡计分卡与西蒙斯四杠杆</span></a>
-<a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
 </div>
 </div>
 </div>

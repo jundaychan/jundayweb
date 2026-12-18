@@ -1,18 +1,18 @@
 ---
 title: 内容营销科学 · 知识库总览
-description: 共 52 篇实证型内容工程知识库：把爆款拆解为「3 商业前提 × 6 核心因果杠杆 × 3 包装容器 + 3 必补开关」，打通抖音千川与小红书搜索双平台机制，用对照组 Lift 与控制变量 A/B 测新稳定拉高胜率。
+description: 共 53 篇实证型内容工程知识库：上接「高维种草科学总纲（CEP × JTBD × 反漏斗 × Lift 增量引擎）」，下把爆款拆解为「3 商业前提 × 6 核心因果杠杆 × 3 包装容器 + 3 必补开关」，打通抖音千川与小红书搜索双平台机制，用对照组 Lift 与控制变量 A/B 测新稳定拉高胜率。
 ---
 
 # 内容营销科学
 
 <div class="jd-boss-brief" style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
   <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>别再被「照做就能把爆款率拉到 80%」的课程鸡汤忽悠了！一线抖音千川真实的跑量爆款率常年只有 3%–15%。</strong>这座 <strong>52 篇</strong>的知识库，干的不是教你算命赌奇迹，而是两件极务实的工程活：① 把整条内容拆成<strong>叫得出名字的 14 个团队共识零件</strong>，按科学身份理清「3 个商业前提 × 6 大真因果杠杆 × 3 个包装容器 + 3 个必补后端开关」；② 用<strong>对照组统计（看提升度 Lift）+ 控制变量小额实投</strong>，稳定拉高团队胜率、压低试错成本，并明确标出<strong>抖音千川（被动赛马）与小红书（主动搜索 65%+）</strong>两套打法的死线。如果产品本身底盘还没算清，先走 [选品与爆品作战地图](/selection/) 守住不亏钱的底线；内容跑出流量后，再用 [品牌定位与长期资产](/brand/) 沉淀溢价、用 [战略研究与盈利算账](/strategy/) 管住净利盘。</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>别再被「照做就能把爆款率拉到 80%」的课程鸡汤忽悠了！一线抖音千川真实的跑量爆款率常年只有 3%–15%。</strong>这座 <strong>53 篇</strong>的知识库，干的不是教你算命赌奇迹，而是三件极务实的工程活：① 先立 <a href="/content/overview/seeding-science-and-lift">高维种草科学总纲</a>，划清“存量截流拔草”与“增量心智种草”的分水岭，用 CEPs × JTBD × 品效双轨 × 反漏斗 Lift 搭好顶层操作系统；② 把整条内容拆成<strong>叫得出名字的 14 个团队共识零件</strong>，按科学身份理清「3 个商业前提 × 6 大真因果杠杆 × 3 个包装容器 + 3 个必补后端开关」；③ 用<strong>对照组统计（看提升度 Lift）+ 控制变量小额实投</strong>，稳定拉高团队胜率、压低试错成本，并明确标出<strong>抖音千川（被动赛马）与小红书（主动搜索 65%+）</strong>两套打法的死线。如果产品本身底盘还没算清，先走 <a href="/selection/">选品与爆品作战地图</a> 守住不亏钱的底线；内容跑出流量后，再用 <a href="/brand/">品牌定位与长期资产</a> 沉淀溢价、用 <a href="/strategy/">战略研究与盈利算账</a> 管住净利盘。</div>
 </div>
 
 <div style="margin:24px 0;padding:22px 20px 18px;border-radius:16px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
   <svg viewBox="0 0 820 236" role="img" aria-label="内容营销科学三句真言与实证漏斗全景" style="width:100%;height:auto;display:block;font-family:var(--jd-font-sans),sans-serif;">
-    <text x="410" y="24" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5" font-weight="600" letter-spacing="2.4" font-family="var(--jd-font-mono),monospace">CONTENT MARKETING SCIENCE · 52 篇双平台实证内容工程</text>
+    <text x="410" y="24" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11.5" font-weight="600" letter-spacing="2.4" font-family="var(--jd-font-mono),monospace">CONTENT MARKETING SCIENCE · 53 篇双平台实证与高维种草工程</text>
     <rect x="20" y="42" width="246" height="96" rx="12" fill="var(--jd-accent-soft)" stroke="var(--jd-accent)" stroke-width="1.2" stroke-opacity="0.55" />
     <text x="40" y="68" fill="var(--jd-accent)" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01 · DECOMPOSE</text>
     <text x="40" y="96" fill="var(--vp-c-text-1)" font-size="21" font-weight="700" font-family="var(--jd-font-serif),serif">内容要素化</text>
@@ -31,7 +31,7 @@ description: 共 52 篇实证型内容工程知识库：把爆款拆解为「3 �
     <text x="574" y="120" fill="var(--vp-c-text-2)" font-size="12.5">双平台适配 + 组合裂变 + 交付净利闭环</text>
     <rect x="20" y="156" width="780" height="62" rx="10" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-divider)" stroke-width="1" />
     <text x="410" y="182" text-anchor="middle" fill="var(--vp-c-text-1)" font-size="14.5" font-weight="700" font-family="var(--jd-font-mono),monospace">真实漏斗净产出 = 曝光 × 3s 停留 × 点击 CTR × 中段留存 × 转化 CVR × (1 − 退货率)</text>
-    <text x="410" y="204" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12">双平台算法边界 · 三层因果分级 · 14 共识要素 + 3 必补开关 · 36 项实战工具 · 52 篇完整体系</text>
+    <text x="410" y="204" text-anchor="middle" fill="var(--vp-c-text-2)" font-size="12">高维种草科学总纲 · 双平台算法边界 · 三层因果分级 · 14 共识要素 + 3 必补开关 · 53 篇完整体系</text>
   </svg>
 </div>
 
@@ -56,7 +56,7 @@ description: 共 52 篇实证型内容工程知识库：把爆款拆解为「3 �
 
 ---
 
-## 一、全站八大篇章导航（共 52 篇）
+## 一、全站八大篇章导航（共 53 篇）
 
 整座知识库按「<strong>双平台边界与总览 → 实证思维与三大模型 → 14 要素精讲 → 生产测新流程 → AI 提效 → 跨类目真实投放案例</strong>」组织，点击任意链接即可直达。
 
@@ -66,6 +66,7 @@ description: 共 52 篇实证型内容工程知识库：把爆款拆解为「3 �
     <div style="font-family:var(--jd-font-serif);font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">双平台机制与基准字典</div>
     <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.6;margin-bottom:12px;">先看清抖音千川 vs 小红书搜索的算法死线，再拿一页贴墙速查卡、统一字典与 20 对边界裁决表。</div>
     <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;">
+      <a href="/content/overview/seeding-science-and-lift">高维种草科学总纲 ★</a> ·
       <a href="/content/overview/dual-platform-science">双平台算法与权重 ★</a> ·
       <a href="/content/overview/quick-card">一页速查卡</a> ·
       <a href="/content/overview/system-map">体系全貌</a> ·
@@ -178,10 +179,11 @@ description: 共 52 篇实证型内容工程知识库：把爆款拆解为「3 �
 
 ### 路线 1：先把整套实证骨架搞明白（约 2 小时）
 适合创始人、内容负责人或刚接入体系的成员：
-1. **[双平台算法机制与要素权重对照](/content/overview/dual-platform-science)** → 先划清抖音千川和小红书搜索的底层边界，不犯跨平台照搬的低级错误
-2. [核心概述与体系全貌](/content/overview/system-map) → [为什么要做内容科学](/content/foundations/why-science) → [什么是要素](/content/foundations/what-is-element) → [专项思维](/content/foundations/specialized-thinking)
-3. [要素金字塔 2.0](/content/foundations/pyramid-model) → [外壳内核模型](/content/foundations/shell-core-model) → [要素乘法模型](/content/foundations/multiplication-model)
-4. [要素字典](/content/overview/dictionary) → **[要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)** → [一页速查卡](/content/overview/quick-card)
+1. **[高维种草科学总纲：CEP × JTBD × 反漏斗 × Lift 增量引擎](/content/overview/seeding-science-and-lift)** → 先从顶层划清「存量截流拔草」与「增量心智种草」，打通四大底层公式与三明治作战 SOP
+2. **[双平台算法机制与要素权重对照](/content/overview/dual-platform-science)** → 划清抖音千川和小红书搜索的底层边界，不犯跨平台照搬的低级错误
+3. [核心概述与体系全貌](/content/overview/system-map) → [为什么要做内容科学](/content/foundations/why-science) → [什么是要素](/content/foundations/what-is-element) → [专项思维](/content/foundations/specialized-thinking)
+4. [要素金字塔 2.0](/content/foundations/pyramid-model) → [外壳内核模型](/content/foundations/shell-core-model) → [要素乘法模型](/content/foundations/multiplication-model)
+5. [要素字典](/content/overview/dictionary) → **[要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)** → [一页速查卡](/content/overview/quick-card)
 
 ::: warning 必读提醒：14 要素只是词典，不是跨平台万能定律
 传统分层里的「全局 / 脚本 / 视觉」划分的是<strong>做专项拆片时的入口通道</strong>，而不是每个要素的科学身份或物理归属；同时，14 要素原生面向<strong>抖音千川付费信息流</strong>，拿去小红书必须叠加封面 OCR、前 10 字搜索词与评论区承接。动手前请先读通 [双平台算法机制与要素权重对照](/content/overview/dual-platform-science) 与 [要素的跨层性与二维矩阵](/content/elements/cross-layer-matrix)。
@@ -221,12 +223,12 @@ description: 共 52 篇实证型内容工程知识库：把爆款拆解为「3 �
 <a class="jd-backlink-chip" href="/brand/"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">品牌研究总览 · 从流量爆品到长期品牌资产的跃迁</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>
 <a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
+<a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/content/overview/dual-platform-science"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">双平台算法机制与要素权重对照：抖音千川 × 小红书搜索</span></a>
 <a class="jd-backlink-chip" href="/content/overview/quick-card"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">一页速查卡</span></a>
 <a class="jd-backlink-chip" href="/content/overview/system-map"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">核心概述与体系全貌</span></a>
 <a class="jd-backlink-chip" href="/content/overview/dictionary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">要素字典 v1</span></a>
-<a class="jd-backlink-chip" href="/content/overview/boundaries"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">20 对易混要素边界裁决表</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
@@ -242,8 +244,8 @@ description: 共 52 篇实证型内容工程知识库：把爆款拆解为「3 �
 <a class="jd-backlink-chip" href="/ecommerce/growth"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">爆款裂变与获客：消费品业务的 AI 放大器</span></a>
 <a class="jd-backlink-chip" href="/content/cases/"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">类目实战总览与跨类目要素借鉴</span></a>
 <a class="jd-backlink-chip" href="/content/growth/launch-media-kol"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">新品上市期媒体与 KOL 投放方法论：节奏、阶梯与转化闭环</span></a>
+<a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
 <a class="jd-backlink-chip" href="/content/playbook/advanced-pitfalls"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高阶反直觉技巧与 48 条避坑清单</span></a>
-<a class="jd-backlink-chip" href="/content/playbook/glossary"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容科学核心词典（三层因果精简版）</span></a>
 </div>
 </div>
 </div>

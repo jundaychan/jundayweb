@@ -1289,7 +1289,7 @@ onUnmounted(() => {
           <div class="gallery-master-banner">
             <div class="gallery-master-copy">
               <span class="gallery-master-kicker">MASTER PLAYBOOK · 公开免密</span>
-              <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、185 篇手册与 137 张概念图串成一条不能颠倒的 7 步实战线。</span>
+              <span class="gallery-master-text">不知道从哪一个支柱开始读？先用 5 分钟把 6 大支柱、186 篇手册与 141 张概念图串成一条不能颠倒的 7 步实战线。</span>
             </div>
             <a href="/methodology" class="gallery-master-cta" rel="external" target="_self">
               <span>一页看透：7 步全景方法论</span>
@@ -1750,7 +1750,7 @@ onUnmounted(() => {
                   </svg>
                   <span>14 要素内容科学</span>
                 </a>
-                与 52 篇图文手册建立可拆解、可归因的科学表达产能；在 <strong>06 品牌研究</strong> 专栏，我沉淀了
+                与 53 篇图文手册建立可拆解、可归因的科学表达产能；在 <strong>06 品牌研究</strong> 专栏，我沉淀了
                 <button
                   type="button"
                   class="inline-badge"
@@ -2192,7 +2192,7 @@ onUnmounted(() => {
                     class="side-asset-chip is-btn"
                     @click="navigateSecondary('/content/')"
                   >
-                    52 篇图文知识库 ↗
+                    53 篇图文知识库 ↗
                   </button>
                   <button
                     type="button"

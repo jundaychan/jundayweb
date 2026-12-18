@@ -72,7 +72,7 @@ search: false
     <text x="38" y="90" fill="var(--vp-c-text-1)" font-size="16" font-weight="700" font-family="var(--jd-font-serif),serif">品类入口记忆公式（CEPs）</text>
     <rect x="38" y="102" width="362" height="32" rx="6" fill="var(--vp-c-bg-elv)" stroke="rgba(184,74,57,0.35)" />
     <text x="219" y="122" text-anchor="middle" fill="#B84A39" font-size="12" font-weight="700">心智显著性 = 品类入口宽度（CEPs 数）× 记忆联结强度</text>
-    <text x="38" y="155" fill="var(--vp-c-text-2)" font-size="11.5">大白话：别只喊品牌名，把货焊死在具体生活瞬间（出差安检/明天见客户）</text>
+    <text x="38" y="155" fill="var(--vp-c-text-2)" font-size="11.2">大白话：别只喊品牌名，把货焊死在生活瞬间（出差安检/见客户）</text>
     <text x="38" y="173" fill="var(--vp-c-text-3)" font-size="11">动作红线：一帖只死磕 1 个高频 CEP，拒绝贪多失焦</text>
     <path d="M422 113 L438 113" stroke="var(--vp-c-text-3)" stroke-width="1.8" />
     <polygon points="436,108 444,113 436,118" fill="var(--vp-c-text-3)" />
@@ -95,11 +95,11 @@ search: false
     <path d="M440 283 L424 283" stroke="var(--vp-c-text-3)" stroke-width="1.8" />
     <polygon points="426,278 418,283 426,288" fill="var(--vp-c-text-3)" />
     <rect x="444" y="210" width="396" height="146" rx="12" fill="var(--vp-c-bg-soft)" stroke="#7A5C43" stroke-width="1.4" />
-    <text x="462" y="233" fill="#7A5C43" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">FORMULA 03 · 解决「钱怎么配才能长红不熄火」</text>
+    <text x="462" y="233" fill="#B88456" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">FORMULA 03 · 解决「钱怎么配才能长红不熄火」</text>
     <text x="462" y="258" fill="var(--vp-c-text-1)" font-size="16" font-weight="700" font-family="var(--jd-font-serif),serif">循证营销品效双轨公式（Binet &amp; Field）</text>
-    <rect x="462" y="270" width="360" height="44" rx="6" fill="var(--vp-c-bg-elv)" stroke="rgba(122,92,67,0.4)" />
-    <text x="642" y="288" text-anchor="middle" fill="#7A5C43" font-size="11.5" font-weight="700">可持续总增长 = 短期销售激活（高 ROI 收割现存需求）</text>
-    <text x="642" y="306" text-anchor="middle" fill="#7A5C43" font-size="11.5" font-weight="700">＋ 长期心智建设（独特资产 DBA 拉高自然搜与溢价）</text>
+    <rect x="462" y="270" width="360" height="44" rx="6" fill="var(--vp-c-bg-elv)" stroke="rgba(184,132,86,0.45)" />
+    <text x="642" y="288" text-anchor="middle" fill="#B88456" font-size="11.5" font-weight="700">可持续总增长 = 短期销售激活（高 ROI 收割现存需求）</text>
+    <text x="642" y="306" text-anchor="middle" fill="#B88456" font-size="11.5" font-weight="700">＋ 长期心智建设（独特资产 DBA 拉高自然搜与溢价）</text>
     <text x="462" y="335" fill="var(--vp-c-text-2)" font-size="11.5">大白话：0→1 冷启动 80/20 活命，1→10 放量切 60/40 筑护城河</text>
     <text x="430" y="378" text-anchor="middle" fill="var(--vp-c-text-3)" font-size="11">闭环逻辑：找准生活触发入口（F1）→ 算清推拉与拆焦虑（F2）→ 动态调仓品效预算（F3）→ 对照组实测净增量反哺下一轮（F4）</text>
   </svg>

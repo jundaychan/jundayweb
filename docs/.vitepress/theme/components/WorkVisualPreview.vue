@@ -160,7 +160,7 @@ const consumerChecks = [
           <div class="cs-title">内容营销科学拆解仪表盘</div>
         </div>
         <div class="cs-badge-box">
-          <div class="cs-badge-top">52 篇 · 双平台实证</div>
+          <div class="cs-badge-top">53 篇 · 双平台实证</div>
           <span class="cs-badge-sub">S×S×S · PRIVATE</span>
         </div>
       </div>
