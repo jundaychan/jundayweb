@@ -7,8 +7,20 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
   <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>选品根本不是找“绝对好用”的神仙货，而是挑一件“路过 100 个人、尽量多的人刚好愿意掏钱”的高概率货。</strong> 在营销 4P 里，<strong>产品是地基，定价决定你最多能赚多少（提价 1% 能让利润涨 11%），渠道和投流全是花钱的无底洞</strong>。立项前先过四道关：<strong>① 顾客遇到这事脑子里排前三是它吗（01 替代性）；② 用完还会不会接着买（02 复购率 / V6 硬门控）；③ 家里有了一件还会不会再买第二件（03 叠加性）；④ 是不是家家都有了（04 普及度）</strong>。要是第一关就踩进冷门伪需求，再便宜、颜值再高，30 秒内直接毙掉！</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>选品根本不是找“绝对好用”的神仙货，而是挑一件“路过 100 个人、尽量多的人刚好愿意掏钱”的高概率货。</strong> 在营销 4P 里，<strong>产品是地基，定价决定你最多能赚多少（提价 1% 能让利润涨 11%），渠道和投流全是花钱的无底洞</strong>。立项前先过四道关：<strong>① 顾客遇到这事脑子里排前三是它吗（01 替代性）；② 用完还会不会接着买（02 复购率，没复购则必须过首单暴利现金牛线）；③ 家里有了一件还会不会再买第二件（03 叠加性）；④ 是不是家家都有了（04 普及度）</strong>。注意：<strong>00–23 要素是一线查漏补缺的业务排雷词典，真正算总分时交由 <a href="/selection/v3-orthogonal-engine" style="color:#B84A39;font-weight:700;text-decoration:underline;">V3.0 正交实证选品引擎</a> 无损收敛进 6 大正交主因子</strong>，消除重复计分！</div>
 </div>
+
+<div style="margin:18px 0 22px;padding:16px 18px;border-radius:12px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
+  <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.08em;color:#2F6F5B;">V3.0 衔接导读 · 从 23 要素业务排雷词典到 6 大正交主因子</div>
+  <div style="margin-top:6px;font-size:13.8px;line-height:1.72;color:var(--vp-c-text-2);">很多读者问：“既然 V3.0 改成 6 大正交主因子算总分了，还要不要学 00–23 要素？”<strong>必须学！</strong> 23 要素是跑工厂、看竞品、扒差评时最趁手的<strong>一线排雷词典</strong>（每一项分值都在 <a href="/product-selection" style="color:#B84A39;font-weight:700;text-decoration:underline;">V3.0 体检台</a> 完整透明展示），但在最终算总分时，引擎把 23 项无损映射进互不重叠的 <strong>P1–P6 六大正交主因子</strong>，防止同一个优点被重复加分。本篇 01–04 对应的主因子归属如下（完整公式见 <a href="/selection/v3-orthogonal-engine" style="color:#B84A39;font-weight:700;text-decoration:underline;">V3.0 正交实证引擎总纲</a>）：</div>
+</div>
+
+| 23 要素模块 | 对应要素编号 | 无损收敛至 V3.0 正交主因子 | 主因子权重 | 排雷词典分工与 V3.0 结算口径 |
+| --- | --- | --- | ---: | --- |
+| <strong>模块一（本篇）</strong> | <code>01 替代性</code>、<code>04 普及度</code>（+<code>22</code>） | <strong>P1 · 有效盘子与起盘速度</strong> | <strong>18%</strong> | 查是不是决策主干、渗透甜区（20%–50%）；V3.0 剔除 04 与 22 的增速重复，并补入新店起盘月数 <code>breakoutMonths</code> |
+| <strong>模块一（本篇）</strong> | <code>02 复购率</code>、<code>03 叠加性</code>（+<code>15</code>、<code>23</code>） | <strong>P3 · 单客真金盈利效率（双路线）</strong> | <strong>24%</strong> | <strong>第一权重！</strong>走路线一（LTV 复利）看 02/03 滚雪球；真耐用品走路线二（首单暴利现金牛）免编假复购 |
+| <strong>模块二&amp;三</strong> | <code>06</code>、<code>10</code>（+<code>20</code>） / <code>05</code>、<code>08</code>、<code>11</code>（+<code>21</code>） | <strong>P4 视觉转化（18%）</strong> / <strong>P5 履约低摩擦（12%）</strong> | <strong>30%</strong> | 视觉全局只计 1 次，P5 引入真实退货率非线性重罚与 21 客单痛点分段 |
+| <strong>模块四&amp;五</strong> | <code>14</code> / <code>07</code>、<code>09</code>、<code>12</code>、<code>13</code>、<code>16</code>–<code>19</code> | <strong>P2 反内卷（16%）</strong> / <strong>P6 可守微壁垒（12%）</strong> | <strong>28%</strong> | CR3 全局只计 1 次；P6 采用离散客观查表与 09 倒 U 甜区，普货合规严卡 56–60 分 |
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/sel-thirteen-lessons.webp?v=2" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：选品 00–04：4P 赚钱底座与 5 级好卖梯队">
@@ -85,7 +97,7 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
     <rect x="294" y="42" width="526" height="330" rx="13" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" stroke-width="1.25" />
     <text x="557" y="66" text-anchor="middle" fill="#2F6F5B" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">01–04 · 5 级好卖排行榜（从最稳赚钱到直接劝退）</text>
     <rect x="312" y="80" width="490" height="48" rx="9" fill="rgba(47,111,91,0.14)" stroke="#2F6F5B" stroke-width="1.35" />
-    <text x="328" y="100" fill="#2F6F5B" font-size="12" font-weight="700">第一档（最稳）：主流刚需 + 用完必买（02 复购 · V6 必过）</text>
+    <text x="328" y="100" fill="#2F6F5B" font-size="12" font-weight="700">第一档（最稳）：主流刚需 + 用完必买（02 复购 · 路线一主线）</text>
     <text x="328" y="118" fill="var(--vp-c-text-2)" font-size="11">纸巾/洗面奶/猫砂：绑死日常习惯 + 60天内用完，到期必补货</text>
     <rect x="312" y="136" width="490" height="48" rx="9" fill="rgba(47,111,91,0.08)" stroke="#2F6F5B" stroke-opacity="0.55" />
     <text x="328" y="156" fill="#2F6F5B" font-size="12" font-weight="700">第二档（次稳）：主流刚需 + 低复购 + 爱买多件（03 叠加）</text>
@@ -153,9 +165,9 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 
 ---
 
-## 三、02 复购率：用完还会不会接着买？（V6 硬门控）
+## 三、02 复购率：用完还会不会接着买？（V3.0 路线一核心 × 双路线分流）
 
-<strong>说人话就是：你卖的东西，顾客用完还会不会回头接着买？</strong> 比如洗面奶 2 个月挤空了必复购、猫砂一个月倒光了必补货，但买个指甲剪能用 5 年——小团队千万别碰一锤子买卖，每次都得花大钱重新买新客，迟早被投流费活活拖死。
+<strong>说人话就是：你卖的东西，顾客用完还会不会回头接着买？</strong> 比如洗面奶 2 个月挤空了必复购、猫砂一个月倒光了必补货，但买个指甲剪能用 5 年——如果走薄利快消路线，一锤子买卖迟早被投流费活活拖死；不过在 <strong>V3.0 正交引擎</strong> 里，我们也正式纠偏了旧版“不管首单赚多少一律强求复购”的一刀切——<strong>消耗品走「路线一 LTV 复利」，高毛利真耐用品走「路线二首单暴利现金牛」</strong>（详见 [V3.0 双路线现金流模式](/selection/v3-orthogonal-engine)）。
 
 判断一个货复购高不高，记住这一条死链条：<strong>复购快不快，看它用完得快不快（损耗速度）；用完得快不快，看顾客是不是养成习惯天天用。</strong>
 
@@ -178,7 +190,7 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 | <strong>广告往哪投</strong> | 适合抖音、小红书到处刷脸，看到就顺手买了 | 顾客平时不买，先提前种草，核心是在<strong>搜索框里拦截</strong>（他搜“对开门冰箱”时你排第一） |
 | <strong>啥时候入局</strong> | 成长期抢新客，成熟期靠好体验和私域照样能抢饭吃 | <strong>必须趁成长期进场</strong>，成熟了新牌子几乎挤不进去 |
 
-### 3. 四条复购实操铁律（含 V6 红牌门控）
+### 3. 四条复购实操铁律（对齐 V3.0 双路线免注水口径）
 
 1. <strong>你牌子的复购，永远超不过整个品类的复购</strong>：打个比方，一个人一年上班 200 天，有 150 天打车（品类复购 75%），其中 100 天用滴滴（品牌复购 50%）。选品先看<strong>大品类本身是不是常买</strong>，经营再想办法让老客尽量认准你家。
 2. <strong>同样是买房，有钱人其实是“高频客”</strong>：老烟枪一天一包，轻度的一周一包；买几千万豪宅的大佬一生会买好几套，所以豪宅反而不敢糊弄交付，刚需盘倒容易瞎吹。
@@ -186,7 +198,7 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
    - <strong>高频当低频卖</strong>：有些短视频白牌卖护手霜、身体乳，明知道大家同质化不回头，干脆猛投广告 + 便宜 + 夸张卖点卖一单赚一单，再拉进微信群卖便宜尾货；
    - <strong>低频硬变高频</strong>：把耐用品做成快消品——宜家把家具做便宜，搬家直接扔了换新；苹果靠新系统新配色让你两年换手机；快时尚让你一季换一批衣柜；
    - <strong>千万别全行业卷“大囤货”（交叉补贴反噬）</strong>：纸巾一买囤两箱、大牌面霜买一送一，短期能把对手挡在门外。可一旦全行业都学着“买 4 罐正装打包打骨折”，顾客一年不用再买，平时原价根本卖不动，618 和双 11 也跟着废了（更多促销门道看 [四种促销模型](/content/growth/four-promotion-models)）。
-4. <strong>V6 必复购红牌（小团队铁律）</strong>：在 [23 要素计算器](/product-selection) 里，只要备选品 <strong>02 复购打分低于 45 分（消耗周期超 200 天的一锤子猎奇货）</strong>，系统直接亮红牌封顶 55 分！小团队一定要尽量绑定 30–90 天用完的耗材，或者像净水器一样靠卖滤芯持续收钱。
+4. <strong>V3.0 双路线铁律（绝不再逼耐用品编假复购！）</strong>：在 [V3.0 选品体检台](/product-selection) 里，<strong>路线一（LTV 复利引擎）</strong>要求真实自然复购率 <code>≥ 25%</code>、12 个月单客真净利 <code>≥ ¥120</code> 且 <code>≤ 2</code> 单回本；如果本身是像轻宋锦马甲、悬空美容枕、深睡床笠这样的<strong>低复购真耐用品</strong>，千万别给自己硬编“复购配件”注水——老老实实填 10%–22% 真实裸复购，只要首单真净赚 <strong>≥ ¥35、净利率 ≥ 18%、投产安全倍数 <code>M_roi ≥ 1.35x</code>、市占 ≤ 5%</strong>，就能走<strong>路线二（首单暴利现金牛）</strong>堂堂正正拿 A 级！既没复购、首单又赚不到厚钱的猎奇品，照样被 G2 生死门一票拍死在 40 D。
 
 ---
 
@@ -258,10 +270,10 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 | 体检项 | 绿灯放心干 | 红灯马上停 | 系统怎么判 |
 | --- | --- | --- | --- |
 | <strong>00 概率与 4P 账</strong> | 从顾客烦心事倒推，算过单品容错率，定价留够了毛利 | 拿工厂公模尾货硬卖，指望拍条爆款视频救活烂货 | 立项大前提 |
-| <strong>🔴 01 替代性</strong> | 问 10 个真人，排进脑子里前 3 个常用办法；看清跨界对手 | 冷门细枝伪需求（第 5 档），得砸大钱教顾客怎么用 | <strong>一票否决红牌</strong> |
-| <strong>02 复购率</strong> | 绑死日常习惯 + 60 天内真用完，大品类本身常复购 | “想起来才用”的假高频、200 天以上才换的一锤子玩具 | <strong>V6 门控（&lt;45 封顶 55 分）</strong> |
-| <strong>03 叠加性</strong> | 复购不高但家里爱囤好几件，且能不断给“多买一件的新理由” | 把手链的叠加错算到手表头上（假叠加） | 第二档核心加分 |
-| <strong>04 普及度</strong> | 双低货还没普及 + 痛点扎心 + 价格和体积不劝退普通人 | 又低频又不叠加、还家家都有了，自己又没大牌破价力 | 第三/四档分水岭 |
+| <strong>🔴 01 替代性</strong> | 问 10 个真人，排进脑子里前 3 个常用办法；看清跨界对手 | 冷门细枝伪需求（第 5 档），得砸大钱教顾客怎么用 | <strong>P1 核心（非主干直扣 18 分）</strong> |
+| <strong>02 复购率</strong> | 路线一：绑死日常习惯 + 复购 ≥25% + LTV ≥¥120；路线二：耐用品首单真净赚 ≥¥35 &amp; ≥18% &amp; M_roi ≥1.35x | 既没有真复购，首单又薄利或 M_roi &lt; 1.0 投产倒挂 | <strong>P3 第一主因子 + G2 双路线真金门</strong> |
+| <strong>03 叠加性</strong> | 复购不高但家里爱囤好几件，且能不断给“多买一件的新理由” | 把手链的叠加错算到手表头上（假叠加） | <strong>P3 复利效率核心加分</strong> |
+| <strong>04 普及度</strong> | 渗透率落在 20%–50% 黄金甜区，或低普及痛点扎心且不劝退 | 又低频又不叠加、还家家都有了，自己又没大牌破价力 | <strong>P1 盘子甜区（已去 YoY 共线）</strong> |
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -307,10 +319,10 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-    <a href="/selection/" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：选品与爆品作战总地图</a>
+    <a href="/selection/v3-orthogonal-engine" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：00 · V3.0 正交实证选品引擎总纲</a>
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-    <a href="/product-selection" style="color:#C88A2E;font-weight:600;text-decoration:none;">去测 23 要素</a>
+    <a href="/product-selection" style="color:#C88A2E;font-weight:600;text-decoration:none;">去测 V3.0 引擎</a>
     <span style="color:var(--vp-c-divider);">|</span>
     <a href="/selection/traits-and-experience" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：模块二&amp;三 · 躲开库存配件雷，让顾客顺手又爽（05–12）→</a>
   </div>

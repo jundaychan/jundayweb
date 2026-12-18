@@ -7,7 +7,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
   <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>过完前面 00–04 只是拿到入场券，05–12 才是决定“会不会压死库存、广告打不打水漂、顾客买回家吃不吃灰”的真生死线。</strong> 前半段 05–08 专门揪出四种暗坑：<strong>过季卖不动压死货（05）、大家电瞎投短视频亏穿（06）、图新鲜买完就跑（07）、跟着别人屁股后面做的配件永远做不大（🔴 08 伴生品类）</strong>。后半段 09–12 教你怎么打磨体验：<strong>长得像熟东西但内核更好（09）→ 拍 3 秒画面一眼看懂（10）→ 顺着顾客老习惯来别硬改（🔴 11 相容性）→ 第一口就爽才撑得住长期复购（12）</strong>。</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>过完前面 00–04 只是拿到入场券，05–12 才是决定“会不会压死库存、广告打不打水漂、顾客买回家吃不吃灰”的真生死线。</strong> 前半段 05–08 专门揪出四种暗坑：<strong>过季卖不动压死货（05）、大家电瞎投短视频亏穿（06）、图新鲜买完就跑（07）、跟着别人屁股后面做的配件永远做不大（🔴 08 伴生品类）</strong>。后半段 09–12 教你怎么打磨体验：<strong>落进「旧刚需 × 新形态」倒 U 甜区（09）→ 拍 3–6 秒画面一眼看懂（10）→ 顺着顾客老习惯来别硬改（🔴 11 相容性）→ 第一口就爽才撑得住长期复购（12）</strong>。在 <a href="/selection/v3-orthogonal-engine" style="color:#B84A39;font-weight:700;text-decoration:underline;">V3.0 正交实证选品引擎</a> 中，本篇全部废除了拍脑袋的 0~1 主观滑块，统一升级为 <strong>11 组离散客观事实查表（Discrete Rubric Enums）</strong>，并无损收敛进 <strong>P4 视觉转化（18%）</strong>、<strong>P5 履约低摩擦（12%）</strong> 与 <strong>P6 可守微壁垒（12%）</strong>！</div>
 </div>
 
 <figure class="jd-concept-figure">
@@ -47,7 +47,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 | <strong>怎么投广告</strong> | 直接刺激当场下单 → <strong>天生适合抖音短视频、直播间、KOC 铺量，直接盯当天投产比 ROI</strong> | 提前种草混个脸熟 → <strong>靠小红书/内容提前占位，核心是在电商搜索框里守株待兔</strong>（顾客搜“对开门冰箱”时拦截） |
 | <strong>致命坑</strong> | 价格定太高，顾客一肉疼，当场就不冲动了 | <strong>拿抖音短视频考核“当天卖出去回本”去推高价沙发冰箱，十个死九个！</strong>（你看短视频大盘 Top 榜单几乎没有高价大家电） |
 
-> <strong>计算器里的加分大头</strong>：在 [23 要素计算器](/product-selection) 里，<strong>06 视觉抓眼神占了高达 8% 的权重，还挂钩最高 +5 分的视觉奖励</strong>。如果产品底盘没问题，只是现在“3 秒看不出好在哪”，直接去下半场翻 [6 秒视觉穿越与 MOT](/selection/visual-crossing-mot) 和 [视觉实验](/content/elements/e12-experiment)，提分最猛！
+> <strong>V3.0 离散查表与去共线升级</strong>：旧版引擎把视觉反差在 06/10/20 重复算了三次还加 +5 分造成虚胖；在 [V3.0 正交引擎体检台](/product-selection) 里，<strong>06 改用 <code>visualTier</code> 五档离散客观事实查表（纯代码黑盒 22 / 大路货 38 / 高颜值礼盒 78 / 3–6 秒前后反差 88 / 6 秒物理奇观 95）叠加实测 CTR 校准，并归入 P4 主因子（18% 权重）全局只计 1 次</strong>！如果产品底盘没问题，只是现在“6 秒看不出好在哪”，直接去下半场翻 [6 秒视觉穿越与 MOT](/selection/visual-crossing-mot) 和 [视觉实验](/content/elements/e12-experiment)，提分最猛！
 
 ### 3. 07 多样性：只认一家的铁粉 vs 见异思迁的尝鲜客
 
@@ -91,7 +91,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
     <text x="48" y="110" fill="var(--vp-c-text-2)" font-size="10.8">暖冬压死货 · 母婴永拉新</text>
     <text x="48" y="126" fill="var(--vp-c-text-2)" font-size="10.8">技术一换代老货变废铁</text>
     <rect x="230" y="72" width="182" height="68" rx="9" fill="var(--vp-c-bg-elv)" stroke="#2F6F5B" stroke-opacity="0.55" />
-    <text x="242" y="92" fill="#2F6F5B" font-size="12" font-weight="700">06 抓眼神（8%高权）</text>
+    <text x="242" y="92" fill="#2F6F5B" font-size="12" font-weight="700">06 视觉穿透（P4 查表）</text>
     <text x="242" y="110" fill="var(--vp-c-text-2)" font-size="10.8">刷到就买 → 投短视频</text>
     <text x="242" y="126" fill="var(--vp-c-text-2)" font-size="10.8">想好才买 → 投搜索拦截</text>
     <rect x="424" y="72" width="182" height="68" rx="9" fill="var(--vp-c-bg-elv)" stroke="#C88A2E" stroke-opacity="0.55" />
@@ -105,9 +105,9 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
     <rect x="20" y="170" width="444" height="222" rx="13" fill="var(--vp-c-bg-soft)" stroke="var(--vp-c-border)" stroke-width="1.2" />
     <text x="36" y="193" fill="#2F6F5B" font-size="11" font-weight="700" font-family="var(--jd-font-mono),monospace">模块三 · 09–11 让普通人买得下手（眼熟 → 看懂 → 顺手）</text>
     <rect x="36" y="206" width="194" height="72" rx="9" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
-    <text x="48" y="226" fill="#2F6F5B" font-size="12" font-weight="700">09 熟悉度（像熟人）</text>
-    <text x="48" y="244" fill="var(--vp-c-text-2)" font-size="10.8">最推半连续：熟外衣+新内核</text>
-    <text x="48" y="261" fill="var(--vp-c-text-2)" font-size="10.8">顾客觉得懂了就会关耳朵</text>
+    <text x="48" y="226" fill="#2F6F5B" font-size="12" font-weight="700">09 熟悉度（倒 U 甜区）</text>
+    <text x="48" y="244" fill="var(--vp-c-text-2)" font-size="10.8">旧刚需×新形态最高 92 分</text>
+    <text x="48" y="261" fill="var(--vp-c-text-2)" font-size="10.8">太陌生 42 · 太透明比价 62</text>
     <path d="M234 242 L248 242" stroke="#2F6F5B" stroke-width="1.8" />
     <polygon points="245,237 253,242 245,247" fill="#2F6F5B" />
     <rect x="254" y="206" width="194" height="72" rx="9" fill="var(--vp-c-bg-elv)" stroke="var(--vp-c-border)" />
@@ -149,15 +149,28 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 
 避开上面四大暗雷后，09–12 解决的是顾客从“看一眼”到“掏钱用完再买”的四步心理关。
 
-### 1. 09 熟悉度：太像被抄死，太怪没人懂，最好「熟外衣 + 新内核」
+### 1. 09 熟悉度：V3.0「倒 U 型甜区曲线」——太怪没人懂，太熟按元比价！
 
-<strong>说人话就是：顾客看第一眼，认不认得这是干嘛用的？</strong> 东西改得太小没区别，改得太离谱大家看不懂。按创新幅度分三档：
+<strong>说人话就是：顾客看第一眼，认不认得这是干嘛用的？</strong> 以前大家总有个误区，以为“顾客越熟悉越好”，旧版甚至把熟悉度按直线往高了打分——结果闹了大笑话：<strong>塑料袋生料包、普通抽纸、通用数据线人人熟悉到骨子里，顾客反手就按斤、按元跟全网比最低价，毛利直接卷穿！</strong>
 
-| 创新档位 | 说人话长啥样 | 风险有多大 | 身边真例子 |
-| --- | --- | --- | --- |
-| <strong>小修小补</strong>（连续性创新） | 换个颜色、换个壳，本质没变 | <strong>卷死在价格战！</strong>刚火起来就被大厂抄走，帮龙头做嫁衣 | 极简白色插线板刚出很惊艳，很快被抄平，赚最多的反而是老大哥<strong>公牛</strong> |
-| <strong>熟外衣 + 新内核</strong>（半连续创新 · <strong>最推荐！</strong>） | 看着像老熟人，里头藏着真升级 | 起步略小众，但教育成本极低、溢价空间大 | <strong>新能源电车</strong>（长得还是汽车）、<strong>瑞幸</strong>（披着咖啡皮的甜饮料）、<strong>霸王茶姬</strong>（升级奶茶）、<strong>折叠屏手机</strong> |
-| <strong>完全看不懂的新物种</strong>（不连续创新） | 长得跟老东西八竿子打不着 | <strong>99% 当先烈！</strong>还没教会市场，钱先烧光了 | 全透明概念手机；起个听不懂的“头皮修护精华”（换成直白的“防脱精华”立刻好卖） |
+所以在 [V3.0 正交实证引擎](/selection/v3-orthogonal-engine) 里，我们彻底废除了手动拉滑块，把 <code>09 认知熟悉度</code> 升级为<strong>「倒 U 型甜区离散查表（familiarityTier）」</strong>——左端太陌生烧死在教育费（42 分），右端太透明卷死在价格战（62 分），唯有中间的<strong>「旧刚需 × 新形态」半新甜区</strong>稳拿最高分（<strong>92 分</strong>）：
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/sel-v3-familiarity-inverted-u.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：09 认知熟悉度倒 U 型甜区曲线图解">
+    <img src="https://cdn.junday.net/concepts/sel-v3-familiarity-inverted-u.webp" alt="09 认知熟悉度倒 U 型甜区曲线图解：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 09 认知熟悉度倒 U 型甜区（V3.0 离散查表）</strong> — 太陌生烧死教育费（42 分），太透明按元比价（62 分），唯独“旧刚需 × 新形态”的半新甜区（92 分）既有秒懂认知又能拿高溢价。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/sel-v3-familiarity-inverted-u.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
+| V3.0 离散查表档位 | 确定性得分 | 说人话长啥样与商业风险 | 身边真例子 |
+| --- | ---: | --- | --- |
+| <strong>陌生新物种 · 重度教育</strong>（不连续创新） | <strong>42 分</strong> | 长得跟老东西八竿子打不着，看完 30 秒还不知道咋用——<strong>99% 当先烈</strong>，还没教会市场，30 万预算先烧光了 | 全透明概念手机；起个听不懂的“头皮修护精华”（换成直白的“防脱精华”立刻好卖） |
+| <strong>黄金倒 U 甜区 · 旧刚需 × 新形态</strong>（半连续创新 · <strong>最推荐！</strong>） | <strong>92 分</strong> | <strong>1 秒秒懂刚需痛点（省教育费），又带新鲜物理或交互溢价（躲比价战）！</strong> | <strong>新能源电车</strong>、<strong>瑞幸</strong>（披着咖啡皮的甜饮料）、<strong>霸王茶姬</strong>、<strong>15 天免煮愈光舱日历盒</strong>、<strong>悬空零压脸美容枕</strong> |
+| <strong>成熟品类明确升级款</strong>（强痛点微创新） | <strong>82 分</strong> | 老品类里清晰解决头号差评，具备可感知升级理由，能撑住中高端毛利 | <strong>A 类高密免整理深睡床笠</strong>、<strong>未碱化补镁生可可粉</strong>、<strong>折叠屏手机</strong> |
+| <strong>彻底透明大路货 · 极易比价</strong>（连续小修小补） | <strong>62 分</strong> | 换个颜色、换个壳，本质没变——<strong>卷死在价格战！</strong>刚火就被大厂抄平，用户直接按斤/按元比价 | 极简白色插线板刚出很惊艳，很快被抄平，赚最多的反而是老大哥<strong>公牛</strong>；传统塑料袋熬煮生料包 |
 
 这里还有一条极其残酷的人性真相——<strong>顾客一旦觉得“我大概懂了”，立刻就把耳朵关上了</strong>（行话叫“用户认知积累拐点”）：
 - <strong>所以老品类后来者极难超车</strong>：人家用惯了海飞丝、清扬，觉得够用了，根本懒得听你念 5 分钟啥叫新配方；
@@ -175,7 +188,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 
 <strong>三条一线实战提醒</strong>：
 - <strong>一句小学生都懂的带画面大白话</strong>：比如<strong>“充电五分钟，通话两小时”</strong>，绕开啥电压电流参数，普通人一秒听懂；
-- <strong>运费险和试吃装是双刃剑</strong>：女装送运费险、买大包零食送小包试吃（不好吃退大包），确实好出单，但<strong>退货率和来回快递费会蹭蹭暴涨</strong>！必须算进 [全口径成本账](/selection/seven-moats)，别傻傻跟着亏本送；
+- <strong>运费险和试吃装是双刃剑</strong>：女装送运费险、买大包零食送小包试吃（不好吃退大包），确实好出单，但<strong>退货率和来回快递费会蹭蹭暴涨</strong>！在 V3.0 引擎里，<code>10</code> 只测收货后几天能肉眼/体感验收（<code>experienceVerifyDays</code>，剔除与视觉和退货的共线性），而<strong>真实退货率已独立纳入 P5 主因子执行非线性重罚（退货 &gt;25% 显著扣分、&gt;40% 重锤到 17 分以下）</strong>，千万别傻傻跟着亏本送；
 - <strong>两类货天生干不过线下</strong>：① <strong>靠闻靠尝的货</strong>（高端香水、顶级食材），手机屏幕传不出香味，所以高端香氛拼命开线下店是对的；② <strong>买的是贵宾服务的货</strong>（奢侈品），纯电商给不了那种被捧着的仪式感。
 
 ### 3. 11 相容性：顺着老习惯来，千万别逼顾客改习惯（🔴 一票否决生命线）
@@ -207,7 +220,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 | <strong>3. 有益型</strong> | 当下没感觉 + 长期好 | 维生素、保健品、慢效抗老霜 | <strong>最容易吃三天就忘！</strong>必须人为加个“当下心理爽点”——比如 <strong>Pola 抗糖丸</strong>不催你天天吃，而是说“今天吃了火锅大鱼大肉，赶紧来一颗救救急”，立马变成超强心理安慰剂！ |
 | <strong>4. 淘汰型</strong> | 当下不爽 + 长期没用 | 难吃又没效果的烂货 | 趁早死心，必被淘汰 |
 
-<strong>补充提醒（卖潮玩、香氛、首饰、礼品的老板必看）</strong>：如果卖的不是纯功能货，而是靠好看好玩赚钱，多问自己三句：① 3 秒内能不能让人觉得“好看、解压、有仪式感”？② 摆桌上或送朋友，能不能帮他赚面子和谈资？③ 这类货流行一阵就过气，团队跟不跟得上不停出新款？
+<strong>补充提醒（V3.0 离散事实查表对照）</strong>：本篇 07、08、11、12 在 [V3.0 选品体检台](/product-selection) 里也全部告别了拍脑袋拉滑块，直接按客观事实选档：<strong>07 防换牌粘性</strong>（纯比价 45 / 习惯口味锁定 75 / 信任陪护与资产锁定 88）、<strong>08 产品独立性</strong>（强寄生 38 / 依赖平台 62 / 独立闭环 88 / 生态锚点 94）、<strong>11 生活相容性</strong>（严重排异社死 24 / 中度摩擦 64 / 零器具开袋即用 84 / 仪式感治愈 93）、<strong>12 消费利益象限</strong>（双弱 42 / 仅长期 66 / 仅即时 68 / 黄金双高 91）。如果卖潮玩、香氛、首饰、礼品，再多问自己三句：① 3 秒内能不能让人觉得“好看、解压、有仪式感”？② 摆桌上或送朋友，能不能帮他赚面子和谈资？③ 这类货流行一阵就过气，团队跟不跟得上不停出新款？
 
 ---
 
@@ -235,7 +248,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 | <strong>06 触发性</strong> | 主图/视频 3 秒一眼看懂，投流方式匹配 | 沙发冰箱硬投抖音信息流考核当天回本 | 大件转种草+搜索拦截；画面弱看 [视觉穿越](/selection/visual-crossing-mot) |
 | <strong>07 多样性</strong> | 分清是铁粉赛道还是尝鲜赛道，节奏匹配 | 把尝鲜首单当高复购，忘了持续推新成本 | 沉闷老品加调香/颜值拉新；铁粉赛道躲开大牌 |
 | <strong>🔴 08 独立性</strong> | 能自己单独用，或做场景里的核心大哥 | 做护发素/卸妆这类小弟配角，大哥还在缩水 | <strong>生命线红牌</strong>：第一款货别押上限锁死的配件 |
-| <strong>09 熟悉度</strong> | 熟外衣 + 新内核，3 秒认得出且看出更好 | 小修小补被龙头秒抄，或太怪烧光教育费 | 名字外观向熟品靠拢，借 [公域 IP 私有化](/selection/visual-crossing-mot) |
+| <strong>09 熟悉度</strong> | 落进倒 U 甜区（旧刚需 × 新形态 92 分 / 明确升级款 82 分） | 太陌生（42 分）烧光教育费，或透明大路货（62 分）按元比价 | 名字外观向熟品靠拢、内核做肉眼升级，借 [公域 IP 私有化](/selection/visual-crossing-mot) |
 | <strong>10 可体验性</strong> | 拍 10 秒视频演清区别，有句小学生秒懂大白话 | 只写枯燥参数，或瞎送运费险退货亏穿 | 造个物理小实验道具，重算退货真净利 |
 | <strong>🔴 11 相容性</strong> | 顺着老习惯即拿即用，或已本土改造 | 顾客用着别扭还砸广告强推 | <strong>生命线红牌</strong>：立刻停广告，换人群或改形态 |
 | <strong>12 利益结构</strong> | 当下爽 + 长期好，或给慢效货补了短期爽点 | 没体感又没情绪价值，买一次吃灰 | 补强第一口/第一次体感，绑进日常小场景 |
@@ -282,7 +295,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
     <a href="/selection/thirteen-lessons" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：模块一 · 买单概率、4P 赚钱账与 5 级好卖榜（00–04）</a>
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-    <a href="/product-selection" style="color:#C88A2E;font-weight:600;text-decoration:none;">去测 23 要素</a>
+    <a href="/product-selection" style="color:#C88A2E;font-weight:600;text-decoration:none;">去测 V3.0 引擎</a>
     <span style="color:var(--vp-c-divider);">|</span>
     <a href="/selection/seven-moats" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：模块四 · 七道真护城河与小团队算账底线（13–19）→</a>
   </div>

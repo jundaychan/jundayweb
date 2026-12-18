@@ -7,7 +7,7 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
   <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>前面 19 项看的是产品底盘和护城河，最后 4 项（20–23）决定你是顺着大风轻松赚钱，还是顶着狂风撞南墙。</strong> 刻进脑子四句大实话：① <strong>20 差别阈限（🔴 生命线）</strong>：顾客根本看不出你和同行有啥区别，就只能拼谁更便宜，千万别拿普通毛巾硬喊高价；② <strong>21 消费介入度</strong>：新品刚出来得让顾客多花点心思记住区别，老客的最高境界却是让他闭着眼无脑复购；③ <strong>22 风口与 V7 增速</strong>：判断行不行只看<strong>新客还在不在涨</strong>，近两年行业增速 <code>≤ 2%</code> 直接亮黄牌别硬挤；④ <strong>23 怎么定价（🔴 生命线）</strong>：定价跟你的成本没关系，只看顾客觉得值不值！小团队最赚钱的黄金位置是<strong>“总价不肉疼，但比同类贵一点”</strong>（轻决策 × 相对高端）。</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>前面 19 项看的是产品底盘和护城河，最后 4 项（20–23）决定你是顺着大风轻松赚钱，还是顶着狂风撞南墙。</strong> 刻进脑子四句 V3.0 大实话：① <strong>20 差别阈限</strong>：顾客分不出你和同行有啥区别就只能卷低价，别拿通货硬喊高价；② <strong>21 消费介入度 × 客单痛点分段</strong>：新品叫醒、老客闭眼复购，且 V3.0 按痛点紧迫度分段打分，绝不误杀 ¥150–¥800 强刚需好品；③ <strong>22 风口与新店起盘速度</strong>：既看新客增速，更看对标新店几个月能起盘（<code>breakoutMonths</code>）；④ <strong>23 定价与 G2 投产安全倍数门（M_roi）</strong>：废弃旧版“死卡 52% 毛利 + 一刀切强制必须复购”，改为以 <strong>投产安全倍数 <code>M_roi</code>（≥1.0x 生存 / ≥1.35x 健康 / &lt;1.0x 直接 40 D 死刑）</strong> 和 <strong>LTV 复利 vs 首单暴利现金牛双路线</strong> 为硬裁判（详参 <a href="/selection/v3-orthogonal-engine" style="color:#B84A39;font-weight:700;text-decoration:underline;">V3.0 正交实证引擎总纲</a>）！</div>
 </div>
 
 <figure class="jd-concept-figure">
@@ -85,6 +85,7 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 - <strong>大牌是怎么炼成的</strong>：前期一定得费劲把顾客叫醒（抬高介入度），让他花心思搞懂你跟别人哪儿不一样（比如记住某个精华的招牌成分），他才肯多花钱；<strong>可品牌的终极目的，是等他用满意后，把他的脑子重新哄睡（降回低介入）</strong>——用完直接搜你名字闭眼回购，连隔壁同行拍多牛的广告都懒得听！
 - <strong>纯靠低价拉新的死循环</strong>：一直靠 9.9 包邮刺激下单 → 顾客压根没记住你叫啥、有啥好 → 下回隔壁卖 8.9 扭头就跑 → 老板永远只能花钱买流量，停投即死。
 - <strong>直播间 3 分钟卖货铁律</strong>：时间太短，别让顾客动太多脑子！要么压在 <strong>150 元以内</strong>轻松下单，要么靠<strong>大牌名气</strong>省掉信任成本。要是“单价高 + 牌子没人听过 + 又不是马上急用”，就算找明星带货打折也卖不动（详解见 [直播电商选品](/selection/live-commerce-selection)）。
+- <strong>V3.0 纠偏 · 21 黄金客单 × 痛点紧迫度分段适配（不再误杀 ¥299–¥700 好品！）</strong>：旧版引擎看到客单高就死扣分，结果把 ¥299 愈光舱、¥369 轻宋锦马甲、¥280 海外 AI SaaS 全误伤了。在 [V3.0 选品体检台](/product-selection)（归入 P5 · 12% 权重）里，我们改为按痛点紧迫度分段：<strong>低于 ¥35 没获客缓冲垫一律封顶 52 分</strong>；<strong>强刚需 / 脆弱期应急 / B2B 生产力</strong>在 <strong>¥150–¥800</strong> 全程拿 <strong>80–90 高分</strong>；<strong>中度品质升级与礼赠</strong>在 <strong>¥79–¥399</strong> 甜区拿 <strong>84–91 高分</strong>；只有“弱痛点纯冲动 × 高客单（&gt; ¥450）”才会重扣至 50 分以下！
 
 ---
 
@@ -110,7 +111,7 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 | <strong>5. 熟透了（成熟期）</strong> | 家家都有、大牌垄断（普通洗发水、面膜、手动牙刷），只剩细分缝隙 | 挑大牌主流款，别瞎挑太偏门的货 | 别被“200 亿大盘”忽悠——90% 早有主了！只能切<strong>真疼的功效细分</strong>（氨基酸洁面、头皮专研洗发水），<strong>绝别做假细分</strong>（光换个香味的沐浴露） |
 | <strong>6. 走下坡（衰退期）</strong> | 被隔壁新物种干掉了（智能手机干掉数码相机），一旦开跌 <strong>1–2 年直接崩</strong> | 坚决不碰 | 赶紧撤退或换去卖新物种 |
 
-> <strong>V7 增速黄牌警告</strong>：做小而美求稳可以选导入期或成熟期真细分；想 2–3 年做大，必须押<strong>成长期这两个风口</strong>，而且别把突发事件催热的一阵风当真风口（比如特殊时期火了一阵的自热锅，退潮一地鸡毛）。在 [23 要素计算器](/product-selection) 里，只要近两年品类年增速 <strong><code>≤ 2%</code></strong>，系统直接亮 <strong>V7 黄牌封顶 60 分</strong>——萎缩老品类别正面硬刚，去下半场用 [三跨杂交创新](/selection/blockbuster-ccppr) 切出高增长新缝隙！
+> <strong>V3.0 P1 增速 × 新店起盘速度（<code>breakoutMonths</code>）双核校验</strong>：做小而美求稳可以选导入期或成熟期真细分；想 2–3 年做大，必须押<strong>成长期这两个风口</strong>，而且别把突发事件催热的一阵风当真风口（比如特殊时期火了一阵的自热锅，退潮一地鸡毛）。在 [V3.0 正交实证引擎](/selection/v3-orthogonal-engine) 里，<code>22</code> 归入 <strong>P1 有效盘子与起盘速度（18% 权重）</strong>，除了看品类年增速 YoY（55%），还强制引入实战硬指标——<strong>对标新店起盘月数 <code>breakoutMonths</code>（45%）</strong>：新店 4–6 个月就能冲到月销千单/十万级直接拿 <code>95–98</code> 高分，要硬熬 18–24 个月的老迈红海直接掉到 <code>68–77</code> 分！萎缩老品类别正面硬刚，去下半场用 [三跨杂交创新](/selection/blockbuster-ccppr) 切出高增长新缝隙！
 
 ---
 
@@ -212,6 +213,47 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 
 > <strong>小提醒</strong>：有些货会跨在两个格子交界处——比如 500 多块的奢侈品大牌口红，在口红里是“最贵的高端货”，但放到奢侈品大牌里又成了“大家买得起的入门小礼物”，要结合 [16 社交送礼](/selection/seven-moats) 一起看。
 
+### 4. V3.0 核心升级：G2 投产安全倍数门（M_roi）× 双路线免注水现金流
+
+看懂 6 个定价段位后，真正决定你这个定价<strong>在真实投流战场能不能活下来</strong>的，不是纸面 52% 毛利率，更不是旧版“不管首单赚多少一律强求高复购”的一刀切——而是 [V3.0 正交实证引擎](/selection/v3-orthogonal-engine) 立下的两把冷酷铁尺：
+
+#### 第一把铁尺 · G2 投产安全倍数门（<code>M_roi</code>）
+先把零售价扣掉真实退货损失、平台扣点、<strong>8% 税费/拍摄/基础运营刚性摊销</strong>、净货款、快递人工和退货损，算出<strong>我方全口径保本 ROI（<code>ROI_be</code>）</strong>；再拿同行实测投产比 <code>benchmarkRoi</code> 除以保本 ROI，并叠加零投流自然单红利：
+- <strong>白话公式</strong>：<code>M_roi = (对标实测 ROI ÷ 我方保本 ROI) × (1 + 0.35 × 零投流自然单占比)</code>
+- <strong>生死红线</strong>：
+  - <strong><code>M_roi &lt; 1.0x</code>（直接 40.0 D 死刑！）</strong>：实测投产跑不过保本线，卖一单亏一单！在 26 赛道实盘回测里，朴草集通货茶（<code>0.37x</code>）、植观沐浴油（<code>0.38x</code>）、捕博士除尘魔盒（<code>0.61x</code>）、修芙清私处喷雾（<code>0.65x</code>）与传统小月子生料包（<code>0.80x</code>）全部被这一枪精准拍死在 <code>40.0 D</code>；
+  - <strong><code>1.0x ≤ M_roi &lt; 1.35x</code>（生存线）</strong>：仅勉强打平，必须靠路线一老客高复购滚利润；
+  - <strong><code>M_roi ≥ 1.35x</code>（健康安全垫）</strong>：耐用品走路线二的首单硬门槛；达到 <strong><code>1.45x+</code></strong> 时，23 维定价得分稳进 <code>80+</code> 绿灯！
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/sel-v3-roi-safety-multiple.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：投产安全倍数 M_roi 与 G2 生死门一枪毙命图解">
+    <img src="https://cdn.junday.net/concepts/sel-v3-roi-safety-multiple.webp" alt="投产安全倍数 M_roi 与 G2 生死门一枪毙命图解：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · G2 投产安全倍数门（M_roi）</strong> — 先扣完退货与 8% 刚性税运算出保本 ROI，再拿对标实测 ROI 叠加自然流一除：低于 1.0x 直接 40 D 死刑，≥1.35x 才算扛得住流量波动的安全垫。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/sel-v3-roi-safety-multiple.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
+#### 第二把铁尺 · 纠偏“一刀切强制复购”：路线一 LTV 复利 vs 路线二 首单暴利现金牛
+旧版 V2.0 死卡“必须有复购”，把首单净赚 80 块的轻宋锦马甲、悬空美容枕、深睡床笠全错杀成 <code>55.0 C</code>，逼着选品人硬编“复购真丝枕套”的假账。V3.0 正式打通<strong>双路线免注水现金流通道</strong>（在 P3 主因子占全引擎第一权重 24%）：
+
+| 商业模式路线 | 硬性过关门槛（任选一条跑通即放行） | 实盘标杆样本（零注水裸考） |
+| --- | --- | --- |
+| <strong>路线一 · LTV 复利引擎</strong><br/><code>ROUTE_1_LTV_COMPOUND</code> | 真实自然复购 <strong>≥ 25%</strong> + 12 个月单客真净利 <strong>≥ ¥120</strong> + LTV 净利率 <strong>≥ 15%</strong> + <strong>≤ 2 单回本</strong> + <code>M_roi ≥ 1.0x</code> + 市占 <strong>≤ 15%</strong> | 未碱化补镁生可可粉（81.0 A）、宠物复合酶免刷洁牙（79.3 A） |
+| <strong>路线二 · 首单暴利现金牛</strong><br/><code>ROUTE_2_FIRST_ORDER_CASHCOW</code> | <strong>真耐用品免编复购通道！</strong>裸品首单真净利 <strong>≥ ¥35</strong> + 首单真净利率 <strong>≥ 18%</strong> + <strong><code>M_roi ≥ 1.35x</code></strong> + 月赚 10 万仅需市占 <strong>≤ 5%</strong> | 锦两面轻宋锦马甲（55 C → <strong>83.0 A</strong>）、浮颜悬空美容枕（55 C → <strong>81.5 A</strong>）、高密深睡床笠（<strong>81.2 A</strong>）、磁吸云肩（<strong>80.7 A</strong>） |
+| <strong>👑 双擎旗舰</strong><br/><code>DUAL_ENGINE_FLAGSHIP</code> | <strong>路线一与路线二同时达标！</strong>首单赚厚现金立刻反哺扩量，叠加高频复购或双轮产品盒吃满全年 LTV | <strong>小月子 B×C 双轮舰队（88.8 S · 总榜第一）</strong>、海外可视化 AI SaaS（88.5 S）、三重烘焙轻养茶（86.3 S） |
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/sel-v3-dual-route-cashflow.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：V3.0 双路线免注水现金流模式与双擎旗舰图解">
+    <img src="https://cdn.junday.net/concepts/sel-v3-dual-route-cashflow.webp" alt="V3.0 双路线免注水现金流模式与双擎旗舰图解：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 双路线免注水现金流模式</strong> — 消耗品走路线一靠 LTV 复利滚雪球，真耐用品走路线二凭首单真净赚 ≥¥35 &amp; ≥18% &amp; M_roi ≥1.35x 堂堂正正拿 A 级，双达标加冕 S 级双擎旗舰。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/sel-v3-dual-route-cashflow.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
 ---
 
 ## 五、科学选品与定价定量验证四件套（告别拍脑袋定价与赌库存）
@@ -235,13 +277,13 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 
 到这里，上半场 23 个选品体检项全部用大白话过完了！掏出第一分模具费或备货金前，拿你的备选产品过完这 5 关：
 
-| 守门关卡 | 过关硬标准 | 没过怎么办？ |
+| 守门关卡 | V3.0 过关硬标准 | 没过怎么办？ |
 | --- | --- | --- |
-| <strong>第 1 关 · 有人买吗（00–04）</strong> | 进顾客脑子里前 3 个办法（🔴 01），有真复购（<code>s02 ≥ 45</code>）或高叠加/低普及痛点 | 冷门细枝或一锤子猎奇品直接换货 |
-| <strong>第 2 关 · 顺手爽吗（05–12）</strong> | 不是萎缩的配件小弟（🔴 08），顺着老习惯用（🔴 11），当下就爽或补了爽点 | 画面弱能去下半场救；配件和排异死穴直接毙 |
-| <strong>第 3 关 · 守得住吗（13–19）</strong> | 扣完 8% 税费和退货真净利为正、不碰人工小定制、宣传合法（🔴 18） | 违禁词赶紧改；没硬壁垒就死守 ≤30 万轻资产 |
-| <strong>第 4 关 · 顺风定价（20–23）</strong> | 别拿普通通货硬喊高价（🔴 20/23），行业增速 <code>&gt; 2%</code>，卡准 6 段位甜点区 | 老品类停滞不涨，去下半场做跨界杂交切新缝隙 |
-| <strong>第 5 关 · 上机算账</strong> | 打开 [23 要素选品计算器](/product-selection) 或 [生产工作台](https://xuanpin.junday.net) 跑一遍算账体检 | 过关了！马上去学产品实操，或者直接冲下半场打爆款！ |
+| <strong>第 1 关 · 盘子与速度（P1 · 18%）</strong> | 进顾客脑中前 3 主干（01）、渗透甜区 20%–50%（04）、对标新店 4–8 月能起盘（<code>breakoutMonths</code>） | 冷门细枝或死水老红海直接换货或跨界杂交 |
+| <strong>第 2 关 · 视觉与低摩擦（P4 18% + P5 12%）</strong> | 离散视觉档位过硬（06）、不是萎缩配件（08）、顺着老习惯（11）、退货率可控（≤25%）、客单匹配痛点（21） | 画面弱去下半场 [视觉穿越](/selection/visual-crossing-mot)；配件、排异或 50% 退货直接毙 |
+| <strong>第 3 关 · 反内卷与微壁垒（P2 16% + P6 12%）</strong> | CR3 未垄断且有零投流自然单（14）、09 落在倒 U 甜区（92 分）、启动 ≤ 30 万（G1）、合规干净（G3） | 违禁词、玄学、1v1 小定制一票 40 D 毙掉；没重壁垒死守 P6 可守微壁垒 |
+| <strong>第 4 关 · 真金双路线（P3 24% + G2 生死门）</strong> | <strong><code>M_roi ≥ 1.0x</code></strong>；跑通<strong>路线一（复购 ≥25% &amp; LTV ≥¥120）</strong>或<strong>路线二（首单净赚 ≥¥35 &amp; ≥18% &amp; M_roi ≥1.35x）</strong> | <code>M_roi &lt; 1.0x</code> 投产倒挂直接 40 D 劝退；微利品重调售价结构或补双轮复购盒 |
+| <strong>第 5 关 · 上机压测 + 假门验真</strong> | 打开 [V3.0 选品体检台](/product-selection)（详解见 [V3.0 引擎总纲](/selection/v3-orthogonal-engine)）或 [生产工作台](https://xuanpin.junday.net) 跑出 A/S 级，再跑定价四件套 | 过关了！马上去学产品实操，或者直接冲下半场打爆款！ |
 
 <strong>接下来怎么走？</strong> 想先看手把手的产品实操（怎么把 20 块的颈枕改成 100 多块卖爆），往下看 [爆品产品定义方法论](/selection/product-methodology)；如果底盘已经过关、急着把单品改成高溢价爆品，也可以直接跳去下半场 [战略大单品 CCPPR 与杂交创新](/selection/blockbuster-ccppr)！
 
