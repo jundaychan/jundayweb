@@ -265,7 +265,7 @@ description: 基于 2025–2026 全球与中国软件公司财报人头、招聘
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
-<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca 旗舰实战篇 · 六大底层方法论、真实界面导览与全网中英文教程库</span></a>
 <a class="jd-backlink-chip" href="/ai-landing/fde"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">FDE 篇：每个公司都需要一个「AI 落地负责人」</span></a>
 <a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
 <a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
@@ -276,10 +276,11 @@ description: 基于 2025–2026 全球与中国软件公司财报人头、招聘
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">3</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-org/crossborder-ecom-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">跨境电商公司的 AI 时代管理：8–12 人精兵如何打赢全球多市场（附软件 vs 跨境对照）</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca 旗舰实战篇 · 六大底层方法论、真实界面导览与全网中英文教程库</span></a>
 <a class="jd-backlink-chip" href="/ai-org/software-company-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司 AI 治理实操手册：Spec 驱动、分层审码、Token 预算与分钱机制</span></a>
 </div>
 </div>

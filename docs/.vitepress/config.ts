@@ -55,7 +55,7 @@ export default defineConfig({
             text: 'AI 组织与工具哲学（道）',
             items: [
               { text: '拆顶尖工具看懂公司管理（12 篇）', link: '/ai-org/' },
-              { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+              { text: '拆解 Orca：六大方法论、实拍与教程库', link: '/ai-org/orca-agent-fleet' },
               { text: 'AI 时代 6 条组织管理铁律', link: '/ai-org/six-org-principles' },
               { text: '20 人干出 200 人战斗力蓝图', link: '/ai-org/consumer-company-blueprint' },
               { text: '软件公司 AI 时代管理与治理实操', link: '/ai-org/software-company-management' },
@@ -216,7 +216,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '总纲：顶尖 AI 工具即组织哲学', link: '/ai-org/' },
-            { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+            { text: '拆解 Orca：六大方法论、实拍与教程库', link: '/ai-org/orca-agent-fleet' },
             { text: '拆解 T3 Code：中立调度台防绑死', link: '/ai-org/t3-control-plane' },
             { text: '拆解 Linear：信息底座与审核瓶颈', link: '/ai-org/linear-context-and-review' },
             { text: '拆解 Factory：外环归人、内环归 AI', link: '/ai-org/factory-outer-inner-loop' },
@@ -590,7 +590,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '总纲：顶尖 AI 工具即组织哲学', link: '/ai-org/' },
-            { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+            { text: '拆解 Orca：六大方法论、实拍与教程库', link: '/ai-org/orca-agent-fleet' },
             { text: '拆解 T3 Code：中立调度台防绑死', link: '/ai-org/t3-control-plane' },
             { text: '拆解 Linear：信息底座与审核瓶颈', link: '/ai-org/linear-context-and-review' },
             { text: '拆解 Factory：外环归人、内环归 AI', link: '/ai-org/factory-outer-inner-loop' },
@@ -639,7 +639,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: '总纲：顶尖 AI 工具即组织哲学', link: '/ai-org/' },
-            { text: '拆解 Orca：1 人管 10 个 AI 员工', link: '/ai-org/orca-agent-fleet' },
+            { text: '拆解 Orca：六大方法论、实拍与教程库', link: '/ai-org/orca-agent-fleet' },
             { text: '拆解 T3 Code：中立调度台防绑死', link: '/ai-org/t3-control-plane' },
             { text: '拆解 Linear：信息底座与审核瓶颈', link: '/ai-org/linear-context-and-review' },
             { text: '拆解 Factory：外环归人、内环归 AI', link: '/ai-org/factory-outer-inner-loop' },

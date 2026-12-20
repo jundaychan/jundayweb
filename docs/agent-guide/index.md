@@ -78,7 +78,7 @@
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/agent-harness/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 实战系列：生产级智能体工程护栏</span></a>
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
-<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca 旗舰实战篇 · 六大底层方法论、真实界面导览与全网中英文教程库</span></a>
 <a class="jd-backlink-chip" href="/ai-org/t3-control-plane"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 T3 Code · 为什么公司千万别绑死单一模型，而要建自己的「中立调度台」？</span></a>
 <a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
 <a class="jd-backlink-chip" href="/workflow/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流自动化：把重复业务交给确定性流水线</span></a>

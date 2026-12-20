@@ -243,10 +243,11 @@ description: 用 2025–2026 赛维时代、安克创新、致欧科技、SHEIN�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-org/crossborder-ecom-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">跨境电商 AI 全链路实操与分钱手册：VOC、GEO、投流防坑与工作流版税</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca 旗舰实战篇 · 六大底层方法论、真实界面导览与全网中英文教程库</span></a>
 <a class="jd-backlink-chip" href="/ai-org/software-company-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司的 AI 时代管理：从“雇人写代码”到“管 Agent 工厂”的组织重构</span></a>
 <a class="jd-backlink-chip" href="/ai-org/software-company-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司 AI 治理实操手册：Spec 驱动、分层审码、Token 预算与分钱机制</span></a>
 </div>

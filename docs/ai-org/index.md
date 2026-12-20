@@ -154,7 +154,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
   <div style="padding:18px;border-radius:14px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">PART 01 · 工具拆解（4 篇）</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:18px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">从四大神器读懂管理机制</div>
-    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">逐一拆开 Orca、T3 Code、Linear、Factory 的真实产品架构，用生意人听得懂的大白话翻译成公司制度。</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">逐一拆开 Orca（含六大底层方法论、界面高清实拍与全网中英文视频/图文教程）、T3 Code、Linear、Factory 的真实产品架构，用生意人听得懂的大白话翻译成公司制度。</div>
     <div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;">
       <a href="/ai-org/orca-agent-fleet">02 拆解 Orca</a> ·
       <a href="/ai-org/t3-control-plane">03 拆解 T3 Code</a> ·
@@ -261,7 +261,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 
 准备好了？下一篇，我们直接把第一个全球顶尖工具翻开：看 <strong>Orca</strong> 是如何把「老板一个人跟 AI 聊天」，变成「统帅一支零冲突并行的 AI 部门舰队」的。
 
-- 立即进入下一篇：[拆解 Orca：老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？](/ai-org/orca-agent-fleet)
+- 立即进入下一篇：[拆解 Orca 旗舰实战篇：六大底层方法论、真实界面实拍与全网中英文视频/图文教程库](/ai-org/orca-agent-fleet)
 - 行业深潜（软件公司双篇）：[软件公司的 AI 时代管理：管 Agent 工厂](/ai-org/software-company-management) · [软件公司 AI 治理实操：Spec 驱动、分层审码、Token 预算与分钱机制](/ai-org/software-company-playbook)
 - 行业深潜（跨境电商双篇）：[跨境电商公司的 AI 时代管理：8–12 人精兵账本与软件对照](/ai-org/crossborder-ecom-management) · [跨境电商 AI 全链路实操：VOC、GEO、投流防坑与工作流版税](/ai-org/crossborder-ecom-playbook)
 - 延伸精读（私享深度报告）：<a href="/ai-native-org" rel="external" target="_self">AI Native 组织、电商与软件公司全景深度报告（2025–2026）↗</a>
@@ -281,7 +281,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/methodology" rel="external" target="_self"><span class="jd-backlink-pillar">全景方法论</span><span class="jd-backlink-name">全景方法论 · 从 0 到 10 亿：AI 驱动消费品 7 步全景方法论</span></a>
-<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca 旗舰实战篇 · 六大底层方法论、真实界面导览与全网中英文教程库</span></a>
 <a class="jd-backlink-chip" href="/ai-org/t3-control-plane"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 T3 Code · 为什么公司千万别绑死单一模型，而要建自己的「中立调度台」？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
@@ -299,7 +299,7 @@ description: 忘掉空洞的「企业 AI 转型」PPT：深度拆解 Orca、T3 C
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
-<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca 旗舰实战篇 · 六大底层方法论、真实界面导览与全网中英文教程库</span></a>
 <a class="jd-backlink-chip" href="/ai-org/software-company-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司的 AI 时代管理：从“雇人写代码”到“管 Agent 工厂”的组织重构</span></a>
 <a class="jd-backlink-chip" href="/guide/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 商业指南总览（01 · AI 研究）</span></a>
 </div>

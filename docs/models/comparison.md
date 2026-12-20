@@ -226,6 +226,7 @@ OpenAI *A Practical Guide to Building Agents* 与全球一线 AI 工程团队有
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-org/consumer-company-blueprint"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">落地消费品公司蓝图：20 人小团队怎么用这套工具哲学干出 200 人的战斗力？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca 旗舰实战篇 · 六大底层方法论、真实界面导览与全网中英文教程库</span></a>
 <a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
 <a class="jd-backlink-chip" href="/ai-org/software-company-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司 AI 治理实操手册：Spec 驱动、分层审码、Token 预算与分钱机制</span></a>
 <a class="jd-backlink-chip" href="/ai-org/t3-control-plane"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 T3 Code · 为什么公司千万别绑死单一模型，而要建自己的「中立调度台」？</span></a>
@@ -233,7 +234,6 @@ OpenAI *A Practical Guide to Building Agents* 与全球一线 AI 工程团队有
 <a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
 <a class="jd-backlink-chip" href="/guide/what-is-ai"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 AI：消费品与商业操盘手的底层认知课</span></a>
 <a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
-<a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
 </div>
 </div>
 </div>

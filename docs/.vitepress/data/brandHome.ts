@@ -339,7 +339,7 @@ export const statMetrics: StatMetricItem[] = [
   },
   {
     code: 'METRIC 03',
-    value: 145,
+    value: 149,
     suffix: '',
     label: '张一图讲清概念图解',
     note: '六大支柱与全景总图全覆盖 · 暖米手绘商业信息图 · Cloudflare R2 全球加速',

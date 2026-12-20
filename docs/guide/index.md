@@ -568,7 +568,7 @@ features:
       <div>
         <span class="tool-portal-kicker">MASTER PLAYBOOK · 公开免密 · 全站一页串联</span>
         <h3>从 0 到 10 亿：AI 驱动消费品创新的 7 步全景方法论</h3>
-        <p>把全站 6 大核心支柱、180 篇实战手册、4 大互动引擎与 121 张 R2 概念图，按定战略 → 懂活人 → 选品守门 → 爆品进攻 → 内容科学 → 品牌复利 → AI 原生组织引擎串成一条可自检的作战线。</p>
+        <p>把全站 6 大核心支柱、187 篇实战手册、4 大互动引擎与 149 张 R2 概念图，按定战略 → 懂活人 → 选品守门 → 爆品进攻 → 内容科学 → 品牌复利 → AI 原生组织引擎串成一条可自检的作战线。</p>
       </div>
       <span class="tool-portal-cta">一页看透 7 步全景方法论 ↗</span>
     </a>
@@ -628,7 +628,7 @@ features:
     <div class="authority-card">
       <span class="authority-kicker">ORG TOOLS &amp; SECURITY · 2026-12-20</span>
       <h3>Orca / Linear / Simon Willison</h3>
-      <p>跟踪 <strong>Orca v1.4.314</strong> 后台静默压缩上下文与手机跨机切号、<strong>Linear Documents + Workbench</strong> 同源闭环、Devin 企业剧本权限治理，以及 Simon Willison「菜谱卡 vs 保安亭」权限隔离铁律。</p>
+      <p>深度拆解 <strong><a href="/ai-org/orca-agent-fleet" style="color:var(--vp-c-brand-1);text-decoration:none;border-bottom:1px solid var(--vp-c-brand-1);">Orca 旗舰篇</a></strong>（六大底层方法论、界面高清实拍、中英文视频/图文教程及 <code>v1.4.314</code> 后台压缩与跨机切号）、<strong>Linear Documents + Workbench</strong>、Devin 剧本治理及 Simon Willison 权限隔离铁律。</p>
     </div>
     <div class="authority-card">
       <span class="authority-kicker">CHINA FRONTLINE · 2026-12-20</span>
