@@ -1,6 +1,6 @@
 # Agent Skills 实战教程
 
-> **板块 01 · AI 研究 · 声明式赋能** · 最后更新：2026 年 12 月 · **一句话核心价值**：大模型只是「大脑」，**Agent Skills** 才是教给 AI 的「岗位手艺」——通过 **模块化按需加载（Progressive Disclosure）**，把资深运营、产品经理与研发脑子里的默会经验写成可复用规范（`SKILL.md`），既彻底解决全局提示词膨胀导致的「上下文腐烂」，又让能力沉淀在组织里而非锁在单一厂商里。
+> **板块 01 · AI 研究 · 声明式赋能** · 最后更新：2026-12-20（周度权威信源校准） · **一句话核心价值**：大模型只是「大脑」，**Agent Skills** 才是教给 AI 的「岗位手艺」——通过 **模块化按需加载（Progressive Disclosure）**，把资深运营、产品经理与研发脑子里的默会经验写成可复用规范（`SKILL.md`），既彻底解决全局提示词膨胀导致的「上下文腐烂」，又已与 **MCP**、`AGENTS.md` 共同归入 Linux 基金会 **AAIF** 中立标准，彻底打破厂商锁定。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-agent-skills.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Agent Skills：把老员工 SOP 变成可复用技能包">
@@ -66,7 +66,19 @@
   2. **L2 技能正文层（命中才加载）**：只有用户真的要写小红书种草或审广告法时，才按需读取对应 `SKILL.md` 正文；
   3. **L3 附带参考与脚本层（执行到具体步骤才加载）**：范文库 `references/` 与校验脚本 `scripts/` 按需读取或直接执行，不占多余窗口！
 - **把默会知识显性化**：十年经验的消费品运营做活动复盘、审主图卖点靠的是「手感」。把这套手感写成结构化 Skill，新人调用也能稳定产出 85 分基准线。
-- **跨平台零锁定**：2026 年底，基于文件夹 + `SKILL.md` 的标准规范已被 **Claude Code、OpenAI Codex、Google Antigravity、腾讯 WorkBuddy** 等主流执行型 Agent 广泛采纳；同一套品牌文案 Skill 今天在 Claude Code 跑，明天切到 Codex 或 Antigravity 无缝沿用。
+- **跨平台零锁定与 2026-12-20 重大合流（AAIF + Skills over MCP GA）**：
+  - **Linux 基金会 AAIF 统一托管**：**Agent Skills（`SKILL.md`）**、**[MCP 协议](/mcp/index)** 与项目总宪章 **`AGENTS.md`** 已正式归入 Linux 基金会旗下的中立组织 **Agentic AI Foundation（AAIF，由 Anthropic、OpenAI、Google、AWS、Microsoft 共建）**。老板再也不用担心「今天给公司写了 20 个 Skill，明年换模型平台全部重写」。
+  - **Skills over MCP 全面转正（2026-12-18 GA）**：Simon Willison 用大白话把两者的合体讲得透彻极了——**Skill 是书架上的「菜谱卡」**（平时只露标题省额度，用到才翻开看步骤），**MCP 是带保安亭的「外部供货商」**（把账号密钥锁在上下文外面）；合体后的 **Skills over MCP** 等于「供货商送货上门时自带官方操作说明书」，企业把内部系统封装成 MCP 后，连带着把操作 SOP 一起自动分发给所有接入的 AI，新人零学习成本直接上手。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-aaif-skills-over-mcp.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：带说明书的工具箱：MCP 与 Skill 合体">
+    <img src="https://cdn.junday.net/concepts/ai-aaif-skills-over-mcp.webp" alt="带说明书的工具箱：MCP 与 Skill 合体：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 带说明书的工具箱：MCP 与 Skill 合体</strong> — 规矩装进菜谱卡（Skill），钥匙锁进保安亭（MCP），在 AAIF 统一标准下实现接通即会用、跨平台零锁定。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-aaif-skills-over-mcp.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
 
 ---
 
@@ -87,7 +99,7 @@
 - 零基础第一篇：[什么是 Agent Skills](/agent-skills/what)
 - 给 Skill 接上真实业务数据：[MCP 实战教程](/mcp/index) · [RAG 知识库教程](/rag/index)
 
-> **延伸权威信源**：Anthropic Engineering *Equipping Agents for the Real World with Agent Skills* & *Effective Context Engineering*。
+> **延伸权威信源（2026-12-20 校准）**：Anthropic Engineering *Skills over MCP GA*（2026-12-18）、*Equipping Agents for the Real World with Agent Skills* & *Effective Context Engineering*；Linux Foundation *Agentic AI Foundation (AAIF)*；Simon Willison 工程笔记。
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -99,12 +111,12 @@
 <div class="jd-backlinks-col">
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
 <a class="jd-backlink-chip" href="/agent-skills/what"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 Agent Skills</span></a>
 <a class="jd-backlink-chip" href="/agent-skills/design"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何设计好的 Agent Skills</span></a>
 <a class="jd-backlink-chip" href="/agent-skills/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">手把手搭建 Agent Skills</span></a>
 <a class="jd-backlink-chip" href="/agent-skills/cases"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战案例：消费品与企业 4 套蓝图</span></a>
 <a class="jd-backlink-chip" href="/agent-skills/recommended"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">热门 Skills 与开源模板推荐（2026 年 12 月）</span></a>
-<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
 <a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
 </div>
 </div>

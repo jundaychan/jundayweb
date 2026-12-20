@@ -1,6 +1,6 @@
 # 执行型 Agent 与多 Agent 编排指南（2026 年 12 月）
 
-> **板块 01 · AI 研究 · 工具与执行层** · 最后更新：2026 年 12 月 · **一句话核心价值**：2026 年底 AI 提效的分水岭，是从「在聊天框里复制粘贴」跨向「让执行型 Agent 直接读项目、改文件、跑脚本、调接口，并用多 Agent 并行编排同时推进 3–5 条业务线」——同时用 **沙箱隔离 + 人工审批** 守住安全底线。
+> **板块 01 · AI 研究 · 工具与执行层** · 最后更新：2026-12-20（周度一手更新日志校准） · **一句话核心价值**：2026 年底 AI 提效的分水岭，是从「在聊天框里复制粘贴」跨向「让执行型 Agent 直接读项目、改文件、跑脚本、调接口，并用多 Agent 并行编排同时推进 3–5 条业务线」——同时用 **安全代理（给权限不给钥匙）+ 参数级门禁 + 沙箱隔离** 守住安全底线。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-coding-agents.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Coding Agents 新范式：从手写代码到指挥工程师团队">
@@ -21,15 +21,15 @@
 
 ---
 
-## 一、2026.12 主流执行型 Agent 全景表
+## 一、2026-12-20 主流执行型 Agent 全景表
 
-| 工具 | 出品方 / 生态 | 底层旗舰模型 | 核心定位 | 国内直连 | 适合角色 |
+| 工具 | 出品方 / 生态 | 底层旗舰模型 | 2026-12-20 核心定位与最新杀手锏 | 国内直连 | 适合角色 |
 | --- | --- | --- | --- | --- | --- |
-| **腾讯 WorkBuddy** | 腾讯云 | 混元 / 多模型接入 | 桌面办公数字同事（批量整理报表、生成 PPT/Word/Excel、手机企微/飞书远程派活） | ✅ | 非技术创始人、电商运营、行政与市场团队 |
-| **Claude Code** | Anthropic | **Claude Fable 5.2** | 终端与 IDE 代码工程主力，支持 **Agent Teams** 多角色并行与标准 Skills/MCP | ❌ | 产研团队、独立开发者、一人公司 |
-| **OpenAI Codex** | OpenAI | **GPT-6.3 Astra** | 云端 + 本地执行型 Agent，支持最长 24h Persistent 长链路自主规划与定时任务 | ❌ | 编程新手到专业开发者、长周期调研与定时自动化 |
-| **Google Antigravity** | Google | **Gemini 4 Neon / Carbon** | Agent-First 全栈开发环境，原生内置 Nano Banana 3 生图、浏览器自动验收与多任务并发 | ❌ | 全栈交付、视觉+代码一体项目、Google AI Pro/Ultra 用户 |
-| **Orca / OpenHands** | 多 Agent 编排生态 | 跨厂商混搭（Claude / Codex / Gemini 等） | **多 Agent 并发编排与多 Worktree 协同**：拆分任务 DAG，隔离工作树并行改仓并交叉 Review | 视底层模型 | 进阶一人公司、高效产研与内容工程团队 |
+| **腾讯 WorkBuddy & 豆包工作「AI 同事」** | 腾讯云 / 字节火山 | 混元 / 豆包 2.1 等多模型 | 国内办公数字同事：WorkBuddy 主打本地报表/PPT 批处理；<strong>豆包工作「AI 同事」</strong>配独立飞书账号与长期工作记忆（已接入 2,000+ 企业、日活破 1,200 万） | ✅ | 非技术创始人、电商运营、行政与市场团队 |
+| **Claude Code**（`v2.1.346`–`353`） | Anthropic | **Claude Fable 5.2** | 工程主力，12-18 新增 **Self-Hosted Agent Proxy**（代理隔离内网密钥）、`/code-review --stack` 堆叠分支联审、**参数级 MCP 门禁**与 worktree 防误删护栏 | ❌ | 产研团队、独立开发者、一人公司 |
+| **OpenAI Codex CLI**（`0.178`–`0.179`） | OpenAI | **GPT-6.3 Astra**（默认目录） | 云端 + 本地执行型 Agent，12-15~17 新增目标驱动 `/goal`、长周期 `/persistent` 及 `codex --cloud --env <ENV_ID>` 终端一键连云端评测沙箱（注：2027-01-15 停更 Intel Mac） | ❌ | 编程新手到专业开发者、长周期调研与云端评测 |
+| **Google Antigravity**（企业版升级） | Google | **Gemini 4 Neon / Carbon** | Agent-First 全栈开发平台，12 月新增 **Google Workspace 企业账号直连**、内部合规目录 **AI Discovery Hub** 及高保密物理隔离版 **GDC（Air-gapped）**，内置 Nano Banana 3 | ❌ | 全栈交付、注重内控合规的企业团队、Google 生态用户 |
+| **Orca**（`v1.4.308`–`314`）/ OpenHands | 多 Agent 编排生态 | 跨厂商混搭（Claude / Codex / Gemini 等） | **多 Agent 并发编排与多 Worktree 协同**：12-18 新增 **Background Compaction 后台静默压缩**、手机端跨主机切号总控与聊天内联 **MCP Apps** | 视底层模型 | 进阶一人公司、高效产研与内容工程团队 |
 
 ---
 
@@ -55,11 +55,12 @@
 Simon Willison 与一线工程安全社区多次复盘真实事故：一旦给执行型 Agent 开了「所有终端命令免确认自动放行（YOLO Mode）」，它只要在读网页、拉第三方依赖或处理外部文档时撞上 **间接提示词注入（Prompt Injection）**，或者自己写错一条 `rm -rf` / 误推生产库命令，几秒钟就能删光本地源码或把 `.env` 密钥发到外部服务器。
 :::
 
-### 生产级安全四条硬底线
-1. **Sandboxing（沙箱隔离优先）**：若确实需要跑长时间无人值守的自主编码或自动化任务，**必须把它放进 Docker 容器、微虚拟机（MicroVM）或云托管沙箱（如 Claude Managed Agents / Codex Cloud）中运行**，绝不在存有客户名单、财务账本与生产密钥的宿主机裸开全自动权限。
-2. **目录与凭证最小化**：本地运行仅授权当前项目专用文件夹；严禁把整块硬盘或生产数据库写账号环境变量暴露在 Agent 进程中。
-3. **Git Worktree 隔离保护**：多 Agent 并行作业必须各自运行在独立 Git Worktree 分支，随时一键回滚，严禁直接覆盖 `main` 生产主干。
-4. **高危写操作 Human-in-the-Loop（人工审批）**：凡涉及 **发送外部邮件、触发退款、删库/批量改写、推送线上发布** 等不可逆动作，100% 保留人工弹窗审批确认（深度原理解析见 [MCP 安全须知](/mcp/security) 与 [Agent Harness](/agent-harness/index)）。
+### 生产级安全五条硬底线（2026-12-20 升级版）
+1. **给权限不给钥匙（Agent Proxy 代理隔离）**：参考 **Claude Code `v2.1.353` Self-Hosted Agent Proxy（Beta）** 的设计哲学——让自托管执行器通过安全代理去调企业内网 API 和数据库，**绝不把真实的数据库密码、支付 Token 或内网密钥明文放进 AI 运行沙箱**，即便沙箱被注入攻击也偷不走钥匙。
+2. **参数级 MCP 精准门禁**：不要对外部工具「一刀切全放行」，在配置中按具体参数精确设防（例如允许自动操作 `repo:acme*` 测试项目，遇到生产库或发邮件接口强制弹出 `ask` 审批或直接 `deny` 拦截，详见 [MCP 实战与门禁升级](/mcp/index)）。
+3. **Sandboxing（沙箱与物理隔离优先）**：跑长周期无人值守任务（如 `codex --cloud --env <ENV_ID>` 或 `/persistent` 模式），**必须放进 Docker 容器、微虚拟机、云托管沙箱或企业物理隔离集群（如 Google Antigravity on GDC）中运行**，绝不在存有客户名单与财务账本的宿主机裸开全自动权限。
+4. **Git Worktree 隔离与防误删护栏**：多 Agent 并行必须各自跑在独立 Git Worktree 分支，并启用后台清理防误删校验（如 Claude Code `v2.1.346` 护栏），严禁直接覆写 `main` 生产主干。
+5. **高危写操作与关键假设 Human-in-the-Loop（人工抽检与审批）**：凡涉及 **发送外部邮件、触发退款、删库/批量改写、推送线上发布** 等不可逆动作，100% 保留人工审批；长链路调研或重构任务需在「定前提」阶段加一次人工抽检门（详见 [Agent Harness 护栏体系](/agent-harness/index) 与 [MCP 安全须知](/mcp/security)）。
 
 ---
 
@@ -71,7 +72,7 @@ Simon Willison 与一线工程安全社区多次复盘真实事故：一旦给�
   - 追求最强代码工程与团队 Skill → [Claude Code 完全上手指南](/tools/claude-code-guide)
 - 给执行型 Agent 装上标准工具与流程规范：[Agent Skills 教程](/agent-skills/index) · [MCP 实战教程](/mcp/index)
 
-> **延伸权威信源**：Simon Willison *YOLO Mode, Sandboxing & Prompt Injection*；Anthropic Engineering *Claude Code Sandboxing Best Practices*；OpenAI *Codex & Practical Guide to Building Agents*。
+> **延伸权威信源（2026-12-20 校准）**：Claude Code Changelog（`v2.1.346`–`v2.1.353`，2026-12-18）；OpenAI Codex CLI（`0.178.0`–`0.179.0`，2026-12-15~17）；Orca Changelog（`v1.4.308`–`v1.4.314`）；Google Antigravity Enterprise / GDC（2026-12）；火山引擎 2026 冬季 FORCE（豆包工作「AI 同事」）；Simon Willison *YOLO Mode, Sandboxing & Prompt Injection*。
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -84,17 +85,19 @@ Simon Willison 与一线工程安全社区多次复盘真实事故：一旦给�
 <div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
-<a class="jd-backlink-chip" href="/mcp/security"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 安全须知：防提示词注入、沙箱隔离与人工审批红线</span></a>
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
 <a class="jd-backlink-chip" href="/agent-harness/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 实战系列：生产级智能体工程护栏</span></a>
+<a class="jd-backlink-chip" href="/mcp/security"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 安全须知：防提示词注入、沙箱隔离与人工审批红线</span></a>
 <a class="jd-backlink-chip" href="/tools/workbuddy-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">腾讯 WorkBuddy 完全上手指南：国内直连的办公数字同事</span></a>
 <a class="jd-backlink-chip" href="/tools/codex-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Codex 完全上手指南：让 AI 替你写代码与跑任务</span></a>
 <a class="jd-backlink-chip" href="/tools/claude-code-guide"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Claude Code 完全上手指南：最强工程型编程 Agent</span></a>
-<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
 <a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>
 <a class="jd-backlink-chip" href="/roadmap"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">学习路线：板块 01 · AI 研究 4 阶段 6 步能力跃迁</span></a>
 <a class="jd-backlink-chip" href="/tools/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 工具实测对比（2026 年 12 月）</span></a>

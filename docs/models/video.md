@@ -98,8 +98,9 @@ Step 4 · 混剪精修与多平台适配（10 分钟）
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ecommerce/ai-image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图革命：消费品视觉的成本重构与平权</span></a>
 <a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
 <a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
 <a class="jd-backlink-chip" href="/models/comparison"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">2026 年 12 月模型对比与选型方案：全景价目表与 4 类角色抄作业</span></a>

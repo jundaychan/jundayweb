@@ -5,7 +5,7 @@ description: 板块 01 · AI 研究核心决策文档。汇总 2026.12 海外旗
 
 # 2026 年 12 月模型对比与选型方案
 
-> **板块 01 · AI 研究 · 核心决策矩阵** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026 年 12 月
+> **板块 01 · AI 研究 · 核心决策矩阵** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026-12-20（周度一手官方发布校准）
 
 ::: tip 30 秒速览（核心结论）
 - **解决什么问题**：面对海内外数十个模型与相差 50 倍的 API 报价，给出 **可直接照抄的 4 类角色采购清单与场景选型表**，彻底避免多花冤枉钱或踩过时工具（如已关停的 Sora）的坑。
@@ -69,23 +69,24 @@ description: 板块 01 · AI 研究核心决策文档。汇总 2026.12 海外旗
 
 | 厂商 | 模型（2026.12） | 核心杀手锏 | 个人订阅参考 | API 标准价（每百万 Token，输入 / 输出） |
 |------|----------------|-----------|-------------|--------------------------------------|
-| **OpenAI** | **GPT-6.3 Astra**（2026.12） | 最长 24h Persistent 自主长链路推理 + 原生音视频理解；编程 Agent **Codex** | Plus $20/月；Pro $100/$200/$500 | ≤272K：**$8 / $40**（缓存 $0.40）；>272K 至 ~1.1M：**$16 / $60** |
+| **OpenAI** | **GPT-6.3 Astra**（2026.12，Codex CLI 默认） | 最长 24h Persistent 自主长链路推理 + 原生音视频理解；编程 Agent **Codex** 0.179 默认底座 | Plus $20/月；Pro $100/$200/$500 | ≤272K：**$8 / $40**（缓存 $0.40）；>272K 至 ~1.1M：**$16 / $60** |
+| **OpenAI** | **GPT-Live-1.2**（2026-12-18 新发） | 原生**全双工实时音视频与屏幕共享**：开着摄像头或共享屏幕，边看边听边指导且随时自然打断（适合复杂售后、拍摄现场执导） | ChatGPT 实时端 & API 同步上线 | 按实时音视频会话计费（详见 OpenAI Realtime 官方价目） |
 | **Anthropic** | **Claude Fable 5.2**（2026.11） | 工程代码、去 AI 味深度写作与高可靠指令遵循；驱动 **Claude Code** | Pro $20/月（年 $200）；Max $100 / Ultra $200 | 标准：**$8 / $40**（缓存 $0.20）；Batch 5 折：**$4 / $20** |
 | **Google** | **Gemini 4 Carbon** | 旗舰重度推理、科学验证与复杂多步 Agent（1M 上下文） | AI Ultra：5x $99.99 / 20x $199.99 | **$4 / $20**（缓存 $0.20） |
 | **Google** | **Gemini 4 Neon** | 高速代码、科学分析与高频知识工作主力（1M 上下文） | AI Pro $19.99/月（含 Antigravity 额度） | **$3 / $15**（缓存 $0.15） |
 | **Google** | **Gemini 4 Hydrogen** | 轻量极速日常交互与高并发多语种生成（1M 上下文） | 免费版 / AI Plus $4.99/月 | **$1.50 / $7.50**（缓存 $0.075） |
 | **Google** | **Gemini Decision 1** | 专用多模态决策分流（路由、打分、合规审核、RAG 重排） | AI Studio 免费开发额度 | **输入 $0.10 / 输出 $0.00**（单次输入可并发评 1,000 题） |
 
-> 补充说明：Anthropic 同期发布的 **Claude Mythos 5.2** 与 Fable 5.2 同源架构，面向安全与生命科学认证项目；Google 同期提供 **Gemini 4 Live** 实时全双工多模态交互与 **Google Antigravity** 开发环境。
+> 补充说明：Anthropic 同期发布的 **Claude Mythos 5.2** 与 Fable 5.2 同源架构，面向安全与生命科学认证项目；Google DeepMind（2026-12）同步更新面向高并发子 Agent 执行层的**极速高吞吐模型（>250 tokens/s）**、**Gemini 4 Live** 实时交互、**Nano Banana 3**（图层级局部编辑与多轮角色锁定）及支持歌词融合编曲的 **Lyria 4**，并推出企业级 **Google Antigravity**（直连 Workspace 与高保密 GDC 物理隔离）。
 
-### 2. 国产四大主流大模型（国内直连）
+### 2. 国产四大主流大模型与开源热榜主力（国内直连）
 
-| 厂商 | 主力模型（2026.12） | 核心杀手锏 | 网页 / App | 官方 API 价（每百万 Token，输入 / 输出） |
+| 厂商 | 主力模型（2026-12-20 校准） | 核心杀手锏 | 网页 / App | 官方 API 价（每百万 Token，输入 / 输出） |
 |------|-------------------|-----------|-----------|----------------------------------------|
-| **DeepSeek** | **DeepSeek-V4 Pro** / **V4.1-Flash** | 1M 上下文、数学逻辑与代码推理、极致 API 性价比 | 免费使用 | **V4.1-Flash**：低谷 **¥1 / ¥4**，高峰 ¥2 / ¥8（缓存 ¥0.02/¥0.04）；**V4 Pro**：低谷 **¥4.5 / ¥13.5**，高峰 ¥9 / ¥27 |
+| **DeepSeek** | **DeepSeek-V4 Pro** / **V4.1-Flash-1214**（12-14 新发） | **V4.1-Flash-1214** 基于非对称专家混合架构（CED MoE），1M 上下文，大幅强化原生视觉理解、<strong>桌面自动操控（Computer-Use）</strong>与并行工具调用，登顶 Hugging Face 热榜 | 免费使用 / 开源权重可私有化 | **V4.1-Flash**：低谷 **¥1 / ¥4**，高峰 ¥2 / ¥8（缓存 ¥0.02/¥0.04）；**V4 Pro**：低谷 **¥4.5 / ¥13.5**，高峰 ¥9 / ¥27 |
 | **月之暗面** | **Kimi K3 / K3.1** | 超长文档、百页 PDF、财报与多合同交叉核对王者 | 免费额度 + 会员 | 国际站约 **$2–$3 / $10–$15**（国内折合约 ¥14–20 / ¥70–100，支持缓存） |
-| **阿里巴巴** | **Qwen4-Max**（主力，兼容存量 Qwen3.8-Max） | 原生文本/图/视频多模态、1M 上下文、钉钉/阿里云生态稳健 | 免费使用 | **Qwen4-Max**：国内 **¥10 / ¥30**（国际 $1.5/$4.5，支持缓存与 Batch 5 折） |
-| **字节跳动** | **豆包 2.1 Pro / Turbo** | 中文口语最自然、语音拟真、短视频脚本与社媒内容强项 | 免费使用 | **2.1 Pro**：**¥6 / ¥30**（缓存 ¥1.2）；**2.1 Turbo**：**¥3 / ¥15**（缓存 ¥0.6，Batch 半价） |
+| **阿里巴巴** | **Qwen4-Max** & **Qwen4-35B-A3B**（开源轻量多模态） | **Qwen4-Max** 1M 上下文稳健全面；开源 **Qwen4-35B-A3B**（轻量视觉语言 MoE）稳居 Hugging Face 热榜，极适合本地/私有化轻量 Agent 底座 | 免费使用 / 开源可本地部署 | **Qwen4-Max**：国内 **¥10 / ¥30**（国际 $1.5/$4.5，支持缓存与 Batch 5 折）；**35B-A3B** 可自建低成本算力 |
+| **字节跳动** | **豆包 2.1 Pro / Turbo**（日均调用 400 万亿 Tokens） | 中文口语最自然、语音拟真、短视频脚本强项；2026 冬季 FORCE 推出带独立飞书账号的**豆包工作「AI 同事」**（日活破 1200 万） | 免费使用 | **2.1 Pro**：**¥6 / ¥30**（缓存 ¥1.2）；**2.1 Turbo**：**¥3 / ¥15**（缓存 ¥0.6，Batch 半价） |
 
 ---
 
@@ -118,12 +119,13 @@ description: 板块 01 · AI 研究核心决策文档。汇总 2026.12 海外旗
 | **豆包 2.1 Turbo**（中文批量营销文案） | ★★★★★ | **¥3 输入 / ¥15 输出**（Batch 半价） | ★★★★★ |
 | **Gemini 4 Hydrogen**（跨境多语种批量） | ★★★★★ | **$1.50 / $7.50** | ★★★★☆ |
 
-### 场景 4：商业生图与视频创作（2026.12 避坑版）
+### 场景 4：商业生图、视频与实时音视频（2026-12-20 避坑版）
 
-| 产线 | 第一梯队主力 | 核心强项 | 避坑红线 |
+| 产线 | 第一梯队主力 | 核心强项（2026-12-20 最新） | 避坑红线 |
 |------|------------|---------|----------|
-| **AI 生图** | **Nano Banana 3** / **Midjourney V9** / **即梦 Seedream 5.5** | Nano Banana 3 强在分层精修与精准文字；Midjourney V9（2026.12 新发）带实时预览、思考模式与原生 4K；即梦国内直连且中文海报稳 | 日常电商主图用即梦 + Nano Banana 3；高溢价品牌 KV 首选 Midjourney V9 |
-| **AI 视频** | **可灵 4.0** / **即梦 Seedance 2.0 & 2.5** / **Google Veo 3.1 & Flow** | 可灵 4.0 支持原生 30 秒 4K 10-bit HDR + 15 项全能参考；即梦深度联动剪映；Veo 3.1 / Flow 擅长影视光影与 C2PA 合规溯源 | **OpenAI Sora 独立端已于 2026 年 4 月关停，Sora API 于 2026 年 9 月终止**，切勿采购过时 Sora 渠道 |
+| **AI 生图 & 3D 打样** | **Nano Banana 3** / **Midjourney V9** / **即梦 Seedream 5.5 & Seed3D 3.0** | **Nano Banana 3** 支持图层级局部编辑与多轮角色锁定；**Midjourney V9** 实时预览原生 4K；即梦配套 **Seed3D 3.0** 可出 4K 几何/8K 纹理可拆解 3D 模型，适合消费品包装打样 | 日常电商主图用即梦 + Nano Banana 3；高溢价品牌 KV 首选 Midjourney V9 |
+| **AI 视频** | **即梦 Seedance 2.6 / 2.6 Flash** / **可灵 Kling 4.5 Preview** / **Google Veo 3.1 & Flow** | **Seedance 2.6**（12-16 新发）原生 4K、4–30 秒音画同步，单次支持**融合高达 50 个参考素材**死锁人脸与商品包装；**可灵 4.5 Preview**（12-14 新发）单镜拉长至 **45 秒**并上线 **480p Draft Mode（草稿低价试错模式）** | **OpenAI Sora 独立端已于 2026 年 4 月关停，Sora API 于 2026 年 9 月终止**，切勿采购过时 Sora 渠道；切忌测款期直接盲渲 4K 烧预算 |
+| **实时音视频 & 配乐** | **GPT-Live-1.2** / **Gemini 4 Live** / **Lyria 4** | **GPT-Live-1.2**（12-18）全双工实时看摄像头/屏幕并可随时打断对话（适合复杂消费品视频售后指导与拍摄现场执导）；**Lyria 4** 支持歌词融合商业编曲 | 涉及品牌对外商业音频必须核查授权与平台 AI 标识规范 |
 
 ---
 
@@ -168,7 +170,21 @@ OpenAI *A Practical Guide to Building Agents* 与全球一线 AI 工程团队有
 | --- | --- | --- |
 | **第 1 步 · 原型期用顶配** | 用 **Claude Fable 5.2 / GPT-6.3 Astra / Gemini 4 Carbon** 快速验证业务上限，跑通最难场景 | 确认这套流程到底能不能帮业务赚到钱，不被弱模型误导 |
 | **第 2 步 · 沉淀 Evals 基准集** | 把顶配模型跑出的 50–100 条真实高分输入/输出，固化为回归评测集（详见 [评测驱动开发 EDD](/agent-guide/testing)） | 给「好结果」立下可自动打分的客观标尺 |
-| **第 3 步 · 靠 Evals 安全降级** | 拿这套评测集依次盲测 **DeepSeek-V4.1-Flash / 豆包 2.1 Turbo / Gemini 4 Hydrogen / Gemini Decision 1** | 只要核心指标保持在顶配的 **95%+**（或加一轮 Reflection 反思即达标），立刻切生产——**单次成本直降 80%–90%** |
+| **第 3 步 · 靠 Evals 安全降级** | 拿这套评测集依次盲测 **DeepSeek-V4.1-Flash-1214 / 豆包 2.1 Turbo / Gemini 4 Hydrogen / Gemini Decision 1** | 只要核心指标保持在顶配的 **95%+**（或加一轮 Reflection 反思即达标），立刻切生产——**单次成本直降 80%–90%** |
+
+---
+
+## 六、老板必懂的反脆弱选型铁律：闭源旗舰 + 开源开放权重双轨底座（2026-12-20）
+
+> **一手权威信源**：吴恩达（Andrew Ng）*The Batch* 主编信（2026-12-18）《*Open Weights Are Under Threat*》。
+
+很多中小老板觉得「反正 API 随便调，干嘛关心什么闭源还是开源模型？」吴恩达在 2026 年 12 月 18 日的公开信里敲响了极其现实的警钟：围绕开放权重模型（说人话就是**把模型参数公开下载、企业能自己装在自家或第三方云机房里跑的模型**，行话叫 Open-Weight Models，如 `DeepSeek-V4.1-Flash`、`Qwen4-35B-A3B`）的海外监管限制提案（如 TRACE Act 等）正在升温。
+
+**翻译成消费品与企业老板的大白话账本**：
+- **如果你把全公司业务死死绑在一家海外闭源厂商身上**：一旦对方突然涨价、封地区账号、接口限流，或者出台合规断供政策，你的客服、选品分析、内容产线当天直接停摆；
+- **正确做法是「两条腿走路的双轨反脆弱架构」**：
+  1. **上限攻坚轨（闭源顶尖旗舰）**：最烧脑的战略推演、高客单品牌母稿、复杂代码架构，用 **Claude Fable 5.2 / GPT-6.3 Astra / Gemini 4 Carbon** 摸业务天花板；
+  2. **兜底与主干生产轨（开源开放权重 + 中立控制层）**：日常大批量跑的客服分流、差评挖矿、SKU 改写、私有化桌面操控，确保有一套能在 **DeepSeek-V4.1-Flash-1214** 或 **Qwen4-35B-A3B** 上无缝跑通的兜底路线——配合 [T3 Code 中立调度台思维](/ai-org/t3-control-plane) 和 [AAIF 标准 Skill + MCP](/mcp/index)，**哪怕明天任何一家供应商突然断供，你的业务 10 分钟就能切轨续跑，绝不被卡脖子**。
 
 ---
 
@@ -179,7 +195,7 @@ OpenAI *A Practical Guide to Building Agents* 与全球一线 AI 工程团队有
 - **配好模型立刻写指令**：[提示词模板库与工程技巧](/prompts/index) · [Agent Skills 设计指南](/agent-skills/index)
 - **落到业务增长**：[选品量化体检系统](/product-selection) · [内容营销科学](/content-science)
 
-> **延伸权威信源**：OpenAI *A Practical Guide to Building Agents* & Official Pricing；Anthropic Engineering & Model Pricing；Google DeepMind *Gemini 4 & Decision 1 Documentation*；DeepSeek / Moonshot / Qwen / 火山引擎 2026.12 官方定价文档。
+> **延伸权威信源（2026-12-20 校准）**：Andrew Ng *The Batch*（2026-12-18 *Open Weights Are Under Threat*）；OpenAI *GPT-Live-1.2* & *A Practical Guide to Building Agents*；Anthropic Engineering；Google DeepMind *Nano Banana 3 / Lyria 4 / Gemini 4*；DeepSeek（V4.1-Flash-1214）/ Qwen（Qwen4-35B-A3B）/ 火山引擎 2026 冬季 FORCE（Seedance 2.6 / Seed3D 3.0）/ 快手可灵（Kling 4.5 Preview）官方发布。
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -195,12 +211,12 @@ OpenAI *A Practical Guide to Building Agents* 与全球一线 AI 工程团队有
 <a class="jd-backlink-chip" href="/min-profit-model" rel="external" target="_self"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型（一句话互动自测器）</span></a>
 <a class="jd-backlink-chip" href="/content-science" rel="external" target="_self"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">内容营销科学交互总控台</span></a>
 <a class="jd-backlink-chip" href="/agent-guide/testing"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent 测试与评测驱动开发（EDD）：上线前的硬门槛</span></a>
+<a class="jd-backlink-chip" href="/ai-org/t3-control-plane"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 T3 Code · 为什么公司千万别绑死单一模型，而要建自己的「中立调度台」？</span></a>
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
 <a class="jd-backlink-chip" href="/models/text"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">文字与推理模型（2026.12）：国产四大主力与海外三大旗舰选型</span></a>
 <a class="jd-backlink-chip" href="/models/image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">图片生成模型（2026.12）：电商主图分层编辑与 4K 品牌视觉选型</span></a>
 <a class="jd-backlink-chip" href="/models/video"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">视频生成模型（2026.12）：可灵 4.0、即梦 Seedance 与 Veo 3.1 商用实战</span></a>
 <a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
-<a class="jd-backlink-chip" href="/tools/coding-agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">执行型 Agent 与多 Agent 编排指南（2026 年 12 月）</span></a>
-<a class="jd-backlink-chip" href="/prompts/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">提示词模板库：从商业角色系统提示词到 Agent Skills</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
@@ -213,11 +229,11 @@ OpenAI *A Practical Guide to Building Agents* 与全球一线 AI 工程团队有
 <a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
 <a class="jd-backlink-chip" href="/ai-org/software-company-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司 AI 治理实操手册：Spec 驱动、分层审码、Token 预算与分钱机制</span></a>
 <a class="jd-backlink-chip" href="/ai-org/t3-control-plane"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 T3 Code · 为什么公司千万别绑死单一模型，而要建自己的「中立调度台」？</span></a>
+<a class="jd-backlink-chip" href="/ecommerce/ai-image"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 作图革命：消费品视觉的成本重构与平权</span></a>
 <a class="jd-backlink-chip" href="/guide/getting-started"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">如何开始 AI 转型：90 天从老板亲测到全员落地的实操清单</span></a>
 <a class="jd-backlink-chip" href="/guide/what-is-ai"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">什么是 AI：消费品与商业操盘手的底层认知课</span></a>
 <a class="jd-backlink-chip" href="/models/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">模型选择指南（2026.12）：混合路由与全模态速选</span></a>
 <a class="jd-backlink-chip" href="/models/audio"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">音频、实时语音与音乐模型（2026.12）：声音克隆、无版权 BGM 与资产沉淀</span></a>
-<a class="jd-backlink-chip" href="/models/text"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">文字与推理模型（2026.12）：国产四大主力与海外三大旗舰选型</span></a>
 </div>
 </div>
 </div>

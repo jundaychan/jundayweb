@@ -1,6 +1,6 @@
 # Agent Harness 实战系列：生产级智能体工程护栏
 
-> **板块 01 · AI 研究 · 生产架构** · 最后更新：2026 年 12 月 · **一句话核心价值**：大模型能力正在快速趋同，**Agent Harness（智能体运行框架与护栏系统）才是 2026 年底企业真正的竞争壁垒**——模型负责「推理思考」，Harness 负责「状态持久化、上下文瘦身、工具防呆、权限审批、独立验收与成本熔断」，同时严守 **Less is More / Unhobbling（去冗余脚手架）** 的克制哲学。
+> **板块 01 · AI 研究 · 生产架构** · 最后更新：2026-12-20（周度权威信源校准） · **一句话核心价值**：大模型能力正在快速趋同，**Agent Harness（智能体运行框架与护栏系统）才是 2026 年底企业真正的竞争壁垒**——模型负责「推理思考」，Harness 负责「状态持久化、后台上下文脱水、工具防呆、权限审批、中途抽检与成本熔断」，同时严守 **模型越强、脚手架越薄（Strip the Harness）** 的克制哲学。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-agent-harness.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：Agent Harness：让 AI 从玩具变成生产系统">
@@ -51,7 +51,23 @@
 
 ---
 
-## 二、系列三篇导览
+## 二、2026-12-20 生产护栏三大新共识（Anthropic / OpenAI / 吴恩达一手校准）
+
+> **一手权威信源**：Anthropic Engineering（*Strip the Harness* 实践）、OpenAI Research（2026-12 *Staying in the loop: Measuring human oversight of agent-mediated AI research*）、Orca `v1.4.314`（2026-12-18）及吴恩达 / DeepLearning.AI 最新短课 *Agent Harness Engineering*。
+
+1. **共识一：模型越强，脚手架必须越薄（Anthropic「Strip the Harness」瘦身法则）**
+   - **大白话解释**：半年前为了让老模型不犯傻，研发团队写了一大堆死板的「拐杖代码」（比如强行拆成 8 步固定表单、每一步硬塞几千字防呆提示）。结果底层模型一升级，新模型本来一步就能看透全局，反倒被你当年写的那堆老拐杖捆住了手脚（行话叫 Dead Weight 死重代码）。
+   - **落地铁律**：每次主力模型换代（例如切到 GPT-6.3 Astra、Claude Fable 5.2 或 DeepSeek-V4.1-Flash），**必须主动删掉过时的胶水逻辑**，整个护栏只保留最硬核的三样东西：① **极简执行循环**；② **跨会话持久化交接文档（行话叫 Durable Artifacts，如进度清单与踩坑笔记）**；③ **硬隔离的安全沙箱与权限门**。
+2. **共识二：后台静默上下文脱水（Background Compaction，保住 AI 注意力预算）**
+   - **大白话解释**：长任务跑久了，历史工具输出和报错日志会把对话窗口塞成垃圾场，导致 AI 越干越糊涂（上下文腐烂）。传统做法是停下来等它总结压缩，既卡界面又打断节奏。
+   - **新标配做法**：参考 [Orca v1.4.314](/ai-org/orca-agent-fleet)（2026-12-18）上线的 **Background Compaction**——在工具后台执行任务的空档，系统自动异步把过时中间过程压缩脱水，只留下干货结论与关键文件指针，**做到长任务跑 2 小时依然像第一分钟一样清醒**。
+3. **共识三：长链路必须在「定前提」节点设人工抽检门（OpenAI *Staying in the loop* 实证）**
+   - **最吓人的翻车不是报错，而是「一本正经跑错方向」**：OpenAI 2026 年 12 月发布的人机监督量化研究点破了一个老板必知的真相——长周期 Agent 最危险的事故，不是中途程序崩溃（崩溃你一眼就能发现），而是**在第 2 分钟把业务前提理解偏了，后面 2 小时极其勤奋地给你跑出一份排版漂亮、引经据典、但从根上全错的调研报告或定价表**。
+   - **落地铁律**：别等 AI 跑完 3 小时才看终稿！必须在<strong>「定核心假设 / 选定目标人群 / 动钱改数据」</strong>这三个中途节点设置硬性的人工抽检门（行话叫 HITL Checkpoints），花 30 秒确认前提没错再放行后续自动执行（具体怎么拆验收关，详见 [Linear 意图导向审核](/ai-org/linear-context-and-review)）。
+
+---
+
+## 三、系列三篇导览
 
 | 篇目 | 核心问题 | 适合对象 |
 | --- | --- | --- |
@@ -66,7 +82,7 @@
 - 从第一性原理搞清为什么需要护栏系统与「去冗余脚手架」哲学：[为什么要懂 Agent Harness](/agent-harness/why)
 - 先动手搭出第一个可测 Agent：[Agent 搭建实战指南](/agent-guide/index)
 
-> **延伸权威信源**：Anthropic Engineering *Building Effective Agents*, *Effective Harnesses for Long-Running Agents* & *Context Engineering*；Lilian Weng *LLM Powered Autonomous Agents*。
+> **延伸权威信源（2026-12-20 校准）**：Anthropic Engineering *Building Effective Agents*, *Effective Harnesses for Long-Running Agents* & *Strip the Harness*；OpenAI *Staying in the loop*（2026-12）；Andrew Ng / DeepLearning.AI *Agent Harness Engineering*；Lilian Weng *LLM Powered Autonomous Agents*。
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">
@@ -76,8 +92,10 @@
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">4</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
+<a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/agent-harness/why"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">为什么要懂 Agent Harness：为什么 90% 的 Agent 死在上线前</span></a>
 <a class="jd-backlink-chip" href="/agent-harness/how"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">怎么搭建 Agent Harness：5 种认证模式、通用原语与选型</span></a>
 <a class="jd-backlink-chip" href="/agent-harness/what"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 的 11 个核心组件与长程防失忆架构</span></a>

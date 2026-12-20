@@ -6,7 +6,7 @@ description: 面向消费品创始人与业务操盘手的 AI 商业实战指南
 hero:
   name: "板块 01 · AI 研究"
   text: "比竞争对手拥有更多解决问题的技术选择"
-  tagline: 《AI 商业指南》· 2026 年 12 月全量焕新。面向消费品创始人、品牌主理人与业务操盘手：从对话基础到多 Agent 并发编排，200+ 核心概念、模型工具实测与可复用工程手册，全部开源免费。
+  tagline: 《AI 商业指南》· 2026-12-20 周度权威信源同步。面向消费品创始人、品牌主理人与业务操盘手：从对话基础到多 Agent 并发编排，200+ 核心概念、模型工具实测与可复用工程手册，全部开源免费。
   actions:
     - theme: brand
       text: AI 组织与工具哲学（道）→
@@ -37,7 +37,7 @@ features:
     link: /prompts/index
     linkText: 拿模板与方法
   - title: "消费品与电商 AI 全链路落地"
-    details: "Nano Banana 3 + 即梦 + 可灵 4.0 视觉产线，单张主图压至几毛钱，跑通一品多链接裂变与智能体替代 SOP。"
+    details: "Nano Banana 3 + 即梦 Seedance 2.6（50 素材锁品）+ 可灵 4.5（480p 草稿先测款），单张主图压至几毛钱，跑通一品多链接裂变与智能体替代 SOP。"
     link: /ecommerce/index
     linkText: 看电商实战
   - title: "为什么 95% 的 AI 项目没有回报？"
@@ -508,7 +508,7 @@ features:
     <div class="pain-card">
       <span class="pain-idx">03 / COST GAP</span>
       <h3>竞品出图几毛钱、拆爆款 3 分钟，你还在重人力硬扛</h3>
-      <p>消费品和电商是残酷的效率生意：别人用 Nano Banana 3 + 即梦 + 可灵 4.0 跑出日更测试素材，传统棚拍还在等 14 天排期。</p>
+      <p>消费品和电商是残酷的效率生意：别人用 Nano Banana 3 + 即梦 Seedance 2.6 + 可灵 4.5 草稿模式跑出日更测试素材，传统棚拍还在等 14 天排期。</p>
     </div>
     <div class="pain-card">
       <span class="pain-idx">04 / ORG ADOPTION</span>
@@ -600,40 +600,40 @@ features:
     </a>
   </div>
   <div class="journal-sec-head">
-    <span class="journal-eyebrow">SECTION 05 · AUTHORITATIVE SOURCES · SYNCED WEEKLY</span>
+    <span class="journal-eyebrow">SECTION 05 · AUTHORITATIVE SOURCES · SYNCED 2026-12-20</span>
     <h2>每周持续同步的全球一线权威信源</h2>
-    <p class="subtitle">本专栏拒绝二手焦虑营销与过时教程——核心方法论与工程实践均直接对标并持续同步全球顶级实验室与一线工程师的一手发布，再翻译成消费品创业者可直接落地的实战框架</p>
+    <p class="subtitle">本专栏拒绝二手焦虑营销与过时教程——核心方法论与工程实践均直接对标并持续同步全球顶级实验室与一线工程师的一手发布（最近一次全量校准：<strong>2026-12-20</strong>），全部翻译成消费品创业者一看就懂、明天就能用的大白话实战框架</p>
   </div>
   <div class="authority-grid">
     <div class="authority-card">
-      <span class="authority-kicker">AGENTIC ENGINEERING</span>
+      <span class="authority-kicker">AGENTIC ENGINEERING · 2026-12-20</span>
       <h3>吴恩达 / DeepLearning.AI</h3>
-      <p>持续跟踪 <em>The Batch</em> 与 Agentic Engineering 课程体系：Agentic Workflows 四大设计模式（Reflection / Tool Use / Planning / Multi-Agent）、上下文腐烂治理与评测驱动开发（EDD）。</p>
+      <p>同步 <em>The Batch</em>（2026-12-18）警示开放权重监管风险下的「闭源旗舰 + 开源开放权重双轨反脆弱架构」，并吸收练习驱动学习（<em>Practice Build</em>）与最新 <em>Agent Harness Engineering</em> 工程短课体系。</p>
     </div>
     <div class="authority-card">
-      <span class="authority-kicker">CONTEXT &amp; HARNESS</span>
+      <span class="authority-kicker">CONTEXT &amp; HARNESS · 2026-12-20</span>
       <h3>Anthropic Engineering</h3>
-      <p>同步 <em>Building Effective Agents</em>、<em>Context Engineering</em>、Agent Skills 渐进式披露、Less is More / Unhobbling 去冗余脚手架原则及长程任务防失忆架构。</p>
+      <p>同步 2026-12-18 <strong>Skills over MCP 全面转正（GA）</strong>、Linux 基金会 <strong>AAIF</strong> 统一托管（<code>SKILL.md</code> + MCP + <code>AGENTS.md</code>）、Claude Code 代理隔离与「模型越强、脚手架越薄（Strip the Harness）」法则。</p>
     </div>
     <div class="authority-card">
-      <span class="authority-kicker">PRACTICAL AGENTS &amp; EVALS</span>
+      <span class="authority-kicker">PRACTICAL AGENTS &amp; LIVE · 2026-12-20</span>
       <h3>OpenAI</h3>
-      <p>对标 <em>A Practical Guide to Building Agents</em>、Responses API 与 Evals 最佳实践：Workflow vs Agent 决策边界、单 Agent 起步原则与原型用顶配/生产靠 Evals 降级省成本策略。</p>
+      <p>同步 2026-12-18 <strong>GPT-Live-1.2</strong> 全双工实时音视频模型、Codex CLI <code>0.179.0</code>（GPT-6.3 Astra / <code>/goal</code> / <code>--cloud</code>）及人机监督实证（<em>Staying in the loop</em>）关键假设人工抽检门。</p>
     </div>
     <div class="authority-card">
-      <span class="authority-kicker">MULTIMODAL &amp; ROUTING</span>
-      <h3>Google DeepMind</h3>
-      <p>跟踪 Gemini 4 分层推理体系、Gemini Decision 1 零输出成本路由/重排、Nano Banana 3 分层精修、Veo 3.1 / Flow 与 Google Antigravity 工程实践。</p>
+      <span class="authority-kicker">MULTIMODAL &amp; ENTERPRISE · 2026-12-20</span>
+      <h3>Google DeepMind &amp; Antigravity</h3>
+      <p>跟踪 <strong>Google Antigravity</strong> 企业账号直连、内部工具目录 AI Discovery Hub 与高保密物理隔离版（GDC），以及极速子 Agent 模型（&gt;250 tok/s）、<strong>Nano Banana 3</strong> 图层局部精修与 <strong>Lyria 4</strong> 编曲。</p>
     </div>
     <div class="authority-card">
-      <span class="authority-kicker">SECURITY &amp; FIELD NOTES</span>
-      <h3>Lilian Weng &amp; Simon Willison</h3>
-      <p>吸收全球顶级 AI 研究员与独立工程师的一手洞察：Agent 记忆与规划架构、Prompt Injection 致命三要素防线、沙箱隔离与高危操作人工审批底线。</p>
+      <span class="authority-kicker">ORG TOOLS &amp; SECURITY · 2026-12-20</span>
+      <h3>Orca / Linear / Simon Willison</h3>
+      <p>跟踪 <strong>Orca v1.4.314</strong> 后台静默压缩上下文与手机跨机切号、<strong>Linear Documents + Workbench</strong> 同源闭环、Devin 企业剧本权限治理，以及 Simon Willison「菜谱卡 vs 保安亭」权限隔离铁律。</p>
     </div>
     <div class="authority-card">
-      <span class="authority-kicker">CHINA FRONTLINE RELEASES</span>
+      <span class="authority-kicker">CHINA FRONTLINE · 2026-12-20</span>
       <h3>国内一线官方技术发布</h3>
-      <p>实时校准 DeepSeek（V4 / V4.1-Flash 峰谷定价）、月之暗面 Kimi（K3 / K3.1）、阿里云通义千问 Qwen4-Max、字节豆包 2.1 / 即梦及快手可灵 4.0 官方实测口径。</p>
+      <p>同步 2026 火山冬季 FORCE（豆包工作「AI 同事」日活破 1200 万、<strong>即梦 Seedance 2.6</strong> 50 素材锁品、Seed3D 3.0）、<strong>DeepSeek-V4.1-Flash-1214</strong>（1M+桌面操控）、<strong>可灵 4.5</strong>（45 秒 + 480p 草稿测款）与 <strong>Qwen4-35B-A3B</strong>。</p>
     </div>
   </div>
   <div class="journal-sec-head">

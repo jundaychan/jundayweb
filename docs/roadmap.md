@@ -5,7 +5,7 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 
 # 学习路线
 
-> **板块 01 · AI 研究 · 全站导航总图** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026 年 12 月
+> **板块 01 · AI 研究 · 全站导航总图** · 所属能力：**能力 03：比竞争对手拥有更多解决问题的技术选择** · 最后更新：2026-12-20（周度一手信源巡检同步）
 
 ::: tip 30 秒速览（核心结论）
 - **解决什么问题**：2026 年底的企业 AI 落地早已跳过「背提示词聊天」阶段，但绝大多数团队因为顺序学反（还没写 Skill 就去硬搭复杂工作流）而半途而废。本路线给出经过验证的 **4 阶段 × 6 步最优进阶顺序**。
@@ -462,13 +462,13 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
     </div>
     <div class="rm-mod">
       <h4><a href="/models/video">视频生成模型实测</a></h4>
-      <p>可灵 4.0（30s 4K HDR）、即梦 Seedance 2.5 与 Google Veo 3.1 商用边界。</p>
+      <p>即梦 Seedance 2.6（50 素材锁品）、可灵 4.5（45 秒 + 480p 草稿测款）与 Veo 3.1 商用边界。</p>
       <span class="rm-tag">视频产线</span>
     </div>
     <div class="rm-mod">
       <h4><a href="/tools/coding-agents">执行型 Agent 实战</a></h4>
-      <p>Claude Code、Codex、Google Antigravity、Orca、OpenHands 端到端交付横评。</p>
-      <span class="rm-tag">2026 必学</span>
+      <p>Claude Code（代理隔离）、Codex 0.179（云端沙箱）、Google Antigravity 企业版与 Orca v1.4.314 横评。</p>
+      <span class="rm-tag">2026-12-20 同步</span>
     </div>
   </div>
 </div>
@@ -554,9 +554,9 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
   <div class="rm-goal"><strong>本步验收标准：</strong>至少打通 1 个高频外部数据源（如飞书/钉钉文档、订单库或素材库），让 AI 从「只会复制粘贴」升级为「直接读写查数」。</div>
   <div class="rm-grid">
     <div class="rm-mod">
-      <h4><a href="/mcp/index">什么是 MCP</a></h4>
-      <p>AI 世界的 USB-C 通用接口标准，一次开发即可跨模型、跨客户端复用。</p>
-      <span class="rm-tag">协议原理</span>
+      <h4><a href="/mcp/index">什么是 MCP（含 Skills over MCP）</a></h4>
+      <p>已由 Linux 基金会 AAIF 统一托管（与 SKILL.md、AGENTS.md 三合一），接口自带说明书即插即用。</p>
+      <span class="rm-tag">2026-12-20 升级</span>
     </div>
     <div class="rm-mod">
       <h4><a href="/mcp/setup">四平台快速上手</a></h4>
@@ -687,6 +687,17 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 
 > **OpenAI 实践铁律补充**：永远先从 **确定性工作流** 或 **单 Agent + 2–4 个精准工具** 起步；先用 `Reflection` 与 `Tool Use` 吃掉 80% 业务红利，不要一上来就迷信多 Agent 架构。
 
+### 2026-12-20 周度学习与落地新增三条硬共识（一线权威信源校准）
+
+1. **别把 AI 当「代写作业机」，要练成「带着手把手闯关的教练」（吴恩达 *The Batch*，2026-12-11）**：
+   - 吴恩达在《*We Need Better Ways to Use AI to Learn*》里一针见血地指出：如果员工每次都让 AI 直接吐最终答案，团队表面出稿快了，真实业务判断力却会悄悄退化，一旦 AI 编造数据根本看不出来。
+   - **老板落地动作（练习驱动，行话叫 Practice Build）**：带新人学选品、算账、写脚本时，先让人写出 3 条核心假设，再让 AI 挑刺、出模拟考题、逼着本人改一版——**AI 负责陪练和批卷，核心判断肌肉必须长在团队自己身上**。
+2. **三项底层标准彻底合流，学一套通吃所有大厂（Linux 基金会 AAIF，2026-12-18）**：
+   - 过去老板最怕「今天学了 A 家的技能格式，明天换 B 家全作废」。现在 **技能说明书（`SKILL.md`）**、**外部系统插头（MCP）** 与 **项目总规矩（`AGENTS.md`）** 已全部归入 Linux 基金会旗下的中立组织 **AAIF（Agentic AI Foundation）**，而且 **Skills over MCP（接口自带操作说明书）** 正式转正——详见 [MCP 实战教程](/mcp/index) 与 [Agent Skills 教程](/agent-skills/index)。
+3. **长任务必须「边干边压缩 + 中途设抽检门」（吴恩达 *Agent Harness Engineering* & OpenAI *Staying in the loop*，2026-12）**：
+   - OpenAI 最新人机监督实证揭示：长时间自己跑的 AI 最吓人的不是中途报错停机，而是**一开始前提就理解偏了，最后却极其勤奋地跑出一份排版精美、逻辑看似天衣无缝的错误报告**。
+   - **落地动作**：把阶段四的重心放在搭建极简 [Agent Harness 护栏](/agent-harness/index) 上——让工具在后台自动把冗长历史压薄、并在「定前提 / 选方向」的中间节点强制弹一次人工抽检门（行话叫 HITL Checkpoints），绝不等跑完 3 小时才看终稿。
+
 ---
 
 ## 五、配套常备速查资料
@@ -716,7 +727,7 @@ description: 2026 年 12 月全量焕新。面向消费品创始人与业务操�
 - **直接拿提示词**：[提示词模板库总览](/prompts/index)
 - **返回板块入口**：[板块 01 · AI 研究（指南首页）](/guide/) · [企业最小盈利模型](/min-profit-model)
 
-> **延伸权威信源**：Andrew Ng / DeepLearning.AI *Agentic Workflows & The Batch*；Anthropic Engineering *Building Effective Agents*；OpenAI *A Practical Guide to Building Agents*。
+> **延伸权威信源（2026-12-20 校准）**：Andrew Ng / DeepLearning.AI *The Batch*（2026-12-11 / 12-18）& *Agent Harness Engineering*；Anthropic Engineering *Skills over MCP GA* & *Building Effective Agents*；OpenAI *Staying in the loop* & *A Practical Guide to Building Agents*；Linux Foundation *Agentic AI Foundation (AAIF)*。
 
 <!-- BACKLINKS:START -->
 <section class="jd-backlinks" aria-label="概念双向链接网">

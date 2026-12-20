@@ -1,6 +1,6 @@
 # MCP 实战教程：AI 世界的通用 USB-C 接口
 
-> **板块 01 · AI 研究 · 协议与安全** · 最后更新：2026 年 12 月 · **一句话核心价值**：**MCP（Model Context Protocol）** 是连接 AI 与外部业务系统的通用开放标准——以前给每个 AI 平台对接订单库、ERP 或飞书都要重写一遍胶水代码，有了 MCP，**做一次接口，所有主流 AI 与 Agent 通用**。
+> **板块 01 · AI 研究 · 协议与安全** · 最后更新：2026-12-20（周度权威信源校准） · **一句话核心价值**：**MCP（Model Context Protocol）** 是连接 AI 与外部业务系统的通用开放标准——以前给每个 AI 平台对接订单库、ERP 或飞书都要重写一遍胶水代码，有了 MCP，**做一次接口，所有主流 AI 与 Agent 通用**；而随着 **2026-12-18 Skills over MCP 全面转正（GA）**，MCP 更是进化成了「送货上门还自带官方说明书的外部工具箱」。
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-mcp-protocol.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：MCP 协议：AI 世界的 Type-C 万能插头">
@@ -15,7 +15,7 @@
 ## 适用场景与前置条件
 
 - **适用场景**：需要让 AI 直接查公司商品数据库、读本地/云端文档、抓取竞品页面、读写飞书/钉钉/企微或调用内部 ERP，同时不想被某一家大模型厂商锁死。
-- **2026 年底生态现状**：MCP 已交由 Linux 基金会中立托管，成为事实上的行业通用协议——**Claude Code、Codex、Google Antigravity、Cursor、Dify、扣子、腾讯 WorkBuddy、阿里云百炼** 全部原生支持，国内 MCP 广场收录服务已超 15 万个。
+- **2026-12-20 生态大统一现状**：**MCP**、[Agent Skills（`SKILL.md`）](/agent-skills/index) 与项目总规矩 **`AGENTS.md`** 已共同归入 Linux 基金会旗下的中立组织 **AAIF（Agentic AI Foundation）**（由 Anthropic、OpenAI、Google、AWS、Microsoft 共建），彻底告别厂商锁定——**Claude Code、Codex、Google Antigravity、Orca、Cursor、Dify、扣子、腾讯 WorkBuddy、阿里云百炼** 全部原生支持，国内 MCP 广场收录服务已超 15 万个。
 
 ---
 
@@ -31,11 +31,38 @@
   订单库封装 1 个 MCP Server → Claude / Codex / Antigravity / Dify / WorkBuddy 全部即插即用
 ```
 
-- **MCP vs Skill 的分工**：[Agent Skills](/agent-skills/index) 沉淀的是「岗位手艺与 SOP」，**MCP** 负责把 AI 安全插到「外部数据源与业务系统」上；两者合用，才能跑通从查数据到交付结果的完整闭环。
+- **MCP vs Skill 的分工（Simon Willison 大白话界定）**：独立工程专家 Simon Willison 用一个一秒听懂的比喻划清了两者边界——
+  - **[Agent Skills](/agent-skills/index) 是书架上的「菜谱卡」**：平时只把几行目录标题摆在桌面上省 Token，只有真正要做这道菜时才翻开卡片按步骤执行；
+  - **MCP 是带保安亭的「外部供货商」**：把账号密码、API 密钥和访问审计日志统统锁在保安亭（大模型上下文之外），只给 AI 递安全合规的业务数据与操作接口。
 
 ---
 
-## 二、国内主流 MCP 平台速览
+## 二、2026-12-20 重大升级：Skills over MCP 全面转正（GA）与参数级权限门禁
+
+> **一手权威信源**：Anthropic Engineering（2026-12-18 *Skills over MCP GA*）、Linux Foundation *AAIF*、Claude Code `v2.1.346`–`v2.1.353` 与 Simon Willison 工程笔记。
+
+<figure class="jd-concept-figure">
+  <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ai-aaif-skills-over-mcp.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：带说明书的工具箱：MCP 与 Skill 合体">
+    <img src="https://cdn.junday.net/concepts/ai-aaif-skills-over-mcp.webp" alt="带说明书的工具箱：MCP 与 Skill 合体：一图看懂核心逻辑" width="1536" height="1024" loading="lazy" decoding="async" />
+  </a>
+  <figcaption>
+    <span class="jd-fig-copy"><span class="jd-fig-dot" aria-hidden="true"></span><strong>一图看懂 · 带说明书的工具箱：MCP 与 Skill 合体</strong> — AAIF 统一托管下，Skill 管步骤菜谱、MCP 管安全供货，合体后的 Skills over MCP 让 AI 接通工具立刻知道怎么干活。</span>
+    <a class="jd-fig-zoom" href="https://cdn.junday.net/concepts/ai-aaif-skills-over-mcp.webp" target="_blank" rel="noopener noreferrer">看大图 ↗</a>
+  </figcaption>
+</figure>
+
+1. **Skills over MCP（接口自带说明书，2026-12-18 全面转正 GA）**：
+   - **以前有什么痛点**：公司好不容易把 ERP 或飞书接成了 MCP 接口，结果员工每次还得另外给 AI 写一大段提示词，教它「查库存要先调 A 接口、再按 SKU 过滤、绝对不能碰 B 字段」。
+   - **现在怎么解决**：MCP Server 在提供外部工具的同时，可以同步下发按需加载的标准流程（Skills，Claude Pro/Max/Ultra 已默认开启）——说人话就是<strong>「供货商送货上门时，箱子里直接附带官方操作说明书」</strong>，AI 只要接上这个 MCP，就自动学会怎么合规、不出错地操作这套系统，跨团队、跨电脑零配置复用。
+2. **「给权限不给钥匙」升级为企业级标配（参数级 MCP 门禁 + 安全代理）**：
+   - 过去老板最怕给 AI 接上内部系统后，它一抽风把不该删的订单全改了。以 **Claude Code（`v2.1.346`–`v2.1.353`，2026-12-18）** 为例，已上线两道硬核门锁：
+     - **参数级 MCP 权限门禁**：不再只是粗暴地「允许或禁止整个工具」，而是能精确到具体参数做规则控制（比如只放行 `repo:acme*` 测试库自动操作，碰到核心生产库强制 `ask` 弹窗审批或直接 `deny` 拦截）；
+     - **自托管安全代理（Self-Hosted Agent Proxy Beta）**：企业内网的真实账号密钥留在代理服务器里，绝不把明文放进 AI 沙箱——**给 AI 干活的权限，但绝不把保险箱钥匙交到 AI 手里**（更多执行安全细则见 [MCP 安全须知](/mcp/security) 与 [执行型 Agent 指南](/tools/coding-agents)）。
+3. **对话内联交互看板（MCP Apps）**：如 [Orca v1.4.308](/ai-org/orca-agent-fleet) 已支持在聊天工具调用里直接弹出可点击、可全屏的交互式 MCP Apps，让运营和老板不再对着纯文本表格猜数据。
+
+---
+
+## 三、国内主流 MCP 平台速览
 
 | 平台 | 规模与特点 | 最适合 |
 | --- | --- | --- |
@@ -47,7 +74,7 @@
 
 ---
 
-## 三、系列导览
+## 四、系列导览
 
 | 篇目 | 核心解决什么问题 | 推荐阅读对象 |
 | --- | --- | --- |
@@ -71,13 +98,15 @@
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/agent-skills/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Skills 实战教程</span></a>
+<a class="jd-backlink-chip" href="/mcp/security"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 安全须知：防提示词注入、沙箱隔离与人工审批红线</span></a>
+<a class="jd-backlink-chip" href="/tools/coding-agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">执行型 Agent 与多 Agent 编排指南（2026 年 12 月）</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
 <a class="jd-backlink-chip" href="/mcp/setup"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 快速上手：10 分钟接通第一个外部系统</span></a>
 <a class="jd-backlink-chip" href="/mcp/ecosystem"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 生态精选：消费品与企业现成可用清单</span></a>
 <a class="jd-backlink-chip" href="/mcp/build"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">搭建自己的 MCP 服务器：30 分钟接入公司内部系统</span></a>
-<a class="jd-backlink-chip" href="/mcp/security"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 安全须知：防提示词注入、沙箱隔离与人工审批红线</span></a>
 <a class="jd-backlink-chip" href="/rag/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">RAG 知识库：让 AI 基于你的真实业务数据回答</span></a>
 </div>
 </div>
@@ -93,9 +122,9 @@
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-org/crossborder-ecom-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">跨境电商 AI 全链路实操与分钱手册：VOC、GEO、投流防坑与工作流版税</span></a>
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
+<a class="jd-backlink-chip" href="/ai-org/linear-context-and-review"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Linear · 当干活快到几乎免费，管理的唯一瓶颈只剩「写清任务、喂对上下文、把好验收关」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
-<a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
-<a class="jd-backlink-chip" href="/ai-org/software-company-management"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">软件公司的 AI 时代管理：从“雇人写代码”到“管 Agent 工厂”的组织重构</span></a>
+<a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
 </div>
 </div>
 </div>

@@ -190,7 +190,23 @@ Linear 在代码与任务审核（如 `linear.review` 与按文件类型自动�
 
 ---
 
-## 五、给老板与业务主管的「AI 交付物 3 分钟验收清单」
+## 五、2026-12-20 前沿演进：从「看工单」到「写 Spec → 派 Agent → 审 Diff」同源闭环
+
+> **最新巡检同步（2026-12-20）**：结合 `linear.app/changelog`（2026-12）、Devin 企业版 v3 API 与 Claude Code / Orca 最新动态，全球一线协作工具正把「写规格书、派 AI 干活、控权限、做验收」彻底焊死在同一个界面里：
+
+1. **Linear Documents + Workbench（2026-12 新发布）——文档、工单与多路 AI 干活终于不再分家**：
+   - **以前最烦什么**：产品经理在 Notion 或飞书里写需求文档（Spec），研发在 Linear 里建工单，AI 在终端里改代码——三处地方信息一不同步，AI 读到旧文档就会南辕北辙。
+   - **现在怎么解决**：Linear 推出原生文档空间 **Linear Documents** 与多路并行工作台 **Workbench**。团队把规格书和操作手册直接写在项目和工单旁边，AI 智能体通过 [MCP 标准协议](/mcp/index) 直接读取最新文档上下文，在同一工作台里多路并行干活并交回差异对比（Diff），真正跑通<strong>「写清 Spec → 一键派 Agent → 逐项审 Diff」同源零损耗闭环</strong>。
+2. **Devin 企业版 v3 API（2026-12）——把「怎么干活的剧本」纳入公司权限治理**：
+   - 过去小团队谁都能随便改 AI 提示词，结果把核心业务口径改乱了。Devin 企业版 v3 新增企业身份系统（IdP）多组织角色映射，并把组织级标准作业剧本（行话叫 **Operational Playbooks**，通过 `ManageAccountPlaybooks` 管控）变成受权限保护的公司核心资产——**谁能改公司规矩、谁只能调用执行，分得清清楚楚**。
+3. **2026 年底一线工具收敛出的三条新管理铁律（老板可直接贴墙）**：
+   - **① 后台自动脱水**：长任务由系统后台异步压缩上下文（如 [Orca v1.4.314](/ai-org/orca-agent-fleet) 的 Background Compaction），保住 AI 注意力预算不发晕；
+   - **② 给权限不给钥匙**：AI 调内网接口走企业安全代理与参数级门禁（如 [Claude Code Agent Proxy](/tools/coding-agents)），绝不把账号密钥明文丢进执行环境；
+   - **③ Spec 即指令 + 手机跨机批奏折**：管理者彻底退出盯过程，只管两头——开头把 Spec 写得滴水不漏，过程和结尾用手机或总控台卡住关键验收门。
+
+---
+
+## 六、给老板与业务主管的「AI 交付物 3 分钟验收清单」
 
 以后不管是员工交上来的，还是 AI 智能体自动提交的方案、页面、数据报告或营销脚本，千万别从头逐字批改！按下面 <strong>4 步 3 分钟意图验收法</strong> 快速过关：
 
@@ -202,7 +218,7 @@ Linear 在代码与任务审核（如 `linear.review` 与按文件类型自动�
 
 ---
 
-## 六、四大工具拼图走到哪了？下一步去哪？
+## 七、四大工具拼图走到哪了？下一步去哪？
 
 到此为止，我们已经把前三个全球顶尖 AI 工程工具的底裤都翻了个底朝天：
 
@@ -226,12 +242,14 @@ Linear 在代码与任务审核（如 `linear.review` 与按文件类型自动�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/ai-org/orca-agent-fleet"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Orca · 老板怎么从「自己干活」升级成管一支零冲突并行的 AI 团队？</span></a>
 <a class="jd-backlink-chip" href="/workflow/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">工作流自动化：把重复业务交给确定性流水线</span></a>
 <a class="jd-backlink-chip" href="/prompts/business"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">商业决策角色系统提示词（8 套完整高管大脑）</span></a>
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
+<a class="jd-backlink-chip" href="/mcp/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">MCP 实战教程：AI 世界的通用 USB-C 接口</span></a>
+<a class="jd-backlink-chip" href="/tools/coding-agents"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">执行型 Agent 与多 Agent 编排指南（2026 年 12 月）</span></a>
 <a class="jd-backlink-chip" href="/ai-org/t3-control-plane"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 T3 Code · 为什么公司千万别绑死单一模型，而要建自己的「中立调度台」？</span></a>
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/six-org-principles"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">四大神器背后共通的 6 条 AI 时代公司管理铁律（横向对标总表）</span></a>
@@ -239,8 +257,9 @@ Linear 在代码与任务审核（如 `linear.review` 与按文件类型自动�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/agent-harness/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">Agent Harness 实战系列：生产级智能体工程护栏</span></a>
 <a class="jd-backlink-chip" href="/ai-org/"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 组织与工具哲学总纲 · 看懂最牛的 AI 工具，就看懂了未来公司的管理</span></a>
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
