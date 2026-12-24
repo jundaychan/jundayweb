@@ -254,6 +254,8 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
   </figcaption>
 </figure>
 
+> <strong>CK 品类扫描 v3 · 消费定价维度 50 分基准线校准（2026-12-24 实审增量）</strong>：在 [CK 23 维品类全维度扫描 v3](/selection/category-scan-v3-delivery) 的「消费定价维度」分组中，20–23 正式定名为 <strong>同质 / 介入 / 成长性（原“周期”）/ 价格段（原“定价”）</strong>，并钉死四把防反转标尺：① <strong>20 同质</strong>：越容易被同行抄袭分数越高；② <strong>21 介入</strong>：<code>&lt;50</code> 代表低介入（决策短、高度依赖广告投放），<code>&gt;50</code> 代表高介入（重研究决策），切忌把低介入反向打高；③ <strong>22 成长性</strong>：<code>&lt;50</code> 为成熟期，<code>&gt;50</code> 为成长期，按<strong>新用户数量与是否成为大盘主流</strong>判定；④ <strong>23 价格段</strong>：<code>&lt;50</code> 为中低价格带，<code>&gt;50</code> 为中高价格带。品类扫描用于诊断品类属性，单品立项盈亏则交由上方 V3.0 引擎 G2 生死门裁决，两者互补不冲突。
+
 ---
 
 ## 五、科学选品与定价定量验证四件套（告别拍脑袋定价与赌库存）
@@ -305,8 +307,8 @@ description: 大白话拆透选品最后 4 项宏观与定价铁律（20–23）
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
 <a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
 <a class="jd-backlink-chip" href="/selection/visual-crossing-mot"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">视觉穿透与产品 IP：购前 6 秒留住人，把名字配色做成防抄资产</span></a>
-<a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">

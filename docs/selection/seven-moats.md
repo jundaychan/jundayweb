@@ -200,6 +200,12 @@ description: 大白话拆解消费品前 4 中 2 后 1 七道真护城河（13 �
 | <strong>农夫山泉</strong> | 后端 19（水源地）+ 前端 13（百万冰柜） | 上游卡死好水源，下游把小卖部冰柜排面铺满 |
 | <strong>薇诺娜</strong> | 前端 13（医院药房）+ 前端 14（敏感肌认知） | 借皮肤科和药房背书，坐实敏感肌第一名字 |
 
+### 2.5 CK 竞争分析三大普适主线 × v3 前后端壁垒分离反注水（2026-12-24 实审补充）
+
+在 [CK 竞争分析体系（C05）](/selection/competition-analysis) 与 [CK 23 维品类全维度扫描 v3](/selection/category-scan-v3-delivery) 中，这七道壁垒被清晰划为圆盘下方的两组护城河：<strong>前端竞争壁垒（13 渠道 / 14 认知 / 15 成本 / 16 网络）</strong>与<strong>后端竞争壁垒（17 技术 / 18 制度 / 19 供给）</strong>，且绝不与上方中性品类参数混算。做品类诊断时牢记两条实审铁律：
+1. <strong>无真实壁垒坚决压低不注水</strong>：线上无限货架无独占渠道、无社交网络效应、公模易抄、仅常规备案、代工过剩的维度，在品类圆盘中直接压低至 <strong>8–15 分</strong>，诚实暴露壁垒塌陷；
+2. <strong>押准消费品三大普适壁垒主线</strong>：<strong>中低端市场看 15 成本壁垒</strong>（核心转向流量洼地与复购降低运营费率）、<strong>中高端市场看 14 认知壁垒</strong>（用一致性表达成为细分确定性代名词）、<strong>高端社交与社媒热点看 16 网络共识壁垒</strong>。
+
 ### 3. 手里只有 ≤30 万的小团队，怎么稳着起盘？
 
 看到这儿，很多小老板可能会叹气：“我既买不起矿山和水源，也铺不起一百万个冰柜，更耗不起三年拿药品特证，那小团队是不是没戏了？”
@@ -240,7 +246,7 @@ description: 大白话拆解消费品前 4 中 2 后 1 七道真护城河（13 �
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 <a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
-<a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
@@ -257,7 +263,7 @@ description: 大白话拆解消费品前 4 中 2 后 1 七道真护城河（13 �
 <a class="jd-backlink-chip" href="/content/elements/e08-usp"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">08 USP：1+3+N 凳子结构、交付性三标准与防反噬闭环</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
-<a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
 </div>
 </div>
 </div>

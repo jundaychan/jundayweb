@@ -240,7 +240,17 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 
 ---
 
-## 四、模块二&三（05–12）老板 60 秒自检表
+## 四、CK 品类扫描 v3 · 05–12 关键 50 分基准线校准（2026-12-24 实审增量）
+
+在做单细分品类的 [CK 23 维品类全维度扫描（v3）](/selection/category-scan-v3-delivery) 时，本篇 05–12 分别归入 <strong>「场景节点参数（05–08）」</strong> 与 <strong>「用户体验参数（09–12）」</strong>（均属上方中性品类参数，不与下方竞争壁垒混算）。请严格盯住这四把最容易打反方向的 50 分标尺：
+- <strong>05 节点</strong>：日常无特殊节庆/季节节点的消耗品应打极低（如 <strong>10 分</strong>），切忌反打高分；
+- <strong>07 多样</strong>：好用就会一直回购、换新尝鲜频率低的实用工具打低分（<strong>&lt;50</strong>）；
+- <strong>08 独立</strong>：单品无法独立完成目标使用场景（如单支眉笔难独立完成全妆）打低分（<strong>&lt;30</strong>）；
+- <strong>12 利益</strong>：以 <strong>50 分</strong> 为分水岭——<strong>&lt;50 为纯物理功能利益</strong>（行业若 95% 仅讲功能卖点，须压至 50 以下如 32 分），<strong>&gt;50 为功能 + 情感/社交双重利益</strong>。
+
+---
+
+## 五、模块二&amp;三（05–12）老板 60 秒自检表
 
 | 编号与项目 | 绿灯放心走 | 黄/红灯高危警报 | 马上怎么改 |
 | --- | --- | --- | --- |
@@ -261,7 +271,7 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/content/elements/e12-experiment"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">12 实验：四级实拍实验光谱与防怀疑证据指南</span></a>
 <a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
@@ -270,15 +280,17 @@ description: 大白话拆透 05–12 八个关键选品项：躲开换季压死�
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
 <a class="jd-backlink-chip" href="/product-selection" rel="external" target="_self"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品量化体检引擎（30秒互动算账台）</span></a>
 <a class="jd-backlink-chip" href="/selection/visual-crossing-mot"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">视觉穿透与产品 IP：购前 6 秒留住人，把名字配色做成防抄资产</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">10</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">11</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/brand/case-popmart-and-blindbox"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">经典拆解｜泡泡玛特、潮玩盲盒与情绪价值商业模式</span></a>
 <a class="jd-backlink-chip" href="/brand/sensory-and-pricing-power"><span class="jd-backlink-pillar">品牌研究</span><span class="jd-backlink-name">感官营销与高毛利品牌溢价的底层密码</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 <a class="jd-backlink-chip" href="/selection/new-consumer-criteria"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">新消费品牌选品硬标准：说人话教小团队怎么绕开巨头捡肥肉</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
