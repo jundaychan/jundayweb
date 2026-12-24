@@ -192,9 +192,10 @@ description: 深度解析品牌垂直延伸的底层矛盾、银弹产品的三�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">9</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 <a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
 <a class="jd-backlink-chip" href="/strategy/"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">战略研究 · 消费品创新公司经营操作系统总览</span></a>

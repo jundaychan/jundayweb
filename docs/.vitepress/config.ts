@@ -751,7 +751,7 @@ export default defineConfig({
         },
       ],
 
-      // === 选品与爆品 · V3.0 正交实证引擎 × 双段体系知识库（16 篇 + 互动页全量侧边栏） ===
+      // === 选品与爆品 · CK 竞争/品类扫描 v3 × V3.0 正交实证引擎 × 双段体系知识库（18 篇 + 互动页全量侧边栏） ===
       '/selection/': [
         {
           text: '互动体检与总览',
@@ -762,10 +762,12 @@ export default defineConfig({
           ],
         },
         {
-          text: '上半场 · 守门定生死（V3.0 引擎 × 23 要素 5 篇）',
+          text: '上半场 · 竞争看局 × 品类扫描 v3 × V3.0 引擎（7 篇）',
           collapsed: false,
           items: [
             { text: '00 · V3.0 正交实证选品引擎', link: '/selection/v3-orthogonal-engine' },
+            { text: '01 · CK 竞争分析体系（C01–C05）', link: '/selection/competition-analysis' },
+            { text: '02 · CK 品类全维度扫描 v3 与报告交付', link: '/selection/category-scan-v3-delivery' },
             { text: '00–04 概率底座与 5 级梯队', link: '/selection/thirteen-lessons' },
             { text: '05–12 消费特质与利益四象限', link: '/selection/traits-and-experience' },
             { text: '13–19 七大竞争壁垒', link: '/selection/seven-moats' },

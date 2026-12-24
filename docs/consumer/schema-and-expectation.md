@@ -197,8 +197,9 @@ description: 用大白话拆解人脑如何翻译产品信号：麦当劳纸袋�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 <a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
 <a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
 <a class="jd-backlink-chip" href="/consumer/memory-and-retrieval"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">记忆与提取：为什么顾客刷到你 10 次，下单时还是忘了你</span></a>

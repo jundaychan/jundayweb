@@ -229,8 +229,8 @@ description: 用大白话拆透做产品的底层逻辑：什么是让顾客一�
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-cases"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">14 大爆品实战案例大白话速查库：30 万小团队能直接抄啥、千万别碰啥</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 <a class="jd-backlink-chip" href="/selection/expression-131-pk"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品表达 131 模型与合法暴力 PK 四法（附模板与广告法避坑表）</span></a>
-<a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
 </div>
 </div>
 </div>

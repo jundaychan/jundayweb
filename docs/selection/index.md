@@ -1,13 +1,13 @@
 ---
 title: 选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览
-description: 说人话的选品与爆品全攻略总览（16 篇体系）：采用 V3.0 正交实证评分（G1–G3 生死门含 M_roi 安全倍数 × P1–P6 六大正交主因子 × 11 组客观查表 × LTV 复利/首单暴利双路线，26 赛道回测 AUC=1.0000）× 23 要素业务排雷词典 × 下半场大单品进攻，帮你先守住本钱，再把好产品卖出高毛利。
+description: 说人话的选品与爆品全攻略总览（18 篇体系）：融合 CK 竞争分析（C01–C05）× CK 23 维品类全维度扫描 v3 校准口径 × V3.0 正交实证单品决策引擎（G1–G3 生死门含 M_roi × P1–P6 正交因子 × 双路线，AUC=1.0000）× 下半场战略大单品进攻，帮你先看清战场与品类、再算清本钱、最后卖出高毛利。
 ---
 
 # 选品与爆品 · 说人话的作战总地图
 
 <div style="margin:20px 0 24px;padding:18px 20px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);border-left:4px solid #B84A39;background:var(--vp-c-bg-soft);">
   <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;letter-spacing:0.1em;color:#B84A39;">BOSS 30s BRIEF · 老板 30 秒掏心窝大实话</div>
-  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>做爆品只有一条铁律：先过上半场「选品守门」，再开下半场「爆品进攻」，顺序绝不能反！</strong> 见过太多小老板，要么没算清账就直接拍脑袋赌创意，把几十万血汗钱全烧给“投产倒挂、没人真需要”的烂赛道；要么只会盯着红海通货抠几毛钱成本，造不出让人一眼就想掏钱的高毛利爆品。这套升级后的 <strong>16 篇专栏体系</strong>，全面接入 <strong>V3.0 正交实证评分引擎（G1–G3 三道硬物理生死门含 M_roi 投产安全倍数 × P1–P6 六大正交主因子 × 11 组离散客观事实查表 × LTV 复利/首单暴利双路线，26 赛道冷酷裸考回测 AUC = 1.0000、0 倒挂）</strong>，搭配 <strong>23 要素业务排雷词典</strong> 定生死，再走 <strong>中段 4 篇产品定义与渠道实操</strong>，最后进 <strong>下半场 6 篇大单品进攻</strong>，用 <strong>启动资金 ≤ 30 万、投产安全倍数 M_roi ≥ 1.0x、跑通双路线真金账、合规零擦边</strong> 替小团队兜住本钱！</div>
+  <div style="margin-top:8px;font-size:14.5px;line-height:1.75;color:var(--vp-c-text-1);"><strong>做爆品只有一条铁律：先过上半场「竞争看局 × 品类体检 × 单品守门」，再开下半场「爆品进攻」，顺序绝不能反！</strong> 这套升级后的 <strong>18 篇专栏体系</strong>，完整打通了两条互补不打架的上半场主线：<strong>CK 竞争分析（C01–C05）× CK 23 维品类全维度扫描 v3</strong>（负责看清真假对手、竞争浓度与单细分品类六大维度组诊断，<strong>废除跨中性参数与壁垒的单一混算分</strong>），配合 <strong>V3.0 正交实证决策引擎</strong>（G1–G3 三道硬物理生死门含 M_roi 投产安全倍数 × P1–P6 六大正交主因子 × 11 组离散客观事实查表 × LTV 复利/首单暴利双路线，26 赛道冷酷裸考 AUC = 1.0000），再走 <strong>中段 4 篇产品定义与渠道实操</strong>，最后进 <strong>下半场 6 篇大单品进攻</strong>，用 <strong>启动资金 ≤ 30 万、投产安全倍数 M_roi ≥ 1.0x、跑通双路线真金账、合规零擦边</strong> 替小团队兜住本钱！</div>
 </div>
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:14px;margin:22px 0 14px;">
@@ -165,9 +165,9 @@ description: 说人话的选品与爆品全攻略总览（16 篇体系）：采�
 
 ---
 
-## 二、V3.0 正交引擎 × 23 要素全景：16 篇文章怎么读最省事？
+## 二、V3.0 正交引擎 × CK 竞争与品类扫描全景：18 篇文章怎么读最省事？
 
-很多人一听“23 个选品要素”就头大，觉得背不下来，还担心算总分时各项互相打架。现在分工非常清楚：<strong>23 要素是你的「一线业务排雷词典」</strong>——先看有人买不买（00–04），再看有没有暗坑、顾客顺不顺手（05–12），接着看同行抄不抄得走（13–19），最后看大环境顺不顺风、能不能定高价（20–23）；<strong>真正上机算总分时，交给 [V3.0 正交实证引擎](/selection/v3-orthogonal-engine) 无损收敛进 P1–P6 六大互不重叠主因子与 G1–G3 三道生死门</strong>，彻底消灭重复加分和主观注水！
+很多人一听“23 个选品要素”就头大，还容易把「品类体检」和「单品立项」混成一锅粥。现在全站分工非常清楚：<strong>看战场与对手</strong>，用 [CK 竞争分析体系（C01–C05）](/selection/competition-analysis)；<strong>做细分品类诊断</strong>，用 [CK 23 维品类全维度扫描 v3 校准口径](/selection/category-scan-v3-delivery)（单细分品类单线、上四参数 × 下双壁垒、50 分基准线防反转，只看六大维度组各自独立表现，不搞跨参数与壁垒的单一混算）；<strong>真正给具体单品拍板立项算账时</strong>，则带真实经营数据进 [V3.0 正交实证引擎](/selection/v3-orthogonal-engine) 过 G1–G3 三道生死门与 P1–P6 六大正交主因子，彻底消灭重复加分与主观注水！
 
 <figure class="jd-concept-figure">
   <a class="jd-concept-media" href="https://cdn.junday.net/concepts/ps-23-factors-5-modules.webp" target="_blank" rel="noopener noreferrer" aria-label="查看高清原图：23 个选品要素五大体检模块全景图">
@@ -179,18 +179,30 @@ description: 说人话的选品与爆品全攻略总览（16 篇体系）：采�
   </figcaption>
 </figure>
 
-本专栏升级为 <strong>16 篇大白话手册（本总览 + 上半场 V3.0 引擎与 23 要素排雷 5 篇 + 产品实操 4 篇 + 下半场爆品进攻 6 篇）</strong>，还直接连着站内的 [V3.0 选品体检台](/product-selection) 和 [生产工作台](https://xuanpin.junday.net)：
+本专栏升级为 <strong>18 篇大白话手册（本总览 + 上半场竞争分析/品类扫描 v3/V3.0 引擎与 23 要素排雷 7 篇 + 产品实操 4 篇 + 下半场爆品进攻 6 篇）</strong>，还直接连着站内的 [V3.0 选品体检台](/product-selection) 和 [生产工作台](https://xuanpin.junday.net)：
 
-### 第一阵营 · 上半场守门：V3.0 正交引擎 × 23 要素排雷（5 篇，决定做不做）
+### 第一阵营 · 上半场守门：竞争看局 × 品类扫描 v3 × V3.0 决策引擎 × 23 要素排雷（7 篇，决定做不做）
 
-先从 V3.0 总纲吃透 3 道生死门、6 大正交主因子与双路线真金账，再把 00–23 排雷词典摸透，专门帮你挡掉那些看着热闹、一干就亏的烂赛道：
+先吃透竞争分析与品类扫描 v3 校准口径，再过 V3.0 决策引擎与 00–23 排雷词典，帮你把烂赛道和假对手拦在门外：
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:14px;margin:18px 0 24px;">
   <div style="padding:18px;border-radius:14px;border:1.5px solid #B84A39;background:linear-gradient(135deg, rgba(184,74,57,0.09) 0%, rgba(200,138,46,0.06) 100%);">
-    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">00 · 旗舰总纲（NEW · AUC 1.0000）</div>
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">00 · 单品决策引擎（AUC 1.0000）</div>
     <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">V3.0 正交实证选品引擎总纲</div>
     <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">拆透 V2.0 为何倒挂，详解 G1–G3 生死门（含 M_roi）、P1–P6 正交六因子、11 组离散查表、双路线现金流与 26 赛道回测铁证。</div>
     <a href="/selection/v3-orthogonal-engine" style="color:#B84A39;font-weight:700;font-size:13px;text-decoration:none;">进入 00 · V3.0 引擎总纲 →</a>
+  </div>
+  <div style="padding:18px;border-radius:14px;border:1.5px solid #1B3F6B;background:linear-gradient(135deg, rgba(27,63,107,0.08) 0%, rgba(200,138,46,0.05) 100%);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#1B3F6B;letter-spacing:0.08em;">01 · 竞争看局（NEW · C01–C05）</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">CK 竞争分析体系（C01–C05）</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">完整拆透相互替代本质、格式塔分类、产品三层次与真假竞品核验、消费决策树三层竞争、1–7 线竞争浓度梯度与差异化 20/20/60 公式。</div>
+    <a href="/selection/competition-analysis" style="color:#1B3F6B;font-weight:700;font-size:13px;text-decoration:none;">进入 01 · CK 竞争分析体系 →</a>
+  </div>
+  <div style="padding:18px;border-radius:14px;border:1.5px solid #1B3F6B;background:linear-gradient(135deg, rgba(27,63,107,0.08) 0%, rgba(47,111,91,0.06) 100%);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#1B3F6B;letter-spacing:0.08em;">02 · 实审校准与交付（NEW · v3 定稿）</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:17.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">CK 品类全维度扫描 v3 与报告交付</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:12px;">沉淀 2026-12-24 CK 逐页实审定稿：上四参数×下双壁垒、50 分防反转标尺、定性定量全程融合、证据边界诚实原则与 12 页极简交付范式。</div>
+    <a href="/selection/category-scan-v3-delivery" style="color:#1B3F6B;font-weight:700;font-size:13px;text-decoration:none;">进入 02 · 品类扫描 v3 与交付 →</a>
   </div>
   <div style="padding:18px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-elv);">
     <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.08em;">模块一 · 00–04 有人买吗、会再买吗</div>
@@ -339,7 +351,7 @@ description: 说人话的选品与爆品全攻略总览（16 篇体系）：采�
 
 ## 六、你是哪种情况？直接挑最快的一条路走
 
-- <strong>我想从 0 开始找赛道、挑产品、别亏本（老板 / 选品负责人）</strong>：先读 [00 · V3.0 正交实证选品引擎总纲](/selection/v3-orthogonal-engine) 吃透 3 道生死门、6 大正交主因子与双路线真金账，再顺着过完 23 要素排雷词典：[模块一（00–04）](/selection/thirteen-lessons) → [模块二&amp;三（05–12）](/selection/traits-and-experience) → [模块四（13–19）](/selection/seven-moats) → [模块五（20–23 与科学定价四件套）](/selection/macro-and-pricing)，读完马上打开 [V3.0 选品体检台](/product-selection) 做客观压测。
+- <strong>我想从 0 开始看清竞争、扫透品类、别亏本（老板 / 选品负责人）</strong>：先读 [01 · CK 竞争分析体系（C01–C05）](/selection/competition-analysis) 与 [02 · CK 23 维品类扫描 v3 与报告交付](/selection/category-scan-v3-delivery) 看清战场与品类体检口径，再读 [00 · V3.0 正交实证选品引擎总纲](/selection/v3-orthogonal-engine) 吃透 3 道生死门、6 大正交主因子与双路线真金账，顺着过完 23 要素排雷词典：[模块一（00–04）](/selection/thirteen-lessons) → [模块二&amp;三（05–12）](/selection/traits-and-experience) → [模块四（13–19）](/selection/seven-moats) → [模块五（20–23 与科学定价四件套）](/selection/macro-and-pricing)，读完马上打开 [V3.0 选品体检台](/product-selection) 做客观压测。
 - <strong>产品底盘已经过关，我想把它改造成高毛利爆品（产品负责人 / 品牌主理人）</strong>：直接进下半场：[爆品总纲与痛点战](/selection/blockbuster-ccppr) → [价值锚与尖叫公式](/selection/value-anchor-scream) → [视觉穿越与 MOT](/selection/visual-crossing-mot) → [131 表达与 PK 营销](/selection/expression-131-pk) → [热启动与融合总控](/selection/hot-launch-fusion)，再配合 [生产工作台](https://xuanpin.junday.net) 跑出落地脚本。
 - <strong>我想搞定直播间排品、周期定价，或者打通全站打法</strong>：直接看 [直播电商选品](/selection/live-commerce-selection) 和 [消费周期定价](/selection/consumption-cycles)；再顺手联动站内另外五大支柱——去 [消费者研究](/consumer/) 吃透买单背后的活人心理与定量实验、去 [战略研究](/strategy/) 算盈利大账、去 [内容科学](/content-science) 学怎么拍爆款视频、去 [品牌研究](/brand/) 学把爆品沉淀成长期心智、去 [AI 研究](/guide/) 用 AI 帮你快速扒竞品差评。
 

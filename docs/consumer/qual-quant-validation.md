@@ -223,6 +223,8 @@ description: 彻底终结拍脑袋与数据失明：用大白话拆解观察法�
 <div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">12</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 <a class="jd-backlink-chip" href="/selection/v3-orthogonal-engine"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">V3.0 正交实证选品引擎：从 23 维滑块到 3 道生死门 × 6 大正交主因子</span></a>
 <a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
@@ -232,8 +234,6 @@ description: 彻底终结拍脑袋与数据失明：用大白话拆解观察法�
 <a class="jd-backlink-chip" href="/ai-org/manager-playbook"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">AI 时代管理者与员工新岗位说明书：KPI 怎么改、怎么招人、怎么防翻车？</span></a>
 <a class="jd-backlink-chip" href="/consumer/"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者研究总纲 · 看懂买单背后的活人与科学验证闭环</span></a>
 <a class="jd-backlink-chip" href="/consumer/cognitive-bias-and-mental-account"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（02）：心理账户、认知偏差与峰终体验</span></a>
-<a class="jd-backlink-chip" href="/consumer/decision-path-and-segmentation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（03）：7 段用户决策路径与精准市场细分</span></a>
-<a class="jd-backlink-chip" href="/consumer/five-senses-perception"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">五感通道与感官乘数效应 · 从大脑生理机制到线上五感还原</span></a>
 </div>
 </div>
 </div>

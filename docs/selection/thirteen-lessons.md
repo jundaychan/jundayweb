@@ -161,7 +161,7 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 | <strong>第二圈 · 隔壁跨界抢饭碗的</strong>（平行竞争） | 东西长得不一样，但解决的是同一个麻烦 | 冲锋衣平时小众，这两年在南方抢了<strong>羽绒服</strong>的饭碗；日本低度酒用<strong>易拉罐</strong>抢饮料生意；脱毛仪其实在跟刮毛刀、脱毛膏、医美抢人 | <strong>选品最核心的战场！</strong>把所有能解决这事的办法排个队，选最顺手、最省钱、最合习惯的那一个 |
 | <strong>第三圈 · 抢顾客钱包预算的</strong>（愿景竞争） | 八竿子打不着，但顾客这个月钱和时间就这么多 | 买几千块脱毛仪的钱，可能被买新手机或旅游花掉了；晚上在家微醺喝果酒，可能被刷剧、敷面膜、吃宵夜顶掉了 | 卖高客单货一定看客群手头紧不紧；一场直播别塞一堆几千块的货，自己抢自己预算 |
 
-<strong>拿“低度果酒”排个雷</strong>：女生晚上在家想“放松微醺一下”，隔壁圈子有遍地都是的啤酒、洋酒、奶茶，大圈子里还有护肤、美食和追剧。果酒还没长成树干，短期就是<strong>图新鲜的尝鲜货</strong>，必须靠猛投广告拉新客，千万别以为大家会像买牛奶一样天天复购，一上来就囤一仓库！
+<strong>拿“低度果酒”排个雷</strong>：女生晚上在家想“放松微醺一下”，隔壁圈子有遍地都是的啤酒、洋酒、奶茶，大圈子里还有护肤、美食和追剧。果酒还没长成树干，短期就是<strong>图新鲜的尝鲜货</strong>，必须靠猛投广告拉新客，千万别以为大家会像买牛奶一样天天复购，一上来就囤一仓库！想把三层竞争、产品三层次同心圆与真假直接竞品核验彻底吃透，请直接延伸阅读 [CK 竞争分析体系（C01–C05）](/selection/competition-analysis)。
 
 ---
 
@@ -261,6 +261,8 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 - <strong>按季节轮着卖 · 美容仪 vs 脱毛仪</strong>：都是高价双低货，美容仪一年四季都能卖但普及高一些，脱毛仪普及更低、夏天一穿短袖就爆发——旺季猛推脱毛仪、秋冬推美容仪。而且普通人不知道这种新品该卖多少钱，<strong>挑双低货尽量借大牌名气 + 明显降价</strong>，省掉解释成本。
 - <strong>高普及唯一的例外 · iPhone</strong>：复购低、叠加低、普及又高，按理说最难卖；但它品牌太硬，无数人本来就想要只是嫌贵观望，所以大促只要真金白银直降，立刻引爆提前换机。
 
+> <strong>CK v3 品类扫描校准提醒（2026-12-24 实审定稿）</strong>：在做细分品类全维度扫描时，<code>04 消费普及度</code> 衡量的是<strong>该目标细分品类自身</strong>的渗透率，<strong>严禁用大品类渗透率替代细分品类</strong>（例如眉笔人人用，但水眉笔尚未成大盘第一主流，普及度绝不能虚高）；<code>03 叠加性</code> 对多数实用工具类细分也应如实压低至 <code>&lt;40</code>（完整 50 分基准线校准见 [CK 品类全维度扫描 v3 校准口径](/selection/category-scan-v3-delivery)）。
+
 ---
 
 ## 六、模块一（00–04）老板 60 秒立项排雷表
@@ -294,7 +296,7 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 <a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 <a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
-<a class="jd-backlink-chip" href="/selection/traits-and-experience"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块二&amp;三（05–12）：说人话排掉库存配件暗雷，把货做成顺手又爽的爆品</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
@@ -308,10 +310,10 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 <a class="jd-backlink-chip" href="/ai-org/factory-outer-inner-loop"><span class="jd-backlink-pillar">AI 研究</span><span class="jd-backlink-name">拆解 Factory（Droids）：外环归人、内环归 AI，把公司经验变成可复用的「数字流水线」</span></a>
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/blockbuster-ccppr"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品底层哲学与品类/痛点战（CCPPR）：先切品类再挖差评，少走三年弯路</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 <a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
 <a class="jd-backlink-chip" href="/selection/hot-launch-fusion"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">热启动冲榜 × 23 要素 V2.0 总控：先算死账再开火，30 万小团队 7 道防爆刹车</span></a>
-<a class="jd-backlink-chip" href="/selection/live-commerce-selection"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">直播电商选品说人话：别再信玄学“网感”，3–5 分钟怎么组货才爆单？</span></a>
-<a class="jd-backlink-chip" href="/selection/product-methodology"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">爆品产品定义方法论：说人话拆透怎么把 20 块颈枕改成 100 多块还卖爆</span></a>
 </div>
 </div>
 </div>
@@ -320,7 +322,7 @@ description: 用大白话拆透选品上半场最底层的 5 件事（00–04）
 
 <div style="margin:28px 0 8px;padding:16px 18px;border-radius:12px;border:1px solid var(--vp-c-border);background:var(--vp-c-bg-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;">
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
-    <a href="/selection/v3-orthogonal-engine" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：00 · V3.0 正交实证选品引擎总纲</a>
+    <a href="/selection/category-scan-v3-delivery" style="color:var(--vp-c-text-2);font-weight:600;text-decoration:none;">← 上一篇：02 · CK 23 维品类全维度扫描 v3 与报告交付范式</a>
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
     <a href="/product-selection" style="color:#C88A2E;font-weight:600;text-decoration:none;">去测 V3.0 引擎</a>

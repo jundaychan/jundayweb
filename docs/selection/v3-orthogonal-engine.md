@@ -349,7 +349,7 @@ V3.0 干脆把整笔账算成一把人人秒懂的硬尺子——<strong>投产�
 
 ### 怎么用好这套引擎？（三步标准立项流）
 
-1. <strong>第一步 · 先拿 23 要素排雷词典做全面扫盲</strong>：顺着 [模块一（00–04）](/selection/thirteen-lessons) → [模块二&amp;三（05–12）](/selection/traits-and-experience) → [模块四（13–19）](/selection/seven-moats) → [模块五（20–23）](/selection/macro-and-pricing) 查一遍业务暗坑，确保没有遗漏任何线下/履约/合规细节；
+1. <strong>第一步 · 先看清战场与细分品类体检（CK 竞争分析 × 品类扫描 v3）</strong>：做单品算账前，先用 [CK 竞争分析体系（C01–C05）](/selection/competition-analysis) 锁定真直接对手与低浓度切入窗口，对照 [CK 23 维品类全维度扫描 v3 校准口径](/selection/category-scan-v3-delivery)（单细分品类单线、上四参数 × 下双壁垒、只看六大维度组各自表现）与 23 要素分篇（[00–04](/selection/thirteen-lessons) → [05–12](/selection/traits-and-experience) → [13–19](/selection/seven-moats) → [20–23](/selection/macro-and-pricing)）做业务排雷——记住两套体系的清晰分工：<strong>CK 23 维 v3 负责品类扫描诊断与校准，本篇 V3.0 正交引擎负责单品立项硬决策</strong>；
 2. <strong>第二步 · 进 V3.0 交互台做客观压测</strong>：打开 [站内 V3.0 体检台](/product-selection) 或 [生产工作台](https://xuanpin.junday.net)，按真实调研数据填入起盘月数、对标实测 ROI、自然单占比并勾选 11 组客观档位，<strong>先看 G1–G3 三道生死门是不是全绿灯，再看落在路线一、路线二还是双擎旗舰</strong>；
 3. <strong>第三步 · 定量验真再打大货款</strong>：V3.0 跑出 <strong>A 级（≥ 78）或 S 级（≥ 85）</strong> 后，花一周时间跑一遍 [定性 × 定量交叉验证系统](/consumer/qual-quant-validation) 和 [科学定价四件套（含假门测试）](/selection/macro-and-pricing)，用真点击、真预约把最后 20% 的问卷水分挤干，再安心给工厂打大货定金！
 
@@ -361,7 +361,7 @@ V3.0 干脆把整笔账算成一把人人秒懂的硬尺子——<strong>投产�
 </div>
 <div class="jd-backlinks-grid">
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">8</span></div>
+<div class="jd-backlinks-col-title">本文提到的核心概念 <span class="jd-backlinks-count">10</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/strategy/profit-model"><span class="jd-backlink-pillar">战略研究</span><span class="jd-backlink-name">企业最小盈利模型深解 · 点线面战略与经营毛利 S/A/B/C 分级</span></a>
 <a class="jd-backlink-chip" href="/content/overview/seeding-science-and-lift"><span class="jd-backlink-pillar">内容科学</span><span class="jd-backlink-name">高维种草科学总纲：从“流量截流套利”到 CEP × JTBD × 反漏斗 × Lift 增量引擎</span></a>
@@ -371,12 +371,16 @@ V3.0 干脆把整笔账算成一把人人秒懂的硬尺子——<strong>投产�
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 <a class="jd-backlink-chip" href="/selection/traits-and-experience"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块二&amp;三（05–12）：说人话排掉库存配件暗雷，把货做成顺手又爽的爆品</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
+<a class="jd-backlink-chip" href="/selection/category-scan-v3-delivery"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 23 维品类全维度扫描 v3 校准口径 × 定性定量融合报告交付范式</span></a>
+<a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>
@@ -394,6 +398,6 @@ V3.0 干脆把整笔账算成一把人人秒懂的硬尺子——<strong>投产�
   <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
     <a href="/product-selection" style="color:#C88A2E;font-weight:600;text-decoration:none;">打开 V3.0 交互体检台</a>
     <span style="color:var(--vp-c-divider);">|</span>
-    <a href="/selection/thirteen-lessons" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：模块一 · 买单概率、4P 赚钱账与 5 级好卖榜（00–04）→</a>
+    <a href="/selection/competition-analysis" style="color:#B84A39;font-weight:700;text-decoration:none;">下一篇：01 · CK 竞争分析体系（C01–C05）→</a>
   </div>
 </div>
