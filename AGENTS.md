@@ -13,7 +13,7 @@
 | **首页** | `/`（`BrandHome.vue`） | 公开访问，展示愿景、五种长期底层能力闭环与五大核心支柱入口 |
 | **01 · AI 研究** | `/guide/`、`/roadmap`、`/models/`、`/prompts/`、`/rag/`、`/agent-skills/`、`/mcp/`、`/workflow/`、`/agent-guide/`、`/agent-harness/`、`/tools/`、`/ecommerce/`、`/ai-landing/`（61 篇） | **公开访问**，纳入 VitePress 本地搜索索引 |
 | **02 · 战略研究** | `/strategy/*`（23 篇战略与零售治理手册）与 `/min-profit-model`（独立互动页） | **边缘密码保护**（`functions/_middleware.ts` HttpOnly Cookie 鉴权），**严禁进入公开本地搜索索引** |
-| **03 · 选品与爆品** | `/selection/*`（15 篇选品守门 × 爆品进攻双段知识库）与 `/product-selection`（独立 23 要素与 V2.0 双轨方程互动页） | **边缘密码保护**（`functions/_middleware.ts`），**严禁进入公开本地搜索索引** |
+| **03 · 选品与爆品** | `/selection/*`（18 篇选品守门 × 爆品进攻双段知识库）与 `/product-selection`（独立 23 要素与 V2.0 双轨方程互动页） | **边缘密码保护**（`functions/_middleware.ts`），**严禁进入公开本地搜索索引** |
 | **04 · 内容科学** | `/content/*`（51 篇图文与投放直播知识库）与 `/content-science`（独立互动总控页） | **边缘密码保护**（`functions/_middleware.ts`），**严禁进入公开本地搜索索引** |
 | **05 · 品牌研究** | `/brand/*`（10 篇品牌资产、心智溢价与四大消费品经典拆解手册） | **边缘密码保护**（`functions/_middleware.ts`），**严禁进入公开本地搜索索引** |
 
