@@ -206,6 +206,25 @@ description: Junday 消费者研究专栏总览：用大白话打通消费者行
 
 > <strong>顺手联动</strong>：想知道怎么把上面这些循证研究方法直接用来给选品测价、测卖点、在开模压货前用真实点击防踩雷，马上配合下一篇[定性 × 定量交叉验证系统](/consumer/qual-quant-validation)与[选品科学定量验证四件套](/selection/macro-and-pricing)一起用。
 
+### 2026-12 下半月 · 全球循证双周增量速递（原位沉淀至既有核心专题）
+
+为保持 12 篇主干体系干净易检索，本期经严格核验的 2 条顶级期刊一手实证已原位增量写入最契合的专题章节，可直接按锚点跳转复用：
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:16px 0 8px;">
+  <div style="padding:16px 18px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-elv);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.06em;">JCR 2026-12 · 7 项实验 N=12,128</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:16.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">不确定性溢出效应：保底盲赠为何比明码直赠更值？</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:10px;">打破“揭晓后一样就不值钱”伪常识：揭晓后触发向下反事实比较并外溢至品牌体验；附垫底安慰奖失效与损失场景反转两条硬边界及随单刮刮卡 A/B 实验卡。</div>
+    <a href="/consumer/cognitive-bias-and-mental-account#uncertainty-spillover-2026" style="color:#B84A39;font-weight:700;font-size:13px;text-decoration:none;">直达专题增量章节 →</a>
+  </div>
+  <div style="padding:16px 18px;border-radius:14px;border:1px solid rgba(47,111,91,0.34);background:var(--vp-c-bg-elv);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#2F6F5B;letter-spacing:0.06em;">JCR 2026-12 · TikTok 田野 + 8 项预注册实验</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:16.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">AI 披露标签拖累社媒互动：不是嫌画质差，是“心血感”断了</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:10px;">打破“用户天生恨 AI”伪常识：真正中介是拟社会关系与感知投入心血下滑；显性披露人工构思、真人实测与共创过程可显著止损，附小红书/抖音对照实验卡。</div>
+    <a href="/consumer/schema-and-expectation#ai-disclosure-parasocial-2026" style="color:#2F6F5B;font-weight:700;font-size:13px;text-decoration:none;">直达专题增量章节 →</a>
+  </div>
+</div>
+
 ---
 
 ## 六、全站六大支柱联动：消费者研究如何给其他板块供血？

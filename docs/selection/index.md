@@ -347,6 +347,25 @@ description: 说人话的选品与爆品全攻略总览（18 篇体系）：融�
   4. <strong><a href="https://baymard.com/blog/" target="_blank" rel="noopener noreferrer">Baymard Institute ↗</a></strong>：用大规模真实电商可用性测试告诉你，商品规格、SKU 组合、尺寸展示和退货政策怎么设计才不会把想买的顾客吓跑。
   5. <strong><a href="https://cxl.com/blog/" target="_blank" rel="noopener noreferrer">CXL (ConversionXL) ↗</a></strong>：用硬核统计学教你设计选品假门测试（Fake Door）与主图详情页 A/B 赛马，彻底避开“样本太少误判爆品”的假阳性坑。
 
+### 2026-12 下半月 · 全球循证双周增量速递（原位沉淀至既有核心专题）
+
+为保持全站 18 篇选品体系口径稳定、零冗余，本期经严格核验的 2 条全球消费品零售与电商实证已原位增量写入最契合的专题章节，并与「CK 23 维 v3 扫描口径 × V3.0 正交实证引擎」完成术语与指标互链：
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:16px 0 8px;">
+  <div style="padding:16px 18px;border-radius:14px;border:1px solid rgba(184,74,57,0.34);background:var(--vp-c-bg-elv);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#B84A39;letter-spacing:0.06em;">BAYMARD 2026-11/12 · 3,000+ 小时可用性基准</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:16.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">高退货与临门弃单真相：售前“预期落差”才是头号杀手</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:10px;">拆解 52% 年退货率、11% 政策含糊弃单、美妆个护 1,200+ 体验障碍与 82% 移动自助售后盲区；对接 V3.0 P5 退货率红线，附详情页防预期落差 A/B 实操表。</div>
+    <a href="/selection/traits-and-experience#baymard-return-expectation-gap-2026" style="color:#B84A39;font-weight:700;font-size:13px;text-decoration:none;">直达模块二&amp;三增量章节 →</a>
+  </div>
+  <div style="padding:16px 18px;border-radius:14px;border:1px solid rgba(200,138,46,0.38);background:var(--vp-c-bg-elv);">
+    <div style="font-family:var(--jd-font-mono),monospace;font-size:11px;font-weight:700;color:#C88A2E;letter-spacing:0.06em;">NIQ 2026-11/12 × EHRENBERG-BASS (N=227)</div>
+    <div style="font-family:var(--jd-font-serif),serif;font-size:16.5px;font-weight:700;color:var(--vp-c-text-1);margin:6px 0 8px;">大促失灵、哑铃型分化与“换包装仅 51% 正增长”避坑实证</div>
+    <div style="font-size:13px;color:var(--vp-c-text-2);line-height:1.65;margin-bottom:10px;">拆透 26.3% 促销占比见顶与超 80% 提前规划、哑铃两端增长与大规格 +4%、以及 227 例换包装翻车真相；对接 CK v3 价格段与 V3.0 双路线，附规格弹性与货架盲测表。</div>
+    <a href="/selection/consumption-cycles#niq-eb-barbell-pack-2026" style="color:#C88A2E;font-weight:700;font-size:13px;text-decoration:none;">直达消费周期定价增量章节 →</a>
+  </div>
+</div>
+
 ---
 
 ## 六、你是哪种情况？直接挑最快的一条路走

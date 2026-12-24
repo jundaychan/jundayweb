@@ -248,10 +248,11 @@ description: 完整沉淀 2026-12-23 至 12-24 与 CK 老师逐页实审定稿�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">7</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">8</span></div>
 <div class="jd-backlinks-chips">
 <a class="jd-backlink-chip" href="/selection/"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品与爆品 · V3.0 正交实证选品引擎 × 23 要素排雷词典 × 大单品爆款总览</span></a>
 <a class="jd-backlink-chip" href="/selection/competition-analysis"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">CK 竞争分析体系（C01–C05）：看清替代本质、真假对手与竞争浓度套利</span></a>
+<a class="jd-backlink-chip" href="/selection/consumption-cycles"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">消费升级与降级并存期的定价策略：说人话看懂 K 型分化，躲开“伪升级”死亡坑</span></a>
 <a class="jd-backlink-chip" href="/selection/macro-and-pricing"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块五（20–23）：说人话讲透大势风口、为什么打价格战与 6 个定价段位</span></a>
 <a class="jd-backlink-chip" href="/selection/seven-moats"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块四（13–19）：说人话讲透七道真护城河与小团队算账底线</span></a>
 <a class="jd-backlink-chip" href="/selection/thirteen-lessons"><span class="jd-backlink-pillar">选品与爆品</span><span class="jd-backlink-name">选品模块一（00–04）：说人话讲透买单概率、4P 赚钱账与 5 级好卖榜</span></a>

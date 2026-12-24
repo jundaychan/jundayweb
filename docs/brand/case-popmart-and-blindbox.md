@@ -166,8 +166,9 @@ description: 用商业演绎法深度解构泡泡玛特与潮玩盲盒的底层�
 </div>
 </div>
 <div class="jd-backlinks-col">
-<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">5</span></div>
+<div class="jd-backlinks-col-title">站内引用本文的篇章 <span class="jd-backlinks-count">6</span></div>
 <div class="jd-backlinks-chips">
+<a class="jd-backlink-chip" href="/consumer/cognitive-bias-and-mental-account"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（02）：心理账户、认知偏差与峰终体验</span></a>
 <a class="jd-backlink-chip" href="/consumer/learning-and-conditioning"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">学习与条件反射：怎么让顾客“一看到你就有反应”，并养成闭眼复购习惯</span></a>
 <a class="jd-backlink-chip" href="/consumer/schema-and-expectation"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">心理图式、格式塔、符号学与消费预期偏差 · 掌控人脑的「翻译器」</span></a>
 <a class="jd-backlink-chip" href="/consumer/self-and-identity"><span class="jd-backlink-pillar">消费者研究</span><span class="jd-backlink-name">消费者模块四（01）：自我认同、身份符号与圈层外显</span></a>
