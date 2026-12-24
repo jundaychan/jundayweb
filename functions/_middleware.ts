@@ -455,7 +455,7 @@ function getSectionCopy(targetPath: string, zone: GateZone = 'main'): {
       eyebrow: 'PRIVATE ACCESS · PRODUCT SELECTION PLAYBOOK',
       title: '选品与爆品产品学知识库 · 私享访问',
       subtitle:
-        '16 篇选品守门 × 爆品进攻双段知识库（V3.0 正交实证引擎、23 要素排雷词典、科学定价四件套与战略大单品 14 案例）仅向受邀读者开放，请输入访问密码解锁进入。',
+        '18 篇选品守门 × 爆品进攻双段知识库（V3.0 正交实证引擎、23 要素排雷词典、科学定价四件套与战略大单品 14 案例）仅向受邀读者开放，请输入访问密码解锁进入。',
     }
   }
   if (normalized.startsWith('/strategy') || normalized.startsWith('/min-profit-model')) {

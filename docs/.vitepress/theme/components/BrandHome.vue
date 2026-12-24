@@ -2136,7 +2136,7 @@ onUnmounted(() => {
                     class="side-asset-chip is-btn"
                     @click="navigateSecondary('/selection/')"
                   >
-                    16 篇选品守门 × 爆品进攻双段知识库 ↗
+                    18 篇选品守门 × 爆品进攻双段知识库 ↗
                   </button>
                   <a
                     href="https://xuanpin.junday.net"
