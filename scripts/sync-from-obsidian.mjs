@@ -133,12 +133,16 @@ function loadSecurityRules() {
     }
   }
 
-  // 从 functions/_middleware.ts 提取受保护页面目录前缀
+  // 从 functions/_middleware.ts 提取受保护页面目录前缀与独立精确路由
   const mainFnMatch = mw.match(/function isProtectedPagePath[\s\S]*?\n\}/)
   const mainPrefixes = new Set()
+  const mainExactRoutes = new Set()
   if (mainFnMatch) {
     for (const m of mainFnMatch[0].matchAll(/normalizedPath\.startsWith\('\/([^'/]+)\/'\)/g)) {
       mainPrefixes.add(`${m[1]}/`)
+    }
+    for (const m of mainFnMatch[0].matchAll(/normalizedPath === '(\/[^']+)'/g)) {
+      if (!m[1].endsWith('.html')) mainExactRoutes.add(m[1])
     }
   }
 
@@ -150,7 +154,7 @@ function loadSecurityRules() {
     }
   }
 
-  return { excludedDirs, mainPrefixes, zcPrefixes }
+  return { excludedDirs, mainPrefixes, mainExactRoutes, zcPrefixes }
 }
 
 function walkVault(dir, out = []) {
@@ -246,64 +250,179 @@ function convertCalloutsToContainers(body) {
 }
 
 /**
- * 解析并安全转换正文中的 [[WikiLink]] / [[path|alias]]
- * 保护 fenced code block、行内代码与 <script>/<style>
+ * 解析单行正文中的 [[WikiLink]]（严格跳过行内代码 `...` / ``...``）
+ */
+function convertWikiLinksInLine(line, selfDoc, resolver, stats, warnings) {
+  let out = ''
+  let i = 0
+  const n = line.length
+  while (i < n) {
+    // 跳过行内代码 span（支持任意长度反引号）
+    if (line[i] === '`') {
+      let tickLen = 0
+      while (i + tickLen < n && line[i + tickLen] === '`') tickLen++
+      const closeIdx = line.indexOf('`'.repeat(tickLen), i + tickLen)
+      if (closeIdx !== -1) {
+        out += line.slice(i, closeIdx + tickLen)
+        i = closeIdx + tickLen
+        continue
+      }
+      out += line.slice(i, i + tickLen)
+      i += tickLen
+      continue
+    }
+
+    // 匹配 ![[...]] 或 [[...]]
+    const isBang = line[i] === '!' && i + 2 < n && line[i + 1] === '[' && line[i + 2] === '['
+    const isOpen = line[i] === '[' && i + 1 < n && line[i + 1] === '['
+    if (isBang || isOpen) {
+      const start = isBang ? i + 3 : i + 2
+      const closeIdx = line.indexOf(']]', start)
+      if (closeIdx !== -1) {
+        const rawInner = line.slice(start, closeIdx)
+        if (!rawInner.includes('\n')) {
+          const full = line.slice(i, closeIdx + 2)
+          if (isBang) {
+            warnings.push(`[EMBED] ${selfDoc.relVault}: 发现未托管附件嵌入 ${full}`)
+            out += full
+            i = closeIdx + 2
+            continue
+          }
+
+          // 支持表格内转义管道符 \| 或普通 |
+          let pipeIdx = -1
+          let pipeLen = 1
+          const escapedPipe = rawInner.indexOf('\\|')
+          const plainPipe = rawInner.indexOf('|')
+          if (escapedPipe !== -1 && (plainPipe === -1 || escapedPipe < plainPipe)) {
+            pipeIdx = escapedPipe
+            pipeLen = 2
+          } else {
+            pipeIdx = plainPipe
+          }
+
+          const targetPart = (pipeIdx >= 0 ? rawInner.slice(0, pipeIdx) : rawInner).trim()
+          const aliasPart = pipeIdx >= 0 ? rawInner.slice(pipeIdx + pipeLen).trim() : ''
+          const hashIdx = targetPart.indexOf('#')
+          const pathPart = (hashIdx >= 0 ? targetPart.slice(0, hashIdx) : targetPart).trim()
+          const hashPart = hashIdx >= 0 ? targetPart.slice(hashIdx) : ''
+          const anchorLabel = hashPart.length > 1 ? hashPart.slice(1).replace(/^\^/, '') : ''
+
+          // 同页锚点链接：[[#锚点]] / [[#锚点|显示文本]]
+          if (!pathPart && hashPart) {
+            const label = aliasPart || anchorLabel
+            stats.wikiResolved++
+            stats.wikiWithAnchor++
+            out += `[${label}](${hashPart})`
+            i = closeIdx + 2
+            continue
+          }
+
+          const baseLabel = pathPart.split('/').pop().replace(/\.md$/i, '')
+          const fallbackText = aliasPart || anchorLabel || baseLabel
+
+          const targetDoc = resolver(pathPart)
+          if (!targetDoc) {
+            stats.wikiUnpublished++
+            out += fallbackText
+            i = closeIdx + 2
+            continue
+          }
+
+          // 隐私域隔离边界检查
+          // 公开页允许链接既有独立 HTML 入口页（与 build-backlinks.mjs 及线上现状一致），
+          // 严禁公开页指向私享 Markdown 正文或任何跨隔离域（zhongcao）正文！
+          const selfGate = selfDoc.gate
+          const targetGate = targetDoc.gate
+          const allowed =
+            targetGate === 'public' ||
+            selfGate === targetGate ||
+            (selfGate === 'public' && targetGate === 'main' && targetDoc.isStandalone === true)
+
+          if (!allowed) {
+            stats.wikiBlockedByGate++
+            warnings.push(
+              `[GATE_DOWNGRADE] ${selfDoc.targetPath} (${selfGate}) -> ${targetDoc.targetPath || targetDoc.route} (${targetGate}${targetDoc.isStandalone ? ', standalone' : ''}) 降级为纯文本`,
+            )
+            out += fallbackText
+            i = closeIdx + 2
+            continue
+          }
+
+          stats.wikiResolved++
+          if (targetDoc.isStandalone) stats.wikiStandaloneResolved++
+          if (hashPart) stats.wikiWithAnchor++
+          out += `[${fallbackText}](${targetDoc.route}${hashPart})`
+          i = closeIdx + 2
+          continue
+        }
+      }
+    }
+
+    out += line[i]
+    i++
+  }
+  return out
+}
+
+/**
+ * 解析并安全转换正文中的 [[WikiLink]] / [[path#anchor|alias]]
+ * 逐行精确跳过 fenced code block（含嵌套 4 反引号块）、<script>/<style> 与行内代码
  */
 function convertWikiLinks(body, selfDoc, resolver, stats, warnings) {
-  // 先拆分保护块（code fence / script / style / inline code）
-  const protectedRe =
-    /(```[\s\S]*?```|~~~[\s\S]*?~~~|<script\b[^>]*>[\s\S]*?<\/script>|<style\b[^>]*>[\s\S]*?<\/style>|`[^`\n]+`)/gi
-  const segments = body.split(protectedRe)
+  const lines = body.split(/\r?\n/)
+  const out = []
+  let inCode = false
+  let codeChar = ''
+  let codeLen = 0
+  let inRawTag = ''
 
-  const out = segments.map((seg, idx) => {
-    if (idx % 2 === 1) return seg // 保护区块原样保留
-    return seg.replace(/(!?)\[\[([^\]\n]+)\]\]/g, (full, bang, rawInner) => {
-      // 图片嵌入 ![[...]] 仅保留原状并警告（R2 托管图片不走本地附件）
-      if (bang === '!') {
-        warnings.push(`[EMBED] ${selfDoc.relVault}: 发现未托管附件嵌入 ${full}`)
-        return full
+  for (const line of lines) {
+    if (!inRawTag) {
+      const fenceMatch = line.match(/^(\s*)(`{3,}|~{3,})/)
+      if (fenceMatch) {
+        const marker = fenceMatch[2]
+        if (!inCode) {
+          inCode = true
+          codeChar = marker[0]
+          codeLen = marker.length
+        } else if (marker[0] === codeChar && marker.length >= codeLen && line.slice(fenceMatch[0].length).trim() === '') {
+          inCode = false
+          codeChar = ''
+          codeLen = 0
+        }
+        out.push(line)
+        continue
       }
-      const pipeIdx = rawInner.indexOf('|')
-      const targetPart = (pipeIdx >= 0 ? rawInner.slice(0, pipeIdx) : rawInner).trim()
-      const aliasPart = pipeIdx >= 0 ? rawInner.slice(pipeIdx + 1).trim() : ''
-      const hashIdx = targetPart.indexOf('#')
-      const pathPart = (hashIdx >= 0 ? targetPart.slice(0, hashIdx) : targetPart).trim()
-      const hashPart = hashIdx >= 0 ? targetPart.slice(hashIdx) : ''
-      const fallbackText =
-        aliasPart ||
-        pathPart
-          .split('/')
-          .pop()
-          .replace(/\.md$/i, '')
+    }
 
-      const targetDoc = resolver(pathPart)
-      if (!targetDoc) {
-        stats.wikiUnpublished++
-        return fallbackText
+    if (inCode) {
+      out.push(line)
+      continue
+    }
+
+    // 处理多行 <script> / <style> 区块
+    if (inRawTag) {
+      if (new RegExp(`</${inRawTag}\\s*>`, 'i').test(line)) {
+        inRawTag = ''
       }
-
-      // 隐私域隔离边界检查
-      const selfGate = selfDoc.gate
-      const targetGate = targetDoc.gate
-      const allowed =
-        targetGate === 'public' ||
-        selfGate === targetGate ||
-        (selfGate === 'main' && targetGate === 'main')
-
-      if (!allowed) {
-        stats.wikiBlockedByGate++
-        warnings.push(
-          `[GATE_DOWNGRADE] ${selfDoc.targetPath} (${selfGate}) -> ${targetDoc.targetPath} (${targetGate}) 降级为纯文本`,
-        )
-        return fallbackText
+      out.push(line)
+      continue
+    }
+    const openRaw = line.match(/<(script|style)\b[^>]*>/i)
+    if (openRaw) {
+      const tag = openRaw[1].toLowerCase()
+      if (!new RegExp(`</${tag}\\s*>`, 'i').test(line)) {
+        inRawTag = tag
       }
+      out.push(line)
+      continue
+    }
 
-      stats.wikiResolved++
-      return `[${fallbackText}](${targetDoc.route}${hashPart})`
-    })
-  })
+    out.push(convertWikiLinksInLine(line, selfDoc, resolver, stats, warnings))
+  }
 
-  return out.join('')
+  return out.join('\n')
 }
 
 function stripBacklinks(content) {
@@ -323,17 +442,60 @@ function main() {
   const security = loadSecurityRules()
   const allMdFiles = walkVault(VAULT_DIR)
   const published = []
+  const standaloneCards = []
   const errors = []
   const warnings = []
 
   const seenTargets = new Map()
+  const seenStandaloneRoutes = new Map()
 
   for (const absPath of allMdFiles) {
     const raw = fs.readFileSync(absPath, 'utf8')
     const fm = parseFrontmatter(raw)
-    if (!fm.hasFm || fm.data.publish !== true) continue
+    if (!fm.hasFm) continue
 
     const relVault = path.relative(VAULT_DIR, absPath).split(path.sep).join('/')
+
+    // 收集独立 HTML 入口卡（publish: false + standalone_route）
+    if (fm.data.publish !== true) {
+      const standaloneRoute = String(fm.data.standalone_route || '').trim()
+      if (!standaloneRoute) continue
+      if (!standaloneRoute.startsWith('/') || standaloneRoute.startsWith('//') || standaloneRoute.includes('..')) {
+        errors.push(`[INVALID_STANDALONE_ROUTE] ${relVault}: 非法 standalone_route="${standaloneRoute}"`)
+        continue
+      }
+      const stGate = String(fm.data.gate || '').trim()
+      if (!VALID_GATES.has(stGate)) {
+        errors.push(`[INVALID_STANDALONE_GATE] ${relVault}: 非法 gate="${stGate}"（必须是 public|main|zhongcao）`)
+        continue
+      }
+      const normRoute = standaloneRoute.replace(/\/+$/, '').toLowerCase() || '/'
+      const isProtectedExact = security.mainExactRoutes.has(normRoute)
+      if (stGate === 'main' && !isProtectedExact) {
+        errors.push(`[STANDALONE_GATE_MISMATCH] ${relVault}: gate=main 但 standalone_route="${standaloneRoute}" 不在 _middleware.ts 受保护精确名单中`)
+      }
+      if (stGate === 'public' && isProtectedExact) {
+        errors.push(`[STANDALONE_GATE_MISMATCH] ${relVault}: gate=public 但 standalone_route="${standaloneRoute}" 位于 _middleware.ts 受保护精确名单中`)
+      }
+      if (seenStandaloneRoutes.has(normRoute)) {
+        errors.push(
+          `[DUPLICATE_STANDALONE_ROUTE] standalone_route="${standaloneRoute}" 冲突: ${seenStandaloneRoutes.get(normRoute)} vs ${relVault}`,
+        )
+        continue
+      }
+      seenStandaloneRoutes.set(normRoute, relVault)
+      standaloneCards.push({
+        absPath,
+        relVault,
+        targetPath: '',
+        route: standaloneRoute,
+        gate: stGate,
+        pillar: String(fm.data.pillar || ''),
+        isStandalone: true,
+      })
+      continue
+    }
+
     const rawTarget = String(fm.data.target_path || '').trim().replace(/\\/g, '/')
     const gate = String(fm.data.gate || '').trim()
 
@@ -394,6 +556,7 @@ function main() {
       route,
       gate,
       pillar: String(fm.data.pillar || ''),
+      isStandalone: false,
       fmBlocks: fm.blocks,
       body: fm.body,
     })
@@ -405,18 +568,22 @@ function main() {
     process.exit(1)
   }
 
-  // 构建 WikiLink 解析表（仅限已发布文档）
+  // 构建 WikiLink 解析表（已发布文档 + 独立 HTML 入口卡）
   const byVaultPath = new Map()
   const byRoute = new Map()
   const byBasename = new Map()
   const basenameCounts = new Map()
 
-  for (const doc of published) {
+  for (const doc of [...published, ...standaloneCards]) {
     const noExt = doc.relVault.replace(/\.md$/i, '')
     byVaultPath.set(noExt, doc)
     byVaultPath.set(doc.relVault, doc)
     byRoute.set(doc.route, doc)
-    byRoute.set(doc.route.replace(/\/$/, ''), doc)
+    const noSlash = doc.route.replace(/\/$/, '')
+    if (noSlash) byRoute.set(noSlash, doc)
+    if (doc.route.endsWith('/') && doc.route.length > 1) {
+      byRoute.set(`${doc.route}index`, doc)
+    }
     const base = path.basename(noExt)
     basenameCounts.set(base, (basenameCounts.get(base) || 0) + 1)
     byBasename.set(base, doc)
@@ -437,11 +604,14 @@ function main() {
     mode: DRY_RUN ? 'dry-run' : 'write',
     totalVaultMdScanned: allMdFiles.length,
     publishedFound: published.length,
+    standaloneCardsIndexed: standaloneCards.length,
     skippedUnpublished: allMdFiles.length - published.length,
     filesWritten: 0,
     filesUnchanged: 0,
     calloutsConverted: 0,
     wikiResolved: 0,
+    wikiStandaloneResolved: 0,
+    wikiWithAnchor: 0,
     wikiUnpublished: 0,
     wikiBlockedByGate: 0,
     byGate: { public: 0, main: 0, zhongcao: 0 },
