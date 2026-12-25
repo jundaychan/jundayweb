@@ -7,6 +7,8 @@
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
     "docs:backlinks": "node scripts/build-backlinks.mjs",
+    "docs:sync-obsidian": "node scripts/sync-from-obsidian.mjs",
+    "docs:sync-check": "node scripts/sync-from-obsidian.mjs --dry-run --strict",
     "digest": "node scripts/fetch-ai-digest.mjs"
   },
   "keywords": [],
